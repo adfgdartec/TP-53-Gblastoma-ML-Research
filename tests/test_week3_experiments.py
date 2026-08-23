@@ -48,7 +48,26 @@ def test_matrix_persists_embeddings_rankings_predictions_and_seeds(tmp_path: Pat
             "embedding_cell_ids": ["c1", "c2"],
             "embedding_patient_ids": ["p1", "p2"],
             "rankings": [{"gene": "TP53", "score": 1.0, "rank": 1, "seed": seed}],
-            "predictions": [{"cell_id": "c1", "predicted_state": "MES", "seed": seed}],
+            "predictions": [
+                {
+                    "run_id": f"run-{seed}",
+                    "method": "scgpt_test",
+                    "fold": 0,
+                    "seed": seed,
+                    "patient_id": "p1",
+                    "cell_id": "c1",
+                    "true_state": "MES",
+                    "predicted_state": "MES",
+                    "split": "test",
+                    "split_hash": "split",
+                    "config_hash": "config",
+                    "model_hash": "model",
+                    "probability_AC": 0.0,
+                    "probability_MES": 1.0,
+                    "probability_NPC": 0.0,
+                    "probability_OPC": 0.0,
+                }
+            ],
             "metrics": {"macro_f1": 1.0},
         }
 
@@ -70,6 +89,25 @@ def test_matrix_persists_embeddings_rankings_predictions_and_seeds(tmp_path: Pat
     assert (first.parent / "predictions.txt").is_file()
     assert (output / "manifest.txt").is_file()
     assert (first.parent / "run.txt").is_file()
+
+
+def test_matrix_blocks_prediction_rows_that_eval_would_reject(tmp_path: Path) -> None:
+    timing = tmp_path / "timing.json"
+    timing.write_text(json.dumps({"status": "blocked"}), encoding="utf-8")
+
+    def runner(config: object, ablation: object, seed: int, backbone: str) -> dict[str, object]:
+        return {
+            "embeddings": np.ones((1, 2), dtype=np.float32),
+            "rankings": [{"gene": "TP53", "score": 1.0}],
+            "predictions": [{"cell_id": "c1", "predicted_state": "MES"}],
+        }
+
+    result = run_matrix(
+        {"seeds": [1, 2, 3], "week2_timing_path": str(timing)}, runner, tmp_path / "runs"
+    )
+    assert result["completed_runs"] == 0
+    assert result["blocked_runs"] == 12
+    assert all("not eval.py compatible" in run["reason"] for run in result["runs"])
 
 
 def test_plain_english_companion_has_required_sections(tmp_path: Path) -> None:

@@ -5,6 +5,7 @@ repo_root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 scratch_root=${GBM_A100_SCRATCH:-/tmp/gbm-a100-${USER:-researcher}}
 python_bin=${PYTHON_BIN:-python3.11}
 pytorch_index_url=${PYTORCH_INDEX_URL:-https://download.pytorch.org/whl/cu121}
+pypi_index_url=${PYPI_INDEX_URL:-https://pypi.org/simple}
 
 if ! command -v "$python_bin" >/dev/null 2>&1; then
   printf 'Required Python 3.11 executable is unavailable: %s\n' "$python_bin" >&2
@@ -40,8 +41,15 @@ if [[ ! -d "$venv_root" ]]; then
 fi
 
 "$venv_root/bin/python" -m pip install --upgrade pip
+# The CUDA wheel lives on the PyTorch index, but torchtext 0.18.0 is published
+# on PyPI rather than the cu121 index. Installing both from the CUDA-only index
+# makes pip report that torchtext has no matching distribution. Keep the two
+# sources explicit and prevent the torchtext step from replacing the pinned
+# CUDA torch dependency.
 "$venv_root/bin/python" -m pip install --no-cache-dir \
-  --index-url "$pytorch_index_url" torch==2.3.0 torchtext==0.18.0
+  --index-url "$pytorch_index_url" torch==2.3.0
+"$venv_root/bin/python" -m pip install --no-cache-dir \
+  --index-url "$pypi_index_url" --no-deps torchtext==0.18.0
 "$venv_root/bin/python" -m pip install --no-cache-dir scgpt==0.2.4
 "$venv_root/bin/python" -m pip install --no-cache-dir -r requirements-a100.txt
 "$venv_root/bin/python" -m pip install --no-cache-dir -e .

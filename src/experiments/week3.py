@@ -11,6 +11,8 @@ from typing import Any, Callable, Mapping
 
 import numpy as np
 
+from evaluation.reporting import CELL_REQUIRED
+
 from gbm_study.plain_english import write_json_with_explanation, write_jsonl_explanation
 
 
@@ -145,6 +147,13 @@ def run_matrix(config: Mapping[str, Any], runner: Runner, output: Path) -> dict[
                         raise ValueError("runner embeddings must be a finite two-dimensional array")
                     if not rankings or not predictions:
                         raise ValueError("runner must return non-empty rankings and predictions")
+                    for index, prediction in enumerate(predictions):
+                        missing_prediction_fields = sorted(CELL_REQUIRED - prediction.keys())
+                        if missing_prediction_fields:
+                            raise ValueError(
+                                f"prediction row {index} is not eval.py compatible; missing "
+                                + ", ".join(missing_prediction_fields)
+                            )
                     arrays: dict[str, Any] = {"embeddings": embeddings}
                     if embedding_cell_ids is not None:
                         ids = np.asarray(embedding_cell_ids, dtype=str)

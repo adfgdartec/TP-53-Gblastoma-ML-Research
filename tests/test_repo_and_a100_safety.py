@@ -106,3 +106,11 @@ def test_incomplete_bundle_generation_preserves_trusted_manifest(tmp_path: Path)
     assert return_code == 2
     assert manifest.read_text(encoding="utf-8") == trusted
     assert (tmp_path / "trusted_generation_error.json").is_file()
+
+
+def test_a100_bootstrap_uses_the_package_index_that_publishes_each_pin() -> None:
+    repo = Path(__file__).parents[1]
+    script = (repo / "scripts" / "bootstrap_a100.sh").read_text(encoding="utf-8")
+    assert '--index-url "$pytorch_index_url" torch==2.3.0' in script
+    assert '--index-url "$pypi_index_url" --no-deps torchtext==0.18.0' in script
+    assert 'torch==2.3.0 torchtext==0.18.0' not in script

@@ -422,18 +422,33 @@ def run_internal_cohort(
         rankings.extend(state_rankings)
     predictions = []
     test_indices = np.flatnonzero(test_mask)
+    run_id = run_dir.name
+    split_path = Path(str(config["split_file"]))
+    split_hash = hashlib.sha256(split_path.read_bytes()).hexdigest()
+    method = f"{backbone.lower()}_{ablation.name}"
     for local, index in enumerate(test_indices):
+        probability_by_state = {
+            str(label): float(probabilities[local, pos])
+            for pos, label in enumerate(probe.classes_)
+        }
         predictions.append(
             {
+                "run_id": run_id,
+                "method": method,
+                "fold": int(config.get("fold", 0)),
+                "seed": seed,
                 "cell_id": str(data.obs_names[index]),
                 "patient_id": str(patients[index]),
                 "true_state": str(states[index]),
                 "predicted_state": str(predicted[local]),
-                "probabilities": {
-                    str(label): float(probabilities[local, pos])
-                    for pos, label in enumerate(probe.classes_)
-                },
-                "seed": seed,
+                "split": "test",
+                "split_hash": split_hash,
+                "config_hash": resume_fingerprint,
+                "model_hash": provenance["checkpoint_sha256"],
+                "probability_AC": probability_by_state.get("AC", 0.0),
+                "probability_MES": probability_by_state.get("MES", 0.0),
+                "probability_NPC": probability_by_state.get("NPC", 0.0),
+                "probability_OPC": probability_by_state.get("OPC", 0.0),
             }
         )
     _checkpoint_status(
