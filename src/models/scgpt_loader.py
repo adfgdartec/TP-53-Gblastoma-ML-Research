@@ -12,6 +12,19 @@ import numpy as np
 from .scgpt_adapter import AdapterError
 
 
+# These modules are task heads created by TransformerModel even when the
+# caller only requests ``cell_emb``.  Encoder-only/pretraining checkpoints do
+# not necessarily contain them, and this pipeline never calls them (CLS=False
+# below).  They are therefore allowed to initialize from scratch without
+# weakening strict checks on the embedding backbone that produces our data.
+_UNUSED_TASK_HEAD_PREFIXES = ("cls_decoder.",)
+
+
+def _strict_missing_weights(missing_keys: list[str]) -> list[str]:
+    """Return missing weights that can affect this pipeline's embeddings."""
+    return [key for key in missing_keys if not key.startswith(_UNUSED_TASK_HEAD_PREFIXES)]
+
+
 def load_vocabulary(path: Path) -> dict[str, int]:
     payload = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(payload, dict) or not all(
@@ -242,10 +255,11 @@ def load_official_scgpt(
             "Checkpoint is missing essential embedding/transformer weights: "
             + ", ".join(essential_missing[:10])
         )
-    if bool(config.get("checkpoint_strict", False)) and incompatible.missing_keys:
+    strict_missing = _strict_missing_weights(list(incompatible.missing_keys))
+    if bool(config.get("checkpoint_strict", False)) and strict_missing:
         raise AdapterError(
             "Strict checkpoint loading found missing instantiated-model weights: "
-            + ", ".join(incompatible.missing_keys[:10])
+            + ", ".join(strict_missing[:10])
         )
     model.to(device)
     model.eval()

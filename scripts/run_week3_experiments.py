@@ -34,6 +34,7 @@ def main() -> int:
                 "completed_runs": result["completed_runs"],
                 "blocked_runs": result["blocked_runs"],
                 "backbone_scope": result["backbone_scope"],
+                "validator_audit": result["validator_audit"],
                 "manifest": str(args.output / "manifest.json"),
             },
             indent=2,

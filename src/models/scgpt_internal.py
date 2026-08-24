@@ -55,8 +55,15 @@ def _candidate_genes(config: Mapping[str, Any], available: list[str], validator:
         if row.get("outcome") in {"destabilizing_driver", "functional_driver"}
     }
     selected = [gene for gene in candidates if gene in confirmed]
-    if not selected:
-        raise ValueError("validator-on ablation retained no confirmed candidate genes")
+    minimum = int(config.get("minimum_confirmed_genes", 1))
+    if minimum < 1:
+        raise ValueError("minimum_confirmed_genes must be positive")
+    if len(selected) < minimum:
+        raise ValueError(
+            "validator-on ablation is evidence-blocked: retained "
+            f"{len(selected)} confirmed candidate genes but requires at least {minimum}; "
+            "inspect validator_audit.bucket_counts and validator_audit.reason_counts"
+        )
     limit = config.get("candidate_limit")
     if limit is not None:
         limit = int(limit)
@@ -158,6 +165,8 @@ def _checkpoint_status(
     stage: str,
     completed_genes: int,
     total_genes: int,
+    completed_ranking_rows: int = 0,
+    target_state_count: int = 0,
 ) -> None:
     write_json_with_explanation(
         path,
@@ -167,6 +176,12 @@ def _checkpoint_status(
             "resume_fingerprint": fingerprint,
             "completed_genes": completed_genes,
             "total_genes": total_genes,
+            "completed_ranking_rows": completed_ranking_rows,
+            "target_state_count": target_state_count,
+            "stage_description": (
+                "scGPT mask-ranking progress; this is downstream of the separately logged "
+                "Stage 3/4 validator handoff"
+            ),
             "scientific_guidelines": SCIENTIFIC_GUIDELINES,
             "next_actions": [
                 "If the job stopped, run the same command again with the same config and output folder."
@@ -300,6 +315,10 @@ def run_internal_cohort(
             stage="embeddings_saved",
             completed_genes=0,
             total_genes=len(final_genes),
+            completed_ranking_rows=0,
+            target_state_count=len(
+                config.get("target_states", [config.get("target_state", "MES")])
+            ),
         )
     probe = LogisticRegression(max_iter=2000, class_weight="balanced", random_state=seed)
     probe.fit(embeddings[train_mask], states[train_mask])
@@ -402,15 +421,17 @@ def run_internal_cohort(
                 ],
             )
         completed_genes.add(gene)
-        interval = int(config.get("checkpoint_every_genes", 10))
-        if len(completed_genes) % max(interval, 1) == 0:
-            _checkpoint_status(
-                status_path,
-                fingerprint=resume_fingerprint,
-                stage="ranking_genes",
-                completed_genes=len(completed_genes),
-                total_genes=len(final_genes),
-            )
+        # Persist every finished gene. The former ten-gene interval made an
+        # interrupted 25-gene run look like only 20 genes had reached ranking.
+        _checkpoint_status(
+            status_path,
+            fingerprint=resume_fingerprint,
+            stage="ranking_genes",
+            completed_genes=len(completed_genes),
+            total_genes=len(final_genes),
+            completed_ranking_rows=len(ranking_map),
+            target_state_count=len(target_states),
+        )
     rankings: list[dict[str, Any]] = []
     for state in target_states:
         state_rankings = [
@@ -428,8 +449,7 @@ def run_internal_cohort(
     method = f"{backbone.lower()}_{ablation.name}"
     for local, index in enumerate(test_indices):
         probability_by_state = {
-            str(label): float(probabilities[local, pos])
-            for pos, label in enumerate(probe.classes_)
+            str(label): float(probabilities[local, pos]) for pos, label in enumerate(probe.classes_)
         }
         predictions.append(
             {
@@ -457,6 +477,8 @@ def run_internal_cohort(
         stage="completed",
         completed_genes=len(completed_genes),
         total_genes=len(final_genes),
+        completed_ranking_rows=len(ranking_map),
+        target_state_count=len(target_states),
     )
     return {
         "embeddings": embeddings,

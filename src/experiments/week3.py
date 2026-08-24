@@ -6,6 +6,7 @@ import hashlib
 import json
 from dataclasses import asdict, dataclass
 from pathlib import Path
+from collections import Counter
 from collections.abc import Sequence
 from typing import Any, Callable, Mapping
 
@@ -106,6 +107,96 @@ SCIENTIFIC_GUIDELINES = [
     "Keep checkpoint, vocabulary, split, config, seed, and evidence provenance with outputs.",
 ]
 
+VALIDATOR_OUTCOMES = (
+    "destabilizing_driver",
+    "functional_driver",
+    "abstain",
+    "unconfirmed",
+    "data_deficient",
+)
+CONFIRMED_OUTCOMES = {"destabilizing_driver", "functional_driver"}
+
+
+def validator_audit(config: Mapping[str, Any]) -> dict[str, Any]:
+    """Summarize the complete Stage 3/4 handoff before any GPU work starts."""
+    candidate_value = config.get("candidate_genes_path")
+    outcome_value = config.get("validator_outcomes_path")
+    if not candidate_value or not outcome_value:
+        return {
+            "status": "unavailable",
+            "reason": "candidate_genes_path and validator_outcomes_path are required",
+        }
+    candidate_path, outcome_path = Path(str(candidate_value)), Path(str(outcome_value))
+    try:
+        candidates = [
+            json.loads(line)
+            for line in candidate_path.read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        ]
+        outcomes = [
+            json.loads(line)
+            for line in outcome_path.read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        ]
+    except (OSError, json.JSONDecodeError) as exc:
+        return {"status": "unavailable", "reason": str(exc)}
+    candidate_genes = [str(row.get("gene", "")).upper() for row in candidates]
+    outcome_genes = [str(row.get("gene", "")).upper() for row in outcomes]
+    invalid = sorted({str(row.get("outcome")) for row in outcomes} - set(VALIDATOR_OUTCOMES))
+    counts = Counter(str(row.get("outcome")) for row in outcomes)
+    reason_counts = Counter(str(row.get("reason", "reason not recorded")) for row in outcomes)
+    confirmed = sorted(
+        {
+            str(row.get("gene", "")).upper()
+            for row in outcomes
+            if row.get("outcome") in CONFIRMED_OUTCOMES
+        }
+    )
+    candidate_set, outcome_set = set(candidate_genes), set(outcome_genes)
+    sources = sorted(
+        {str(row.get("source_report", "")) for row in outcomes if row.get("source_report")}
+    )
+    source_statuses = sorted(
+        {str(row.get("source_status", "")) for row in outcomes if row.get("source_status")}
+    )
+    scientifically_complete = all(bool(row.get("scientifically_complete")) for row in outcomes)
+    minimum_confirmed = int(config.get("minimum_confirmed_genes", 1))
+    coverage_complete = (
+        len(candidates) == len(outcomes)
+        and len(candidate_genes) == len(candidate_set)
+        and len(outcome_genes) == len(outcome_set)
+        and candidate_set == outcome_set
+        and not invalid
+    )
+    return {
+        "status": "complete" if coverage_complete else "invalid",
+        "stage34_invoked": bool(sources),
+        "candidate_rows": len(candidates),
+        "candidate_unique_genes": len(candidate_set),
+        "validator_rows": len(outcomes),
+        "validator_unique_genes": len(outcome_set),
+        "candidate_genes_without_outcome": sorted(candidate_set - outcome_set),
+        "outcome_genes_without_candidate": sorted(outcome_set - candidate_set),
+        "invalid_outcomes": invalid,
+        "bucket_counts": {name: int(counts.get(name, 0)) for name in VALIDATOR_OUTCOMES},
+        "confirmed_gene_count": len(confirmed),
+        "confirmed_genes": confirmed,
+        "minimum_confirmed_genes": minimum_confirmed,
+        "evidence_ready": len(confirmed) >= minimum_confirmed,
+        "evidence_blockers": (
+            []
+            if len(confirmed) >= minimum_confirmed
+            else [
+                f"Only {len(confirmed)} confirmed genes; at least {minimum_confirmed} are required"
+            ]
+        ),
+        "reason_counts": dict(sorted(reason_counts.items())),
+        "source_reports": sources,
+        "source_statuses": source_statuses,
+        "source_scientifically_complete": scientifically_complete,
+        "candidate_limit": config.get("candidate_limit"),
+    }
+
 
 def run_matrix(config: Mapping[str, Any], runner: Runner, output: Path) -> dict[str, Any]:
     seeds = [int(value) for value in config.get("seeds", [17, 42, 101])]
@@ -127,6 +218,7 @@ def run_matrix(config: Mapping[str, Any], runner: Runner, output: Path) -> dict[
         ranking_genes=int(config.get("estimated_rank_genes", 2503)),
     )
     config_hash = _hash_config(config)
+    audit = validator_audit(config)
     runs: list[dict[str, Any]] = []
     for backbone in scope["backbones"]:
         for seed in seeds:
@@ -180,6 +272,7 @@ def run_matrix(config: Mapping[str, Any], runner: Runner, output: Path) -> dict[
                         "backbone": backbone,
                         "seed": seed,
                         "ablation": asdict(ablation),
+                        "validator_audit": audit,
                         "artifacts": {
                             "embeddings": str(run_dir / "embeddings.npz"),
                             "rankings": str(run_dir / "rankings.jsonl"),
@@ -194,6 +287,7 @@ def run_matrix(config: Mapping[str, Any], runner: Runner, output: Path) -> dict[
                         "backbone": backbone,
                         "seed": seed,
                         "ablation": asdict(ablation),
+                        "validator_audit": audit,
                         "reason": str(exc),
                     }
                 _write_json(run_dir / "run.json", record)
@@ -206,6 +300,7 @@ def run_matrix(config: Mapping[str, Any], runner: Runner, output: Path) -> dict[
         "seeds": seeds,
         "ablation_design": "one_variable_at_a_time",
         "backbone_scope": scope,
+        "validator_audit": audit,
         "runs": runs,
         "completed_runs": sum(run["status"] == "completed" for run in runs),
         "blocked_runs": sum(run["status"] != "completed" for run in runs),

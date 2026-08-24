@@ -1,0 +1,52 @@
+{
+  "ablation": {
+    "grn": true,
+    "mc_dropout": true,
+    "name": "validator_off",
+    "validator": false
+  },
+  "backbone": "scGPT",
+  "reason": "CUDA is unavailable",
+  "run_id": "week3-scgpt-seed101-validator_off",
+  "seed": 101,
+  "status": "blocked",
+  "validator_audit": {
+    "bucket_counts": {
+      "abstain": 2454,
+      "data_deficient": 49,
+      "destabilizing_driver": 0,
+      "functional_driver": 0,
+      "unconfirmed": 0
+    },
+    "candidate_genes_without_outcome": [],
+    "candidate_limit": null,
+    "candidate_rows": 2503,
+    "candidate_unique_genes": 2503,
+    "confirmed_gene_count": 0,
+    "confirmed_genes": [],
+    "evidence_blockers": [
+      "Only 0 confirmed genes; at least 20 are required"
+    ],
+    "evidence_ready": false,
+    "invalid_outcomes": [],
+    "minimum_confirmed_genes": 20,
+    "outcome_genes_without_candidate": [],
+    "reason_counts": {
+      "alteration_type='amplification', not a missense mutation; there is no single mutant protein structure or sequence-effect to test, so we abstain rather than guess": 231,
+      "alteration_type='deletion', not a missense mutation; there is no single mutant protein structure or sequence-effect to test, so we abstain rather than guess": 142,
+      "alteration_type='other', not a missense mutation; there is no single mutant protein structure or sequence-effect to test, so we abstain rather than guess": 2081,
+      "missense variant but ESM1b score is missing; cannot run any test": 49
+    },
+    "source_reports": [
+      "reports/stage34/combined_full_candidate_run.json"
+    ],
+    "source_scientifically_complete": false,
+    "source_statuses": [
+      "completed_with_blockers"
+    ],
+    "stage34_invoked": true,
+    "status": "complete",
+    "validator_rows": 2503,
+    "validator_unique_genes": 2503
+  }
+}

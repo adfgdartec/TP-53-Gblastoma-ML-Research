@@ -5,9 +5,27 @@ from pathlib import Path
 
 import numpy as np
 
-from experiments.week3 import ablation_matrix, run_matrix, select_backbones
+from experiments.week3 import ablation_matrix, run_matrix, select_backbones, validator_audit
 from gbm_study.plain_english import write_json_with_explanation
-from models.scgpt_internal import _checkpoint_status, _fingerprint
+from models.scgpt_internal import _candidate_genes, _checkpoint_status, _fingerprint
+
+
+def test_validator_on_enforces_confirmed_gene_floor(tmp_path: Path) -> None:
+    candidates = tmp_path / "candidates.jsonl"
+    outcomes = tmp_path / "outcomes.jsonl"
+    candidates.write_text('{"gene":"TP53"}\n{"gene":"IDH1"}\n', encoding="utf-8")
+    outcomes.write_text(
+        '{"gene":"TP53","outcome":"destabilizing_driver"}\n'
+        '{"gene":"IDH1","outcome":"data_deficient"}\n',
+        encoding="utf-8",
+    )
+    config = {
+        "candidate_genes_path": str(candidates),
+        "validator_outcomes_path": str(outcomes),
+        "minimum_confirmed_genes": 2,
+    }
+    with __import__("pytest").raises(ValueError, match="retained 1 confirmed.*requires at least 2"):
+        _candidate_genes(config, ["TP53", "IDH1"], True)
 
 
 def test_ablation_matrix_changes_one_variable_at_a_time() -> None:
@@ -89,6 +107,45 @@ def test_matrix_persists_embeddings_rankings_predictions_and_seeds(tmp_path: Pat
     assert (first.parent / "predictions.txt").is_file()
     assert (output / "manifest.txt").is_file()
     assert (first.parent / "run.txt").is_file()
+    assert result["validator_audit"]["status"] == "unavailable"
+    assert result["runs"][0]["validator_audit"] == result["validator_audit"]
+
+
+def test_validator_audit_logs_all_five_buckets_and_candidate_coverage(tmp_path: Path) -> None:
+    candidates = tmp_path / "candidates.jsonl"
+    outcomes = tmp_path / "outcomes.jsonl"
+    candidates.write_text('{"gene":"TP53"}\n{"gene":"IDH1"}\n{"gene":"EGFR"}\n', encoding="utf-8")
+    outcomes.write_text(
+        '{"gene":"TP53","outcome":"destabilizing_driver","reason":"ddG",'
+        '"source_report":"stage34.json","source_status":"completed",'
+        '"scientifically_complete":true}\n'
+        '{"gene":"IDH1","outcome":"functional_driver","reason":"ESM",'
+        '"source_report":"stage34.json","source_status":"completed",'
+        '"scientifically_complete":true}\n'
+        '{"gene":"EGFR","outcome":"unconfirmed","reason":"cutoffs",'
+        '"source_report":"stage34.json","source_status":"completed",'
+        '"scientifically_complete":true}\n',
+        encoding="utf-8",
+    )
+    audit = validator_audit(
+        {
+            "candidate_genes_path": str(candidates),
+            "validator_outcomes_path": str(outcomes),
+            "minimum_confirmed_genes": 2,
+        }
+    )
+    assert audit["status"] == "complete"
+    assert audit["candidate_rows"] == audit["validator_rows"] == 3
+    assert audit["stage34_invoked"] is True
+    assert audit["bucket_counts"] == {
+        "destabilizing_driver": 1,
+        "functional_driver": 1,
+        "abstain": 0,
+        "unconfirmed": 1,
+        "data_deficient": 0,
+    }
+    assert audit["confirmed_genes"] == ["IDH1", "TP53"]
+    assert audit["evidence_ready"] is True
 
 
 def test_matrix_blocks_prediction_rows_that_eval_would_reject(tmp_path: Path) -> None:
@@ -143,4 +200,6 @@ def test_resume_fingerprint_protects_seed_and_checkpoint(tmp_path: Path) -> None
         total_genes=100,
     )
     assert json.loads(status.read_text())["resume_fingerprint"] == first
+    assert json.loads(status.read_text())["completed_ranking_rows"] == 0
+    assert "downstream" in json.loads(status.read_text())["stage_description"]
     assert status.with_suffix(".txt").is_file()
