@@ -114,3 +114,9 @@ def test_a100_bootstrap_uses_the_package_index_that_publishes_each_pin() -> None
     assert '--index-url "$pytorch_index_url" torch==2.3.0' in script
     assert '--index-url "$pypi_index_url" --no-deps torchtext==0.18.0' in script
     assert 'torch==2.3.0 torchtext==0.18.0' not in script
+
+
+def test_a100_requirements_include_scgpt_runtime_imports() -> None:
+    repo = Path(__file__).parents[1]
+    requirements = (repo / "requirements-a100.txt").read_text(encoding="utf-8").splitlines()
+    assert any(line.startswith("IPython==") for line in requirements)

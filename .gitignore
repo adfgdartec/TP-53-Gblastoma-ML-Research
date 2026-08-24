@@ -9,6 +9,7 @@ __pycache__/
 venv/
 .env
 baseline_results/
+gbm-results/
 data/
 
 # Local/processed research datasets are never repository artifacts.
