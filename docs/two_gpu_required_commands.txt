@@ -1,0 +1,515 @@
+TWO-GPU REQUIRED COMMANDS — RUN IN THIS ORDER
+Branch reviewed: week34-code after Jeffrey merge 395a908
+Machines: one L4 and one A100
+Execution owners: Jeffrey, Ishaan, and Adit. Alexis has no run assignment.
+
+IMPORTANT SCIENTIFIC LIMITS
+
+1. The current Stage 3/4 file has 2,503 candidates and zero confirmed genes.
+   The validator-on runs must not start until real protein evidence yields at
+   least 20 confirmed genes.
+2. The measured A100 validator-off rate is 25 genes in 2.73 hours. One complete
+   1,566-gene MC seed is about 171 A100-hours. Three seeds cannot finish in 48
+   hours on one A100 plus one L4. Do not claim that arm is complete.
+3. PCA/logistic and Harmony/kNN are CPU implementations. They are assigned to
+   the L4 host, but CUDA cannot accelerate them without changing the methods.
+4. Do not run scripts/build_table_cohort.py from commit defd1d2 unchanged. The
+   corrected version derives every number from the authoritative H5AD files;
+   it never writes fake 25% state proportions or overwrites cohort H5ADs.
+
+=======================================================================
+PERSON 0 / REPOSITORY OWNER — LOCAL TERMINAL BEFORE USING THE TWO GPUS
+=======================================================================
+
+cd /path/to/TP-53-Gblastoma-ML-Research
+git checkout week34-code
+git status --short
+git log -1 --oneline
+PYTHONPATH=src:. pytest -q
+
+# Commit and push the corrected cohort builder and this command file so both
+# GPU machines receive identical code. Paste the PAT only at Git's prompt.
+git add scripts/build_table_cohort.py tests/test_cohort_table.py \
+  reports/cohort_characteristics.txt reports/cohort_characteristics.tex \
+  reports/cohort_characteristics_manifest.json \
+  reports/cohort_characteristics_manifest.txt \
+  docs/two_gpu_required_commands.txt docs/two_gpu_48h_execution.md
+git commit -m "Correct cohort table and finalize two-GPU commands"
+git push origin week34-code
+
+=======================================================================
+JEFFREY — L4 TERMINAL 1 — REPOSITORY, ZIP EXTRACTION, COHORT, GRN
+=======================================================================
+
+tmux new -s jeffrey-l4-data
+
+git clone https://github.com/adfgdartec/TP-53-Gblastoma-ML-Research.git
+cd TP-53-Gblastoma-ML-Research
+git checkout week34-code
+git pull --ff-only origin week34-code
+git log -1 --oneline
+
+# At a GitHub password prompt, paste the PAT, not the GitHub account password.
+# Never put the PAT in the clone URL or shell history. A 403 means the token or
+# account still lacks read access to this private repository.
+
+export PROJECT_ROOT="$PWD"
+if [ -d /mnt/localssd ] && [ -w /mnt/localssd ]; then
+  export GBM_A100_SCRATCH=/mnt/localssd/gbm-l4-scratch
+else
+  export GBM_A100_SCRATCH=/tmp/gbm-l4-scratch
+fi
+export GBM_PERSISTENT_OUTPUT_DIR="$HOME/gbm-results-l4"
+export PYTHON_BIN=python3.11
+mkdir -p "$GBM_A100_SCRATCH" "$GBM_PERSISTENT_OUTPUT_DIR"
+df -h . "$GBM_A100_SCRATCH" "$GBM_PERSISTENT_OUTPUT_DIR"
+
+# Upload these three ZIP files into $PROJECT_ROOT/data before continuing.
+ls -lh data/*.zip
+unzip -t "data/TP53 Dataset(preprocessed)-20260820T001259Z-1-001.zip"
+unzip -t "data/TP53 Dataset(preprocessed)-20260820T001259Z-1-003.zip"
+unzip -t data/TP53_combined_old_new_20260820.zip
+
+# The -001 and -003 files are complete, complementary ZIP archives. Do not
+# concatenate them. Extract both with no-overwrite mode into the same root.
+mkdir -p data/import_20260820
+unzip -n "data/TP53 Dataset(preprocessed)-20260820T001259Z-1-001.zip" \
+  -d data/import_20260820
+unzip -n "data/TP53 Dataset(preprocessed)-20260820T001259Z-1-003.zip" \
+  -d data/import_20260820
+
+# Fully extract the combined archive into a separate staging directory. It
+# expands to about 6.39 GiB. Never extract it over data/import_20260820.
+mkdir -p data/import_combined_20260820
+unzip -n data/TP53_combined_old_new_20260820.zip \
+  -d data/import_combined_20260820
+
+# Place the verified combined products at the paths used by the configs.
+mkdir -p "data/import_20260820/TP53 Dataset(preprocessed)/processed"
+cp -n data/import_combined_20260820/combined/full_cohort_with_states.h5ad \
+  "data/import_20260820/TP53 Dataset(preprocessed)/processed/full_cohort_with_states.h5ad"
+cp -n data/import_combined_20260820/combined/analysis_ready_combined.h5ad \
+  "data/import_20260820/TP53 Dataset(preprocessed)/processed/analysis_ready_combined.h5ad"
+cp -n data/import_combined_20260820/combined/cgga_bulk_clean.h5ad \
+  "data/import_20260820/TP53 Dataset(preprocessed)/processed/cgga_bulk_clean.h5ad"
+
+# Build the authoritative 6,576-cell Neftel-only file from the labeled full
+# cohort. Do not use tcga_pilot_subsample.h5ad as the Neftel file.
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python -m pip install -e .
+export PYTHONPATH="$PWD/src:."
+export MPLCONFIGDIR=/tmp/gbm-matplotlib-l4
+mkdir -p "$MPLCONFIGDIR" reports/jeffrey_grn_run reports/readiness
+
+python scripts/extract_neftel_analysis_cohort.py \
+  --input "data/import_20260820/TP53 Dataset(preprocessed)/processed/full_cohort_with_states.h5ad" \
+  --output "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad" \
+  2>&1 | tee reports/extract_neftel_analysis_cohort.log
+
+# Corrected cohort table: all values are derived, not hard-coded.
+python scripts/build_table_cohort.py \
+  2>&1 | tee reports/cohort_characteristics_build.log
+
+python scripts/run_grn_sanity_check.py \
+  --config config/week2_adit.yaml \
+  --train-prior "data/import_20260820/TP53 Dataset(preprocessed)/prior/grn_pilot_train_prior.csv" \
+  --held-out "data/import_20260820/TP53 Dataset(preprocessed)/prior/grn_pilot_adit_holdout_check.csv" \
+  --output reports/jeffrey_grn_run/grn_sanity_current.json \
+  2>&1 | tee reports/jeffrey_grn_run/grn_sanity_current.log
+
+python scripts/audit_execution_readiness.py \
+  --output reports/readiness/execution_readiness_after_extraction.json \
+  2>&1 | tee reports/readiness/execution_readiness_after_extraction.log
+
+# Required dataset assertions. Every command must return zero.
+test -s "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad"
+test -s "data/import_20260820/TP53 Dataset(preprocessed)/processed/analysis_ready_combined.h5ad"
+test -s "data/import_20260820/TP53 Dataset(preprocessed)/pilot/tcga_pilot_subsample.h5ad"
+test -s "data/import_20260820/TP53 Dataset(preprocessed)/prior/grn_pilot_train_prior.csv"
+test -s splits/combined_full_cohort_neftel_patient_splits.json
+
+python - <<'PY'
+import anndata as ad
+p = "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad"
+a = ad.read_h5ad(p, backed="r")
+print({"shape": a.shape,
+       "patients": a.obs["Sample"].astype(str).nunique(),
+       "states": a.obs["derived_state"].astype(str).value_counts().to_dict()})
+assert a.shape == (6576, 17268)
+assert a.obs["Sample"].astype(str).nunique() == 27
+assert set(a.obs["derived_state"].astype(str)) == {"AC", "MES", "NPC", "OPC"}
+a.file.close()
+PY
+
+# Expected corrected cohort table values:
+# Neftel: 27 patients, 6,576 cells; AC 1,929; OPC 1,047; NPC 1,986; MES 1,614.
+# TCGA pilot: 160 samples, IDH 140 WT / 20 mutant.
+# CGGA combined: 1,018 samples, IDH 435 WT / 531 mutant / 52 missing-other.
+cat reports/cohort_characteristics.txt
+
+# Detach this terminal with Ctrl-b d.
+
+=======================================================================
+JEFFREY — L4 TERMINAL 2 — BASELINES formerly assigned to Alexis
+=======================================================================
+
+tmux new -s jeffrey-l4-baselines
+cd /path/to/TP-53-Gblastoma-ML-Research
+source .venv/bin/activate
+export PYTHONPATH="$PWD/src:."
+mkdir -p reports/pilot_baselines_verified
+
+# These two prespecified methods are CPU implementations but run on the L4
+# host. scVI is not run because the supplied Neftel matrix is log-scale rather
+# than original raw integer counts.
+for seed in 17 42 101; do
+  for method in pca_logreg harmony_knn; do
+    mkdir -p "reports/pilot_baselines_verified/seed${seed}"
+    python baselines.py \
+      --method "$method" \
+      --adata "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad" \
+      --splits splits/combined_full_cohort_neftel_patient_splits.json \
+      --fold 0 --seed "$seed" \
+      --config config/baselines_pilot.yaml \
+      --output "reports/pilot_baselines_verified/seed${seed}/${method}" \
+      2>&1 | tee "reports/pilot_baselines_verified/seed${seed}_${method}.log"
+
+    python eval.py \
+      --cell-predictions "reports/pilot_baselines_verified/seed${seed}/${method}/predictions.jsonl" \
+      --splits splits/combined_full_cohort_neftel_patient_splits.json \
+      --config config/evaluation_pilot.yaml \
+      --output "reports/pilot_baselines_verified/seed${seed}/${method}_eval" \
+      2>&1 | tee "reports/pilot_baselines_verified/seed${seed}_${method}_eval.log"
+  done
+done
+
+python scripts/summarize_combined_baselines.py \
+  --root reports/pilot_baselines_verified \
+  --output reports/pilot_baselines_verified/baseline_bar.json \
+  2>&1 | tee reports/pilot_baselines_verified/summary.log
+
+=======================================================================
+ISHAAN — L4 TERMINAL 3 — PROTEIN EVIDENCE AND STAGE 3/4
+=======================================================================
+
+tmux new -s ishaan-l4-evidence
+cd /path/to/TP-53-Gblastoma-ML-Research
+source .venv/bin/activate
+export PYTHONPATH="$PWD/src:."
+mkdir -p reports/stage34
+
+python scripts/build_internal_candidate_universe.py \
+  2>&1 | tee reports/stage34/candidates.log
+
+# STOP HERE until Ishaan's independent L4 protein-scoring workflow has created:
+# data/pilot/protein_evidence.csv
+# Required columns:
+# gene,mutation,alteration_type,plddt,esm1b,ddg,evidence_source
+# The repository does not contain an AlphaFold/ESM1b/DDG scoring implementation,
+# so no honest repository command can manufacture this file.
+
+test -s data/pilot/protein_evidence.csv
+
+python scripts/build_stage34_inputs_from_combined_data.py \
+  --protein-evidence data/pilot/protein_evidence.csv \
+  2>&1 | tee reports/stage34/input_build.log
+
+python run_stage3_4.py \
+  --output reports/stage34/combined_full_candidate_run.json \
+  2>&1 | tee reports/stage34/stage34.log
+
+python scripts/build_week3_validator_outcomes.py \
+  2>&1 | tee reports/stage34/week3_handoff.log
+python scripts/build_cross_cohort_verdicts.py \
+  2>&1 | tee reports/stage34/cross_cohort_verdicts.log
+python run_coverage_audit.py \
+  2>&1 | tee reports/stage34/coverage.log
+
+# Mandatory five-bucket and complete-coverage gate.
+python - <<'PY'
+import json
+from collections import Counter
+from pathlib import Path
+p = Path("data/pilot/week3_validator_outcomes.jsonl")
+rows = [json.loads(line) for line in p.read_text().splitlines() if line.strip()]
+counts = Counter(row["outcome"] for row in rows)
+expected = {"destabilizing_driver", "functional_driver", "abstain", "unconfirmed", "data_deficient"}
+bucket_counts = {name: counts.get(name, 0) for name in sorted(expected)}
+confirmed = counts["destabilizing_driver"] + counts["functional_driver"]
+print({"rows": len(rows), "bucket_counts": bucket_counts, "confirmed": confirmed})
+assert len(rows) == 2503
+assert set(counts) <= expected
+assert confirmed >= 20, "Validator-on GPU arms remain blocked"
+PY
+
+# Create the exact updated GPU asset bundle only after the evidence gate passes.
+# If checkpoint files are absent, transfer the trusted checkpoint directory or
+# fetch the official folder before building the bundle:
+test -s artifacts/models/scGPT_pancancer/best_model.pt || \
+  python scripts/fetch_scgpt_assets.py --output artifacts/models/scGPT_pancancer
+
+python scripts/build_a100_asset_bundle.py \
+  --bundle "$GBM_PERSISTENT_OUTPUT_DIR/adit_week4_a100_assets.tar" \
+  2>&1 | tee reports/readiness/a100_bundle.log
+
+test -s "$GBM_PERSISTENT_OUTPUT_DIR/adit_week4_a100_assets.tar"
+(cd "$GBM_PERSISTENT_OUTPUT_DIR" && \
+  sha256sum adit_week4_a100_assets.tar \
+  > adit_week4_a100_assets.tar.sha256)
+
+# Upload the .tar, .sha256, and reports/readiness/a100_asset_manifest.json to
+# the A100 persistent home. Do not send the PAT or paste it into a command.
+
+=======================================================================
+ADIT — A100 TERMINAL 1 — EXTRACT VERIFIED ASSET BUNDLE AND SET UP CUDA
+=======================================================================
+
+tmux new -s adit-a100-setup
+
+git clone https://github.com/adfgdartec/TP-53-Gblastoma-ML-Research.git
+cd TP-53-Gblastoma-ML-Research
+git checkout week34-code
+git pull --ff-only origin week34-code
+git log -1 --oneline
+
+export PROJECT_ROOT="$PWD"
+if [ -d /mnt/localssd ] && [ -w /mnt/localssd ]; then
+  export GBM_A100_SCRATCH=/mnt/localssd/gbm-a100-scratch
+else
+  export GBM_A100_SCRATCH=/tmp/gbm-a100-scratch
+fi
+export GBM_PERSISTENT_OUTPUT_DIR="$HOME/gbm-results-a100"
+export PYTHON_BIN=python3.11
+mkdir -p "$GBM_A100_SCRATCH" "$GBM_PERSISTENT_OUTPUT_DIR"
+df -h . "$GBM_A100_SCRATCH" "$GBM_PERSISTENT_OUTPUT_DIR"
+
+# Put the L4-produced tar, sha256 file, and trusted manifest in persistent home.
+(cd "$HOME" && sha256sum -c adit_week4_a100_assets.tar.sha256)
+tar -tf "$HOME/adit_week4_a100_assets.tar" | sed -n '1,80p'
+tar -xf "$HOME/adit_week4_a100_assets.tar" -C "$PROJECT_ROOT"
+
+python3.11 -m venv .venv-bootstrap
+source .venv-bootstrap/bin/activate
+python -m pip install -r requirements.txt
+python -m pip install -e .
+export PYTHONPATH="$PWD/src:."
+
+python scripts/build_a100_asset_bundle.py \
+  --verify-manifest reports/readiness/a100_asset_manifest.json \
+  2>&1 | tee "$GBM_PERSISTENT_OUTPUT_DIR/asset_verification.log"
+
+# Do not continue unless verification status is passed and all 12 files verify.
+export PYTHON_BIN=python3.11
+bash scripts/bootstrap_a100.sh \
+  2>&1 | tee "$GBM_PERSISTENT_OUTPUT_DIR/bootstrap.log"
+source "$GBM_A100_SCRATCH/venv-a100/bin/activate"
+export PYTHONPATH="$PWD/src:."
+export HF_HOME="$GBM_A100_SCRATCH/huggingface"
+export HF_DATASETS_CACHE="$HF_HOME/datasets"
+export TRANSFORMERS_CACHE="$HF_HOME/transformers"
+nvidia-smi
+
+# Preflight and measured A100 benchmark.
+python scripts/run_a100_week3.py \
+  --config config/model_a100_local.yaml \
+  --scratch "$GBM_A100_SCRATCH" \
+  --results "$GBM_PERSISTENT_OUTPUT_DIR" \
+  --session-id paper-a100 \
+  2>&1 | tee "$GBM_PERSISTENT_OUTPUT_DIR/paper-a100-setup.log"
+
+python -m json.tool "$GBM_PERSISTENT_OUTPUT_DIR/paper-a100/scgpt_benchmark.json"
+
+=======================================================================
+ADIT — A100 TERMINAL 2 — REFERENCE all_on, ALL THREE SEEDS
+=======================================================================
+
+tmux new -s adit-a100-all-on
+cd /path/to/TP-53-Gblastoma-ML-Research
+if [ -d /mnt/localssd/gbm-a100-scratch ]; then
+  export GBM_A100_SCRATCH=/mnt/localssd/gbm-a100-scratch
+else
+  export GBM_A100_SCRATCH=/tmp/gbm-a100-scratch
+fi
+source "$GBM_A100_SCRATCH/venv-a100/bin/activate"
+export PYTHONPATH="$PWD/src:."
+export GBM_PERSISTENT_OUTPUT_DIR="$HOME/gbm-results-a100"
+
+python scripts/run_a100_week3.py \
+  --config config/model_a100_local.yaml \
+  --scratch "$GBM_A100_SCRATCH" \
+  --results "$GBM_PERSISTENT_OUTPUT_DIR" \
+  --session-id paper-a100 \
+  --run-week3 \
+  --week3-config config/week3_adit.yaml \
+  --week3-output "$GBM_PERSISTENT_OUTPUT_DIR/paper-a100/experiments" \
+  --week3-seed 17 --week3-seed 42 --week3-seed 101 \
+  --week3-ablation all_on \
+  2>&1 | tee -a "$GBM_PERSISTENT_OUTPUT_DIR/paper-a100/all_on.log"
+
+=======================================================================
+ISHAAN — L4 TERMINAL 4 — CUDA SETUP, mc_dropout_off, THEN grn_off
+=======================================================================
+
+# Do not run this concurrently with Ishaan's protein-scoring GPU workload.
+tmux new -s ishaan-l4-week3
+cd /path/to/TP-53-Gblastoma-ML-Research
+if [ -d /mnt/localssd/gbm-l4-scratch ]; then
+  export GBM_A100_SCRATCH=/mnt/localssd/gbm-l4-scratch
+else
+  export GBM_A100_SCRATCH=/tmp/gbm-l4-scratch
+fi
+export GBM_PERSISTENT_OUTPUT_DIR="$HOME/gbm-results-l4"
+export PYTHON_BIN=python3.11
+bash scripts/bootstrap_a100.sh \
+  2>&1 | tee "$GBM_PERSISTENT_OUTPUT_DIR/bootstrap_cuda.log"
+source "$GBM_A100_SCRATCH/venv-a100/bin/activate"
+export PYTHONPATH="$PWD/src:."
+nvidia-smi
+
+# L4 preflight and benchmark.
+python scripts/run_a100_week3.py \
+  --config config/model_a100_local.yaml \
+  --scratch "$GBM_A100_SCRATCH" \
+  --results "$GBM_PERSISTENT_OUTPUT_DIR" \
+  --session-id paper-l4 \
+  2>&1 | tee "$GBM_PERSISTENT_OUTPUT_DIR/paper-l4-setup.log"
+
+# The deterministic arm runs first; grn_off follows in the same disjoint worker.
+python scripts/run_a100_week3.py \
+  --config config/model_a100_local.yaml \
+  --scratch "$GBM_A100_SCRATCH" \
+  --results "$GBM_PERSISTENT_OUTPUT_DIR" \
+  --session-id paper-l4 \
+  --run-week3 \
+  --week3-config config/week3_adit.yaml \
+  --week3-output "$GBM_PERSISTENT_OUTPUT_DIR/paper-l4/experiments" \
+  --week3-seed 17 --week3-seed 42 --week3-seed 101 \
+  --week3-ablation mc_dropout_off \
+  --week3-ablation grn_off \
+  2>&1 | tee -a "$GBM_PERSISTENT_OUTPUT_DIR/paper-l4/week3.log"
+
+=======================================================================
+ADIT AND ISHAAN — MONITOR TERMINALS
+=======================================================================
+
+tmux ls
+nvidia-smi
+
+# A100 live orchestrator output:
+tail -f "$HOME/gbm-results-a100/paper-a100/week3_experiments.stdout.txt"
+
+# L4 live orchestrator output:
+tail -f "$HOME/gbm-results-l4/paper-l4/week3_experiments.stdout.txt"
+
+# Per-gene progress. Run on the corresponding machine.
+find "$GBM_PERSISTENT_OUTPUT_DIR" -name checkpoint_status.json \
+  -print -exec python -m json.tool {} \;
+find "$GBM_PERSISTENT_OUTPUT_DIR" -name ranking_checkpoint.jsonl \
+  -exec wc -l {} +
+
+# Detach: Ctrl-b d
+# Reattach A100: tmux attach -t adit-a100-all-on
+# Reattach L4:   tmux attach -t ishaan-l4-week3
+
+=======================================================================
+ADIT — A100 TERMINAL 3 — VALIDATOR-OFF SUPPLEMENTARY RESUME
+=======================================================================
+
+# Start only after all_on is complete. This seed-17 run resumes the known
+# 100-row/25-gene checkpoint. It will not complete all 1,566 genes in 48 hours.
+cd /path/to/TP-53-Gblastoma-ML-Research
+if [ -d /mnt/localssd/gbm-a100-scratch ]; then
+  export GBM_A100_SCRATCH=/mnt/localssd/gbm-a100-scratch
+else
+  export GBM_A100_SCRATCH=/tmp/gbm-a100-scratch
+fi
+source "$GBM_A100_SCRATCH/venv-a100/bin/activate"
+export PYTHONPATH="$PWD/src:."
+
+python scripts/run_week3_experiments.py \
+  --config "$HOME/gbm-results-a100/adit-week3-a100/week3_runtime_config.yaml" \
+  --output "$HOME/gbm-results-a100/adit-week3-a100/experiments" \
+  --seed 17 \
+  --ablation validator_off \
+  2>&1 | tee -a "$HOME/gbm-results-a100/adit-week3-a100/validator_off_resume.log"
+
+=======================================================================
+ADIT — A100 TERMINAL 4 — FINAL EVALUATION, MANIFEST, FIGURES, TESTS
+=======================================================================
+
+# First copy the complete L4 paper-l4 directory to:
+# $HOME/gbm-results-a100/imported-l4/paper-l4
+
+cd /path/to/TP-53-Gblastoma-ML-Research
+if [ -d /mnt/localssd/gbm-a100-scratch ]; then
+  export GBM_A100_SCRATCH=/mnt/localssd/gbm-a100-scratch
+else
+  export GBM_A100_SCRATCH=/tmp/gbm-a100-scratch
+fi
+source "$GBM_A100_SCRATCH/venv-a100/bin/activate"
+export PYTHONPATH="$PWD/src:."
+mkdir -p reports/week3_adit/evaluation reports/paper_figures
+
+find "$HOME/gbm-results-a100/paper-a100/experiments" \
+     "$HOME/gbm-results-a100/imported-l4/paper-l4/experiments" \
+     -name predictions.jsonl -print0 | while IFS= read -r -d '' predictions; do
+  run_id=$(basename "$(dirname "$predictions")")
+  python eval.py \
+    --cell-predictions "$predictions" \
+    --splits splits/combined_full_cohort_neftel_patient_splits.json \
+    --config config/evaluation_pilot.yaml \
+    --output "reports/week3_adit/evaluation/$run_id"
+done
+
+# This exits nonzero while validator_off runs are missing. That is deliberate.
+python scripts/merge_week3_worker_manifests.py \
+  --manifest "$HOME/gbm-results-a100/paper-a100/experiments/manifest.json" \
+  --manifest "$HOME/gbm-results-a100/imported-l4/paper-l4/experiments/manifest.json" \
+  --output reports/week3_adit/combined_worker_manifest.json
+
+python scripts/audit_execution_readiness.py \
+  --output reports/readiness/execution_readiness_final.json
+python scripts/run_cross_cohort.py \
+  --config config/cross_cohort.yaml \
+  --output reports/cross_cohort
+python scripts/generate_paper_figures.py \
+  --output reports/paper_figures
+PYTHONPATH=src:. pytest -q 2>&1 | tee reports/final_test.log
+
+cat reports/week3_adit/combined_worker_manifest.txt
+cat reports/pilot_baselines_verified/baseline_bar.txt
+cat reports/stage34/combined_full_candidate_run.txt
+cat reports/cohort_characteristics.txt
+
+=======================================================================
+36–48 HOUR ORDER
+=======================================================================
+
+Hours 0–4:
+Jeffrey extracts and validates data on L4; Adit sets up A100; corrected cohort
+table, GRN audit, asset hashes, and both GPU benchmarks are produced.
+
+Hours 4–10:
+Jeffrey runs PCA/Harmony on the L4 host. Ishaan runs the independent protein
+pipeline on L4, then Stage 3/4. The complete 2,503-row/five-bucket/20-confirmed
+gate must pass.
+
+Hours 10–34:
+A100 runs all_on for seeds 17/42/101. L4 runs mc_dropout_off first and grn_off
+second for seeds 17/42/101. Never run two model processes on the same GPU.
+
+Hours 34–42:
+Move grn_off to the A100 only if the L4 benchmark shows it will miss the
+deadline; do not duplicate a run. Evaluate all completed prediction files.
+
+Hours 42–48:
+Merge manifests, run cross-cohort analysis, figures, tests, and freeze hashes.
+Write Results/Discussion/Conclusion/Abstract only from completed artifacts.
+
+The complete validator_off MC matrix is not a 48-hour deliverable at the
+measured rate. Report it as incomplete/ongoing; never replace missing genes
+with a top-K subset unless the authors formally freeze and disclose a changed
+protocol before inspecting the new outcomes.

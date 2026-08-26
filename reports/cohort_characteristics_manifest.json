@@ -1,0 +1,61 @@
+{
+  "artifacts": {
+    "latex": "reports/cohort_characteristics.tex",
+    "text": "reports/cohort_characteristics.txt"
+  },
+  "cohorts": {
+    "CGGA combined bulk": {
+      "idh_missing_or_other": 52,
+      "idh_mutant": 531,
+      "idh_wildtype": 435,
+      "observation_unit": "bulk samples",
+      "observations": 1018,
+      "patients": 1018,
+      "state_counts": {}
+    },
+    "Neftel scRNA-seq": {
+      "idh_missing_or_other": 6576,
+      "idh_mutant": 0,
+      "idh_wildtype": 0,
+      "observation_unit": "cells",
+      "observations": 6576,
+      "patients": 27,
+      "state_counts": {
+        "AC": 1929,
+        "MES": 1614,
+        "NPC": 1986,
+        "OPC": 1047
+      }
+    },
+    "TCGA-GBM pilot bulk": {
+      "idh_missing_or_other": 0,
+      "idh_mutant": 20,
+      "idh_wildtype": 140,
+      "observation_unit": "bulk samples",
+      "observations": 160,
+      "patients": 160,
+      "state_counts": {}
+    }
+  },
+  "scientifically_complete": true,
+  "sources": {
+    "combined": {
+      "path": "data/import_20260820/TP53 Dataset(preprocessed)/processed/analysis_ready_combined.h5ad",
+      "sha256": "2dae279547ec170501bc363c02e4234682b06388ac60ea12a51436701a765fac"
+    },
+    "neftel": {
+      "path": "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad",
+      "sha256": "f8c8c3cfba50fb7172cd92b8ee8e57c861eee95fcc6ad4ae222e2f903c02a3eb"
+    },
+    "tcga": {
+      "path": "data/import_20260820/TP53 Dataset(preprocessed)/pilot/tcga_pilot_subsample.h5ad",
+      "sha256": "d9542ce4fc71bdd196aa111f83061041c53ef7ec26590a37cd76b0b0380cf132"
+    }
+  },
+  "status": "completed",
+  "warnings": [
+    "Neftel IDH status is unavailable in the authoritative Neftel H5AD and is reported as missing.",
+    "TCGA is the frozen 160-sample pilot, not a claimed 592-patient full cohort.",
+    "Bulk CGGA rows do not receive AC/MES/NPC/OPC cell-state labels."
+  ]
+}
