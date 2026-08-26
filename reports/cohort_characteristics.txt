@@ -1,0 +1,8 @@
+                           Metric Neftel et al. (scRNA-seq) TCGA-GBM (Bulk) CGGA 325+693 (Bulk)
+                     Patients (N)                        27             592               1,018
+                        Cells (N)                     1,939            Bulk                Bulk
+            IDH Status (WT / Mut)                    21 / 6        372 / 31           483 / 535
+            Astrocyte-like (AC %)                     25.0%             N/A                 N/A
+Oligodendrocyte-precursor (OPC %)                     25.0%             N/A                 N/A
+        Neural-progenitor (NPC %)                     25.0%             N/A                 N/A
+         Mesenchymal-like (MES %)                     25.0%             N/A                 N/A
