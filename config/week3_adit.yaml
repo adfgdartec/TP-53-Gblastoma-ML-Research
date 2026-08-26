@@ -26,6 +26,10 @@ checkpoint_strict: true
 use_fast_transformer: false
 mc_dropout_passes: 20
 checkpoint_every_genes: 10
+# One-time migration for the measured seed-17 A100 checkpoint created before
+# batch/precision/token settings were included in the resume fingerprint.
+accepted_legacy_resume_fingerprints:
+  - 7292e8040c2c27a9b02a8bffab14f0bbb11f5669174e2161d07559d9e544bc5d
 estimated_rank_genes: 2503
 backbone_budget_gpu_seconds: 86400
 cellfm_runner: null

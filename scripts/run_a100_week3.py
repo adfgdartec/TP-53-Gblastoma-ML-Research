@@ -10,6 +10,7 @@ import shutil
 import signal
 import subprocess
 import sys
+import threading
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -25,13 +26,43 @@ def run_stage(
     name: str, command: list[str], cwd: Path, output_dir: Path, env: dict[str, str]
 ) -> dict[str, Any]:
     started = datetime.now(timezone.utc)
-    result = subprocess.run(command, cwd=cwd, env=env, capture_output=True, text=True)
-    (output_dir / f"{name}.stdout.txt").write_text(result.stdout, encoding="utf-8")
-    (output_dir / f"{name}.stderr.txt").write_text(result.stderr, encoding="utf-8")
+    stdout_path = output_dir / f"{name}.stdout.txt"
+    stderr_path = output_dir / f"{name}.stderr.txt"
+    with stdout_path.open("a", encoding="utf-8") as stdout_log, stderr_path.open(
+        "a", encoding="utf-8"
+    ) as stderr_log:
+        process = subprocess.Popen(
+            command,
+            cwd=cwd,
+            env=env,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True,
+            bufsize=1,
+        )
+
+        def relay(stream: Any, log: Any, label: str) -> None:
+            for line in iter(stream.readline, ""):
+                log.write(line)
+                log.flush()
+                print(f"[{name}:{label}] {line}", end="", flush=True)
+            stream.close()
+
+        threads = [
+            threading.Thread(target=relay, args=(process.stdout, stdout_log, "stdout")),
+            threading.Thread(target=relay, args=(process.stderr, stderr_log, "stderr")),
+        ]
+        for thread in threads:
+            thread.start()
+        returncode = process.wait()
+        for thread in threads:
+            thread.join()
     return {
-        "status": "completed" if result.returncode == 0 else "failed",
-        "returncode": result.returncode,
+        "status": "completed" if returncode == 0 else "failed",
+        "returncode": returncode,
         "command": command,
+        "stdout_log": str(stdout_path),
+        "stderr_log": str(stderr_path),
         "started_utc": started.isoformat(),
         "finished_utc": datetime.now(timezone.utc).isoformat(),
     }
@@ -47,6 +78,18 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--run-week3", action="store_true")
     parser.add_argument("--week3-config", type=Path, default=Path("config/week3_adit.yaml"))
     parser.add_argument("--week3-output", type=Path, default=None)
+    parser.add_argument(
+        "--archive-session",
+        action="store_true",
+        help="Create a compressed copy after completion; disabled by default to conserve disk/time.",
+    )
+    parser.add_argument("--week3-seed", type=int, action="append", dest="week3_seeds")
+    parser.add_argument(
+        "--week3-ablation",
+        action="append",
+        dest="week3_ablations",
+        choices=("all_on", "validator_off", "grn_off", "mc_dropout_off"),
+    )
     args = parser.parse_args(argv)
 
     repo = Path(__file__).resolve().parents[1]
@@ -174,17 +217,22 @@ def main(argv: list[str] | None = None) -> int:
             raise ValueError("Week 3 runtime config must be a YAML object")
         week3_payload["week2_timing_path"] = str(session / "scgpt_benchmark.json")
         week3_config.write_text(yaml.safe_dump(week3_payload, sort_keys=False), encoding="utf-8")
+        week3_command = [
+            sys.executable,
+            "scripts/run_week3_experiments.py",
+            "--config",
+            str(week3_config),
+            "--output",
+            str(week3_output),
+        ]
+        for seed in args.week3_seeds or []:
+            week3_command.extend(("--seed", str(seed)))
+        for ablation in args.week3_ablations or []:
+            week3_command.extend(("--ablation", ablation))
         stages.append(
             (
                 "week3_experiments",
-                [
-                    sys.executable,
-                    "scripts/run_week3_experiments.py",
-                    "--config",
-                    str(week3_config),
-                    "--output",
-                    str(week3_output),
-                ],
+                week3_command,
             )
         )
 
@@ -193,6 +241,12 @@ def main(argv: list[str] | None = None) -> int:
         prior = manifest.get("stages", {}).get(name, {})
         if prior.get("status") == "completed":
             continue
+        manifest["stages"][name] = {
+            "status": "running",
+            "command": command,
+            "started_utc": datetime.now(timezone.utc).isoformat(),
+        }
+        atomic_json(session / "run_manifest.json", manifest)
         stage = run_stage(name, command, repo, session, env)
         manifest["stages"][name] = stage
         atomic_json(session / "run_manifest.json", manifest)
@@ -203,7 +257,11 @@ def main(argv: list[str] | None = None) -> int:
     manifest["status"] = "completed" if exit_code == 0 else "blocked"
     manifest["finished_utc"] = datetime.now(timezone.utc).isoformat()
     atomic_json(session / "run_manifest.json", manifest)
-    archive = shutil.make_archive(str(session), "gztar", root_dir=session)
+    archive = (
+        shutil.make_archive(str(session), "gztar", root_dir=session)
+        if args.archive_session
+        else None
+    )
     print(
         json.dumps(
             {"status": manifest["status"], "session": str(session), "archive": archive}, indent=2

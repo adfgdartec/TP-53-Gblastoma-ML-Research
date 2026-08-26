@@ -25,8 +25,28 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", type=Path, default=Path("config/week3_adit.yaml"))
     parser.add_argument("--output", type=Path, default=Path("reports/week3_adit/experiments"))
+    parser.add_argument(
+        "--seed",
+        type=int,
+        action="append",
+        dest="seeds",
+        help="Run only this configured seed; repeat for multiple seeds.",
+    )
+    parser.add_argument(
+        "--ablation",
+        action="append",
+        dest="ablations",
+        choices=("all_on", "validator_off", "grn_off", "mc_dropout_off"),
+        help="Run only this ablation; repeat for multiple ablations.",
+    )
     args = parser.parse_args()
-    result = run_matrix(_config(args.config), run_internal_cohort, args.output)
+    result = run_matrix(
+        _config(args.config),
+        run_internal_cohort,
+        args.output,
+        selected_seeds=args.seeds,
+        selected_ablations=args.ablations,
+    )
     print(
         json.dumps(
             {
@@ -35,6 +55,7 @@ def main() -> int:
                 "blocked_runs": result["blocked_runs"],
                 "backbone_scope": result["backbone_scope"],
                 "validator_audit": result["validator_audit"],
+                "worker_scope": result["worker_scope"],
                 "manifest": str(args.output / "manifest.json"),
             },
             indent=2,

@@ -111,6 +111,43 @@ def test_matrix_persists_embeddings_rankings_predictions_and_seeds(tmp_path: Pat
     assert result["runs"][0]["validator_audit"] == result["validator_audit"]
 
 
+def test_matrix_can_partition_workers_without_changing_full_design(tmp_path: Path) -> None:
+    timing = tmp_path / "timing.json"
+    timing.write_text(json.dumps({"status": "blocked"}), encoding="utf-8")
+
+    def runner(config: object, ablation: object, seed: int, backbone: str) -> dict[str, object]:
+        return {
+            "embeddings": np.ones((1, 2), dtype=np.float32),
+            "rankings": [{"gene": "TP53", "score": 1.0}],
+            "predictions": [
+                {
+                    "run_id": f"run-{seed}", "method": "scgpt_test", "fold": 0,
+                    "seed": seed, "patient_id": "p1", "cell_id": "c1",
+                    "true_state": "MES", "predicted_state": "MES", "split": "test",
+                    "split_hash": "split", "config_hash": "config", "model_hash": "model",
+                    "probability_AC": 0.0, "probability_MES": 1.0,
+                    "probability_NPC": 0.0, "probability_OPC": 0.0,
+                }
+            ],
+        }
+
+    result = run_matrix(
+        {"seeds": [17, 42, 101], "week2_timing_path": str(timing)},
+        runner,
+        tmp_path / "worker",
+        selected_seeds=[42],
+        selected_ablations=["mc_dropout_off"],
+    )
+    assert result["completed_runs"] == 1
+    assert result["seeds"] == [42]
+    assert result["selected_ablations"] == ["mc_dropout_off"]
+    assert result["worker_scope"] == {
+        "selected_run_count": 1,
+        "full_scgpt_run_count": 12,
+        "is_partial": True,
+    }
+
+
 def test_validator_audit_logs_all_five_buckets_and_candidate_coverage(tmp_path: Path) -> None:
     candidates = tmp_path / "candidates.jsonl"
     outcomes = tmp_path / "outcomes.jsonl"
@@ -191,6 +228,10 @@ def test_resume_fingerprint_protects_seed_and_checkpoint(tmp_path: Path) -> None
     first = _fingerprint(config, ablation, 17, "scGPT", provenance, ["TP53"])
     second = _fingerprint(config, ablation, 42, "scGPT", provenance, ["TP53"])
     assert first != second
+    changed_precision = _fingerprint(
+        {**config, "precision": "bfloat16"}, ablation, 17, "scGPT", provenance, ["TP53"]
+    )
+    assert changed_precision != first
     status = tmp_path / "checkpoint_status.json"
     _checkpoint_status(
         status,

@@ -147,6 +147,11 @@ def _fingerprint(
         "genes": genes,
         "target_states": config.get("target_states"),
         "mc_dropout_passes": config.get("mc_dropout_passes"),
+        "batch_size": config.get("batch_size"),
+        "token_length": config.get("token_length"),
+        "precision": config.get("precision"),
+        "value_transform": config.get("value_transform"),
+        "n_input_bins": config.get("n_input_bins"),
     }
     return hashlib.sha256(json.dumps(protected, sort_keys=True).encode()).hexdigest()
 
@@ -273,9 +278,32 @@ def run_internal_cohort(
         json.loads(status_path.read_text(encoding="utf-8")) if status_path.is_file() else None
     )
     if existing_status and existing_status.get("resume_fingerprint") != resume_fingerprint:
-        raise ValueError(
-            "Checkpoint settings changed. Use a new output folder or restore the original seed, fold, model, genes, and ablation."
+        legacy_fingerprint = str(existing_status.get("resume_fingerprint", ""))
+        accepted_legacy = {
+            str(value) for value in config.get("accepted_legacy_resume_fingerprints", [])
+        }
+        if legacy_fingerprint not in accepted_legacy:
+            raise ValueError(
+                "Checkpoint settings changed. Use a new output folder or restore the original seed, fold, model, genes, and ablation."
+            )
+        legacy_rows = _rows(ranking_path) if ranking_path.is_file() else []
+        legacy_completed = {
+            str(row.get("gene"))
+            for row in legacy_rows
+            if row.get("gene") is not None
+        }
+        _checkpoint_status(
+            status_path,
+            fingerprint=resume_fingerprint,
+            stage="ranking_genes",
+            completed_genes=len(legacy_completed),
+            total_genes=len(final_genes),
+            completed_ranking_rows=len(legacy_rows),
+            target_state_count=len(
+                config.get("target_states", [config.get("target_state", "MES")])
+            ),
         )
+        existing_status = json.loads(status_path.read_text(encoding="utf-8"))
     started = time.perf_counter()
     if embedding_path.is_file() and existing_status:
         with np.load(embedding_path, allow_pickle=False) as saved:

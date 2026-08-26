@@ -198,21 +198,52 @@ def validator_audit(config: Mapping[str, Any]) -> dict[str, Any]:
     }
 
 
-def run_matrix(config: Mapping[str, Any], runner: Runner, output: Path) -> dict[str, Any]:
-    seeds = [int(value) for value in config.get("seeds", [17, 42, 101])]
-    if len(set(seeds)) < 3:
+def run_matrix(
+    config: Mapping[str, Any],
+    runner: Runner,
+    output: Path,
+    *,
+    selected_seeds: Sequence[int] | None = None,
+    selected_ablations: Sequence[str] | None = None,
+) -> dict[str, Any]:
+    configured_seeds = [int(value) for value in config.get("seeds", [17, 42, 101])]
+    if len(set(configured_seeds)) < 3:
         raise ValueError("At least three distinct seeds are required")
+    seeds = (
+        [int(value) for value in selected_seeds]
+        if selected_seeds is not None
+        else configured_seeds
+    )
+    if not seeds or len(seeds) != len(set(seeds)):
+        raise ValueError("Selected seeds must be a non-empty list without duplicates")
+    unknown_seeds = sorted(set(seeds) - set(configured_seeds))
+    if unknown_seeds:
+        raise ValueError(f"Selected seeds are absent from config: {unknown_seeds}")
     timing_path = Path(str(config["week2_timing_path"]))
     timing = (
         json.loads(timing_path.read_text(encoding="utf-8"))
         if timing_path.is_file()
         else {"status": "blocked"}
     )
-    matrix = ablation_matrix()
+    full_matrix = ablation_matrix()
+    requested_names = (
+        list(selected_ablations)
+        if selected_ablations is not None
+        else [value.name for value in full_matrix]
+    )
+    if not requested_names or len(requested_names) != len(set(requested_names)):
+        raise ValueError("Selected ablations must be a non-empty list without duplicates")
+    by_name = {value.name: value for value in full_matrix}
+    unknown_ablations = sorted(set(requested_names) - set(by_name))
+    if unknown_ablations:
+        raise ValueError(f"Unknown Week 3 ablations: {unknown_ablations}")
+    matrix = tuple(by_name[name] for name in requested_names)
     scope = select_backbones(
         timing,
-        seeds=len(seeds),
-        ablations=len(matrix),
+        # Backbone eligibility is a scientific-design decision and must not
+        # change just because this worker owns only part of the matrix.
+        seeds=len(configured_seeds),
+        ablations=len(full_matrix),
         budget_gpu_seconds=float(config.get("backbone_budget_gpu_seconds", 86400.0)),
         mc_dropout_passes=int(config.get("mc_dropout_passes", 20)),
         ranking_genes=int(config.get("estimated_rank_genes", 2503)),
@@ -297,7 +328,15 @@ def run_matrix(config: Mapping[str, Any], runner: Runner, output: Path) -> dict[
         if runs and all(run["status"] == "completed" for run in runs)
         else "completed_with_blockers",
         "config_hash": config_hash,
+        "configured_seeds": configured_seeds,
         "seeds": seeds,
+        "selected_ablations": requested_names,
+        "worker_scope": {
+            "selected_run_count": len(seeds) * len(matrix) * len(scope["backbones"]),
+            "full_scgpt_run_count": len(configured_seeds) * len(full_matrix),
+            "is_partial": set(seeds) != set(configured_seeds)
+            or set(requested_names) != set(by_name),
+        },
         "ablation_design": "one_variable_at_a_time",
         "backbone_scope": scope,
         "validator_audit": audit,
