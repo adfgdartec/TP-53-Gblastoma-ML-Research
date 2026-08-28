@@ -48,8 +48,8 @@ class ScVIProbe(Baseline):
             raise BaselineError("scVI input must be finite, non-negative, integer-like raw counts")
         try:
             import scvi  # type: ignore[import-not-found]
-        except ImportError as exc:
-            self.applicability = "scvi-tools is not installed"
+        except (ImportError, AttributeError) as exc:
+            self.applicability = f"scvi-tools import failed: {exc}"
             raise MethodNotApplicable(self.applicability) from exc
         self.applicability = f"scvi-tools {scvi.__version__}"
         try:

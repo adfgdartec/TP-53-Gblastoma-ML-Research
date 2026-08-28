@@ -1,5 +1,5 @@
 PLAIN-ENGLISH EXPLANATION
-JSON file: reports\readiness\a100_asset_verification.json
+JSON file: reports/readiness/a100_asset_verification.json
 
 WHAT HAPPENED
 - The job finished and saved its result.
