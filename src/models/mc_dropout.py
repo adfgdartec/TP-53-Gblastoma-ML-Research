@@ -68,13 +68,27 @@ def infer_mc_dropout(
     batch_size: int = 32,
     precision: str = "float32",
     gene_names: tuple[str, ...] | None = None,
+    common_random_seed: int | None = None,
 ) -> MCDropoutResult:
+    """Run ``n_passes`` stochastic forward passes and summarise them.
+
+    ``common_random_seed`` pins pass ``i`` to dropout stream ``seed + i``. Two
+    calls that share the seed, the input shape, and the batch size therefore
+    see identical dropout masks. That is what lets a caller difference two
+    runs and have the dropout term cancel instead of dominating -- and it makes
+    a pass depend on what is being measured rather than on how many passes
+    happened to run before it.
+    """
     if n_passes < 2:
         raise ValueError("n_passes must be at least 2")
     outputs: list[NDArray[np.float32]] = []
     timings: list[float] = []
     single: float | None = None
-    for _ in range(n_passes):
+    for index in range(n_passes):
+        if common_random_seed is not None:
+            import torch
+
+            torch.manual_seed(common_random_seed + index)
         changed = _dropout_modules(adapter.model)
         start = time.perf_counter()
         try:

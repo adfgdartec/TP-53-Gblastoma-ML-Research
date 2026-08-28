@@ -24,6 +24,12 @@ from models.scgpt_adapter import PreparedInputs, ScGPTAdapter
 from models.scgpt_loader import load_official_scgpt, load_vocabulary
 
 
+# Identifies the mask-delta estimator that produced a rankings file. "crn_v1"
+# pairs each masked pass with a baseline pass drawn from the same dropout
+# stream, so the score measures the mask rather than the dropout.
+SCORING_VERSION = "crn_v1"
+
+
 def _rows(path: Path) -> list[dict[str, Any]]:
     return [
         json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()
@@ -101,11 +107,25 @@ def _decision_column(
     return decision[:, list(probe.classes_).index(state)]
 
 
+def _crn_seed(seed: int, namespace: str) -> int:
+    """Derive a dropout stream from *what* is being measured, not *when*.
+
+    The baseline and masked passes for one gene share this seed, so the dropout
+    term cancels in their difference. Because it does not depend on loop
+    position, a run resumed after an interruption reproduces an uninterrupted
+    one exactly.
+    """
+    digest = hashlib.sha256(f"{seed}:{namespace}".encode("utf-8")).digest()
+    return int.from_bytes(digest[:4], "big")
+
+
 def _infer(
     adapter: ScGPTAdapter,
     prepared: PreparedInputs,
     config: Mapping[str, Any],
     mc: bool,
+    *,
+    common_random_seed: int | None = None,
 ) -> tuple[
     np.ndarray[Any, Any],
     np.ndarray[Any, Any] | None,
@@ -120,7 +140,12 @@ def _infer(
     if not 20 <= passes <= 50:
         raise ValueError("mc_dropout_passes must be between 20 and 50")
     result = infer_mc_dropout(
-        adapter, prepared, n_passes=passes, batch_size=batch, precision=precision
+        adapter,
+        prepared,
+        n_passes=passes,
+        batch_size=batch,
+        precision=precision,
+        common_random_seed=common_random_seed,
     )
     return result.mean, result.variance, result.compute_multiplier, result.samples
 
@@ -137,6 +162,10 @@ def _fingerprint(
         "seed": seed,
         "fold": int(config.get("fold", 0)),
         "backbone": backbone,
+        # Bumping this refuses to resume a checkpoint written by a different
+        # scoring estimator. Without it, common-random-number scores would be
+        # appended to noise-dominated ones inside a single rankings file.
+        "scoring": SCORING_VERSION,
         "ablation": {
             "validator": ablation.validator,
             "grn": ablation.grn,
@@ -326,7 +355,8 @@ def run_internal_cohort(
             multiplier = multiplier_value if np.isfinite(multiplier_value) else None
     else:
         embeddings, variance, multiplier, embedding_samples = _infer(
-            adapter, prepared, config, ablation.mc_dropout
+            adapter, prepared, config, ablation.mc_dropout,
+            common_random_seed=_crn_seed(seed, "cohort"),
         )
         arrays: dict[str, Any] = {
             "embeddings": embeddings,
@@ -357,7 +387,6 @@ def run_internal_cohort(
     ]
     if not target_states:
         raise ValueError("target_states must be non-empty")
-    baseline_logits = {state: _decision_column(probe, embeddings, state) for state in target_states}
     # Mask ranking is a training-only operation. Running every masked gene
     # through validation/test cells wastes most of the A100 budget and creates
     # an unnecessary opportunity to touch held-out rows. Keep the unmasked
@@ -368,9 +397,16 @@ def run_internal_cohort(
     ranking_prepared = PreparedInputs(
         prepared.values[train_indices], prepared.token_ids, prepared.report
     )
-    ranking_embedding_samples = (
-        embedding_samples[:, train_indices] if embedding_samples is not None else None
-    )
+    # Gene-independent, so they are computed once rather than once per gene per
+    # state per pass.
+    train_baseline_embeddings = embeddings[train_indices]
+    train_baseline_logits = {
+        state: _decision_column(probe, train_baseline_embeddings, state)
+        for state in target_states
+    }
+    train_state_selection = {
+        state: np.flatnonzero(train_states == state) for state in target_states
+    }
     saved_rankings = _rows(ranking_path) if ranking_path.is_file() else []
     ranking_map = {(str(row["state"]), str(row["gene"])): dict(row) for row in saved_rankings}
     completed_genes = {
@@ -380,19 +416,58 @@ def run_internal_cohort(
     for gene in final_genes:
         if gene in completed_genes:
             continue
-        masked_values = ranking_prepared.values.copy()
-        masked_values[:, retained_index[gene]] = 0.0
-        masked_prepared = PreparedInputs(
-            masked_values, ranking_prepared.token_ids, ranking_prepared.report
-        )
-        masked_embeddings, _, _, masked_samples = _infer(
-            adapter, masked_prepared, config, ablation.mc_dropout
-        )
+        column = retained_index[gene]
+        # A cell that does not express this gene sees a byte-identical model
+        # input once the value is zeroed: _truncate_and_pad tokenises only
+        # genes with a positive raw value, so the masked token set is unchanged
+        # and the delta is exactly zero. Inferring over those cells measures
+        # nothing, so restrict both passes to the cells that actually change.
+        affected = np.flatnonzero(ranking_prepared.values[:, column] > 0)
+        crn_seed = _crn_seed(seed, f"gene:{gene}")
+        masked_subset: np.ndarray[Any, Any] | None = None
+        baseline_subset: np.ndarray[Any, Any] | None = None
+        masked_subset_samples: np.ndarray[Any, Any] | None = None
+        baseline_subset_samples: np.ndarray[Any, Any] | None = None
+        if affected.size:
+            subset_values = ranking_prepared.values[affected]
+            masked_values = subset_values.copy()
+            masked_values[:, column] = 0.0
+            masked_subset, _, _, masked_subset_samples = _infer(
+                adapter,
+                PreparedInputs(
+                    masked_values, ranking_prepared.token_ids, ranking_prepared.report
+                ),
+                config,
+                ablation.mc_dropout,
+                common_random_seed=crn_seed,
+            )
+            if ablation.mc_dropout:
+                # The stored cohort baseline was drawn from a different dropout
+                # stream, so it cannot cancel against the masked pass. Re-draw
+                # the baseline over these same cells, at the same shape and the
+                # same seed, and the dropout term cancels in the difference.
+                baseline_subset, _, _, baseline_subset_samples = _infer(
+                    adapter,
+                    PreparedInputs(
+                        subset_values, ranking_prepared.token_ids, ranking_prepared.report
+                    ),
+                    config,
+                    True,
+                    common_random_seed=crn_seed,
+                )
+        # No training cell expresses this gene, so masking it changes nothing
+        # anywhere and every delta below stays exactly zero.
         gene_results: list[dict[str, Any]] = []
         for state in target_states:
-            masked_logits = _decision_column(probe, masked_embeddings, state)
+            selected = train_state_selection[state]
+            base_column = train_baseline_logits[state].copy()
+            masked_column = train_baseline_logits[state].copy()
+            if masked_subset is not None:
+                masked_column[affected] = _decision_column(probe, masked_subset, state)
+            if baseline_subset is not None:
+                base_column[affected] = _decision_column(probe, baseline_subset, state)
             cell_rows: list[dict[str, Any]] = []
-            for local_index in np.flatnonzero(train_states == state):
+            for local_index in selected:
                 index = train_indices[local_index]
                 cell_rows.append(
                     {
@@ -400,28 +475,27 @@ def run_internal_cohort(
                         "patient_id": str(patients[index]),
                         "cell_id": str(data.obs_names[index]),
                         "state": state,
-                        "baseline_logit": float(baseline_logits[state][index]),
-                        "masked_logit": float(masked_logits[local_index]),
+                        "baseline_logit": float(base_column[local_index]),
+                        "masked_logit": float(masked_column[local_index]),
                     }
                 )
             aggregated = aggregate_mask_delta_scores(cell_rows, state=state)
             if aggregated:
                 row = dict(aggregated[0])
-                if (
-                    ablation.mc_dropout
-                    and ranking_embedding_samples is not None
-                    and masked_samples is not None
-                ):
-                    sample_deltas = []
-                    for sample_index in range(ranking_embedding_samples.shape[0]):
-                        base_sample = _decision_column(
-                            probe, ranking_embedding_samples[sample_index], state
-                        )
-                        masked_sample = _decision_column(probe, masked_samples[sample_index], state)
-                        selected = np.flatnonzero(train_states == state)
-                        sample_deltas.append(
-                            float(np.mean(base_sample[selected] - masked_sample[selected]))
-                        )
+                if ablation.mc_dropout:
+                    sample_deltas: list[float] = []
+                    if baseline_subset_samples is not None and masked_subset_samples is not None:
+                        for sample_index in range(baseline_subset_samples.shape[0]):
+                            delta = np.zeros(len(train_indices), dtype=np.float64)
+                            delta[affected] = _decision_column(
+                                probe, baseline_subset_samples[sample_index], state
+                            ) - _decision_column(
+                                probe, masked_subset_samples[sample_index], state
+                            )
+                            sample_deltas.append(float(np.mean(delta[selected])))
+                    else:
+                        # Unexpressed everywhere: every pass would measure zero.
+                        sample_deltas = [0.0] * int(config.get("mc_dropout_passes", 20))
                     row["mc_score_mean"] = float(np.mean(sample_deltas))
                     row["mc_score_variance"] = float(np.var(sample_deltas))
                     row["mc_passes"] = len(sample_deltas)
