@@ -79,6 +79,10 @@ class FakeDropout:
         self.training = value
 
 
+class FakeMultiheadAttention(FakeDropout):
+    pass
+
+
 class WrappedStochasticModel(StochasticModel):
     def __init__(self) -> None:
         super().__init__()
@@ -162,6 +166,39 @@ def test_mc_dropout_activates_nested_runner_dropout_and_restores_state(tmp_path:
     infer_mc_dropout(adapter, prepared, n_passes=3)
     assert wrapped.seen_dropout_states == [True, True, True]
     assert wrapped.dropout.training is False
+
+
+def test_mc_dropout_activates_attention_dropout_and_restores_state(tmp_path: Path) -> None:
+    checkpoint = tmp_path / "checkpoint"
+    vocabulary = tmp_path / "vocab"
+    checkpoint.write_text("checkpoint")
+    vocabulary.write_text("vocab")
+
+    class AttentionModel(StochasticModel):
+        def __init__(self) -> None:
+            super().__init__()
+            self.attention = FakeMultiheadAttention()
+            self.seen: list[bool] = []
+
+        def modules(self) -> list[object]:
+            return [self, self.attention]
+
+        def __call__(self, **kwargs: object) -> dict[str, NDArray[np.float32]]:
+            self.seen.append(self.attention.training)
+            return super().__call__(**kwargs)
+
+    model = AttentionModel()
+    adapter = ScGPTAdapter(model, {"TP53": 1}, checkpoint, vocabulary)
+    prepared = PreparedInputs(
+        np.ones((1, 1), dtype=np.float32),
+        np.array([1], dtype=np.int64),
+        __import__("models.scgpt_adapter", fromlist=["GeneMappingReport"]).GeneMappingReport(
+            ("TP53",), (), (), ()
+        ),
+    )
+    infer_mc_dropout(adapter, prepared, n_passes=3)
+    assert model.seen == [True, True, True]
+    assert model.attention.training is False
 
 
 def test_stage5_validator_on_masks_and_off_is_noop() -> None:

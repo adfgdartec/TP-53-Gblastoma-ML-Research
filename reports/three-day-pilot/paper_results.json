@@ -1,0 +1,362 @@
+{
+  "artifacts": {
+    "cohort_characteristics": {
+      "exists": true,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cohort_characteristics_manifest.json",
+      "reported_status": "completed",
+      "sha256": "91515e67e07d9cf97c95a22e49b988e70826cb9846542cdf443660b35dd482bf"
+    },
+    "cross_cohort": {
+      "exists": true,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/three-day-pilot/cross_cohort_pilot/results.json",
+      "reported_status": "completed_with_blockers",
+      "sha256": "f2ad19b2c96f387fc74ab1fb7f7835cf29fe37676a1394553010e7fbea9f713a"
+    },
+    "external_validator": {
+      "exists": true,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/three-day-pilot/external_validator/results.json",
+      "reported_status": "completed_with_blockers",
+      "sha256": "9f0e372124653ccf90cba4f2d4bcabd5b6486b5a46cc012e77a8b4fc75d15fde"
+    },
+    "significance": {
+      "exists": true,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/three-day-pilot/cross_cohort_pilot/significance.json",
+      "reported_status": "completed",
+      "sha256": "e731b657113c2674d5e57dc412567c0a09c0b348445bf1b12c4268ceb71177e7"
+    },
+    "validator": {
+      "exists": true,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/stage34/combined_full_candidate_run.json",
+      "reported_status": "completed_with_blockers",
+      "sha256": "3a787ae5a09e7256630062cc9f9a84a8f04ac4ece62f450e391990859df9317d"
+    },
+    "validator_ablations": {
+      "exists": true,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/three-day-pilot/validator_evidence_ablations.json",
+      "reported_status": "completed_with_blockers",
+      "sha256": "e4020f3bc343cbb0ce45b3e6aa978039a60aede7f25b793a4486f2d1d61eef54"
+    },
+    "week3": {
+      "exists": true,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/three-day-pilot/week3_experiments/manifest.json",
+      "reported_status": "completed",
+      "sha256": "9178ac06155815d6e3577f01188972a6efc9d3863e4fa264dc14262b28ea311f"
+    }
+  },
+  "blockers": [
+    "validator_confirmed_gene_set: Validator has no scientifically complete confirmed-gene set",
+    "protein_evidence_ablations: Validator evidence-ablation matrix is not scientifically complete",
+    "variant_auroc: Both independent ClinVar and DMS AUROCs must be estimable",
+    "abstention_accuracy_and_calibration: independent_input_file_absent_or_ambiguous"
+  ],
+  "limitations": [],
+  "next_actions": [
+    "Resolve each of the 4 blocked requirements and rebuild this manifest.",
+    "A null but estimable result is complete; report it rather than rerunning for significance."
+  ],
+  "paper_ready": false,
+  "required_cross_endpoint": "patient_level_IDH_mutation_status",
+  "requirements": {
+    "abstention_accuracy_and_calibration": {
+      "reason": "independent_input_file_absent_or_ambiguous",
+      "source": "external_validator",
+      "status": "non_estimable",
+      "value": {
+        "discovery": "no_matching_file_discovered",
+        "metric": "abstention_accuracy",
+        "reason": "independent_input_file_absent_or_ambiguous",
+        "status": "non_estimable"
+      }
+    },
+    "cohort_characteristics": {
+      "reason": null,
+      "source": "cohort_characteristics",
+      "status": "completed",
+      "value": {
+        "CGGA combined bulk": {
+          "idh_missing_or_other": 52,
+          "idh_mutant": 531,
+          "idh_wildtype": 435,
+          "observation_unit": "bulk samples",
+          "observations": 1018,
+          "patients": 1018,
+          "state_counts": {}
+        },
+        "Neftel scRNA-seq": {
+          "idh_missing_or_other": 6576,
+          "idh_mutant": 0,
+          "idh_wildtype": 0,
+          "observation_unit": "cells",
+          "observations": 6576,
+          "patients": 27,
+          "state_counts": {
+            "AC": 1929,
+            "MES": 1614,
+            "NPC": 1986,
+            "OPC": 1047
+          }
+        },
+        "TCGA-GBM pilot bulk": {
+          "idh_missing_or_other": 0,
+          "idh_mutant": 20,
+          "idh_wildtype": 140,
+          "observation_unit": "bulk samples",
+          "observations": 160,
+          "patients": 160,
+          "state_counts": {}
+        }
+      }
+    },
+    "confirmed_vs_unconfirmed_significance": {
+      "alpha": 0.05,
+      "claim_supported": false,
+      "holm_adjusted_p_value": 0.36626337366263373,
+      "source": "significance",
+      "status": "completed",
+      "value": {
+        "bootstrap": {
+          "ci_2_5": 0.039832852332852345,
+          "ci_97_5": 0.7646945646945648,
+          "median": 0.41468253968253965,
+          "non_estimable_replicates": 99,
+          "replicates_requested": 2000,
+          "valid_replicates": 1901
+        },
+        "comparator_arm": "unconfirmed_genes",
+        "interpretation": "Positive advantage means the target confirmed-gene arm lost less macro-F1 from internal to external patients than the comparator.",
+        "patient_counts": {
+          "external_cgga": 10,
+          "internal_tcga": 7
+        },
+        "permutation": {
+          "alternative": "confirmed arm has a smaller performance drop",
+          "holm_family_size": 3,
+          "p_value_one_sided_holm": 0.1766823317668233,
+          "p_value_one_sided_raw": 0.0598940105989401,
+          "p_value_two_sided_holm": 0.36626337366263373,
+          "p_value_two_sided_raw": 0.12318768123187682,
+          "replicates": 10000
+        },
+        "point_estimate": {
+          "comparator_internal_to_external_macro_f1_drop": 0.10555555555555557,
+          "confirmed_drop_advantage": 0.36944444444444446,
+          "target_internal_to_external_macro_f1_drop": -0.2638888888888889
+        },
+        "seeds": [
+          17,
+          42,
+          101
+        ],
+        "status": "completed",
+        "target_arm": "confirmed_genes"
+      }
+    },
+    "external_macro_f1": {
+      "source": "cross_cohort",
+      "status": "completed",
+      "value": "completed for the IDH endpoint"
+    },
+    "full_scgpt_ablation_matrix": {
+      "completed_run_count": 12,
+      "completed_seeds": [
+        17,
+        42,
+        101
+      ],
+      "required_ablations": [
+        "all_on",
+        "grn_off",
+        "mc_dropout_off",
+        "validator_off"
+      ],
+      "source": "week3",
+      "status": "completed"
+    },
+    "grn_edge_auroc": {
+      "source": "cross_cohort",
+      "status": "completed",
+      "value": {
+        "auroc": 1.0,
+        "held_out_edges": 1,
+        "limitation": "This is a prior-confidence sanity check with one unique held-out positive, not a learned GRN result.",
+        "negative_edges": 144,
+        "status": "completed"
+      }
+    },
+    "internal_to_external_performance_drop": {
+      "source": "cross_cohort",
+      "status": "completed",
+      "value": "completed for the IDH endpoint"
+    },
+    "protein_evidence_ablations": {
+      "blockers": [
+        {
+          "reason": "Evidence-source transitions are estimable for this pilot, but the input is not a full-scale publication-ready evidence set.",
+          "type": "pilot_scope_not_publication_ready"
+        }
+      ],
+      "missing_arms": [],
+      "reason": "Validator evidence-ablation matrix is not scientifically complete",
+      "source": "validator_ablations",
+      "status": "non_estimable",
+      "value": {
+        "drop_ddg": {
+          "bucket_counts": {
+            "abstain": 2,
+            "data_deficient": 124,
+            "destabilizing_driver": 0,
+            "functional_driver": 2,
+            "unconfirmed": 0
+          },
+          "changed_from_full_count": 1,
+          "changed_from_full_fraction": 0.0078125,
+          "confirmed_count": 2,
+          "estimability": {
+            "non_estimable": false,
+            "reason": "At least one eligible record contains the removed source.",
+            "status": "estimable"
+          },
+          "removed_evidence": "ddg",
+          "source_coverage_before_removal": {
+            "eligible_missense_count": 126,
+            "missing_count": 124,
+            "observed_count": 2,
+            "observed_fraction": 0.015873015873015872
+          },
+          "transition_counts": {
+            "abstain->abstain": 2,
+            "data_deficient->data_deficient": 124,
+            "destabilizing_driver->functional_driver": 1,
+            "functional_driver->functional_driver": 1
+          }
+        },
+        "drop_esm1b": {
+          "bucket_counts": {
+            "abstain": 2,
+            "data_deficient": 126,
+            "destabilizing_driver": 0,
+            "functional_driver": 0,
+            "unconfirmed": 0
+          },
+          "changed_from_full_count": 2,
+          "changed_from_full_fraction": 0.015625,
+          "confirmed_count": 0,
+          "estimability": {
+            "non_estimable": false,
+            "reason": "At least one eligible record contains the removed source.",
+            "status": "estimable"
+          },
+          "removed_evidence": "esm1b",
+          "source_coverage_before_removal": {
+            "eligible_missense_count": 126,
+            "missing_count": 124,
+            "observed_count": 2,
+            "observed_fraction": 0.015873015873015872
+          },
+          "transition_counts": {
+            "abstain->abstain": 2,
+            "data_deficient->data_deficient": 124,
+            "destabilizing_driver->data_deficient": 1,
+            "functional_driver->data_deficient": 1
+          }
+        },
+        "drop_plddt": {
+          "bucket_counts": {
+            "abstain": 2,
+            "data_deficient": 124,
+            "destabilizing_driver": 0,
+            "functional_driver": 2,
+            "unconfirmed": 0
+          },
+          "changed_from_full_count": 1,
+          "changed_from_full_fraction": 0.0078125,
+          "confirmed_count": 2,
+          "estimability": {
+            "non_estimable": false,
+            "reason": "At least one eligible record contains the removed source.",
+            "status": "estimable"
+          },
+          "removed_evidence": "plddt",
+          "source_coverage_before_removal": {
+            "eligible_missense_count": 126,
+            "missing_count": 124,
+            "observed_count": 2,
+            "observed_fraction": 0.015873015873015872
+          },
+          "transition_counts": {
+            "abstain->abstain": 2,
+            "data_deficient->data_deficient": 124,
+            "destabilizing_driver->functional_driver": 1,
+            "functional_driver->functional_driver": 1
+          }
+        },
+        "full_evidence": {
+          "bucket_counts": {
+            "abstain": 2,
+            "data_deficient": 124,
+            "destabilizing_driver": 1,
+            "functional_driver": 1,
+            "unconfirmed": 0
+          },
+          "changed_from_full_count": 0,
+          "changed_from_full_fraction": 0.0,
+          "confirmed_count": 2,
+          "estimability": {
+            "non_estimable": false,
+            "reason": "Frozen full-evidence validator reference.",
+            "status": "reference_arm"
+          },
+          "removed_evidence": null,
+          "source_coverage_before_removal": null,
+          "transition_counts": {
+            "abstain->abstain": 2,
+            "data_deficient->data_deficient": 124,
+            "destabilizing_driver->destabilizing_driver": 1,
+            "functional_driver->functional_driver": 1
+          }
+        }
+      }
+    },
+    "validator_confirmed_gene_set": {
+      "confirmed_gene_count": 0,
+      "reason": "Validator has no scientifically complete confirmed-gene set",
+      "source": "validator",
+      "status": "non_estimable",
+      "value": {
+        "abstain": 2454,
+        "data_deficient": 49,
+        "destabilizing_driver": 0,
+        "functional_driver": 0,
+        "unconfirmed": 0
+      }
+    },
+    "variant_auroc": {
+      "missing_sources": [],
+      "non_estimable_sources": [
+        "clinvar",
+        "dms"
+      ],
+      "reason": "Both independent ClinVar and DMS AUROCs must be estimable",
+      "source": "external_validator",
+      "status": "non_estimable",
+      "value": {
+        "clinvar": {
+          "discovery": "no_matching_file_discovered",
+          "metric": "variant_auroc",
+          "reason": "independent_input_file_absent_or_ambiguous",
+          "source": "clinvar",
+          "status": "non_estimable"
+        },
+        "dms": {
+          "discovery": "no_matching_file_discovered",
+          "metric": "variant_auroc",
+          "reason": "independent_input_file_absent_or_ambiguous",
+          "source": "dms",
+          "status": "non_estimable"
+        }
+      }
+    }
+  },
+  "scientific_rule": "Missing, endpoint-mismatched, non-finite, or explicitly blocked values remain non-estimable and are never converted to zero.",
+  "status": "completed_with_blockers"
+}

@@ -7,6 +7,7 @@ import hashlib
 import json
 import os
 import time
+from functools import lru_cache
 from pathlib import Path
 from typing import Any, Mapping, cast
 
@@ -20,20 +21,60 @@ from gbm_study.plain_english import write_json_with_explanation, write_jsonl_exp
 from models.candidate_scoring import aggregate_mask_delta_scores
 from models.grn import load_edges
 from models.mc_dropout import infer_mc_dropout
-from models.scgpt_adapter import PreparedInputs, ScGPTAdapter
+from models.scgpt_adapter import InferenceLayout, PreparedInputs, ScGPTAdapter
 from models.scgpt_loader import load_official_scgpt, load_vocabulary
 
 
 # Identifies the mask-delta estimator that produced a rankings file. "crn_v1"
 # pairs each masked pass with a baseline pass drawn from the same dropout
 # stream, so the score measures the mask rather than the dropout.
-SCORING_VERSION = "crn_v1"
+SCORING_VERSION = "crn_v2_full_dropout_bucketed_encoder"
+EXECUTION_VERSION = "exact_cpu_cuda_v2"
 
 
 def _rows(path: Path) -> list[dict[str, Any]]:
     return [
         json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()
     ]
+
+
+def _ranking_rows(path: Path) -> list[dict[str, Any]]:
+    """Read durable JSONL rows and discard only a torn final append."""
+    if not path.is_file():
+        return []
+    raw = path.read_bytes()
+    rows: list[dict[str, Any]] = []
+    valid_bytes = 0
+    lines = raw.splitlines(keepends=True)
+    for index, line in enumerate(lines):
+        complete = line.endswith(b"\n")
+        try:
+            if not complete:
+                raise json.JSONDecodeError("missing newline", "", 0)
+            row = json.loads(line)
+            if not isinstance(row, dict):
+                raise ValueError("ranking checkpoint rows must be objects")
+        except (UnicodeDecodeError, json.JSONDecodeError, ValueError):
+            if index != len(lines) - 1:
+                raise ValueError("Ranking checkpoint is corrupt before its final row")
+            break
+        rows.append(row)
+        valid_bytes += len(line)
+    if valid_bytes != len(raw):
+        with path.open("r+b") as stream:
+            stream.truncate(valid_bytes)
+            stream.flush()
+            os.fsync(stream.fileno())
+    return rows
+
+
+@lru_cache(maxsize=32)
+def _file_sha256(path_value: str) -> str:
+    digest = hashlib.sha256()
+    with Path(path_value).open("rb") as stream:
+        for block in iter(lambda: stream.read(8 * 1024 * 1024), b""):
+            digest.update(block)
+    return digest.hexdigest()
 
 
 def _candidate_genes(config: Mapping[str, Any], available: list[str], validator: bool) -> list[str]:
@@ -126,6 +167,8 @@ def _infer(
     mc: bool,
     *,
     common_random_seed: int | None = None,
+    layout: InferenceLayout | None = None,
+    return_samples: bool = True,
 ) -> tuple[
     np.ndarray[Any, Any],
     np.ndarray[Any, Any] | None,
@@ -135,7 +178,7 @@ def _infer(
     batch = int(config.get("batch_size", 32))
     precision = str(config.get("precision", "float32"))
     if not mc:
-        return adapter.infer(prepared, batch, precision), None, None, None
+        return adapter.infer(prepared, batch, precision, layout=layout), None, None, None
     passes = int(config.get("mc_dropout_passes", 20))
     if not 20 <= passes <= 50:
         raise ValueError("mc_dropout_passes must be between 20 and 50")
@@ -146,6 +189,9 @@ def _infer(
         batch_size=batch,
         precision=precision,
         common_random_seed=common_random_seed,
+        layout=layout,
+        return_samples=return_samples,
+        pass_group_size=int(config.get("mc_pass_group_size", 1)),
     )
     return result.mean, result.variance, result.compute_multiplier, result.samples
 
@@ -166,6 +212,7 @@ def _fingerprint(
         # scoring estimator. Without it, common-random-number scores would be
         # appended to noise-dominated ones inside a single rankings file.
         "scoring": SCORING_VERSION,
+        "execution": EXECUTION_VERSION,
         "ablation": {
             "validator": ablation.validator,
             "grn": ablation.grn,
@@ -176,12 +223,27 @@ def _fingerprint(
         "genes": genes,
         "target_states": config.get("target_states"),
         "mc_dropout_passes": config.get("mc_dropout_passes"),
+        "mc_pass_group_size": config.get("mc_pass_group_size", 1),
         "batch_size": config.get("batch_size"),
         "token_length": config.get("token_length"),
         "precision": config.get("precision"),
         "value_transform": config.get("value_transform"),
         "n_input_bins": config.get("n_input_bins"),
+        "patient_id_column": config.get("patient_id_column"),
+        "state_key": config.get("state_key"),
+        "gene_id_type": config.get("gene_id_type"),
     }
+    for key in ("cell_data_path", "split_file", "model_args_path", "candidate_genes_path"):
+        if config.get(key):
+            protected[f"{key}_sha256"] = _file_sha256(str(Path(str(config[key])).resolve()))
+    if ablation.validator and config.get("validator_outcomes_path"):
+        protected["validator_outcomes_sha256"] = _file_sha256(
+            str(Path(str(config["validator_outcomes_path"])).resolve())
+        )
+    if ablation.grn and config.get("grn_train_prior_path"):
+        protected["grn_train_prior_sha256"] = _file_sha256(
+            str(Path(str(config["grn_train_prior_path"])).resolve())
+        )
     return hashlib.sha256(json.dumps(protected, sort_keys=True).encode()).hexdigest()
 
 
@@ -249,15 +311,21 @@ def run_internal_cohort(
     if missing:
         raise ValueError("Missing scGPT experiment inputs: " + ", ".join(missing))
     device = str(config.get("requested_device", "cuda"))
-    if not device.startswith("cuda"):
-        raise ValueError("The full Week 3 scGPT run requires CUDA")
+    if device != "cpu" and not device.startswith("cuda"):
+        raise ValueError("Week 3 scGPT requested_device must be cpu or cuda")
     import torch
 
-    if not torch.cuda.is_available():
+    if device.startswith("cuda") and not torch.cuda.is_available():
         raise ValueError("CUDA is unavailable")
+    if device == "cpu":
+        cpu_threads = int(config.get("cpu_threads", os.cpu_count() or 1))
+        if cpu_threads < 1:
+            raise ValueError("cpu_threads must be positive")
+        torch.set_num_threads(cpu_threads)
     np.random.seed(seed)
     torch.manual_seed(seed)
-    torch.cuda.manual_seed_all(seed)
+    if device.startswith("cuda"):
+        torch.cuda.manual_seed_all(seed)
     import anndata as ad  # type: ignore[import-not-found]
 
     data_path = Path(str(config["cell_data_path"]))
@@ -307,41 +375,27 @@ def run_internal_cohort(
         json.loads(status_path.read_text(encoding="utf-8")) if status_path.is_file() else None
     )
     if existing_status and existing_status.get("resume_fingerprint") != resume_fingerprint:
-        legacy_fingerprint = str(existing_status.get("resume_fingerprint", ""))
-        accepted_legacy = {
-            str(value) for value in config.get("accepted_legacy_resume_fingerprints", [])
-        }
-        if legacy_fingerprint not in accepted_legacy:
-            raise ValueError(
-                "Checkpoint settings changed. Use a new output folder or restore the original seed, fold, model, genes, and ablation."
-            )
-        legacy_rows = _rows(ranking_path) if ranking_path.is_file() else []
-        legacy_completed = {
-            str(row.get("gene"))
-            for row in legacy_rows
-            if row.get("gene") is not None
-        }
-        _checkpoint_status(
-            status_path,
-            fingerprint=resume_fingerprint,
-            stage="ranking_genes",
-            completed_genes=len(legacy_completed),
-            total_genes=len(final_genes),
-            completed_ranking_rows=len(legacy_rows),
-            target_state_count=len(
-                config.get("target_states", [config.get("target_state", "MES")])
-            ),
+        raise ValueError(
+            "Checkpoint settings changed or scoring code changed. Use a new output folder; "
+            "legacy ranking rows cannot be mixed with the exact optimized estimator."
         )
-        existing_status = json.loads(status_path.read_text(encoding="utf-8"))
     started = time.perf_counter()
+    cell_id_hash = hashlib.sha256(
+        json.dumps(data.obs_names.astype(str).tolist(), separators=(",", ":")).encode()
+    ).hexdigest()
     if embedding_path.is_file() and existing_status:
         with np.load(embedding_path, allow_pickle=False) as saved:
-            embeddings = np.asarray(saved["embeddings"], dtype=np.float32)
-            embedding_samples = (
-                np.asarray(saved["embedding_samples"], dtype=np.float32)
-                if "embedding_samples" in saved.files
-                else None
+            saved_fingerprint = (
+                str(saved["resume_fingerprint"].item())
+                if "resume_fingerprint" in saved.files
+                else ""
             )
+            saved_cell_hash = (
+                str(saved["cell_id_hash"].item()) if "cell_id_hash" in saved.files else ""
+            )
+            if saved_fingerprint != resume_fingerprint or saved_cell_hash != cell_id_hash:
+                raise ValueError("Embedding checkpoint provenance does not match this run")
+            embeddings = np.asarray(saved["embeddings"], dtype=np.float32)
             variance = (
                 np.asarray(saved["embedding_variance"], dtype=np.float32)
                 if "embedding_variance" in saved.files
@@ -354,18 +408,22 @@ def run_internal_cohort(
             )
             multiplier = multiplier_value if np.isfinite(multiplier_value) else None
     else:
-        embeddings, variance, multiplier, embedding_samples = _infer(
-            adapter, prepared, config, ablation.mc_dropout,
+        embeddings, variance, multiplier, _ = _infer(
+            adapter,
+            prepared,
+            config,
+            ablation.mc_dropout,
             common_random_seed=_crn_seed(seed, "cohort"),
+            return_samples=False,
         )
         arrays: dict[str, Any] = {
             "embeddings": embeddings,
             "mc_compute_multiplier": np.asarray(multiplier if multiplier is not None else np.nan),
+            "resume_fingerprint": np.asarray(resume_fingerprint),
+            "cell_id_hash": np.asarray(cell_id_hash),
         }
         if variance is not None:
             arrays["embedding_variance"] = variance
-        if embedding_samples is not None:
-            arrays["embedding_samples"] = embedding_samples
         _atomic_npz(embedding_path, **arrays)
         _checkpoint_status(
             status_path,
@@ -401,13 +459,12 @@ def run_internal_cohort(
     # state per pass.
     train_baseline_embeddings = embeddings[train_indices]
     train_baseline_logits = {
-        state: _decision_column(probe, train_baseline_embeddings, state)
-        for state in target_states
+        state: _decision_column(probe, train_baseline_embeddings, state) for state in target_states
     }
     train_state_selection = {
         state: np.flatnonzero(train_states == state) for state in target_states
     }
-    saved_rankings = _rows(ranking_path) if ranking_path.is_file() else []
+    saved_rankings = _ranking_rows(ranking_path)
     ranking_map = {(str(row["state"]), str(row["gene"])): dict(row) for row in saved_rankings}
     completed_genes = {
         gene for gene in final_genes if all((state, gene) in ranking_map for state in target_states)
@@ -430,16 +487,21 @@ def run_internal_cohort(
         baseline_subset_samples: np.ndarray[Any, Any] | None = None
         if affected.size:
             subset_values = ranking_prepared.values[affected]
+            baseline_prepared = PreparedInputs(
+                subset_values, ranking_prepared.token_ids, ranking_prepared.report
+            )
+            shared_layout = adapter.inference_layout(
+                baseline_prepared, int(config.get("batch_size", 32))
+            )
             masked_values = subset_values.copy()
             masked_values[:, column] = 0.0
             masked_subset, _, _, masked_subset_samples = _infer(
                 adapter,
-                PreparedInputs(
-                    masked_values, ranking_prepared.token_ids, ranking_prepared.report
-                ),
+                PreparedInputs(masked_values, ranking_prepared.token_ids, ranking_prepared.report),
                 config,
                 ablation.mc_dropout,
                 common_random_seed=crn_seed,
+                layout=shared_layout,
             )
             if ablation.mc_dropout:
                 # The stored cohort baseline was drawn from a different dropout
@@ -454,6 +516,7 @@ def run_internal_cohort(
                     config,
                     True,
                     common_random_seed=crn_seed,
+                    layout=shared_layout,
                 )
         # No training cell expresses this gene, so masking it changes nothing
         # anywhere and every delta below stays exactly zero.
@@ -489,10 +552,13 @@ def run_internal_cohort(
                             delta = np.zeros(len(train_indices), dtype=np.float64)
                             delta[affected] = _decision_column(
                                 probe, baseline_subset_samples[sample_index], state
-                            ) - _decision_column(
-                                probe, masked_subset_samples[sample_index], state
-                            )
-                            sample_deltas.append(float(np.mean(delta[selected])))
+                            ) - _decision_column(probe, masked_subset_samples[sample_index], state)
+                            selected_patients = patients[train_indices[selected]]
+                            patient_scores = [
+                                float(np.mean(delta[selected][selected_patients == patient]))
+                                for patient in sorted(set(selected_patients))
+                            ]
+                            sample_deltas.append(float(np.mean(patient_scores)))
                     else:
                         # Unexpressed everywhere: every pass would measure zero.
                         sample_deltas = [0.0] * int(config.get("mc_dropout_passes", 20))
@@ -504,8 +570,9 @@ def run_internal_cohort(
                     row["mc_score_variance"] = None
                     row["mc_passes"] = 0
                 row.update({"seed": seed, "backbone": backbone, "state": state})
-                gene_results.append(row)
-                ranking_map[(state, gene)] = row
+                if (state, gene) not in ranking_map:
+                    gene_results.append(row)
+                    ranking_map[(state, gene)] = row
         if gene_results:
             with ranking_path.open("a", encoding="utf-8") as stream:
                 stream.write(
@@ -599,6 +666,8 @@ def run_internal_cohort(
         },
         "provenance": provenance,
         "resume_fingerprint": resume_fingerprint,
+        "execution_version": EXECUTION_VERSION,
+        "scoring_version": SCORING_VERSION,
         "n_input_genes": len(prepared.report.retained),
         "n_ranked_genes": len(rankings),
         "n_final_mask_genes": len(final_genes),

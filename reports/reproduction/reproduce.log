@@ -1,0 +1,5198 @@
+REPRODUCTION LOG
+started      : 2026-09-03T23:14:39Z
+host         : Darwin Adits-MacBook-Pro.local 25.6.0 Darwin Kernel Version 25.6.0: Fri Jul 31 19:11:03 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T8132 arm64
+python       : Python 3.11.9
+git commit   : ec2b554e74980922b6b279e149343dc5d186f72c
+git branch   : week34-code
+output root  : reports/reproduction
+
+===============================================================================
+STEP 1  2026-09-03T23:14:39Z
+$ python -m pytest -q
+===============================================================================
+........................................................................ [ 44%]
+........................................................................ [ 88%]
+...................                                                      [100%]
+=============================== warnings summary ===============================
+src/schemas/records.py:12
+src/schemas/records.py:12
+  /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/src/schemas/records.py:12: DeprecationWarning: jsonschema.RefResolver is deprecated as of v4.18.0, in favor of the https://github.com/python-jsonschema/referencing library, which provides more compliant referencing behavior as well as more flexible APIs for customization. A future release will remove RefResolver. Please file a feature request (on referencing) if you are missing an API for the kind of customization you need.
+    from jsonschema import Draft202012Validator, FormatChecker, RefResolver  # type: ignore[import-untyped]
+
+tests/test_cohort_table.py::test_cohort_table_derives_counts_and_never_balances_missing_states
+tests/test_cohort_table.py::test_cohort_table_derives_counts_and_never_balances_missing_states
+tests/test_cohort_table.py::test_cohort_table_derives_counts_and_never_balances_missing_states
+  /Users/aditrajaram/.pyenv/versions/3.11.9/lib/python3.11/functools.py:909: ImplicitModificationWarning: Transforming to str index.
+    return dispatch(args[0].__class__)(*args, **kw)
+
+tests/test_repo_and_a100_safety.py::test_a100_preflight_fails_closed_for_unresolved_template
+  /Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+    warnings.warn("flash_attn is not installed")
+
+tests/test_repo_and_a100_safety.py::test_a100_preflight_fails_closed_for_unresolved_template
+  /Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+    warnings.warn("flash_attn is not installed")
+
+tests/test_repo_and_a100_safety.py::test_a100_preflight_fails_closed_for_unresolved_template
+  /Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+  /!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+  Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+    warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+
+tests/test_repo_and_a100_safety.py::test_a100_preflight_fails_closed_for_unresolved_template
+  /Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+  /!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+  Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+    warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+
+tests/test_week2.py::test_pilot_blocker_names_missing_prerequisites
+tests/test_week2.py::test_pilot_synthetic_producer_has_label_and_valid_records
+tests/test_week2.py::test_grn_cli_blocker_is_structured
+  <frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- exit 0 ---
+
+===============================================================================
+STEP 2  2026-09-03T23:15:02Z
+$ ruff check .
+===============================================================================
+All checks passed!
+--- exit 0 ---
+
+===============================================================================
+STEP 3  2026-09-03T23:15:02Z
+$ mypy src scripts
+===============================================================================
+Success: no issues found in 102 source files
+--- exit 0 ---
+
+===============================================================================
+STEP 4  2026-09-03T23:15:03Z
+$ python scripts/verify_pilot_inputs.py --output reports/reproduction/input_verification.json
+===============================================================================
+{
+  "candidate_count": 128,
+  "checked_files": 6,
+  "files": [
+    {
+      "file": "candidates.jsonl",
+      "frozen_sha256": "9039678a0d2a6c4c162e08ecfe96c451df4e539c4651f708eb9a4170ca0c920c",
+      "identical": true,
+      "rebuilt_sha256": "9039678a0d2a6c4c162e08ecfe96c451df4e539c4651f708eb9a4170ca0c920c"
+    },
+    {
+      "file": "validator_outcomes.jsonl",
+      "frozen_sha256": "963b5c014a65cbedf51a82d263c91eaf5712f594b4d8d4951263915c4131ce36",
+      "identical": false,
+      "rebuilt_sha256": "9310b24f5356c6d195da86abc69bd5877f4a3874ffead0e229df318c985e37a4"
+    },
+    {
+      "file": "patient_splits.json",
+      "frozen_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+      "identical": true,
+      "rebuilt_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff"
+    },
+    {
+      "file": "stage34_records.jsonl",
+      "frozen_sha256": "f9014995677c6a0b18b9e9d0d41f80b263441d7eb5d4b77faa0511f6ff0c6402",
+      "identical": false,
+      "rebuilt_sha256": "9c98a47175aba53e29b40dbd2c84f286c37e8d86317b1059a6002bc5ae297a47"
+    },
+    {
+      "file": "four_gene_gate.json",
+      "frozen_sha256": "a5db47f95f48b5b3cdc0e2bcb3ecda87c57d4a1979ffd38080e54abc75d5f585",
+      "identical": false,
+      "rebuilt_sha256": "3b5e17b13f34a8f8e07b94e4796ae241222a6fa55eab1215247f9c655d570c03"
+    },
+    {
+      "file": "neftel_9patient_600cell.h5ad",
+      "frozen_sha256": "1e7d6bf05910dde6ddbe117f4ee5482d66cd9a509ac2a2dbe82f7c4093dd6f96",
+      "identical": true,
+      "rebuilt_sha256": "1e7d6bf05910dde6ddbe117f4ee5482d66cd9a509ac2a2dbe82f7c4093dd6f96"
+    }
+  ],
+  "identical_files": 3,
+  "rebuild_exit_code": 0,
+  "seed": 17,
+  "status": "completed_with_blockers"
+}
+--- exit 2 ---
+
+===============================================================================
+STEP 5  2026-09-03T23:15:06Z
+$ python scripts/benchmark_scgpt.py --config config/model_m4_cpu_three_day_pilot.yaml --output reports/reproduction/cpu/scgpt_benchmark.json
+===============================================================================
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+{
+  "benchmark_cells": 128,
+  "benchmark_version": "dynamic_bucketed_encoder_v2",
+  "mapping": {
+    "dropped": 0,
+    "duplicated": 0,
+    "genes_after": 137,
+    "genes_before": 137,
+    "retained": 137,
+    "unmapped": 0
+  },
+  "model": {
+    "batch_size": 16,
+    "device": "cpu",
+    "encoder_only_equivalence": {
+      "checked": true,
+      "equivalent": true,
+      "maximum_absolute_error": 0.0
+    },
+    "mc_group_memory_smoke": {
+      "batch_rows": 16,
+      "checked": true,
+      "pass_group_size": 1,
+      "peak_allocated_bytes": null,
+      "peak_reserved_bytes": null,
+      "token_length": 128
+    },
+    "precision": "float32",
+    "token_length": 256
+  },
+  "provenance": {
+    "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+    "local_input_bytes": 208131128,
+    "local_input_files": 5,
+    "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+  },
+  "selection": {
+    "data_source": "local_h5ad",
+    "patients_represented": [
+      "BT771",
+      "BT786",
+      "MGH100",
+      "MGH110",
+      "MGH66"
+    ],
+    "seed": 20260903,
+    "training_patients_only": true
+  },
+  "status": "completed",
+  "timing": {
+    "batch_token_length_max": 128,
+    "batch_token_length_median": 96.0,
+    "batch_token_length_min": 64,
+    "cells_per_second": 183.27415702181904,
+    "compute_seconds_per_1000_cells": 5.456306640553521,
+    "gpu_seconds_per_1000_cells": 5.456306640553521,
+    "gpu_synchronization": false,
+    "input_cache_seconds": 0.0016761250008130446,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "projected_compute_seconds_per_10000_cells": 54.56306640553521,
+    "projected_gpu_seconds_per_10000_cells": 54.56306640553521,
+    "wall_clock_seconds": 0.6984072499908507
+  }
+}
+--- exit 0 ---
+
+===============================================================================
+STEP 6  2026-09-03T23:15:12Z
+$ python scripts/project_week3_runtime.py --config config/week3_adit_m4_three_day_pilot_projection.yaml --benchmark reports/reproduction/cpu/scgpt_benchmark.json --output reports/reproduction/cpu/runtime_projection.json
+===============================================================================
+{
+  "arms": {
+    "all_on": {
+      "affected_training_cell_gene_pairs": 528,
+      "embedding_cell_slots": 12160,
+      "embedding_passes": 20,
+      "projected_gpu_seconds_per_seed_before_safety_factor": 185.07792124757543,
+      "ranked_genes": 2,
+      "ranking_cell_slots": 21760,
+      "ranking_passes_per_gene": 40,
+      "single_pass_equivalent_cell_slots": 33920,
+      "status": "runnable"
+    },
+    "grn_off": {
+      "affected_training_cell_gene_pairs": 528,
+      "embedding_cell_slots": 12160,
+      "embedding_passes": 20,
+      "projected_gpu_seconds_per_seed_before_safety_factor": 185.07792124757543,
+      "ranked_genes": 2,
+      "ranking_cell_slots": 21760,
+      "ranking_passes_per_gene": 40,
+      "single_pass_equivalent_cell_slots": 33920,
+      "status": "runnable"
+    },
+    "mc_dropout_off": {
+      "affected_training_cell_gene_pairs": 528,
+      "embedding_cell_slots": 608,
+      "embedding_passes": 1,
+      "projected_gpu_seconds_per_seed_before_safety_factor": 6.285665249917657,
+      "ranked_genes": 2,
+      "ranking_cell_slots": 544,
+      "ranking_passes_per_gene": 1,
+      "single_pass_equivalent_cell_slots": 1152,
+      "status": "runnable"
+    },
+    "validator_off": {
+      "affected_training_cell_gene_pairs": 24796,
+      "embedding_cell_slots": 12160,
+      "embedding_passes": 20,
+      "projected_gpu_seconds_per_seed_before_safety_factor": 5678.050942425616,
+      "ranked_genes": 128,
+      "ranking_cell_slots": 1028480,
+      "ranking_passes_per_gene": 40,
+      "single_pass_equivalent_cell_slots": 1040640,
+      "status": "runnable"
+    }
+  },
+  "benchmark": {
+    "batch_size": 16,
+    "cells_per_second": 183.27415702181904,
+    "peak_reserved_bytes": null,
+    "version": "dynamic_bucketed_encoder_v2"
+  },
+  "can_finish_compute_matrix_by_deadline": true,
+  "can_start_gpu_matrix": true,
+  "cohort": {
+    "affected_training_cell_gene_pairs": 24796,
+    "candidate_genes": 128,
+    "candidate_genes_mapped_to_h5ad_and_vocabulary": 128,
+    "cells": 600,
+    "confirmed_genes_mapped": 2,
+    "minimum_confirmed_genes": 2,
+    "training_cells": 360
+  },
+  "deadline_hours": 72.0,
+  "fixed_minutes_per_runnable_run": 3.0,
+  "fixed_seconds_per_mc_ranked_gene": 90.0,
+  "fixed_seconds_per_non_mc_ranked_gene": 10.0,
+  "input_sha256": {
+    "candidate_genes_path": "9039678a0d2a6c4c162e08ecfe96c451df4e539c4651f708eb9a4170ca0c920c",
+    "cell_data_path": "1e7d6bf05910dde6ddbe117f4ee5482d66cd9a509ac2a2dbe82f7c4093dd6f96",
+    "split_file": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+    "validator_outcomes_path": "963b5c014a65cbedf51a82d263c91eaf5712f594b4d8d4951263915c4131ce36",
+    "vocabulary_path": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+  },
+  "per_gene_overhead_hours": 9.916666666666666,
+  "projected_compute_hours": 17.327970673108688,
+  "projected_gpu_hours": 17.327970673108688,
+  "projection_method": "affected-cell exact count; measured optimized throughput; MC grouping speedup ignored",
+  "raw_projected_compute_hours": 5.045410375142237,
+  "raw_projected_gpu_hours": 5.045410375142237,
+  "reserved_postprocessing_hours": 8.0,
+  "safety_factor": 1.35,
+  "scientific_blockers": [],
+  "scope_decision": {
+    "backbones": [
+      "scGPT"
+    ],
+    "reason": "CellFM/Geneformer are not admitted without configured runners and measured spare budget"
+  },
+  "seeds": [
+    17,
+    42,
+    101
+  ],
+  "status": "fits",
+  "usable_compute_hours": 64.0,
+  "usable_gpu_hours": 64.0
+}
+--- exit 0 ---
+
+===============================================================================
+STEP 7  2026-09-03T23:15:12Z
+$ python scripts/run_week3_experiments.py --config config/week3_adit_m4_three_day_pilot.yaml --output reports/reproduction/week3_experiments --ablation all_on --ablation grn_off --ablation mc_dropout_off
+===============================================================================
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+{
+  "backbone_scope": {
+    "backbones": [
+      "scGPT"
+    ],
+    "branch": "phase1_scgpt_only",
+    "estimated_scgpt_gpu_seconds": 1233171.3541230613,
+    "reason": "Measured scGPT matrix estimate 1233171.354s exceeds budget 0.000s"
+  },
+  "blocked_runs": 0,
+  "completed_runs": 9,
+  "manifest": "reports/reproduction/week3_experiments/manifest.json",
+  "status": "completed",
+  "validator_audit": {
+    "bucket_counts": {
+      "abstain": 2,
+      "data_deficient": 124,
+      "destabilizing_driver": 1,
+      "functional_driver": 1,
+      "unconfirmed": 0
+    },
+    "candidate_genes_without_outcome": [],
+    "candidate_limit": null,
+    "candidate_rows": 128,
+    "candidate_unique_genes": 128,
+    "confirmed_gene_count": 2,
+    "confirmed_genes": [
+      "IDH1",
+      "TP53"
+    ],
+    "evidence_blockers": [],
+    "evidence_ready": true,
+    "invalid_outcomes": [],
+    "minimum_confirmed_genes": 2,
+    "outcome_genes_without_candidate": [],
+    "reason_counts": {
+      "four-gene pilot gate outcome with incomplete publication provenance": 4,
+      "no independent protein evidence supplied for this pilot marker": 124
+    },
+    "source_reports": [
+      "data/pilot/three_day/four_gene_gate.json"
+    ],
+    "source_scientifically_complete": false,
+    "source_statuses": [
+      "blocked"
+    ],
+    "stage34_invoked": true,
+    "status": "complete",
+    "validator_rows": 128,
+    "validator_unique_genes": 128
+  },
+  "worker_scope": {
+    "full_scgpt_run_count": 12,
+    "is_partial": true,
+    "selected_run_count": 9
+  }
+}
+--- exit 0 ---
+
+===============================================================================
+STEP 8  2026-09-03T23:18:08Z
+$ python scripts/evaluate_week3_matrix.py --week3-dir reports/reproduction/week3_experiments --splits data/pilot/three_day/patient_splits.json --config config/evaluation.yaml --output reports/reproduction/week3_evaluation
+===============================================================================
+{
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "eligible_completed_runs": 9,
+  "evaluated_runs": 9,
+  "publication_ready": false,
+  "runs": [
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "all_on",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "8db188e77ef2a294996ca82ee3eaa7e27737ae817078930dbc7b1c2b71d4b69f",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-03T23:18:16.279104+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.2,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.20591133004926107,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.2,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.17669172932330826,
+            "ci_2_5": 0.15986010223298358,
+            "ci_97_5": 0.18495399521961498,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.18495399521961498,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                5,
+                13,
+                2
+              ],
+              [
+                16,
+                4,
+                9,
+                1
+              ],
+              [
+                10,
+                6,
+                8,
+                6
+              ],
+              [
+                12,
+                3,
+                13,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.18495399521961498,
+          "multiclass_brier_score": 0.8470227735484595,
+          "multiclass_log_loss": 1.5503706308299594,
+          "per_state_f1": {
+            "AC": 0.2564102564102564,
+            "MES": 0.16666666666666666,
+            "NPC": 0.2191780821917808,
+            "OPC": 0.0975609756097561
+          },
+          "per_state_precision": {
+            "AC": 0.20833333333333334,
+            "MES": 0.2222222222222222,
+            "NPC": 0.18604651162790697,
+            "OPC": 0.18181818181818182
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.13333333333333333,
+            "NPC": 0.26666666666666666,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed17-all_on",
+      "seed": 17,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "all_on",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "cb1da9280180763b8a25acafde03274e9a76178aeddd91309151545d5e6f024e",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-03T23:18:23.289711+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.21666666666666667,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.23238916256157638,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.21666666666666667,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.18392323394328206,
+            "ci_2_5": 0.17670565302144248,
+            "ci_97_5": 0.20259156874195944,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.20259156874195944,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.21666666666666667,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                4,
+                13,
+                3
+              ],
+              [
+                15,
+                5,
+                9,
+                1
+              ],
+              [
+                10,
+                4,
+                9,
+                7
+              ],
+              [
+                12,
+                6,
+                10,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.20259156874195944,
+          "multiclass_brier_score": 0.8454091141750403,
+          "multiclass_log_loss": 1.5472672589701209,
+          "per_state_f1": {
+            "AC": 0.2597402597402597,
+            "MES": 0.20408163265306123,
+            "NPC": 0.2535211267605634,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.2127659574468085,
+            "MES": 0.2631578947368421,
+            "NPC": 0.21951219512195122,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.16666666666666666,
+            "NPC": 0.3,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed42-all_on",
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "all_on",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "f849a809b53037fa891aef4e0e6988a0e12c178ebad18f90ab2a94151634aaf1",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-03T23:18:30.231614+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.24166666666666664,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.2528940886699508,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.24166666666666664,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.21394056313444493,
+            "ci_2_5": 0.18263157894736842,
+            "ci_97_5": 0.22984639318557704,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.22984639318557704,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.24166666666666664,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                11,
+                7,
+                9,
+                3
+              ],
+              [
+                15,
+                8,
+                6,
+                1
+              ],
+              [
+                10,
+                5,
+                8,
+                7
+              ],
+              [
+                12,
+                3,
+                13,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.22984639318557704,
+          "multiclass_brier_score": 0.8355157125333871,
+          "multiclass_log_loss": 1.5308539329199422,
+          "per_state_f1": {
+            "AC": 0.28205128205128205,
+            "MES": 0.3018867924528302,
+            "NPC": 0.24242424242424243,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.22916666666666666,
+            "MES": 0.34782608695652173,
+            "NPC": 0.2222222222222222,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.36666666666666664,
+            "MES": 0.26666666666666666,
+            "NPC": 0.26666666666666666,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed101-all_on",
+      "seed": 101,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": false,
+        "mc_dropout": true,
+        "name": "grn_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "30f54d3a6ed999780e79bd423b8603dddabcbb7e59a48602c3613f3cd2ef5933",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-03T23:18:36.917260+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.22430213464696222,
+            "ci_2_5": 0.18888888888888888,
+            "ci_97_5": 0.23333333333333334,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.20967987378379743,
+            "ci_2_5": 0.16666666666666666,
+            "ci_97_5": 0.21399711399711396,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.20967987378379743,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                4,
+                14,
+                1,
+                11
+              ],
+              [
+                9,
+                10,
+                5,
+                6
+              ],
+              [
+                9,
+                11,
+                1,
+                9
+              ],
+              [
+                4,
+                9,
+                4,
+                13
+              ]
+            ]
+          },
+          "macro_f1": 0.20967987378379743,
+          "multiclass_brier_score": 0.7921154241841515,
+          "multiclass_log_loss": 1.471902328336427,
+          "per_state_f1": {
+            "AC": 0.14285714285714285,
+            "MES": 0.2702702702702703,
+            "NPC": 0.04878048780487805,
+            "OPC": 0.37681159420289856
+          },
+          "per_state_precision": {
+            "AC": 0.15384615384615385,
+            "MES": 0.22727272727272727,
+            "NPC": 0.09090909090909091,
+            "OPC": 0.3333333333333333
+          },
+          "per_state_recall": {
+            "AC": 0.13333333333333333,
+            "MES": 0.3333333333333333,
+            "NPC": 0.03333333333333333,
+            "OPC": 0.43333333333333335
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed17-grn_off",
+      "seed": 17,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": false,
+        "mc_dropout": true,
+        "name": "grn_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "ea1503af64590833b690512a24629a8a434f9a6c1babadeb47365dd8817c978b",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-03T23:18:43.458127+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.22430213464696222,
+            "ci_2_5": 0.18888888888888888,
+            "ci_97_5": 0.23333333333333334,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.20967987378379743,
+            "ci_2_5": 0.16666666666666666,
+            "ci_97_5": 0.21399711399711396,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.20967987378379743,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                4,
+                14,
+                1,
+                11
+              ],
+              [
+                9,
+                10,
+                5,
+                6
+              ],
+              [
+                9,
+                11,
+                1,
+                9
+              ],
+              [
+                4,
+                9,
+                4,
+                13
+              ]
+            ]
+          },
+          "macro_f1": 0.20967987378379743,
+          "multiclass_brier_score": 0.790016358209005,
+          "multiclass_log_loss": 1.4662149233751405,
+          "per_state_f1": {
+            "AC": 0.14285714285714285,
+            "MES": 0.2702702702702703,
+            "NPC": 0.04878048780487805,
+            "OPC": 0.37681159420289856
+          },
+          "per_state_precision": {
+            "AC": 0.15384615384615385,
+            "MES": 0.22727272727272727,
+            "NPC": 0.09090909090909091,
+            "OPC": 0.3333333333333333
+          },
+          "per_state_recall": {
+            "AC": 0.13333333333333333,
+            "MES": 0.3333333333333333,
+            "NPC": 0.03333333333333333,
+            "OPC": 0.43333333333333335
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed42-grn_off",
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": false,
+        "mc_dropout": true,
+        "name": "grn_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "9b5b7f112bd5ce968a4a82f00fb0a84b8d2dde8832b90f194893ab359ad4a0eb",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-03T23:18:49.949368+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.22430213464696222,
+            "ci_2_5": 0.18888888888888888,
+            "ci_97_5": 0.23333333333333334,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.20967987378379743,
+            "ci_2_5": 0.16666666666666666,
+            "ci_97_5": 0.21399711399711396,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.20967987378379743,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                4,
+                14,
+                1,
+                11
+              ],
+              [
+                9,
+                10,
+                5,
+                6
+              ],
+              [
+                9,
+                11,
+                1,
+                9
+              ],
+              [
+                4,
+                9,
+                4,
+                13
+              ]
+            ]
+          },
+          "macro_f1": 0.20967987378379743,
+          "multiclass_brier_score": 0.7897323763239361,
+          "multiclass_log_loss": 1.465488578125004,
+          "per_state_f1": {
+            "AC": 0.14285714285714285,
+            "MES": 0.2702702702702703,
+            "NPC": 0.04878048780487805,
+            "OPC": 0.37681159420289856
+          },
+          "per_state_precision": {
+            "AC": 0.15384615384615385,
+            "MES": 0.22727272727272727,
+            "NPC": 0.09090909090909091,
+            "OPC": 0.3333333333333333
+          },
+          "per_state_recall": {
+            "AC": 0.13333333333333333,
+            "MES": 0.3333333333333333,
+            "NPC": 0.03333333333333333,
+            "OPC": 0.43333333333333335
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed101-grn_off",
+      "seed": 101,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": false,
+        "name": "mc_dropout_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "06c76bc17b4d21be13d439738185c64d7b5bb0b702dca0571750ad0a6d22eb10",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-03T23:18:56.452832+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.23333333333333334,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.24963054187192119,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.2079533941236069,
+            "ci_2_5": 0.17406015037593986,
+            "ci_97_5": 0.22439056572653798,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.22439056572653798,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                3,
+                14,
+                3
+              ],
+              [
+                13,
+                7,
+                8,
+                2
+              ],
+              [
+                10,
+                5,
+                9,
+                6
+              ],
+              [
+                12,
+                2,
+                14,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.22439056572653798,
+          "multiclass_brier_score": 0.8496617428019332,
+          "multiclass_log_loss": 1.5621210724887507,
+          "per_state_f1": {
+            "AC": 0.26666666666666666,
+            "MES": 0.2978723404255319,
+            "NPC": 0.24,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.2222222222222222,
+            "MES": 0.4117647058823529,
+            "NPC": 0.2,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.23333333333333334,
+            "NPC": 0.3,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed17-mc_dropout_off",
+      "seed": 17,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": false,
+        "name": "mc_dropout_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "d5fccf4f869703cebcb9a9583903793ed0ef97dd4952709a01f1f4bad66af48c",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-03T23:19:02.980324+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.23333333333333334,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.24963054187192119,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.2079533941236069,
+            "ci_2_5": 0.17406015037593986,
+            "ci_97_5": 0.22439056572653798,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.22439056572653798,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                3,
+                14,
+                3
+              ],
+              [
+                13,
+                7,
+                8,
+                2
+              ],
+              [
+                10,
+                5,
+                9,
+                6
+              ],
+              [
+                12,
+                2,
+                14,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.22439056572653798,
+          "multiclass_brier_score": 0.8496617428019332,
+          "multiclass_log_loss": 1.5621210724887507,
+          "per_state_f1": {
+            "AC": 0.26666666666666666,
+            "MES": 0.2978723404255319,
+            "NPC": 0.24,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.2222222222222222,
+            "MES": 0.4117647058823529,
+            "NPC": 0.2,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.23333333333333334,
+            "NPC": 0.3,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed42-mc_dropout_off",
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": false,
+        "name": "mc_dropout_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "7aedc35adcda1121bd541b1a385276404d133298122e6e7fd6c2e5b24d7b943d",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-03T23:19:09.474787+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.23333333333333334,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.24963054187192119,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.2079533941236069,
+            "ci_2_5": 0.17406015037593986,
+            "ci_97_5": 0.22439056572653798,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.22439056572653798,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                3,
+                14,
+                3
+              ],
+              [
+                13,
+                7,
+                8,
+                2
+              ],
+              [
+                10,
+                5,
+                9,
+                6
+              ],
+              [
+                12,
+                2,
+                14,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.22439056572653798,
+          "multiclass_brier_score": 0.8496617428019332,
+          "multiclass_log_loss": 1.5621210724887507,
+          "per_state_f1": {
+            "AC": 0.26666666666666666,
+            "MES": 0.2978723404255319,
+            "NPC": 0.24,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.2222222222222222,
+            "MES": 0.4117647058823529,
+            "NPC": 0.2,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.23333333333333334,
+            "NPC": 0.3,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed101-mc_dropout_off",
+      "seed": 101,
+      "status": "completed"
+    }
+  ],
+  "status": "completed",
+  "week3_manifest": "reports/reproduction/week3_experiments/manifest.json"
+}
+--- exit 0 ---
+
+===============================================================================
+STEP 9  2026-09-03T23:19:09Z
+$ python scripts/summarize_three_day_pilot.py --week3-dir reports/reproduction/week3_experiments --evaluation-dir reports/reproduction/week3_evaluation --output reports/reproduction/summary
+===============================================================================
+{
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "arm_summaries": {
+    "all_on": {
+      "balanced_accuracy": {
+        "mean": 0.21944444444444444,
+        "standard_deviation": 0.020971762320196506,
+        "values": [
+          0.2,
+          0.21666666666666667,
+          0.24166666666666664
+        ]
+      },
+      "completed_seeds": [
+        17,
+        42,
+        101
+      ],
+      "macro_f1": {
+        "mean": 0.2057973190490505,
+        "standard_deviation": 0.02261723844896055,
+        "values": [
+          0.18495399521961498,
+          0.20259156874195944,
+          0.22984639318557704
+        ]
+      },
+      "mean_embedding_variance": 0.0018163544203465183,
+      "n_final_mask_genes": [
+        2
+      ],
+      "n_input_genes": [
+        8
+      ]
+    },
+    "grn_off": {
+      "balanced_accuracy": {
+        "mean": 0.23333333333333334,
+        "standard_deviation": 0.0,
+        "values": [
+          0.23333333333333334,
+          0.23333333333333334,
+          0.23333333333333334
+        ]
+      },
+      "completed_seeds": [
+        17,
+        42,
+        101
+      ],
+      "macro_f1": {
+        "mean": 0.20967987378379743,
+        "standard_deviation": 0.0,
+        "values": [
+          0.20967987378379743,
+          0.20967987378379743,
+          0.20967987378379743
+        ]
+      },
+      "mean_embedding_variance": 0.0008317185177778205,
+      "n_final_mask_genes": [
+        2
+      ],
+      "n_input_genes": [
+        2
+      ]
+    },
+    "mc_dropout_off": {
+      "balanced_accuracy": {
+        "mean": 0.23333333333333334,
+        "standard_deviation": 0.0,
+        "values": [
+          0.23333333333333334,
+          0.23333333333333334,
+          0.23333333333333334
+        ]
+      },
+      "completed_seeds": [
+        17,
+        42,
+        101
+      ],
+      "macro_f1": {
+        "mean": 0.22439056572653798,
+        "standard_deviation": 0.0,
+        "values": [
+          0.22439056572653798,
+          0.22439056572653798,
+          0.22439056572653798
+        ]
+      },
+      "mean_embedding_variance": null,
+      "n_final_mask_genes": [
+        2
+      ],
+      "n_input_genes": [
+        8
+      ]
+    },
+    "validator_off": {
+      "balanced_accuracy": {
+        "mean": null,
+        "standard_deviation": null,
+        "values": []
+      },
+      "completed_seeds": [],
+      "macro_f1": {
+        "mean": null,
+        "standard_deviation": null,
+        "values": []
+      },
+      "mean_embedding_variance": null,
+      "n_final_mask_genes": [],
+      "n_input_genes": []
+    }
+  },
+  "artifacts": {
+    "metrics_csv": "reports/reproduction/summary/pilot_metrics.csv"
+  },
+  "completed_evaluated_runs": 9,
+  "expected_runs": 12,
+  "limitations": [
+    "Nine-patient, 600-cell, 128-gene pilot; not a full-cohort estimate.",
+    "Only two test patients are available, so confidence intervals are exploratory.",
+    "Four-gene validator evidence has incomplete publication provenance.",
+    "Three seeds quantify run variation but do not overcome the small patient sample.",
+    "Validator-on arms classify with only the validator-confirmed genes, so they carry a much smaller gene set than validator-off; read the paired validator difference together with the size-matched shuffled-gene control, not on its own."
+  ],
+  "paired_component_differences": {
+    "grn_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [
+        -0.024725878564182457,
+        -0.0070883050418379945,
+        0.020166519401779603
+      ],
+      "mean_difference": -0.0038825547347469493,
+      "standard_deviation": 0.02261723844896055
+    },
+    "mc_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [
+        -0.03943657050692301,
+        -0.021798996984578545,
+        0.005455827459039053
+      ],
+      "mean_difference": -0.0185932466774875,
+      "standard_deviation": 0.02261723844896055
+    },
+    "validator_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [],
+      "mean_difference": null,
+      "standard_deviation": null
+    }
+  },
+  "publication_ready": false,
+  "status": "completed_with_blockers",
+  "top_ranked_genes": {
+    "all_on": {
+      "AC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.6907997913194549,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": 0.3149575263614424,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": -0.1667673984870998,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": -0.5954119222590164,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": 0.06036911170149782,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": 0.017790185057792847,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.6084217558543258,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": -0.04981153515071506,
+          "seeds": 3
+        }
+      ]
+    },
+    "grn_off": {
+      "AC": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": 0.36623766846220507,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": 0.2483406625547482,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": 0.06882539809216635,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": -0.6697869422219733,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": -0.0798020960464266,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": -0.09885343744462421,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.8997028732445267,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": -0.35693826077499274,
+          "seeds": 3
+        }
+      ]
+    },
+    "mc_dropout_off": {
+      "AC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.7739745890959286,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": 0.31711988876036445,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": -0.17705438676334562,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": -0.5815960982351235,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": 0.10581407470711908,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": 0.06417756539262165,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.7463687318256793,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": 0.04633897531956479,
+          "seeds": 3
+        }
+      ]
+    }
+  }
+}
+--- exit 2 ---
+
+===============================================================================
+STEP 10  2026-09-03T23:19:09Z
+$ python scripts/run_validator_evidence_ablations.py --records data/pilot/three_day/stage34_records.jsonl --candidates data/pilot/three_day/candidates.jsonl --config config/stage34.yaml --output reports/reproduction/validator_evidence_ablations.json
+===============================================================================
+{
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "arms": {
+    "drop_ddg": {
+      "bucket_counts": {
+        "abstain": 2,
+        "data_deficient": 124,
+        "destabilizing_driver": 0,
+        "functional_driver": 2,
+        "unconfirmed": 0
+      },
+      "changed_from_full_count": 1,
+      "changed_from_full_fraction": 0.0078125,
+      "confirmed_count": 2,
+      "estimability": {
+        "non_estimable": false,
+        "reason": "At least one eligible record contains the removed source.",
+        "status": "estimable"
+      },
+      "removed_evidence": "ddg",
+      "source_coverage_before_removal": {
+        "eligible_missense_count": 126,
+        "missing_count": 124,
+        "observed_count": 2,
+        "observed_fraction": 0.015873015873015872
+      },
+      "transition_counts": {
+        "abstain->abstain": 2,
+        "data_deficient->data_deficient": 124,
+        "destabilizing_driver->functional_driver": 1,
+        "functional_driver->functional_driver": 1
+      }
+    },
+    "drop_esm1b": {
+      "bucket_counts": {
+        "abstain": 2,
+        "data_deficient": 126,
+        "destabilizing_driver": 0,
+        "functional_driver": 0,
+        "unconfirmed": 0
+      },
+      "changed_from_full_count": 2,
+      "changed_from_full_fraction": 0.015625,
+      "confirmed_count": 0,
+      "estimability": {
+        "non_estimable": false,
+        "reason": "At least one eligible record contains the removed source.",
+        "status": "estimable"
+      },
+      "removed_evidence": "esm1b",
+      "source_coverage_before_removal": {
+        "eligible_missense_count": 126,
+        "missing_count": 124,
+        "observed_count": 2,
+        "observed_fraction": 0.015873015873015872
+      },
+      "transition_counts": {
+        "abstain->abstain": 2,
+        "data_deficient->data_deficient": 124,
+        "destabilizing_driver->data_deficient": 1,
+        "functional_driver->data_deficient": 1
+      }
+    },
+    "drop_plddt": {
+      "bucket_counts": {
+        "abstain": 2,
+        "data_deficient": 124,
+        "destabilizing_driver": 0,
+        "functional_driver": 2,
+        "unconfirmed": 0
+      },
+      "changed_from_full_count": 1,
+      "changed_from_full_fraction": 0.0078125,
+      "confirmed_count": 2,
+      "estimability": {
+        "non_estimable": false,
+        "reason": "At least one eligible record contains the removed source.",
+        "status": "estimable"
+      },
+      "removed_evidence": "plddt",
+      "source_coverage_before_removal": {
+        "eligible_missense_count": 126,
+        "missing_count": 124,
+        "observed_count": 2,
+        "observed_fraction": 0.015873015873015872
+      },
+      "transition_counts": {
+        "abstain->abstain": 2,
+        "data_deficient->data_deficient": 124,
+        "destabilizing_driver->functional_driver": 1,
+        "functional_driver->functional_driver": 1
+      }
+    },
+    "full_evidence": {
+      "bucket_counts": {
+        "abstain": 2,
+        "data_deficient": 124,
+        "destabilizing_driver": 1,
+        "functional_driver": 1,
+        "unconfirmed": 0
+      },
+      "changed_from_full_count": 0,
+      "changed_from_full_fraction": 0.0,
+      "confirmed_count": 2,
+      "estimability": {
+        "non_estimable": false,
+        "reason": "Frozen full-evidence validator reference.",
+        "status": "reference_arm"
+      },
+      "removed_evidence": null,
+      "source_coverage_before_removal": null,
+      "transition_counts": {
+        "abstain->abstain": 2,
+        "data_deficient->data_deficient": 124,
+        "destabilizing_driver->destabilizing_driver": 1,
+        "functional_driver->functional_driver": 1
+      }
+    }
+  },
+  "blockers": [
+    {
+      "reason": "Evidence-source transitions are estimable for this pilot, but the input is not a full-scale publication-ready evidence set.",
+      "type": "pilot_scope_not_publication_ready"
+    }
+  ],
+  "candidate_count": 128,
+  "full_report": "reports/reproduction/validator_evidence_ablations.json",
+  "publication_ready": false,
+  "scientifically_complete": false,
+  "status": "completed_with_blockers"
+}
+--- exit 0 ---
+
+===============================================================================
+STEP 11  2026-09-03T23:19:09Z
+$ python scripts/run_full_donor_batch_audit.py --output reports/reproduction/donor_batch_audit
+===============================================================================
+{
+  "batch_risk_interpretation": "donor explains more separation than available cell-assignment labels",
+  "n_cell_assignment_groups": 4,
+  "n_cells": 6576,
+  "n_donors": 27,
+  "n_hvg": 2003,
+  "next_actions": [
+    "Keep Harmony as the prespecified batch-corrected baseline.",
+    "Use the same Neftel patient split for every model arm.",
+    "Do not describe this PCA audit as a scGPT or Week 4 model result."
+  ],
+  "silhouette": {
+    "twenty_dimensions": {
+      "donor": 0.15089309215545654,
+      "state": 0.07770141214132309
+    },
+    "two_dimensions": {
+      "donor": -0.20666596293449402,
+      "state": 0.04967091232538223
+    }
+  },
+  "state_column": "derived_state",
+  "state_label_warning": null,
+  "status": "completed"
+}
+--- exit 0 ---
+
+===============================================================================
+STEP 12  2026-09-03T23:19:13Z
+$ python scripts/run_cross_cohort.py --config config/cross_cohort.yaml --pilot-scope --tcga data/pilot/three_day/cross_cohort/tcga_10patient.h5ad --full-cohort data/pilot/three_day/cross_cohort/neftel9_cgga10.h5ad --verdicts data/pilot/three_day/cross_cohort_verdicts.csv --output reports/reproduction/cross_cohort_pilot
+===============================================================================
+{
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "arms": {
+    "all_genes": {
+      "external_idh_mutation_auroc": {
+        "mean": 0.38666666666666666,
+        "standard_deviation": 0.14047538337136983,
+        "values": [
+          0.24000000000000005,
+          0.52,
+          0.39999999999999997
+        ]
+      },
+      "external_macro_f1": {
+        "mean": 0.3333333333333333,
+        "standard_deviation": 0.0,
+        "values": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ]
+      },
+      "internal_macro_f1": {
+        "mean": 0.4388888888888889,
+        "standard_deviation": 0.21103799903580642,
+        "values": [
+          0.25,
+          0.4,
+          0.6666666666666666
+        ]
+      },
+      "internal_to_external_macro_f1_drop": {
+        "mean": 0.10555555555555557,
+        "standard_deviation": 0.21103799903580642,
+        "values": [
+          -0.08333333333333331,
+          0.06666666666666671,
+          0.3333333333333333
+        ]
+      }
+    },
+    "confirmed_genes": {
+      "external_idh_mutation_auroc": {
+        "mean": 0.5733333333333334,
+        "standard_deviation": 0.18475208614068026,
+        "values": [
+          0.36,
+          0.68,
+          0.68
+        ]
+      },
+      "external_macro_f1": {
+        "mean": 0.34722222222222215,
+        "standard_deviation": 0.024056261216234418,
+        "values": [
+          0.375,
+          0.3333333333333333,
+          0.3333333333333333
+        ]
+      },
+      "internal_macro_f1": {
+        "mean": 0.08333333333333333,
+        "standard_deviation": 0.14433756729740646,
+        "values": [
+          0.0,
+          0.25,
+          0.0
+        ]
+      },
+      "internal_to_external_macro_f1_drop": {
+        "mean": -0.2638888888888889,
+        "standard_deviation": 0.1577474540500076,
+        "values": [
+          -0.375,
+          -0.08333333333333331,
+          -0.3333333333333333
+        ]
+      }
+    },
+    "shuffled_size_matched_control": {
+      "external_idh_mutation_auroc": {
+        "mean": 0.48,
+        "standard_deviation": 0.27712812921102037,
+        "values": [
+          0.64,
+          0.64,
+          0.15999999999999998
+        ]
+      },
+      "external_macro_f1": {
+        "mean": 0.41632441632441636,
+        "standard_deviation": 0.22000458149543925,
+        "values": [
+          0.6703296703296704,
+          0.2857142857142857,
+          0.29292929292929293
+        ]
+      },
+      "internal_macro_f1": {
+        "mean": 0.35000000000000003,
+        "standard_deviation": 0.08660254037844388,
+        "values": [
+          0.25,
+          0.4,
+          0.4
+        ]
+      },
+      "internal_to_external_macro_f1_drop": {
+        "mean": -0.06632441632441632,
+        "standard_deviation": 0.3065987670878203,
+        "values": [
+          -0.4203296703296704,
+          0.11428571428571432,
+          0.1070707070707071
+        ]
+      }
+    },
+    "unconfirmed_genes": {
+      "external_idh_mutation_auroc": {
+        "mean": 0.36000000000000004,
+        "standard_deviation": 0.13856406460551018,
+        "values": [
+          0.28,
+          0.52,
+          0.27999999999999997
+        ]
+      },
+      "external_macro_f1": {
+        "mean": 0.3333333333333333,
+        "standard_deviation": 0.0,
+        "values": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ]
+      },
+      "internal_macro_f1": {
+        "mean": 0.4388888888888889,
+        "standard_deviation": 0.21103799903580642,
+        "values": [
+          0.25,
+          0.4,
+          0.6666666666666666
+        ]
+      },
+      "internal_to_external_macro_f1_drop": {
+        "mean": 0.10555555555555557,
+        "standard_deviation": 0.21103799903580642,
+        "values": [
+          -0.08333333333333331,
+          0.06666666666666671,
+          0.3333333333333333
+        ]
+      }
+    }
+  },
+  "blockers": [
+    "CGGA has zero AC/MES/NPC/OPC labels, so external four-state macro-F1 cannot be calculated.",
+    "Variant-effect AUROC needs independent positive and negative labels plus variant scores; these are absent.",
+    "Abstention accuracy needs independent gold verdicts; reusing validator outputs as truth would be circular.",
+    "GRN holdout contains one unique positive edge, so its AUROC is only a software sanity check.",
+    "Only TP53 and IDH1 are confirmed; the headline comparison is exploratory and underpowered.",
+    "The confirmed pair did not beat the seeded size-matched shuffled control, so the required call is no_result.",
+    "This CPU tabular feature-mask analysis does not replace the separate scGPT ablation matrix."
+  ],
+  "data": {
+    "cgga_labeled_samples": 10,
+    "common_genes": 129,
+    "confirmed_genes": [
+      "IDH1",
+      "TP53"
+    ],
+    "neftel_pseudobulk_samples": 9,
+    "tcga_samples": 10,
+    "unconfirmed_gene_count": 126
+  },
+  "endpoint": "patient_level_IDH_mutation_status",
+  "external_test": "10 labeled CGGA patients never used for fitting",
+  "headline": {
+    "confirmed_beats_shuffled": false,
+    "confirmed_drop_advantage": 0.36944444444444446,
+    "confirmed_gene_drop": -0.2638888888888889,
+    "interpretation": "Positive means the confirmed-gene model lost less performance externally.",
+    "result_call": "no_result",
+    "shuffled_control_drop": -0.06632441632441632,
+    "unconfirmed_gene_drop": 0.10555555555555557
+  },
+  "internal_test": "stratified held-out TCGA patients",
+  "next_actions": [
+    "Add authoritative CGGA state labels if the intended endpoint is AC/MES/NPC/OPC.",
+    "Add ClinVar/DMS-labeled benign and pathogenic variants with model scores for variant AUROC.",
+    "Add independently adjudicated validator outcomes for abstention accuracy.",
+    "Replace the one-edge GRN holdout with a frozen larger positive set and matched negatives.",
+    "Expand confirmed protein evidence beyond TP53 and IDH1 before treating the headline number as paper-ready.",
+    "Do not make the paper claim unless the confirmed arm beats the prespecified shuffled control."
+  ],
+  "normalization": "within-sample percentile ranks fixed without labels",
+  "proposal_metrics": {
+    "abstention_accuracy": "blocked: no independent gold abstain/non-abstain verdicts",
+    "grn_edge_auroc": {
+      "auroc": 1.0,
+      "held_out_edges": 1,
+      "limitation": "This is a prior-confidence sanity check with one unique held-out positive, not a learned GRN result.",
+      "negative_edges": 144,
+      "status": "completed"
+    },
+    "internal_to_external_performance_drop": "completed for the IDH endpoint",
+    "macro_f1": "completed for the IDH endpoint",
+    "variant_auroc": "blocked: no independent benign/pathogenic variant-effect labels and scores"
+  },
+  "provenance": {
+    "config_sha256": "c43adf56ffe77c5727eb7cea837ca958fe33a8de89f8c040d45f9daf76f9b626",
+    "full_cohort_sha256": "1e4f2f6951caa52ae75523b599f46b16ca1f80740fa63d25e900212eeb76dd38",
+    "grn_holdout_sha256": "1e597a3d371c77d15159553a5434300e11cc0f3cd4b79bd0368eacf032348ec7",
+    "grn_train_sha256": "c734cbb6b0fb0c159b17beafa20947dd06f5f8c86a4a779955f1e713d08c3841",
+    "tcga_sha256": "d329a19cccfa70ed8cdda2df99c0e4c59c93646e499742675cb232f60de12757",
+    "verdicts_sha256": "fc8009e4aff0c97fd0687e929c43dd51afdf3c2d637be3b4702af124a9d4c209"
+  },
+  "publication_ready": false,
+  "scope": "CPU tabular feature-mask analysis; not the blocked scGPT ablation matrix",
+  "seeds": [
+    17,
+    42,
+    101
+  ],
+  "status": "completed_with_blockers",
+  "training": "TCGA training split plus 9 IDH-wildtype Neftel patient pseudobulks"
+}
+--- exit 2 ---
+
+===============================================================================
+STEP 13  2026-09-03T23:19:15Z
+$ python scripts/run_cross_cohort_significance.py --runs reports/reproduction/cross_cohort_pilot/runs.jsonl --output reports/reproduction/cross_cohort_pilot/significance.json --bootstrap-replicates 2000 --permutation-replicates 10000 --minimum-seeds 3 --seed 20260903
+===============================================================================
+--- exit 0 ---
+
+===============================================================================
+STEP 14  2026-09-03T23:19:24Z
+$ python scripts/run_external_validator_metrics.py --output reports/reproduction/external_validator
+===============================================================================
+{
+  "abstention": {
+    "discovery": "no_matching_file_discovered",
+    "metric": "abstention_accuracy",
+    "reason": "independent_input_file_absent_or_ambiguous",
+    "status": "non_estimable"
+  },
+  "bootstrap": {
+    "iterations": 2000,
+    "seed": 17
+  },
+  "calibration_plot": {
+    "metric": "calibration_plot",
+    "reason": "no_probability_calibration_rows",
+    "status": "non_estimable"
+  },
+  "discovery": {
+    "abstention": [],
+    "clinvar": [],
+    "dms": []
+  },
+  "outputs": {
+    "abstention_predictions_csv": "reports/reproduction/external_validator/abstention_predictions_normalized.csv",
+    "calibration_bins_csv": "reports/reproduction/external_validator/calibration_bins.csv",
+    "paper_metrics_csv": "reports/reproduction/external_validator/paper_metrics.csv",
+    "variant_predictions_csv": "reports/reproduction/external_validator/variant_predictions_normalized.csv"
+  },
+  "provenance": {},
+  "scientific_guardrail": "Independent labels are mandatory; validator outputs are never accepted as their own truth.",
+  "status": "completed_with_blockers",
+  "variant_external_validation": {
+    "clinvar": {
+      "discovery": "no_matching_file_discovered",
+      "metric": "variant_auroc",
+      "reason": "independent_input_file_absent_or_ambiguous",
+      "source": "clinvar",
+      "status": "non_estimable"
+    },
+    "dms": {
+      "discovery": "no_matching_file_discovered",
+      "metric": "variant_auroc",
+      "reason": "independent_input_file_absent_or_ambiguous",
+      "source": "dms",
+      "status": "non_estimable"
+    }
+  }
+}
+--- exit 0 ---
+
+===============================================================================
+STEP 15  2026-09-03T23:19:25Z
+$ python scripts/build_paper_results_manifest.py --output reports/reproduction/paper_results.json --week3 reports/reproduction/week3_experiments/manifest.json --cross-cohort reports/reproduction/cross_cohort_pilot/results.json --significance reports/reproduction/cross_cohort_pilot/significance.json --cohort reports/cohort_characteristics_manifest.json --validator reports/stage34/combined_full_candidate_run.json --validator-ablations reports/reproduction/validator_evidence_ablations.json --external-validator reports/reproduction/external_validator/results.json
+===============================================================================
+--- exit 0 ---
+
+===============================================================================
+STEP 16  2026-09-03T23:19:25Z
+$ python scripts/report_paper_task_status.py --run-root reports/reproduction --layout pilot
+===============================================================================
+{
+  "run_root": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/reproduction",
+  "layout": "pilot",
+  "tasks": [
+    {
+      "task": "cpu_benchmark",
+      "status": "completed",
+      "artifact": "reports/reproduction/cpu/scgpt_benchmark.json"
+    },
+    {
+      "task": "runtime_projection",
+      "status": "fits",
+      "artifact": "reports/reproduction/cpu/runtime_projection.json"
+    },
+    {
+      "task": "scgpt_week3_matrix",
+      "status": "completed",
+      "artifact": "reports/reproduction/week3_experiments/manifest.json",
+      "completed_runs": 9,
+      "blocked_runs": 0
+    },
+    {
+      "task": "week3_evaluation",
+      "status": "completed",
+      "artifact": "reports/reproduction/week3_evaluation/summary.json",
+      "evaluated_runs": 9
+    },
+    {
+      "task": "pilot_summary",
+      "status": "completed_with_blockers",
+      "artifact": "reports/reproduction/summary/summary.json",
+      "completed_evaluated_runs": 9
+    },
+    {
+      "task": "size_matched_control",
+      "status": "not_run",
+      "artifact": "reports/reproduction/size_matched_control/size_matched_control.json"
+    },
+    {
+      "task": "validator_evidence_ablations",
+      "status": "completed_with_blockers",
+      "artifact": "reports/reproduction/validator_evidence_ablations.json",
+      "scientifically_complete": false,
+      "candidate_count": 128,
+      "blocker_count": 1
+    },
+    {
+      "task": "external_validator",
+      "status": "completed_with_blockers",
+      "artifact": "reports/reproduction/external_validator/results.json"
+    },
+    {
+      "task": "cross_cohort_pilot",
+      "status": "completed_with_blockers",
+      "artifact": "reports/reproduction/cross_cohort_pilot/results.json",
+      "endpoint": "patient_level_IDH_mutation_status",
+      "blocker_count": 7
+    },
+    {
+      "task": "cross_cohort_significance",
+      "status": "completed",
+      "artifact": "reports/reproduction/cross_cohort_pilot/significance.json",
+      "blocker_count": 0
+    },
+    {
+      "task": "paper_results_manifest",
+      "status": "completed_with_blockers",
+      "artifact": "reports/reproduction/paper_results.json",
+      "paper_ready": false,
+      "blocker_count": 5
+    }
+  ]
+}
+--- exit 0 ---
+
+===============================================================================
+STEP 17  2026-09-03T23:19:25Z
+$ python scripts/dump_all_results_table.py --root reports/reproduction --output reports/reproduction/ALL_RESULTS.txt
+===============================================================================
+wrote reports/reproduction/ALL_RESULTS.txt (492 lines)
+--- exit 0 ---
+
+finished     : 2026-09-03T23:19:25Z
+
+===============================================================================
+STEP 18 (corrected)  2026-09-03T23:21:43Z
+$ python scripts/verify_pilot_inputs.py  [semantic comparison, re-run after fixing the verifier]
+===============================================================================
+{
+  "byte_identical_files": 3,
+  "candidate_count": 128,
+  "checked_files": 6,
+  "files": [
+    {
+      "byte_identical": true,
+      "differing_fields": [],
+      "file": "candidates.jsonl",
+      "frozen_sha256": "9039678a0d2a6c4c162e08ecfe96c451df4e539c4651f708eb9a4170ca0c920c",
+      "identical": true,
+      "rebuilt_sha256": "9039678a0d2a6c4c162e08ecfe96c451df4e539c4651f708eb9a4170ca0c920c"
+    },
+    {
+      "byte_identical": false,
+      "differing_fields": [
+        "source_report"
+      ],
+      "file": "validator_outcomes.jsonl",
+      "frozen_sha256": "963b5c014a65cbedf51a82d263c91eaf5712f594b4d8d4951263915c4131ce36",
+      "identical": false,
+      "rebuilt_sha256": "5f914939f84c274c91d71193e2ef71d1122a548319772b750d0aa896a66b5edf"
+    },
+    {
+      "byte_identical": true,
+      "differing_fields": [],
+      "file": "patient_splits.json",
+      "frozen_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+      "identical": true,
+      "rebuilt_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff"
+    },
+    {
+      "byte_identical": false,
+      "differing_fields": [
+        "publication_ready"
+      ],
+      "file": "stage34_records.jsonl",
+      "frozen_sha256": "f9014995677c6a0b18b9e9d0d41f80b263441d7eb5d4b77faa0511f6ff0c6402",
+      "identical": false,
+      "rebuilt_sha256": "9c98a47175aba53e29b40dbd2c84f286c37e8d86317b1059a6002bc5ae297a47"
+    },
+    {
+      "byte_identical": false,
+      "differing_fields": [],
+      "file": "four_gene_gate.json",
+      "frozen_sha256": "a5db47f95f48b5b3cdc0e2bcb3ecda87c57d4a1979ffd38080e54abc75d5f585",
+      "identical": true,
+      "rebuilt_sha256": "8c74d663bfe1098df2e3df2cf8fcedff00b71f7a78cd044d8ff62f309523af21"
+    },
+    {
+      "byte_identical": true,
+      "differing_fields": [],
+      "file": "neftel_9patient_600cell.h5ad",
+      "frozen_sha256": "1e7d6bf05910dde6ddbe117f4ee5482d66cd9a509ac2a2dbe82f7c4093dd6f96",
+      "identical": true,
+      "rebuilt_sha256": "1e7d6bf05910dde6ddbe117f4ee5482d66cd9a509ac2a2dbe82f7c4093dd6f96"
+    }
+  ],
+  "identical_files": 4,
+  "rebuild_exit_code": 0,
+  "seed": 17,
+  "status": "completed_with_blockers"
+}
+--- exit 2 (two metadata-only differences, see differing_fields) ---
+
+===============================================================================
+STEP 19  2026-09-03T23:21:43Z
+$ python scripts/run_week3_experiments.py --ablation validator_off   [the 3 long runs]
+===============================================================================
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+
+===============================================================================
+STEP 19 (resumed after interruption)  2026-09-04T01:50:12Z
+$ python scripts/run_week3_experiments.py --ablation validator_off
+===============================================================================
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+
+===============================================================================
+STEP 19 (resumed, attempt 3)  2026-09-04T03:54:26Z
+$ python scripts/run_week3_experiments.py --ablation validator_off
+===============================================================================
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+{
+  "backbone_scope": {
+    "backbones": [
+      "scGPT"
+    ],
+    "branch": "phase1_scgpt_only",
+    "estimated_scgpt_gpu_seconds": 1233171.3541230613,
+    "reason": "Measured scGPT matrix estimate 1233171.354s exceeds budget 0.000s"
+  },
+  "blocked_runs": 0,
+  "completed_runs": 3,
+  "manifest": "reports/reproduction/week3_experiments/manifest.json",
+  "status": "completed",
+  "validator_audit": {
+    "bucket_counts": {
+      "abstain": 2,
+      "data_deficient": 124,
+      "destabilizing_driver": 1,
+      "functional_driver": 1,
+      "unconfirmed": 0
+    },
+    "candidate_genes_without_outcome": [],
+    "candidate_limit": null,
+    "candidate_rows": 128,
+    "candidate_unique_genes": 128,
+    "confirmed_gene_count": 2,
+    "confirmed_genes": [
+      "IDH1",
+      "TP53"
+    ],
+    "evidence_blockers": [],
+    "evidence_ready": true,
+    "invalid_outcomes": [],
+    "minimum_confirmed_genes": 2,
+    "outcome_genes_without_candidate": [],
+    "reason_counts": {
+      "four-gene pilot gate outcome with incomplete publication provenance": 4,
+      "no independent protein evidence supplied for this pilot marker": 124
+    },
+    "source_reports": [
+      "data/pilot/three_day/four_gene_gate.json"
+    ],
+    "source_scientifically_complete": false,
+    "source_statuses": [
+      "blocked"
+    ],
+    "stage34_invoked": true,
+    "status": "complete",
+    "validator_rows": 128,
+    "validator_unique_genes": 128
+  },
+  "worker_scope": {
+    "full_scgpt_run_count": 12,
+    "is_partial": true,
+    "selected_run_count": 3
+  }
+}
+--- exit 0 ---
+
+===============================================================================
+STEP 20  2026-09-04T05:20:49Z
+$ python scripts/run_pilot_size_matched_control.py --draws 20
+===============================================================================
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+{
+  "comparison": {
+    "confirmed_beats_control": false,
+    "confirmed_panel_mean_macro_f1": 0.2057973190490505,
+    "control_draws_at_or_above_confirmed": 19,
+    "control_maximum_macro_f1": 0.3175672512901615,
+    "control_mean_macro_f1": 0.25872121883006316,
+    "control_minimum_macro_f1": 0.19856046414965017,
+    "empirical_p_value": 0.9523809523809523,
+    "interpretation": "The confirmed two-gene panel is compared against random two-gene panels drawn from the same pilot candidate list under identical cells, folds, seeds, GRN expansion, and MC-dropout passes. A small p-value means the validator selected genes that classify better than an arbitrary panel of the same size.",
+    "status": "completed"
+  },
+  "status": "completed"
+}
+--- exit 0 ---
+
+===============================================================================
+REFRESH  2026-09-04T05:41:09Z
+$ python scripts/evaluate_week3_matrix.py --week3-dir reports/reproduction/week3_experiments --splits data/pilot/three_day/patient_splits.json --config config/evaluation.yaml --output reports/reproduction/week3_evaluation
+===============================================================================
+{
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "eligible_completed_runs": 3,
+  "evaluated_runs": 3,
+  "publication_ready": false,
+  "runs": [
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "validator_off",
+        "validator": false
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "8df2360bc56a92b2c18c796c65238fead9d70de7aef23ac8c37d3071134e1041",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:41:17.223481+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.5249999999999999,
+            "ci_2_5": 0.4986247947454844,
+            "ci_97_5": 0.6725694444444444,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5249999999999999,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.5056372549019609,
+            "ci_2_5": 0.49639410237619086,
+            "ci_97_5": 0.5233766233766234,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5233766233766234,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.5249999999999999,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                13,
+                1,
+                5,
+                11
+              ],
+              [
+                6,
+                19,
+                3,
+                2
+              ],
+              [
+                2,
+                5,
+                10,
+                13
+              ],
+              [
+                1,
+                0,
+                8,
+                21
+              ]
+            ]
+          },
+          "macro_f1": 0.5233766233766234,
+          "multiclass_brier_score": 0.6045226918432227,
+          "multiclass_log_loss": 1.1327374229092981,
+          "per_state_f1": {
+            "AC": 0.5,
+            "MES": 0.6909090909090909,
+            "NPC": 0.35714285714285715,
+            "OPC": 0.5454545454545454
+          },
+          "per_state_precision": {
+            "AC": 0.5909090909090909,
+            "MES": 0.76,
+            "NPC": 0.38461538461538464,
+            "OPC": 0.44680851063829785
+          },
+          "per_state_recall": {
+            "AC": 0.43333333333333335,
+            "MES": 0.6333333333333333,
+            "NPC": 0.3333333333333333,
+            "OPC": 0.7
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed17-validator_off",
+      "seed": 17,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "validator_off",
+        "validator": false
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "909e7a893f0efb793540bb72796a615400ecb601425ca548b1d8906383e06b41",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:41:23.814517+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.5166666666666666,
+            "ci_2_5": 0.4629105090311987,
+            "ci_97_5": 0.6881944444444444,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5166666666666666,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.513073719652667,
+            "ci_2_5": 0.46206767361149736,
+            "ci_97_5": 0.5273624499967211,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.513073719652667,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.5166666666666666,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                13,
+                1,
+                5,
+                11
+              ],
+              [
+                7,
+                19,
+                3,
+                1
+              ],
+              [
+                3,
+                5,
+                9,
+                13
+              ],
+              [
+                1,
+                0,
+                8,
+                21
+              ]
+            ]
+          },
+          "macro_f1": 0.513073719652667,
+          "multiclass_brier_score": 0.6051539056086455,
+          "multiclass_log_loss": 1.1337460756832234,
+          "per_state_f1": {
+            "AC": 0.48148148148148145,
+            "MES": 0.6909090909090909,
+            "NPC": 0.32727272727272727,
+            "OPC": 0.5526315789473685
+          },
+          "per_state_precision": {
+            "AC": 0.5416666666666666,
+            "MES": 0.76,
+            "NPC": 0.36,
+            "OPC": 0.45652173913043476
+          },
+          "per_state_recall": {
+            "AC": 0.43333333333333335,
+            "MES": 0.6333333333333333,
+            "NPC": 0.3,
+            "OPC": 0.7
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed42-validator_off",
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "validator_off",
+        "validator": false
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "08bc6628e64d4d18b606fe7d6ab41317d045ae845c7dccfb5bc65fef99e8e28e",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:41:30.372259+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.5583333333333333,
+            "ci_2_5": 0.5310550082101806,
+            "ci_97_5": 0.6881944444444444,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5583333333333333,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.5342251950947603,
+            "ci_2_5": 0.5244226579520697,
+            "ci_97_5": 0.5543831168831168,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5543831168831168,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.5583333333333333,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                13,
+                1,
+                5,
+                11
+              ],
+              [
+                6,
+                20,
+                3,
+                1
+              ],
+              [
+                3,
+                4,
+                11,
+                12
+              ],
+              [
+                0,
+                0,
+                7,
+                23
+              ]
+            ]
+          },
+          "macro_f1": 0.5543831168831168,
+          "multiclass_brier_score": 0.5929093029774779,
+          "multiclass_log_loss": 1.1143147999878034,
+          "per_state_f1": {
+            "AC": 0.5,
+            "MES": 0.7272727272727273,
+            "NPC": 0.39285714285714285,
+            "OPC": 0.5974025974025974
+          },
+          "per_state_precision": {
+            "AC": 0.5909090909090909,
+            "MES": 0.8,
+            "NPC": 0.4230769230769231,
+            "OPC": 0.48936170212765956
+          },
+          "per_state_recall": {
+            "AC": 0.43333333333333335,
+            "MES": 0.6666666666666666,
+            "NPC": 0.36666666666666664,
+            "OPC": 0.7666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed101-validator_off",
+      "seed": 101,
+      "status": "completed"
+    }
+  ],
+  "status": "completed",
+  "week3_manifest": "reports/reproduction/week3_experiments/manifest.json"
+}
+--- exit 0 ---
+
+===============================================================================
+REFRESH  2026-09-04T05:41:30Z
+$ python scripts/summarize_three_day_pilot.py --week3-dir reports/reproduction/week3_experiments --evaluation-dir reports/reproduction/week3_evaluation --output reports/reproduction/summary
+===============================================================================
+{
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "arm_summaries": {
+    "all_on": {
+      "balanced_accuracy": {
+        "mean": null,
+        "standard_deviation": null,
+        "values": []
+      },
+      "completed_seeds": [],
+      "macro_f1": {
+        "mean": null,
+        "standard_deviation": null,
+        "values": []
+      },
+      "mean_embedding_variance": null,
+      "n_final_mask_genes": [],
+      "n_input_genes": []
+    },
+    "grn_off": {
+      "balanced_accuracy": {
+        "mean": null,
+        "standard_deviation": null,
+        "values": []
+      },
+      "completed_seeds": [],
+      "macro_f1": {
+        "mean": null,
+        "standard_deviation": null,
+        "values": []
+      },
+      "mean_embedding_variance": null,
+      "n_final_mask_genes": [],
+      "n_input_genes": []
+    },
+    "mc_dropout_off": {
+      "balanced_accuracy": {
+        "mean": null,
+        "standard_deviation": null,
+        "values": []
+      },
+      "completed_seeds": [],
+      "macro_f1": {
+        "mean": null,
+        "standard_deviation": null,
+        "values": []
+      },
+      "mean_embedding_variance": null,
+      "n_final_mask_genes": [],
+      "n_input_genes": []
+    },
+    "validator_off": {
+      "balanced_accuracy": {
+        "mean": 0.5333333333333333,
+        "standard_deviation": 0.022047927592204968,
+        "values": [
+          0.5249999999999999,
+          0.5166666666666666,
+          0.5583333333333333
+        ]
+      },
+      "completed_seeds": [
+        17,
+        42,
+        101
+      ],
+      "macro_f1": {
+        "mean": 0.5302778199708024,
+        "standard_deviation": 0.021502010620158395,
+        "values": [
+          0.5233766233766234,
+          0.513073719652667,
+          0.5543831168831168
+        ]
+      },
+      "mean_embedding_variance": 0.00168654245013992,
+      "n_final_mask_genes": [
+        128
+      ],
+      "n_input_genes": [
+        137
+      ]
+    }
+  },
+  "artifacts": {
+    "metrics_csv": "reports/reproduction/summary/pilot_metrics.csv"
+  },
+  "completed_evaluated_runs": 3,
+  "expected_runs": 12,
+  "limitations": [
+    "Nine-patient, 600-cell, 128-gene pilot; not a full-cohort estimate.",
+    "Only two test patients are available, so confidence intervals are exploratory.",
+    "Four-gene validator evidence has incomplete publication provenance.",
+    "Three seeds quantify run variation but do not overcome the small patient sample.",
+    "Validator-on arms classify with only the validator-confirmed genes, so they carry a much smaller gene set than validator-off; read the paired validator difference together with the size-matched shuffled-gene control, not on its own."
+  ],
+  "paired_component_differences": {
+    "grn_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [],
+      "mean_difference": null,
+      "standard_deviation": null
+    },
+    "mc_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [],
+      "mean_difference": null,
+      "standard_deviation": null
+    },
+    "validator_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [],
+      "mean_difference": null,
+      "standard_deviation": null
+    }
+  },
+  "publication_ready": false,
+  "status": "completed_with_blockers",
+  "top_ranked_genes": {
+    "validator_off": {
+      "AC": [
+        {
+          "gene": "HOPX",
+          "mean_rank": 1,
+          "mean_score": 0.29805309726578044,
+          "seeds": 3
+        },
+        {
+          "gene": "HEPN1",
+          "mean_rank": 2,
+          "mean_score": 0.24120456884113642,
+          "seeds": 3
+        },
+        {
+          "gene": "S100A10",
+          "mean_rank": 3,
+          "mean_score": 0.16423947749739018,
+          "seeds": 3
+        },
+        {
+          "gene": "PMP22",
+          "mean_rank": 4,
+          "mean_score": 0.1491837290394255,
+          "seeds": 3
+        },
+        {
+          "gene": "METTL7B",
+          "mean_rank": 6.333333333333333,
+          "mean_score": 0.12754459320288947,
+          "seeds": 3
+        },
+        {
+          "gene": "LGALS1",
+          "mean_rank": 6.333333333333333,
+          "mean_score": 0.12749251922035318,
+          "seeds": 3
+        },
+        {
+          "gene": "TIMP4",
+          "mean_rank": 7,
+          "mean_score": 0.12115167451210511,
+          "seeds": 3
+        },
+        {
+          "gene": "IFI6",
+          "mean_rank": 7.666666666666667,
+          "mean_score": 0.11919809323345495,
+          "seeds": 3
+        },
+        {
+          "gene": "EMP3",
+          "mean_rank": 10.666666666666666,
+          "mean_score": 0.10066507891966747,
+          "seeds": 3
+        },
+        {
+          "gene": "IFITM3",
+          "mean_rank": 10.666666666666666,
+          "mean_score": 0.0986878041884838,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "RPL21",
+          "mean_rank": 1,
+          "mean_score": 0.46821490167172025,
+          "seeds": 3
+        },
+        {
+          "gene": "ANXA2",
+          "mean_rank": 2,
+          "mean_score": 0.4302250601574647,
+          "seeds": 3
+        },
+        {
+          "gene": "BNIP3",
+          "mean_rank": 3.3333333333333335,
+          "mean_score": 0.34393703630309047,
+          "seeds": 3
+        },
+        {
+          "gene": "LGALS3",
+          "mean_rank": 3.6666666666666665,
+          "mean_score": 0.339113540826546,
+          "seeds": 3
+        },
+        {
+          "gene": "DDIT3",
+          "mean_rank": 5,
+          "mean_score": 0.2940057737118773,
+          "seeds": 3
+        },
+        {
+          "gene": "HERPUD1",
+          "mean_rank": 6,
+          "mean_score": 0.22310135165324707,
+          "seeds": 3
+        },
+        {
+          "gene": "RPS4Y1",
+          "mean_rank": 7.666666666666667,
+          "mean_score": 0.10812897709784684,
+          "seeds": 3
+        },
+        {
+          "gene": "UBE2L6",
+          "mean_rank": 8,
+          "mean_score": 0.10158820660025984,
+          "seeds": 3
+        },
+        {
+          "gene": "PPA1",
+          "mean_rank": 8.333333333333334,
+          "mean_score": 0.09404272304640876,
+          "seeds": 3
+        },
+        {
+          "gene": "CHI3L1",
+          "mean_rank": 11.666666666666666,
+          "mean_score": 0.0744753948595158,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "TMSB15A",
+          "mean_rank": 1,
+          "mean_score": 0.23744292601821868,
+          "seeds": 3
+        },
+        {
+          "gene": "BTG2",
+          "mean_rank": 2,
+          "mean_score": 0.17974156138858174,
+          "seeds": 3
+        },
+        {
+          "gene": "NME1-NME2",
+          "mean_rank": 3,
+          "mean_score": 0.1489355094784361,
+          "seeds": 3
+        },
+        {
+          "gene": "GAD1",
+          "mean_rank": 4.666666666666667,
+          "mean_score": 0.12595181314794596,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 5.666666666666667,
+          "mean_score": 0.11265554644328954,
+          "seeds": 3
+        },
+        {
+          "gene": "DANCR",
+          "mean_rank": 6.333333333333333,
+          "mean_score": 0.10941305114940657,
+          "seeds": 3
+        },
+        {
+          "gene": "NNAT",
+          "mean_rank": 6,
+          "mean_score": 0.1048231301403183,
+          "seeds": 3
+        },
+        {
+          "gene": "EGFR",
+          "mean_rank": 8.333333333333334,
+          "mean_score": 0.0887722779515636,
+          "seeds": 3
+        },
+        {
+          "gene": "NDUFA12",
+          "mean_rank": 9.333333333333334,
+          "mean_score": 0.08279635694937978,
+          "seeds": 3
+        },
+        {
+          "gene": "STMN2",
+          "mean_rank": 9.666666666666666,
+          "mean_score": 0.08204116774203007,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "PLLP",
+          "mean_rank": 1,
+          "mean_score": 0.3869156018798154,
+          "seeds": 3
+        },
+        {
+          "gene": "CNTN1",
+          "mean_rank": 2,
+          "mean_score": 0.2889190747140298,
+          "seeds": 3
+        },
+        {
+          "gene": "CCND1",
+          "mean_rank": 3,
+          "mean_score": 0.21993933681389624,
+          "seeds": 3
+        },
+        {
+          "gene": "PLP1",
+          "mean_rank": 4,
+          "mean_score": 0.19369142136966683,
+          "seeds": 3
+        },
+        {
+          "gene": "FABP5",
+          "mean_rank": 5,
+          "mean_score": 0.17630277307181022,
+          "seeds": 3
+        },
+        {
+          "gene": "SCOC",
+          "mean_rank": 6,
+          "mean_score": 0.15557294261107008,
+          "seeds": 3
+        },
+        {
+          "gene": "POLR2K",
+          "mean_rank": 7.333333333333333,
+          "mean_score": 0.14405181062917585,
+          "seeds": 3
+        },
+        {
+          "gene": "APOD",
+          "mean_rank": 8,
+          "mean_score": 0.13952379820315183,
+          "seeds": 3
+        },
+        {
+          "gene": "FIBIN",
+          "mean_rank": 9,
+          "mean_score": 0.13255597680292894,
+          "seeds": 3
+        },
+        {
+          "gene": "PLAT",
+          "mean_rank": 9.666666666666666,
+          "mean_score": 0.13057040489667893,
+          "seeds": 3
+        }
+      ]
+    }
+  }
+}
+--- exit 2 ---
+wrote reports/reproduction/ALL_RESULTS.txt (1953 lines)
+wrote reports/ALL_RESULTS.txt (2106 lines)
+REPRODUCTION FINISHED: 2026-09-04T05:41:30Z
+
+===============================================================================
+STEP 21 - evaluation + summary re-run after the manifest fix  2026-09-04T05:43:33Z
+===============================================================================
+{
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "eligible_completed_runs": 12,
+  "evaluated_runs": 12,
+  "publication_ready": false,
+  "runs": [
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "all_on",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "f849a809b53037fa891aef4e0e6988a0e12c178ebad18f90ab2a94151634aaf1",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:43:41.000796+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.24166666666666664,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.2528940886699508,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.24166666666666664,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.21394056313444493,
+            "ci_2_5": 0.18263157894736842,
+            "ci_97_5": 0.22984639318557704,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.22984639318557704,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.24166666666666664,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                11,
+                7,
+                9,
+                3
+              ],
+              [
+                15,
+                8,
+                6,
+                1
+              ],
+              [
+                10,
+                5,
+                8,
+                7
+              ],
+              [
+                12,
+                3,
+                13,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.22984639318557704,
+          "multiclass_brier_score": 0.8355157125333871,
+          "multiclass_log_loss": 1.5308539329199422,
+          "per_state_f1": {
+            "AC": 0.28205128205128205,
+            "MES": 0.3018867924528302,
+            "NPC": 0.24242424242424243,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.22916666666666666,
+            "MES": 0.34782608695652173,
+            "NPC": 0.2222222222222222,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.36666666666666664,
+            "MES": 0.26666666666666666,
+            "NPC": 0.26666666666666666,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed101-all_on",
+      "seed": 101,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": false,
+        "mc_dropout": true,
+        "name": "grn_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "9b5b7f112bd5ce968a4a82f00fb0a84b8d2dde8832b90f194893ab359ad4a0eb",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:43:47.867091+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.22430213464696222,
+            "ci_2_5": 0.18888888888888888,
+            "ci_97_5": 0.23333333333333334,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.20967987378379743,
+            "ci_2_5": 0.16666666666666666,
+            "ci_97_5": 0.21399711399711396,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.20967987378379743,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                4,
+                14,
+                1,
+                11
+              ],
+              [
+                9,
+                10,
+                5,
+                6
+              ],
+              [
+                9,
+                11,
+                1,
+                9
+              ],
+              [
+                4,
+                9,
+                4,
+                13
+              ]
+            ]
+          },
+          "macro_f1": 0.20967987378379743,
+          "multiclass_brier_score": 0.7897323763239361,
+          "multiclass_log_loss": 1.465488578125004,
+          "per_state_f1": {
+            "AC": 0.14285714285714285,
+            "MES": 0.2702702702702703,
+            "NPC": 0.04878048780487805,
+            "OPC": 0.37681159420289856
+          },
+          "per_state_precision": {
+            "AC": 0.15384615384615385,
+            "MES": 0.22727272727272727,
+            "NPC": 0.09090909090909091,
+            "OPC": 0.3333333333333333
+          },
+          "per_state_recall": {
+            "AC": 0.13333333333333333,
+            "MES": 0.3333333333333333,
+            "NPC": 0.03333333333333333,
+            "OPC": 0.43333333333333335
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed101-grn_off",
+      "seed": 101,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": false,
+        "name": "mc_dropout_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "7aedc35adcda1121bd541b1a385276404d133298122e6e7fd6c2e5b24d7b943d",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:43:54.538813+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.23333333333333334,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.24963054187192119,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.2079533941236069,
+            "ci_2_5": 0.17406015037593986,
+            "ci_97_5": 0.22439056572653798,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.22439056572653798,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                3,
+                14,
+                3
+              ],
+              [
+                13,
+                7,
+                8,
+                2
+              ],
+              [
+                10,
+                5,
+                9,
+                6
+              ],
+              [
+                12,
+                2,
+                14,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.22439056572653798,
+          "multiclass_brier_score": 0.8496617428019332,
+          "multiclass_log_loss": 1.5621210724887507,
+          "per_state_f1": {
+            "AC": 0.26666666666666666,
+            "MES": 0.2978723404255319,
+            "NPC": 0.24,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.2222222222222222,
+            "MES": 0.4117647058823529,
+            "NPC": 0.2,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.23333333333333334,
+            "NPC": 0.3,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed101-mc_dropout_off",
+      "seed": 101,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "validator_off",
+        "validator": false
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "08bc6628e64d4d18b606fe7d6ab41317d045ae845c7dccfb5bc65fef99e8e28e",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:01.172791+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.5583333333333333,
+            "ci_2_5": 0.5310550082101806,
+            "ci_97_5": 0.6881944444444444,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5583333333333333,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.5342251950947603,
+            "ci_2_5": 0.5244226579520697,
+            "ci_97_5": 0.5543831168831168,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5543831168831168,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.5583333333333333,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                13,
+                1,
+                5,
+                11
+              ],
+              [
+                6,
+                20,
+                3,
+                1
+              ],
+              [
+                3,
+                4,
+                11,
+                12
+              ],
+              [
+                0,
+                0,
+                7,
+                23
+              ]
+            ]
+          },
+          "macro_f1": 0.5543831168831168,
+          "multiclass_brier_score": 0.5929093029774779,
+          "multiclass_log_loss": 1.1143147999878034,
+          "per_state_f1": {
+            "AC": 0.5,
+            "MES": 0.7272727272727273,
+            "NPC": 0.39285714285714285,
+            "OPC": 0.5974025974025974
+          },
+          "per_state_precision": {
+            "AC": 0.5909090909090909,
+            "MES": 0.8,
+            "NPC": 0.4230769230769231,
+            "OPC": 0.48936170212765956
+          },
+          "per_state_recall": {
+            "AC": 0.43333333333333335,
+            "MES": 0.6666666666666666,
+            "NPC": 0.36666666666666664,
+            "OPC": 0.7666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed101-validator_off",
+      "seed": 101,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "all_on",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "8db188e77ef2a294996ca82ee3eaa7e27737ae817078930dbc7b1c2b71d4b69f",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:07.804194+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.2,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.20591133004926107,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.2,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.17669172932330826,
+            "ci_2_5": 0.15986010223298358,
+            "ci_97_5": 0.18495399521961498,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.18495399521961498,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                5,
+                13,
+                2
+              ],
+              [
+                16,
+                4,
+                9,
+                1
+              ],
+              [
+                10,
+                6,
+                8,
+                6
+              ],
+              [
+                12,
+                3,
+                13,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.18495399521961498,
+          "multiclass_brier_score": 0.8470227735484595,
+          "multiclass_log_loss": 1.5503706308299594,
+          "per_state_f1": {
+            "AC": 0.2564102564102564,
+            "MES": 0.16666666666666666,
+            "NPC": 0.2191780821917808,
+            "OPC": 0.0975609756097561
+          },
+          "per_state_precision": {
+            "AC": 0.20833333333333334,
+            "MES": 0.2222222222222222,
+            "NPC": 0.18604651162790697,
+            "OPC": 0.18181818181818182
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.13333333333333333,
+            "NPC": 0.26666666666666666,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed17-all_on",
+      "seed": 17,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": false,
+        "mc_dropout": true,
+        "name": "grn_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "30f54d3a6ed999780e79bd423b8603dddabcbb7e59a48602c3613f3cd2ef5933",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:14.441940+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.22430213464696222,
+            "ci_2_5": 0.18888888888888888,
+            "ci_97_5": 0.23333333333333334,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.20967987378379743,
+            "ci_2_5": 0.16666666666666666,
+            "ci_97_5": 0.21399711399711396,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.20967987378379743,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                4,
+                14,
+                1,
+                11
+              ],
+              [
+                9,
+                10,
+                5,
+                6
+              ],
+              [
+                9,
+                11,
+                1,
+                9
+              ],
+              [
+                4,
+                9,
+                4,
+                13
+              ]
+            ]
+          },
+          "macro_f1": 0.20967987378379743,
+          "multiclass_brier_score": 0.7921154241841515,
+          "multiclass_log_loss": 1.471902328336427,
+          "per_state_f1": {
+            "AC": 0.14285714285714285,
+            "MES": 0.2702702702702703,
+            "NPC": 0.04878048780487805,
+            "OPC": 0.37681159420289856
+          },
+          "per_state_precision": {
+            "AC": 0.15384615384615385,
+            "MES": 0.22727272727272727,
+            "NPC": 0.09090909090909091,
+            "OPC": 0.3333333333333333
+          },
+          "per_state_recall": {
+            "AC": 0.13333333333333333,
+            "MES": 0.3333333333333333,
+            "NPC": 0.03333333333333333,
+            "OPC": 0.43333333333333335
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed17-grn_off",
+      "seed": 17,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": false,
+        "name": "mc_dropout_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "06c76bc17b4d21be13d439738185c64d7b5bb0b702dca0571750ad0a6d22eb10",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:21.089591+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.23333333333333334,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.24963054187192119,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.2079533941236069,
+            "ci_2_5": 0.17406015037593986,
+            "ci_97_5": 0.22439056572653798,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.22439056572653798,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                3,
+                14,
+                3
+              ],
+              [
+                13,
+                7,
+                8,
+                2
+              ],
+              [
+                10,
+                5,
+                9,
+                6
+              ],
+              [
+                12,
+                2,
+                14,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.22439056572653798,
+          "multiclass_brier_score": 0.8496617428019332,
+          "multiclass_log_loss": 1.5621210724887507,
+          "per_state_f1": {
+            "AC": 0.26666666666666666,
+            "MES": 0.2978723404255319,
+            "NPC": 0.24,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.2222222222222222,
+            "MES": 0.4117647058823529,
+            "NPC": 0.2,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.23333333333333334,
+            "NPC": 0.3,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed17-mc_dropout_off",
+      "seed": 17,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "validator_off",
+        "validator": false
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "8df2360bc56a92b2c18c796c65238fead9d70de7aef23ac8c37d3071134e1041",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:27.694073+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.5249999999999999,
+            "ci_2_5": 0.4986247947454844,
+            "ci_97_5": 0.6725694444444444,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5249999999999999,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.5056372549019609,
+            "ci_2_5": 0.49639410237619086,
+            "ci_97_5": 0.5233766233766234,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5233766233766234,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.5249999999999999,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                13,
+                1,
+                5,
+                11
+              ],
+              [
+                6,
+                19,
+                3,
+                2
+              ],
+              [
+                2,
+                5,
+                10,
+                13
+              ],
+              [
+                1,
+                0,
+                8,
+                21
+              ]
+            ]
+          },
+          "macro_f1": 0.5233766233766234,
+          "multiclass_brier_score": 0.6045226918432227,
+          "multiclass_log_loss": 1.1327374229092981,
+          "per_state_f1": {
+            "AC": 0.5,
+            "MES": 0.6909090909090909,
+            "NPC": 0.35714285714285715,
+            "OPC": 0.5454545454545454
+          },
+          "per_state_precision": {
+            "AC": 0.5909090909090909,
+            "MES": 0.76,
+            "NPC": 0.38461538461538464,
+            "OPC": 0.44680851063829785
+          },
+          "per_state_recall": {
+            "AC": 0.43333333333333335,
+            "MES": 0.6333333333333333,
+            "NPC": 0.3333333333333333,
+            "OPC": 0.7
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed17-validator_off",
+      "seed": 17,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "all_on",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "cb1da9280180763b8a25acafde03274e9a76178aeddd91309151545d5e6f024e",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:34.506596+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.21666666666666667,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.23238916256157638,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.21666666666666667,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.18392323394328206,
+            "ci_2_5": 0.17670565302144248,
+            "ci_97_5": 0.20259156874195944,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.20259156874195944,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.21666666666666667,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                4,
+                13,
+                3
+              ],
+              [
+                15,
+                5,
+                9,
+                1
+              ],
+              [
+                10,
+                4,
+                9,
+                7
+              ],
+              [
+                12,
+                6,
+                10,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.20259156874195944,
+          "multiclass_brier_score": 0.8454091141750403,
+          "multiclass_log_loss": 1.5472672589701209,
+          "per_state_f1": {
+            "AC": 0.2597402597402597,
+            "MES": 0.20408163265306123,
+            "NPC": 0.2535211267605634,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.2127659574468085,
+            "MES": 0.2631578947368421,
+            "NPC": 0.21951219512195122,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.16666666666666666,
+            "NPC": 0.3,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed42-all_on",
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": false,
+        "mc_dropout": true,
+        "name": "grn_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "ea1503af64590833b690512a24629a8a434f9a6c1babadeb47365dd8817c978b",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:41.237726+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.22430213464696222,
+            "ci_2_5": 0.18888888888888888,
+            "ci_97_5": 0.23333333333333334,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.20967987378379743,
+            "ci_2_5": 0.16666666666666666,
+            "ci_97_5": 0.21399711399711396,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.20967987378379743,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                4,
+                14,
+                1,
+                11
+              ],
+              [
+                9,
+                10,
+                5,
+                6
+              ],
+              [
+                9,
+                11,
+                1,
+                9
+              ],
+              [
+                4,
+                9,
+                4,
+                13
+              ]
+            ]
+          },
+          "macro_f1": 0.20967987378379743,
+          "multiclass_brier_score": 0.790016358209005,
+          "multiclass_log_loss": 1.4662149233751405,
+          "per_state_f1": {
+            "AC": 0.14285714285714285,
+            "MES": 0.2702702702702703,
+            "NPC": 0.04878048780487805,
+            "OPC": 0.37681159420289856
+          },
+          "per_state_precision": {
+            "AC": 0.15384615384615385,
+            "MES": 0.22727272727272727,
+            "NPC": 0.09090909090909091,
+            "OPC": 0.3333333333333333
+          },
+          "per_state_recall": {
+            "AC": 0.13333333333333333,
+            "MES": 0.3333333333333333,
+            "NPC": 0.03333333333333333,
+            "OPC": 0.43333333333333335
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed42-grn_off",
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": false,
+        "name": "mc_dropout_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "d5fccf4f869703cebcb9a9583903793ed0ef97dd4952709a01f1f4bad66af48c",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:47.896941+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.23333333333333334,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.24963054187192119,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.2079533941236069,
+            "ci_2_5": 0.17406015037593986,
+            "ci_97_5": 0.22439056572653798,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.22439056572653798,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                3,
+                14,
+                3
+              ],
+              [
+                13,
+                7,
+                8,
+                2
+              ],
+              [
+                10,
+                5,
+                9,
+                6
+              ],
+              [
+                12,
+                2,
+                14,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.22439056572653798,
+          "multiclass_brier_score": 0.8496617428019332,
+          "multiclass_log_loss": 1.5621210724887507,
+          "per_state_f1": {
+            "AC": 0.26666666666666666,
+            "MES": 0.2978723404255319,
+            "NPC": 0.24,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.2222222222222222,
+            "MES": 0.4117647058823529,
+            "NPC": 0.2,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.23333333333333334,
+            "NPC": 0.3,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed42-mc_dropout_off",
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "validator_off",
+        "validator": false
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "909e7a893f0efb793540bb72796a615400ecb601425ca548b1d8906383e06b41",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:54.482817+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.5166666666666666,
+            "ci_2_5": 0.4629105090311987,
+            "ci_97_5": 0.6881944444444444,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5166666666666666,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.513073719652667,
+            "ci_2_5": 0.46206767361149736,
+            "ci_97_5": 0.5273624499967211,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.513073719652667,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.5166666666666666,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                13,
+                1,
+                5,
+                11
+              ],
+              [
+                7,
+                19,
+                3,
+                1
+              ],
+              [
+                3,
+                5,
+                9,
+                13
+              ],
+              [
+                1,
+                0,
+                8,
+                21
+              ]
+            ]
+          },
+          "macro_f1": 0.513073719652667,
+          "multiclass_brier_score": 0.6051539056086455,
+          "multiclass_log_loss": 1.1337460756832234,
+          "per_state_f1": {
+            "AC": 0.48148148148148145,
+            "MES": 0.6909090909090909,
+            "NPC": 0.32727272727272727,
+            "OPC": 0.5526315789473685
+          },
+          "per_state_precision": {
+            "AC": 0.5416666666666666,
+            "MES": 0.76,
+            "NPC": 0.36,
+            "OPC": 0.45652173913043476
+          },
+          "per_state_recall": {
+            "AC": 0.43333333333333335,
+            "MES": 0.6333333333333333,
+            "NPC": 0.3,
+            "OPC": 0.7
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed42-validator_off",
+      "seed": 42,
+      "status": "completed"
+    }
+  ],
+  "status": "completed",
+  "week3_manifest": "reports/reproduction/week3_experiments/manifest.json"
+}
+{
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "arm_summaries": {
+    "all_on": {
+      "balanced_accuracy": {
+        "mean": 0.21944444444444444,
+        "standard_deviation": 0.020971762320196506,
+        "values": [
+          0.24166666666666664,
+          0.2,
+          0.21666666666666667
+        ]
+      },
+      "completed_seeds": [
+        101,
+        17,
+        42
+      ],
+      "macro_f1": {
+        "mean": 0.2057973190490505,
+        "standard_deviation": 0.02261723844896055,
+        "values": [
+          0.22984639318557704,
+          0.18495399521961498,
+          0.20259156874195944
+        ]
+      },
+      "mean_embedding_variance": 0.0018163544203465183,
+      "n_final_mask_genes": [
+        2
+      ],
+      "n_input_genes": [
+        8
+      ]
+    },
+    "grn_off": {
+      "balanced_accuracy": {
+        "mean": 0.23333333333333334,
+        "standard_deviation": 0.0,
+        "values": [
+          0.23333333333333334,
+          0.23333333333333334,
+          0.23333333333333334
+        ]
+      },
+      "completed_seeds": [
+        101,
+        17,
+        42
+      ],
+      "macro_f1": {
+        "mean": 0.20967987378379743,
+        "standard_deviation": 0.0,
+        "values": [
+          0.20967987378379743,
+          0.20967987378379743,
+          0.20967987378379743
+        ]
+      },
+      "mean_embedding_variance": 0.0008317185177778205,
+      "n_final_mask_genes": [
+        2
+      ],
+      "n_input_genes": [
+        2
+      ]
+    },
+    "mc_dropout_off": {
+      "balanced_accuracy": {
+        "mean": 0.23333333333333334,
+        "standard_deviation": 0.0,
+        "values": [
+          0.23333333333333334,
+          0.23333333333333334,
+          0.23333333333333334
+        ]
+      },
+      "completed_seeds": [
+        101,
+        17,
+        42
+      ],
+      "macro_f1": {
+        "mean": 0.22439056572653798,
+        "standard_deviation": 0.0,
+        "values": [
+          0.22439056572653798,
+          0.22439056572653798,
+          0.22439056572653798
+        ]
+      },
+      "mean_embedding_variance": null,
+      "n_final_mask_genes": [
+        2
+      ],
+      "n_input_genes": [
+        8
+      ]
+    },
+    "validator_off": {
+      "balanced_accuracy": {
+        "mean": 0.5333333333333333,
+        "standard_deviation": 0.022047927592204968,
+        "values": [
+          0.5583333333333333,
+          0.5249999999999999,
+          0.5166666666666666
+        ]
+      },
+      "completed_seeds": [
+        101,
+        17,
+        42
+      ],
+      "macro_f1": {
+        "mean": 0.5302778199708024,
+        "standard_deviation": 0.021502010620158395,
+        "values": [
+          0.5543831168831168,
+          0.5233766233766234,
+          0.513073719652667
+        ]
+      },
+      "mean_embedding_variance": 0.00168654245013992,
+      "n_final_mask_genes": [
+        128
+      ],
+      "n_input_genes": [
+        137
+      ]
+    }
+  },
+  "artifacts": {
+    "metrics_csv": "reports/reproduction/summary/pilot_metrics.csv"
+  },
+  "completed_evaluated_runs": 12,
+  "expected_runs": 12,
+  "limitations": [
+    "Nine-patient, 600-cell, 128-gene pilot; not a full-cohort estimate.",
+    "Only two test patients are available, so confidence intervals are exploratory.",
+    "Four-gene validator evidence has incomplete publication provenance.",
+    "Three seeds quantify run variation but do not overcome the small patient sample.",
+    "Validator-on arms classify with only the validator-confirmed genes, so they carry a much smaller gene set than validator-off; read the paired validator difference together with the size-matched shuffled-gene control, not on its own."
+  ],
+  "paired_component_differences": {
+    "grn_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [
+        -0.024725878564182457,
+        -0.0070883050418379945,
+        0.020166519401779603
+      ],
+      "mean_difference": -0.0038825547347469493,
+      "standard_deviation": 0.02261723844896055
+    },
+    "mc_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [
+        -0.03943657050692301,
+        -0.021798996984578545,
+        0.005455827459039053
+      ],
+      "mean_difference": -0.0185932466774875,
+      "standard_deviation": 0.02261723844896055
+    },
+    "validator_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [
+        -0.3384226281570084,
+        -0.3104821509107076,
+        -0.3245367236975398
+      ],
+      "mean_difference": -0.3244805009217519,
+      "standard_deviation": 0.013970323472924727
+    }
+  },
+  "publication_ready": false,
+  "status": "completed",
+  "top_ranked_genes": {
+    "all_on": {
+      "AC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.6907997913194549,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": 0.3149575263614424,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": -0.1667673984870998,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": -0.5954119222590164,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": 0.06036911170149782,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": 0.017790185057792847,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.6084217558543258,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": -0.04981153515071506,
+          "seeds": 3
+        }
+      ]
+    },
+    "grn_off": {
+      "AC": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": 0.36623766846220507,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": 0.2483406625547482,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": 0.06882539809216635,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": -0.6697869422219733,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": -0.0798020960464266,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": -0.09885343744462421,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.8997028732445267,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": -0.35693826077499274,
+          "seeds": 3
+        }
+      ]
+    },
+    "mc_dropout_off": {
+      "AC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.7739745890959286,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": 0.31711988876036445,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": -0.17705438676334562,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": -0.5815960982351235,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": 0.10581407470711908,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": 0.06417756539262165,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.7463687318256793,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": 0.04633897531956479,
+          "seeds": 3
+        }
+      ]
+    },
+    "validator_off": {
+      "AC": [
+        {
+          "gene": "HOPX",
+          "mean_rank": 1,
+          "mean_score": 0.29805309726578044,
+          "seeds": 3
+        },
+        {
+          "gene": "HEPN1",
+          "mean_rank": 2,
+          "mean_score": 0.24120456884113642,
+          "seeds": 3
+        },
+        {
+          "gene": "S100A10",
+          "mean_rank": 3,
+          "mean_score": 0.16423947749739018,
+          "seeds": 3
+        },
+        {
+          "gene": "PMP22",
+          "mean_rank": 4,
+          "mean_score": 0.1491837290394255,
+          "seeds": 3
+        },
+        {
+          "gene": "METTL7B",
+          "mean_rank": 6.333333333333333,
+          "mean_score": 0.12754459320288947,
+          "seeds": 3
+        },
+        {
+          "gene": "LGALS1",
+          "mean_rank": 6.333333333333333,
+          "mean_score": 0.12749251922035318,
+          "seeds": 3
+        },
+        {
+          "gene": "TIMP4",
+          "mean_rank": 7,
+          "mean_score": 0.12115167451210511,
+          "seeds": 3
+        },
+        {
+          "gene": "IFI6",
+          "mean_rank": 7.666666666666667,
+          "mean_score": 0.11919809323345495,
+          "seeds": 3
+        },
+        {
+          "gene": "EMP3",
+          "mean_rank": 10.666666666666666,
+          "mean_score": 0.10066507891966747,
+          "seeds": 3
+        },
+        {
+          "gene": "IFITM3",
+          "mean_rank": 10.666666666666666,
+          "mean_score": 0.0986878041884838,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "RPL21",
+          "mean_rank": 1,
+          "mean_score": 0.46821490167172025,
+          "seeds": 3
+        },
+        {
+          "gene": "ANXA2",
+          "mean_rank": 2,
+          "mean_score": 0.4302250601574647,
+          "seeds": 3
+        },
+        {
+          "gene": "BNIP3",
+          "mean_rank": 3.3333333333333335,
+          "mean_score": 0.34393703630309047,
+          "seeds": 3
+        },
+        {
+          "gene": "LGALS3",
+          "mean_rank": 3.6666666666666665,
+          "mean_score": 0.339113540826546,
+          "seeds": 3
+        },
+        {
+          "gene": "DDIT3",
+          "mean_rank": 5,
+          "mean_score": 0.2940057737118773,
+          "seeds": 3
+        },
+        {
+          "gene": "HERPUD1",
+          "mean_rank": 6,
+          "mean_score": 0.22310135165324707,
+          "seeds": 3
+        },
+        {
+          "gene": "RPS4Y1",
+          "mean_rank": 7.666666666666667,
+          "mean_score": 0.10812897709784684,
+          "seeds": 3
+        },
+        {
+          "gene": "UBE2L6",
+          "mean_rank": 8,
+          "mean_score": 0.10158820660025984,
+          "seeds": 3
+        },
+        {
+          "gene": "PPA1",
+          "mean_rank": 8.333333333333334,
+          "mean_score": 0.09404272304640876,
+          "seeds": 3
+        },
+        {
+          "gene": "CHI3L1",
+          "mean_rank": 11.666666666666666,
+          "mean_score": 0.0744753948595158,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "TMSB15A",
+          "mean_rank": 1,
+          "mean_score": 0.23744292601821868,
+          "seeds": 3
+        },
+        {
+          "gene": "BTG2",
+          "mean_rank": 2,
+          "mean_score": 0.17974156138858174,
+          "seeds": 3
+        },
+        {
+          "gene": "NME1-NME2",
+          "mean_rank": 3,
+          "mean_score": 0.1489355094784361,
+          "seeds": 3
+        },
+        {
+          "gene": "GAD1",
+          "mean_rank": 4.666666666666667,
+          "mean_score": 0.12595181314794596,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 5.666666666666667,
+          "mean_score": 0.11265554644328954,
+          "seeds": 3
+        },
+        {
+          "gene": "DANCR",
+          "mean_rank": 6.333333333333333,
+          "mean_score": 0.10941305114940657,
+          "seeds": 3
+        },
+        {
+          "gene": "NNAT",
+          "mean_rank": 6,
+          "mean_score": 0.1048231301403183,
+          "seeds": 3
+        },
+        {
+          "gene": "EGFR",
+          "mean_rank": 8.333333333333334,
+          "mean_score": 0.0887722779515636,
+          "seeds": 3
+        },
+        {
+          "gene": "NDUFA12",
+          "mean_rank": 9.333333333333334,
+          "mean_score": 0.08279635694937978,
+          "seeds": 3
+        },
+        {
+          "gene": "STMN2",
+          "mean_rank": 9.666666666666666,
+          "mean_score": 0.08204116774203007,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "PLLP",
+          "mean_rank": 1,
+          "mean_score": 0.3869156018798154,
+          "seeds": 3
+        },
+        {
+          "gene": "CNTN1",
+          "mean_rank": 2,
+          "mean_score": 0.2889190747140298,
+          "seeds": 3
+        },
+        {
+          "gene": "CCND1",
+          "mean_rank": 3,
+          "mean_score": 0.21993933681389624,
+          "seeds": 3
+        },
+        {
+          "gene": "PLP1",
+          "mean_rank": 4,
+          "mean_score": 0.19369142136966683,
+          "seeds": 3
+        },
+        {
+          "gene": "FABP5",
+          "mean_rank": 5,
+          "mean_score": 0.17630277307181022,
+          "seeds": 3
+        },
+        {
+          "gene": "SCOC",
+          "mean_rank": 6,
+          "mean_score": 0.15557294261107008,
+          "seeds": 3
+        },
+        {
+          "gene": "POLR2K",
+          "mean_rank": 7.333333333333333,
+          "mean_score": 0.14405181062917585,
+          "seeds": 3
+        },
+        {
+          "gene": "APOD",
+          "mean_rank": 8,
+          "mean_score": 0.13952379820315183,
+          "seeds": 3
+        },
+        {
+          "gene": "FIBIN",
+          "mean_rank": 9,
+          "mean_score": 0.13255597680292894,
+          "seeds": 3
+        },
+        {
+          "gene": "PLAT",
+          "mean_rank": 9.666666666666666,
+          "mean_score": 0.13057040489667893,
+          "seeds": 3
+        }
+      ]
+    }
+  }
+}
+--- exit 0 ---
+REPRODUCTION FINISHED (with manifest fix): 2026-09-04T05:44:55Z

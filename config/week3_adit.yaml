@@ -1,3 +1,4 @@
+# Default A100 40 GB profile. Use week3_adit_20gb.yaml on a 20 GB partition.
 cell_data_path: data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad
 split_file: splits/combined_full_cohort_neftel_patient_splits.json
 patient_id_column: Sample
@@ -17,7 +18,7 @@ minimum_confirmed_genes: 20
 grn_train_prior_path: data/import_20260820/TP53 Dataset(preprocessed)/prior/grn_pilot_train_prior.csv
 week2_timing_path: results/compute/current_scgpt_benchmark.json
 seeds: [17, 42, 101]
-batch_size: 32
+batch_size: 128
 token_length: 1200
 precision: bfloat16
 value_transform: rank_bin
@@ -25,11 +26,12 @@ n_input_bins: 51
 checkpoint_strict: true
 use_fast_transformer: false
 mc_dropout_passes: 20
-checkpoint_every_genes: 10
-# One-time migration for the measured seed-17 A100 checkpoint created before
-# batch/precision/token settings were included in the resume fingerprint.
-accepted_legacy_resume_fingerprints:
-  - 7292e8040c2c27a9b02a8bffab14f0bbb11f5669174e2161d07559d9e544bc5d
+mc_pass_group_size: 4
+checkpoint_every_genes: 1
+runtime_deadline_hours: 72
+runtime_reserve_hours: 8
+runtime_projection_safety_factor: 1.35
+runtime_projection_fixed_minutes_per_run: 3
 estimated_rank_genes: 2503
 backbone_budget_gpu_seconds: 86400
 cellfm_runner: null

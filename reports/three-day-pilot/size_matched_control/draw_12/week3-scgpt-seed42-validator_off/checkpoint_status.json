@@ -1,0 +1,22 @@
+{
+  "completed_genes": 2,
+  "completed_ranking_rows": 8,
+  "next_actions": [
+    "If the job stopped, run the same command again with the same config and output folder."
+  ],
+  "resume_fingerprint": "c1f0e4f34ae94e29f8961f970336a84f17db0e960da30b8a0912131aee5f1386",
+  "scientific_guidelines": [
+    "Use the same patient fold and the same seeds for every ablation.",
+    "Change exactly one of validator, GRN, or MC dropout at a time.",
+    "Fit probes on training patients only; never use test patients for fitting or ranking.",
+    "MC dropout must stay active for 20-50 passes and report mean, variance, and timing.",
+    "Do not report synthetic fixtures, blocked runs, or CPU smoke timing as scientific results.",
+    "Use CellFM and Geneformer only when measured scGPT timing fits the compute budget.",
+    "Keep checkpoint, vocabulary, split, config, seed, and evidence provenance with outputs."
+  ],
+  "stage": "completed",
+  "stage_description": "scGPT mask-ranking progress; this is downstream of the separately logged Stage 3/4 validator handoff",
+  "status": "completed",
+  "target_state_count": 4,
+  "total_genes": 2
+}

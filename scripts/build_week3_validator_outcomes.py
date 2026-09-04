@@ -52,7 +52,7 @@ def main() -> int:
                 "scientifically_complete": bool(report.get("scientifically_complete", False)),
             }
         )
-    found = Counter(row["outcome"] for row in rows)
+    found: Counter[str] = Counter(str(row["outcome"]) for row in rows)
     invalid = sorted(set(found) - set(OUTCOMES))
     if invalid:
         raise ValueError("Stage 3/4 report has invalid outcomes: " + ", ".join(invalid))

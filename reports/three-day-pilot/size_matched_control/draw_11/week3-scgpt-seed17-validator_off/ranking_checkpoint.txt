@@ -1,0 +1,17 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl
+
+WHAT HAPPENED
+- The file says the job status is running.
+
+WHY
+- This is live gene-ranking progress. The run may still be working.
+
+WHAT IS IMPORTANT
+- The JSON file is the exact machine-readable record.
+
+WHAT IS CONCERNING
+- This is live gene-ranking progress. The run may still be working.
+
+NEXT ACTIONS
+- If the job stopped, rerun the same command. Finished genes will be skipped.

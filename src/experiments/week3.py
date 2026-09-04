@@ -117,6 +117,32 @@ VALIDATOR_OUTCOMES = (
 CONFIRMED_OUTCOMES = {"destabilizing_driver", "functional_driver"}
 
 
+def completed_run_records(week3_dir: Path) -> list[dict[str, Any]]:
+    """Every completed run in an output directory, manifest gaps included.
+
+    ``run_matrix`` rewrites ``manifest.json`` with only the runs of the current
+    invocation, so a directory built by successive ``--ablation`` calls has a
+    manifest that under-reports the arms whose artifacts are sitting next to it.
+    Each run also writes its own ``run.json``, which is the authoritative record,
+    so read those and let the manifest fill in anything they lack.
+    """
+    records: dict[str, dict[str, Any]] = {}
+    manifest_path = week3_dir / "manifest.json"
+    if manifest_path.is_file():
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        for run in manifest.get("runs", []) if isinstance(manifest, dict) else []:
+            if isinstance(run, dict) and run.get("status") == "completed":
+                records[str(run["run_id"])] = run
+    for record_path in sorted(week3_dir.glob("*/run.json")):
+        try:
+            record = json.loads(record_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        if isinstance(record, dict) and record.get("status") == "completed":
+            records.setdefault(str(record["run_id"]), record)
+    return [records[key] for key in sorted(records)]
+
+
 def validator_audit(config: Mapping[str, Any]) -> dict[str, Any]:
     """Summarize the complete Stage 3/4 handoff before any GPU work starts."""
     candidate_value = config.get("candidate_genes_path")
@@ -210,9 +236,7 @@ def run_matrix(
     if len(set(configured_seeds)) < 3:
         raise ValueError("At least three distinct seeds are required")
     seeds = (
-        [int(value) for value in selected_seeds]
-        if selected_seeds is not None
-        else configured_seeds
+        [int(value) for value in selected_seeds] if selected_seeds is not None else configured_seeds
     )
     if not seeds or len(seeds) != len(set(seeds)):
         raise ValueError("Selected seeds must be a non-empty list without duplicates")
@@ -251,9 +275,46 @@ def run_matrix(
     config_hash = _hash_config(config)
     audit = validator_audit(config)
     runs: list[dict[str, Any]] = []
+
+    def manifest(status: str) -> dict[str, Any]:
+        return {
+            "status": status,
+            "analysis_scope": str(config.get("analysis_scope", "full_scale")),
+            "publication_ready": bool(config.get("publication_ready", True)),
+            "config_hash": config_hash,
+            "configured_seeds": configured_seeds,
+            "seeds": seeds,
+            "selected_ablations": requested_names,
+            "worker_scope": {
+                "selected_run_count": len(seeds) * len(matrix) * len(scope["backbones"]),
+                "full_scgpt_run_count": len(configured_seeds) * len(full_matrix),
+                "is_partial": set(seeds) != set(configured_seeds)
+                or set(requested_names) != set(by_name),
+            },
+            "ablation_design": "one_variable_at_a_time",
+            "backbone_scope": scope,
+            "validator_audit": audit,
+            "runs": list(runs),
+            "completed_runs": sum(run["status"] == "completed" for run in runs),
+            "blocked_runs": sum(run["status"] != "completed" for run in runs),
+            "scientific_guidelines": SCIENTIFIC_GUIDELINES,
+            "checkpointing": {
+                "enabled": True,
+                "resume_policy": (
+                    "same run_id, config fingerprint, seed, fold, backbone, and ablation"
+                ),
+                "gene_progress_file": "ranking_checkpoint.jsonl",
+                "status_file": "checkpoint_status.json",
+                "manifest_update": "after_each_arm_seed",
+            },
+        }
+
     for backbone in scope["backbones"]:
-        for seed in seeds:
-            for ablation in matrix:
+        # Arm-major scheduling completes every seed for a cheap arm before the
+        # next arm begins. This matters on a single resumable CPU/GPU worker:
+        # an expensive validator-off seed cannot delay all three MC-off seeds.
+        for ablation in matrix:
+            for seed in seeds:
                 run_id = f"week3-{backbone.lower()}-seed{seed}-{ablation.name}"
                 run_dir = output / run_id
                 try:
@@ -299,6 +360,8 @@ def run_matrix(
                     _write_jsonl(run_dir / "predictions.jsonl", predictions)
                     record = {
                         "status": "completed",
+                        "analysis_scope": str(config.get("analysis_scope", "full_scale")),
+                        "publication_ready": bool(config.get("publication_ready", True)),
                         "run_id": run_id,
                         "backbone": backbone,
                         "seed": seed,
@@ -314,6 +377,8 @@ def run_matrix(
                 except (ImportError, OSError, RuntimeError, ValueError, KeyError) as exc:
                     record = {
                         "status": "blocked",
+                        "analysis_scope": str(config.get("analysis_scope", "full_scale")),
+                        "publication_ready": bool(config.get("publication_ready", True)),
                         "run_id": run_id,
                         "backbone": backbone,
                         "seed": seed,
@@ -323,33 +388,12 @@ def run_matrix(
                     }
                 _write_json(run_dir / "run.json", record)
                 runs.append(record)
-    result = {
-        "status": "completed"
+                _write_json(output / "manifest.json", manifest("running"))
+    final_status = (
+        "completed"
         if runs and all(run["status"] == "completed" for run in runs)
-        else "completed_with_blockers",
-        "config_hash": config_hash,
-        "configured_seeds": configured_seeds,
-        "seeds": seeds,
-        "selected_ablations": requested_names,
-        "worker_scope": {
-            "selected_run_count": len(seeds) * len(matrix) * len(scope["backbones"]),
-            "full_scgpt_run_count": len(configured_seeds) * len(full_matrix),
-            "is_partial": set(seeds) != set(configured_seeds)
-            or set(requested_names) != set(by_name),
-        },
-        "ablation_design": "one_variable_at_a_time",
-        "backbone_scope": scope,
-        "validator_audit": audit,
-        "runs": runs,
-        "completed_runs": sum(run["status"] == "completed" for run in runs),
-        "blocked_runs": sum(run["status"] != "completed" for run in runs),
-        "scientific_guidelines": SCIENTIFIC_GUIDELINES,
-        "checkpointing": {
-            "enabled": True,
-            "resume_policy": "same run_id, config fingerprint, seed, fold, backbone, and ablation",
-            "gene_progress_file": "ranking_checkpoint.jsonl",
-            "status_file": "checkpoint_status.json",
-        },
-    }
+        else "completed_with_blockers"
+    )
+    result = manifest(final_status)
     _write_json(output / "manifest.json", result)
     return result

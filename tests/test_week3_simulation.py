@@ -1,4 +1,4 @@
-"""A100 rehearsal: reproduce every Week 3 blocker on CPU before renting a GPU.
+"""Compute rehearsal: reproduce every Week 3 blocker on CPU before a full run.
 
 These tests do not mock the pipeline. They run the real ``run_internal_cohort``
 against the real ``OfficialScGPTRunner`` preprocessing (rank-binning and
@@ -27,7 +27,12 @@ import torch
 from experiments.week3 import Ablation, ablation_matrix, run_matrix, validator_audit
 from models import scgpt_internal
 from models.mc_dropout import infer_mc_dropout
-from models.scgpt_adapter import PreparedInputs, ScGPTAdapter
+from models.scgpt_adapter import (
+    InferenceBatchLayout,
+    InferenceLayout,
+    PreparedInputs,
+    ScGPTAdapter,
+)
 from models.scgpt_internal import run_internal_cohort
 from models.scgpt_loader import OfficialScGPTRunner
 
@@ -157,9 +162,7 @@ def _config(environment: dict[str, Any], outcomes: str, **overrides: Any) -> dic
 
 def _rows(path: Path) -> list[dict[str, Any]]:
     return [
-        json.loads(line)
-        for line in path.read_text(encoding="utf-8").splitlines()
-        if line.strip()
+        json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()
     ]
 
 
@@ -180,6 +183,34 @@ def test_validator_on_arms_reproduce_the_evidence_block(
     assert "retained 0 confirmed candidate genes but requires at least 20" in message
 
 
+def test_internal_cohort_runs_on_explicit_cpu_fallback(
+    gpu: None,
+    environment: dict[str, Any],
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """The production entrypoint accepts CPU without opening the CUDA gate."""
+    monkeypatch.setattr(torch.cuda, "is_available", lambda: False)
+    config = _config(
+        environment,
+        "outcomes_blocked.jsonl",
+        requested_device="cpu",
+        cpu_threads=1,
+        candidate_limit=1,
+        target_states=["MES"],
+        _run_dir=str(tmp_path / "cpu"),
+    )
+    result = run_internal_cohort(
+        config,
+        Ablation("cpu_smoke", validator=False, grn=False, mc_dropout=False),
+        17,
+        "scGPT",
+    )
+    assert result["n_final_mask_genes"] == 1
+    assert result["n_ranked_genes"] == 1
+    assert (tmp_path / "cpu" / "checkpoint_status.json").is_file()
+
+
 def test_validator_audit_matches_the_real_handoff_shape(environment: dict[str, Any]) -> None:
     """Every candidate lands in abstain or data_deficient, exactly as on the A100."""
     audit = validator_audit(_config(environment, "outcomes_blocked.jsonl"))
@@ -189,9 +220,7 @@ def test_validator_audit_matches_the_real_handoff_shape(environment: dict[str, A
     buckets = audit["bucket_counts"]
     assert buckets["destabilizing_driver"] == buckets["functional_driver"] == 0
     assert buckets["abstain"] + buckets["data_deficient"] == audit["candidate_rows"]
-    assert audit["evidence_blockers"] == [
-        "Only 0 confirmed genes; at least 20 are required"
-    ]
+    assert audit["evidence_blockers"] == ["Only 0 confirmed genes; at least 20 are required"]
 
 
 def test_confirmed_evidence_unblocks_the_validator_on_arms(
@@ -316,7 +345,9 @@ def test_resume_does_not_recompute_finished_genes(
     monkeypatch.setattr(scgpt_internal, "_infer", failing)
     with pytest.raises(RuntimeError):
         run_internal_cohort(config, ablation, 17, "scGPT")
-    before = {(r["gene"], r["state"]): r["score"] for r in _rows(run_dir / "ranking_checkpoint.jsonl")}
+    before = {
+        (r["gene"], r["state"]): r["score"] for r in _rows(run_dir / "ranking_checkpoint.jsonl")
+    }
 
     counter = {"n": 0}
 
@@ -327,7 +358,9 @@ def test_resume_does_not_recompute_finished_genes(
     monkeypatch.setattr(scgpt_internal, "_infer", counting)
     run_internal_cohort(config, ablation, 17, "scGPT")
 
-    after = {(r["gene"], r["state"]): r["score"] for r in _rows(run_dir / "ranking_checkpoint.jsonl")}
+    after = {
+        (r["gene"], r["state"]): r["score"] for r in _rows(run_dir / "ranking_checkpoint.jsonl")
+    }
     finished_genes = len({gene for gene, _ in before})
     assert finished_genes > 0
 
@@ -374,7 +407,8 @@ def test_resume_is_bitwise_reproducible(
         "scGPT",
     )
     reference = {
-        (r["gene"], r["state"]): r["score"] for r in _rows(uninterrupted / "ranking_checkpoint.jsonl")
+        (r["gene"], r["state"]): r["score"]
+        for r in _rows(uninterrupted / "ranking_checkpoint.jsonl")
     }
 
     broken = tmp_path / "broken"
@@ -399,11 +433,11 @@ def test_resume_is_bitwise_reproducible(
     }
     assert set(resumed) == set(reference)
     differing = {
-        key: (reference[key], resumed[key])
-        for key in reference
-        if resumed[key] != reference[key]
+        key: (reference[key], resumed[key]) for key in reference if resumed[key] != reference[key]
     }
-    assert not differing, f"resume changed {len(differing)} scores, e.g. {list(differing.items())[:3]}"
+    assert not differing, (
+        f"resume changed {len(differing)} scores, e.g. {list(differing.items())[:3]}"
+    )
 
 
 def test_changed_settings_refuse_to_resume(
@@ -417,19 +451,17 @@ def test_changed_settings_refuse_to_resume(
     )
     with pytest.raises(ValueError, match="Checkpoint settings changed"):
         run_internal_cohort(
-            _config(
-                environment, "outcomes_blocked.jsonl", _run_dir=str(run_dir), batch_size=16
-            ),
+            _config(environment, "outcomes_blocked.jsonl", _run_dir=str(run_dir), batch_size=16),
             ablation,
             17,
             "scGPT",
         )
 
 
-def test_accepted_legacy_fingerprint_allows_a_migrated_resume(
+def test_legacy_fingerprint_is_rejected_even_if_allowlisted(
     gpu: None, environment: dict[str, Any], tmp_path: Path
 ) -> None:
-    """The escape hatch week3_adit.yaml relies on today still works."""
+    """Old scoring rows must never be relabeled as the optimized estimator."""
     run_dir = tmp_path / "legacy"
     ablation = Ablation("validator_off", False, True, True)
     run_internal_cohort(
@@ -448,18 +480,19 @@ def test_accepted_legacy_fingerprint_allows_a_migrated_resume(
             17,
             "scGPT",
         )
-    result = run_internal_cohort(
-        _config(
-            environment,
-            "outcomes_blocked.jsonl",
-            _run_dir=str(run_dir),
-            accepted_legacy_resume_fingerprints=["0" * 64],
-        ),
-        ablation,
-        17,
-        "scGPT",
-    )
-    assert result["resume_fingerprint"] == original
+    with pytest.raises(ValueError, match="Checkpoint settings changed"):
+        run_internal_cohort(
+            _config(
+                environment,
+                "outcomes_blocked.jsonl",
+                _run_dir=str(run_dir),
+                accepted_legacy_resume_fingerprints=["0" * 64],
+            ),
+            ablation,
+            17,
+            "scGPT",
+        )
+    assert original != "0" * 64
 
 
 def test_real_a100_checkpoint_is_still_resumable(environment: dict[str, Any]) -> None:
@@ -517,9 +550,7 @@ def test_masking_an_unexpressed_gene_is_a_token_level_no_op(
     assert np.array_equal(baseline[1], after[1])
 
 
-def test_common_random_numbers_zero_the_no_op_delta(
-    gpu: None, environment: dict[str, Any]
-) -> None:
+def test_common_random_numbers_zero_the_no_op_delta(gpu: None, environment: dict[str, Any]) -> None:
     """Today the delta on an unexpressed gene is noise; under CRN it is zero.
 
     This is the load-bearing test for adopting common random numbers: it is
@@ -560,6 +591,88 @@ def test_common_random_numbers_zero_the_no_op_delta(
     assert np.abs(baseline.samples - under_crn.samples).max() == 0.0
 
 
+def test_length_bucketed_cached_inference_matches_fixed_padding_and_row_order(
+    gpu: None, environment: dict[str, Any]
+) -> None:
+    """Removing trailing pads is exact and sorting never changes output order."""
+    vocabulary = environment["vocabulary"]
+    runner = OfficialScGPTRunner(
+        _TinyScGPT(len(vocabulary) + 1),
+        device="cpu",
+        cls_id=vocabulary["<cls>"],
+        pad_id=vocabulary["<pad>"],
+        pad_value=0.0,
+        token_length=8,
+        n_input_bins=51,
+        value_transform="rank_bin",
+    )
+    adapter = ScGPTAdapter(
+        runner, vocabulary, environment["checkpoint_path"], environment["vocabulary_path"]
+    )
+    values = np.asarray(
+        [
+            [3, 0, 0, 0, 0, 0],
+            [3, 2, 1, 0, 0, 0],
+            [3, 2, 1, 4, 5, 0],
+            [3, 2, 0, 0, 0, 0],
+        ],
+        dtype=np.float32,
+    )
+    prepared = PreparedInputs(values, np.arange(3, 9, dtype=np.int64), None)
+    fixed = InferenceLayout(
+        rows=4,
+        batch_size=2,
+        batches=(
+            InferenceBatchLayout(np.asarray([0, 1]), 8),
+            InferenceBatchLayout(np.asarray([2, 3]), 8),
+        ),
+    )
+    expected = adapter.infer(prepared, 2, layout=fixed)
+    optimized = adapter.infer(prepared, 2)
+    assert np.allclose(optimized, expected, rtol=1e-6, atol=1e-6)
+
+
+def test_vectorized_mc_replicas_preserve_crn_and_are_reproducible(
+    gpu: None, environment: dict[str, Any]
+) -> None:
+    """Grouped replicas remain independent while paired no-op calls cancel exactly."""
+    vocabulary = environment["vocabulary"]
+    runner = OfficialScGPTRunner(
+        _TinyScGPT(len(vocabulary) + 1),
+        device="cpu",
+        cls_id=vocabulary["<cls>"],
+        pad_id=vocabulary["<pad>"],
+        pad_value=0.0,
+        token_length=8,
+        n_input_bins=51,
+        value_transform="rank_bin",
+    )
+    adapter = ScGPTAdapter(
+        runner, vocabulary, environment["checkpoint_path"], environment["vocabulary_path"]
+    )
+    values = np.ones((6, 6), dtype=np.float32)
+    prepared = PreparedInputs(values, np.arange(3, 9, dtype=np.int64), None)
+    first = infer_mc_dropout(
+        adapter,
+        prepared,
+        n_passes=20,
+        batch_size=3,
+        common_random_seed=123,
+        pass_group_size=4,
+    )
+    second = infer_mc_dropout(
+        adapter,
+        prepared,
+        n_passes=20,
+        batch_size=3,
+        common_random_seed=123,
+        pass_group_size=4,
+    )
+    assert first.samples is not None and second.samples is not None
+    assert np.array_equal(first.samples, second.samples)
+    assert float(first.variance.max()) > 0.0
+
+
 def test_near_silent_genes_no_longer_score_like_expressed_genes(
     gpu: None, environment: dict[str, Any], tmp_path: Path
 ) -> None:
@@ -580,9 +693,7 @@ def test_near_silent_genes_no_longer_score_like_expressed_genes(
         candidate_limit=None,
         _run_dir=str(tmp_path / "control"),
     )
-    result = run_internal_cohort(
-        config, Ablation("validator_off", False, True, True), 17, "scGPT"
-    )
+    result = run_internal_cohort(config, Ablation("validator_off", False, True, True), 17, "scGPT")
 
     data = ad.read_h5ad(SIMULATION / "sample_cohort.h5ad")
     splits = json.loads((SIMULATION / "sample_splits.json").read_text())

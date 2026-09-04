@@ -1,0 +1,19 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: reports/reproduction/size_matched_control/size_matched_control.json
+
+WHAT HAPPENED
+- The job finished and saved its result.
+
+WHY
+- The JSON file did not give a special reason.
+
+WHAT IS IMPORTANT
+- The JSON file is the exact machine-readable record.
+
+WHAT IS CONCERNING
+- Nine-patient, 600-cell pilot; this control does not make the arm full-cohort.
+- Two validator-confirmed genes set the panel size, so the control is equally small.
+- Random panels are drawn from the frozen 128-gene pilot list, not the genome.
+
+NEXT ACTIONS
+- Check the saved files, then continue to the next planned step.

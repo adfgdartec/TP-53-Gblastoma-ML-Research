@@ -1,0 +1,21 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: reports/three-day-pilot/summary/summary.json
+
+WHAT HAPPENED
+- The job finished and saved its result.
+
+WHY
+- The JSON file did not give a special reason.
+
+WHAT IS IMPORTANT
+- The JSON file is the exact machine-readable record.
+
+WHAT IS CONCERNING
+- Nine-patient, 600-cell, 128-gene pilot; not a full-cohort estimate.
+- Only two test patients are available, so confidence intervals are exploratory.
+- Four-gene validator evidence has incomplete publication provenance.
+- Three seeds quantify run variation but do not overcome the small patient sample.
+- Validator-on arms classify with only the validator-confirmed genes, so they carry a much smaller gene set than validator-off; read the paired validator difference together with the size-matched shuffled-gene control, not on its own.
+
+NEXT ACTIONS
+- Check the saved files, then continue to the next planned step.

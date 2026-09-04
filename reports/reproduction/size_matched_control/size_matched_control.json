@@ -1,0 +1,573 @@
+{
+  "ablation": "validator_off",
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "candidate_pool_size": 126,
+  "comparison": {
+    "confirmed_beats_control": false,
+    "confirmed_panel_mean_macro_f1": 0.2057973190490505,
+    "control_draws_at_or_above_confirmed": 19,
+    "control_maximum_macro_f1": 0.3175672512901615,
+    "control_mean_macro_f1": 0.25872121883006316,
+    "control_minimum_macro_f1": 0.19856046414965017,
+    "empirical_p_value": 0.9523809523809523,
+    "interpretation": "The confirmed two-gene panel is compared against random two-gene panels drawn from the same pilot candidate list under identical cells, folds, seeds, GRN expansion, and MC-dropout passes. A small p-value means the validator selected genes that classify better than an arbitrary panel of the same size.",
+    "status": "completed"
+  },
+  "confirmed_genes": [
+    "IDH1",
+    "TP53"
+  ],
+  "control_design": "size_matched_shuffled_gene_panels",
+  "draw_seed": 20260903,
+  "draws": [
+    {
+      "balanced_accuracy_values": [
+        0.2833333333333333,
+        0.29166666666666663,
+        0.275
+      ],
+      "completed_runs": 3,
+      "draw": 1,
+      "genes": [
+        "MRPL40",
+        "SCOC"
+      ],
+      "macro_f1_values": [
+        0.22662013958125626,
+        0.2452152060663483,
+        0.21696732214360157
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.2833333333333333,
+      "mean_macro_f1": 0.22960088926373537,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.325,
+        0.30000000000000004,
+        0.325
+      ],
+      "completed_runs": 3,
+      "draw": 2,
+      "genes": [
+        "COPS4",
+        "GATM"
+      ],
+      "macro_f1_values": [
+        0.3113035358663738,
+        0.27230820283944446,
+        0.30129895158803577
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.3166666666666667,
+      "mean_macro_f1": 0.29497023009795137,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.3,
+        0.31666666666666665,
+        0.2833333333333333
+      ],
+      "completed_runs": 3,
+      "draw": 3,
+      "genes": [
+        "POP5",
+        "SERTAD1"
+      ],
+      "macro_f1_values": [
+        0.24232456140350878,
+        0.2802590533821184,
+        0.22516188714153562
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.3,
+      "mean_macro_f1": 0.2492485006423876,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.2833333333333333,
+        0.26666666666666666,
+        0.26666666666666666
+      ],
+      "completed_runs": 3,
+      "draw": 4,
+      "genes": [
+        "EGFR",
+        "MRPS33"
+      ],
+      "macro_f1_values": [
+        0.25092792046396023,
+        0.23649299345531732,
+        0.23533182824060622
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.2722222222222222,
+      "mean_macro_f1": 0.24091758071996125,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.30833333333333335,
+        0.2833333333333333,
+        0.30833333333333335
+      ],
+      "completed_runs": 3,
+      "draw": 5,
+      "genes": [
+        "FABP5",
+        "HSPA1A"
+      ],
+      "macro_f1_values": [
+        0.29820781573498967,
+        0.2758336533538146,
+        0.29820781573498967
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.3,
+      "mean_macro_f1": 0.2907497616079313,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.25833333333333336,
+        0.26666666666666666,
+        0.25
+      ],
+      "completed_runs": 3,
+      "draw": 6,
+      "genes": [
+        "HNRNPH2",
+        "MEG3"
+      ],
+      "macro_f1_values": [
+        0.23769375438956025,
+        0.24638667783829074,
+        0.22943801763120358
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.25833333333333336,
+      "mean_macro_f1": 0.23783948328635152,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.2916666666666667,
+        0.2916666666666667,
+        0.31666666666666665
+      ],
+      "completed_runs": 3,
+      "draw": 7,
+      "genes": [
+        "CLIC1",
+        "MT3"
+      ],
+      "macro_f1_values": [
+        0.23745709123757905,
+        0.2395786474733843,
+        0.2799917284453367
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.3,
+      "mean_macro_f1": 0.2523424890521,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.2666666666666667,
+        0.25,
+        0.2666666666666667
+      ],
+      "completed_runs": 3,
+      "draw": 8,
+      "genes": [
+        "MTX2",
+        "RPL21"
+      ],
+      "macro_f1_values": [
+        0.2291059913414671,
+        0.21627734519836855,
+        0.22899896800825595
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.2611111111111111,
+      "mean_macro_f1": 0.22479410151603055,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.30833333333333335,
+        0.2833333333333334,
+        0.32499999999999996
+      ],
+      "completed_runs": 3,
+      "draw": 9,
+      "genes": [
+        "CHI3L1",
+        "TM4SF1"
+      ],
+      "macro_f1_values": [
+        0.28113849143260905,
+        0.22892818395914372,
+        0.27756501236739123
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.3055555555555556,
+      "mean_macro_f1": 0.26254389591971466,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.275,
+        0.275,
+        0.275
+      ],
+      "completed_runs": 3,
+      "draw": 10,
+      "genes": [
+        "ECI2",
+        "PSME2"
+      ],
+      "macro_f1_values": [
+        0.21666666666666667,
+        0.21666666666666667,
+        0.23183526999316473
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.275,
+      "mean_macro_f1": 0.22172286777549935,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.2916666666666667,
+        0.3416666666666667,
+        0.3
+      ],
+      "completed_runs": 3,
+      "draw": 11,
+      "genes": [
+        "POLR2K",
+        "VPS25"
+      ],
+      "macro_f1_values": [
+        0.2712933454247096,
+        0.30815416852650895,
+        0.2705941446613088
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.3111111111111111,
+      "mean_macro_f1": 0.28334721953750913,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.275,
+        0.26666666666666666,
+        0.26666666666666666
+      ],
+      "completed_runs": 3,
+      "draw": 12,
+      "genes": [
+        "EGFR",
+        "PSMB8"
+      ],
+      "macro_f1_values": [
+        0.26227958436481036,
+        0.25953797051416755,
+        0.2571256038647343
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.26944444444444443,
+      "mean_macro_f1": 0.2596477195812374,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.2916666666666667,
+        0.3,
+        0.31666666666666665
+      ],
+      "completed_runs": 3,
+      "draw": 13,
+      "genes": [
+        "ALDOC",
+        "LGALS1"
+      ],
+      "macro_f1_values": [
+        0.2564063928175248,
+        0.26093271743187757,
+        0.28280946268109297
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.30277777777777776,
+      "mean_macro_f1": 0.2667161909768318,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.2833333333333333,
+        0.2833333333333333,
+        0.2833333333333333
+      ],
+      "completed_runs": 3,
+      "draw": 14,
+      "genes": [
+        "GATM",
+        "SCOC"
+      ],
+      "macro_f1_values": [
+        0.22310399745182355,
+        0.22310399745182355,
+        0.22310399745182355
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.2833333333333333,
+      "mean_macro_f1": 0.22310399745182355,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.26666666666666666,
+        0.29166666666666663,
+        0.23333333333333334
+      ],
+      "completed_runs": 3,
+      "draw": 15,
+      "genes": [
+        "JKAMP",
+        "UBE2L6"
+      ],
+      "macro_f1_values": [
+        0.19970191311654728,
+        0.2179484362411192,
+        0.17803104309128404
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.2638888888888889,
+      "mean_macro_f1": 0.19856046414965017,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.2833333333333333,
+        0.2833333333333333,
+        0.2833333333333333
+      ],
+      "completed_runs": 3,
+      "draw": 16,
+      "genes": [
+        "GFAP",
+        "TRAPPC2L"
+      ],
+      "macro_f1_values": [
+        0.2762884702085756,
+        0.2762884702085756,
+        0.2762884702085756
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.2833333333333333,
+      "mean_macro_f1": 0.2762884702085756,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.3,
+        0.27499999999999997,
+        0.27499999999999997
+      ],
+      "completed_runs": 3,
+      "draw": 17,
+      "genes": [
+        "BEX4",
+        "TSPO"
+      ],
+      "macro_f1_values": [
+        0.272111402959404,
+        0.2416966564156252,
+        0.25514219985723474
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.2833333333333333,
+      "mean_macro_f1": 0.2563167530774213,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.3666666666666667,
+        0.325,
+        0.3416666666666667
+      ],
+      "completed_runs": 3,
+      "draw": 18,
+      "genes": [
+        "CD9",
+        "RPS4Y1"
+      ],
+      "macro_f1_values": [
+        0.35866841015582435,
+        0.2819497495968084,
+        0.2844659602971623
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.34444444444444444,
+      "mean_macro_f1": 0.3083613733499317,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.2833333333333333,
+        0.2833333333333333,
+        0.2833333333333333
+      ],
+      "completed_runs": 3,
+      "draw": 19,
+      "genes": [
+        "GAD1",
+        "TIMP4"
+      ],
+      "macro_f1_values": [
+        0.27978513709645786,
+        0.27978513709645786,
+        0.27978513709645786
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.2833333333333333,
+      "mean_macro_f1": 0.27978513709645786,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    },
+    {
+      "balanced_accuracy_values": [
+        0.3666666666666667,
+        0.3583333333333334,
+        0.375
+      ],
+      "completed_runs": 3,
+      "draw": 20,
+      "genes": [
+        "SAT1",
+        "TIMP4"
+      ],
+      "macro_f1_values": [
+        0.33568602450181395,
+        0.29280327515621635,
+        0.3242124542124542
+      ],
+      "manifest": null,
+      "mean_balanced_accuracy": 0.3666666666666667,
+      "mean_macro_f1": 0.3175672512901615,
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed"
+    }
+  ],
+  "limitations": [
+    "Nine-patient, 600-cell pilot; this control does not make the arm full-cohort.",
+    "Two validator-confirmed genes set the panel size, so the control is equally small.",
+    "Random panels are drawn from the frozen 128-gene pilot list, not the genome."
+  ],
+  "panel_size": 2,
+  "publication_ready": false,
+  "requested_draws": 20,
+  "status": "completed"
+}

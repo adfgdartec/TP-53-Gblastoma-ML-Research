@@ -1,0 +1,13 @@
+{"predicted_idh_mutant": 0, "probability_idh_mutant": 0.35888071188360815, "sample_id": "TCGA-06-0015", "scope": "internal_tcga", "seed": 42, "true_idh_mutant": 0}
+{"predicted_idh_mutant": 1, "probability_idh_mutant": 0.7808059542711311, "sample_id": "TCGA-06-0115", "scope": "internal_tcga", "seed": 42, "true_idh_mutant": 0}
+{"predicted_idh_mutant": 0, "probability_idh_mutant": 0.30356993652121966, "sample_id": "TCGA-06-0149", "scope": "internal_tcga", "seed": 42, "true_idh_mutant": 1}
+{"predicted_idh_mutant": 0, "probability_idh_mutant": 0.32813292875133954, "sample_id": "CGGA_676", "scope": "external_cgga", "seed": 42, "true_idh_mutant": 0}
+{"predicted_idh_mutant": 0, "probability_idh_mutant": 0.46879442955684225, "sample_id": "CGGA_1142", "scope": "external_cgga", "seed": 42, "true_idh_mutant": 0}
+{"predicted_idh_mutant": 0, "probability_idh_mutant": 0.46027151724607707, "sample_id": "CGGA_1559", "scope": "external_cgga", "seed": 42, "true_idh_mutant": 1}
+{"predicted_idh_mutant": 0, "probability_idh_mutant": 0.33703189876849177, "sample_id": "CGGA_1562", "scope": "external_cgga", "seed": 42, "true_idh_mutant": 1}
+{"predicted_idh_mutant": 0, "probability_idh_mutant": 0.2687558763224936, "sample_id": "CGGA_1715", "scope": "external_cgga", "seed": 42, "true_idh_mutant": 0}
+{"predicted_idh_mutant": 0, "probability_idh_mutant": 0.3685243489110136, "sample_id": "CGGA_1716", "scope": "external_cgga", "seed": 42, "true_idh_mutant": 1}
+{"predicted_idh_mutant": 0, "probability_idh_mutant": 0.22052042161006769, "sample_id": "CGGA_1902", "scope": "external_cgga", "seed": 42, "true_idh_mutant": 1}
+{"predicted_idh_mutant": 0, "probability_idh_mutant": 0.3248749453270479, "sample_id": "CGGA_831", "scope": "external_cgga", "seed": 42, "true_idh_mutant": 0}
+{"predicted_idh_mutant": 0, "probability_idh_mutant": 0.1975524375710553, "sample_id": "CGGA_D53", "scope": "external_cgga", "seed": 42, "true_idh_mutant": 0}
+{"predicted_idh_mutant": 0, "probability_idh_mutant": 0.3963529653055601, "sample_id": "CGGA_P5", "scope": "external_cgga", "seed": 42, "true_idh_mutant": 1}

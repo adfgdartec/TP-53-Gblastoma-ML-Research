@@ -1,0 +1,1066 @@
+{
+  "ablation_design": "one_variable_at_a_time",
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "backbone_scope": {
+    "backbones": [
+      "scGPT"
+    ],
+    "branch": "phase1_scgpt_only",
+    "estimated_scgpt_gpu_seconds": 1233171.3541230613,
+    "reason": "Measured scGPT matrix estimate 1233171.354s exceeds budget 0.000s"
+  },
+  "blocked_runs": 0,
+  "checkpointing": {
+    "enabled": true,
+    "gene_progress_file": "ranking_checkpoint.jsonl",
+    "manifest_update": "after_each_arm_seed",
+    "resume_policy": "same run_id, config fingerprint, seed, fold, backbone, and ablation",
+    "status_file": "checkpoint_status.json"
+  },
+  "completed_runs": 12,
+  "config_hash": "f5ed154f495a93a76fd3fe1fab6751dfb3baf1cbbf4693ffaaacbb502b303c0f",
+  "configured_seeds": [
+    17,
+    42,
+    101
+  ],
+  "publication_ready": false,
+  "runs": [
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "all_on",
+        "validator": true
+      },
+      "analysis_scope": "pilot_feasibility_not_full_cohort",
+      "artifacts": {
+        "embeddings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-all_on/embeddings.npz",
+        "predictions": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-all_on/predictions.jsonl",
+        "rankings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-all_on/rankings.jsonl"
+      },
+      "backbone": "scGPT",
+      "execution_version": "exact_cpu_cuda_v2",
+      "metrics": {
+        "balanced_accuracy": 0.2,
+        "macro_f1": 0.18495399521961498
+      },
+      "n_final_mask_genes": 2,
+      "n_input_genes": 8,
+      "n_ranked_genes": 8,
+      "provenance": {
+        "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+        "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+      },
+      "publication_ready": false,
+      "ranked_states": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "resume_fingerprint": "1f341372b19a00b69a93872d53fa3b13763f123c00fca7bb4f2ed10635ac0654",
+      "run_id": "week3-scgpt-seed17-all_on",
+      "scoring_version": "crn_v2_full_dropout_bucketed_encoder",
+      "seed": 17,
+      "status": "completed",
+      "timing": {
+        "mc_compute_multiplier": 17.582061932134007,
+        "wall_seconds": 37.070757333000074
+      },
+      "validator_audit": {
+        "bucket_counts": {
+          "abstain": 2,
+          "data_deficient": 124,
+          "destabilizing_driver": 1,
+          "functional_driver": 1,
+          "unconfirmed": 0
+        },
+        "candidate_genes_without_outcome": [],
+        "candidate_limit": null,
+        "candidate_rows": 128,
+        "candidate_unique_genes": 128,
+        "confirmed_gene_count": 2,
+        "confirmed_genes": [
+          "IDH1",
+          "TP53"
+        ],
+        "evidence_blockers": [],
+        "evidence_ready": true,
+        "invalid_outcomes": [],
+        "minimum_confirmed_genes": 2,
+        "outcome_genes_without_candidate": [],
+        "reason_counts": {
+          "four-gene pilot gate outcome with incomplete publication provenance": 4,
+          "no independent protein evidence supplied for this pilot marker": 124
+        },
+        "source_reports": [
+          "data/pilot/three_day/four_gene_gate.json"
+        ],
+        "source_scientifically_complete": false,
+        "source_statuses": [
+          "blocked"
+        ],
+        "stage34_invoked": true,
+        "status": "complete",
+        "validator_rows": 128,
+        "validator_unique_genes": 128
+      }
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "all_on",
+        "validator": true
+      },
+      "analysis_scope": "pilot_feasibility_not_full_cohort",
+      "artifacts": {
+        "embeddings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-all_on/embeddings.npz",
+        "predictions": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-all_on/predictions.jsonl",
+        "rankings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-all_on/rankings.jsonl"
+      },
+      "backbone": "scGPT",
+      "execution_version": "exact_cpu_cuda_v2",
+      "metrics": {
+        "balanced_accuracy": 0.21666666666666667,
+        "macro_f1": 0.20259156874195944
+      },
+      "n_final_mask_genes": 2,
+      "n_input_genes": 8,
+      "n_ranked_genes": 8,
+      "provenance": {
+        "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+        "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+      },
+      "publication_ready": false,
+      "ranked_states": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "resume_fingerprint": "c7b35c1f3840ec1266494c0fd87a57869059a00317f39486c0be72f96e8e8923",
+      "run_id": "week3-scgpt-seed42-all_on",
+      "scoring_version": "crn_v2_full_dropout_bucketed_encoder",
+      "seed": 42,
+      "status": "completed",
+      "timing": {
+        "mc_compute_multiplier": 19.775103923617692,
+        "wall_seconds": 38.051578500002506
+      },
+      "validator_audit": {
+        "bucket_counts": {
+          "abstain": 2,
+          "data_deficient": 124,
+          "destabilizing_driver": 1,
+          "functional_driver": 1,
+          "unconfirmed": 0
+        },
+        "candidate_genes_without_outcome": [],
+        "candidate_limit": null,
+        "candidate_rows": 128,
+        "candidate_unique_genes": 128,
+        "confirmed_gene_count": 2,
+        "confirmed_genes": [
+          "IDH1",
+          "TP53"
+        ],
+        "evidence_blockers": [],
+        "evidence_ready": true,
+        "invalid_outcomes": [],
+        "minimum_confirmed_genes": 2,
+        "outcome_genes_without_candidate": [],
+        "reason_counts": {
+          "four-gene pilot gate outcome with incomplete publication provenance": 4,
+          "no independent protein evidence supplied for this pilot marker": 124
+        },
+        "source_reports": [
+          "data/pilot/three_day/four_gene_gate.json"
+        ],
+        "source_scientifically_complete": false,
+        "source_statuses": [
+          "blocked"
+        ],
+        "stage34_invoked": true,
+        "status": "complete",
+        "validator_rows": 128,
+        "validator_unique_genes": 128
+      }
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "all_on",
+        "validator": true
+      },
+      "analysis_scope": "pilot_feasibility_not_full_cohort",
+      "artifacts": {
+        "embeddings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-all_on/embeddings.npz",
+        "predictions": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-all_on/predictions.jsonl",
+        "rankings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-all_on/rankings.jsonl"
+      },
+      "backbone": "scGPT",
+      "execution_version": "exact_cpu_cuda_v2",
+      "metrics": {
+        "balanced_accuracy": 0.24166666666666664,
+        "macro_f1": 0.22984639318557704
+      },
+      "n_final_mask_genes": 2,
+      "n_input_genes": 8,
+      "n_ranked_genes": 8,
+      "provenance": {
+        "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+        "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+      },
+      "publication_ready": false,
+      "ranked_states": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "resume_fingerprint": "4379eb7b362019052e7ba66ea254646dadabcd9f7fc6e6200bf0c89390bd23f4",
+      "run_id": "week3-scgpt-seed101-all_on",
+      "scoring_version": "crn_v2_full_dropout_bucketed_encoder",
+      "seed": 101,
+      "status": "completed",
+      "timing": {
+        "mc_compute_multiplier": 20.415155904950346,
+        "wall_seconds": 38.240571665999596
+      },
+      "validator_audit": {
+        "bucket_counts": {
+          "abstain": 2,
+          "data_deficient": 124,
+          "destabilizing_driver": 1,
+          "functional_driver": 1,
+          "unconfirmed": 0
+        },
+        "candidate_genes_without_outcome": [],
+        "candidate_limit": null,
+        "candidate_rows": 128,
+        "candidate_unique_genes": 128,
+        "confirmed_gene_count": 2,
+        "confirmed_genes": [
+          "IDH1",
+          "TP53"
+        ],
+        "evidence_blockers": [],
+        "evidence_ready": true,
+        "invalid_outcomes": [],
+        "minimum_confirmed_genes": 2,
+        "outcome_genes_without_candidate": [],
+        "reason_counts": {
+          "four-gene pilot gate outcome with incomplete publication provenance": 4,
+          "no independent protein evidence supplied for this pilot marker": 124
+        },
+        "source_reports": [
+          "data/pilot/three_day/four_gene_gate.json"
+        ],
+        "source_scientifically_complete": false,
+        "source_statuses": [
+          "blocked"
+        ],
+        "stage34_invoked": true,
+        "status": "complete",
+        "validator_rows": 128,
+        "validator_unique_genes": 128
+      }
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "validator_off",
+        "validator": false
+      },
+      "analysis_scope": "pilot_feasibility_not_full_cohort",
+      "artifacts": {
+        "embeddings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-validator_off/embeddings.npz",
+        "predictions": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-validator_off/predictions.jsonl",
+        "rankings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-validator_off/rankings.jsonl"
+      },
+      "backbone": "scGPT",
+      "execution_version": "exact_cpu_cuda_v2",
+      "metrics": {
+        "balanced_accuracy": 0.5249999999999999,
+        "macro_f1": 0.5233766233766234
+      },
+      "n_final_mask_genes": 128,
+      "n_input_genes": 137,
+      "n_ranked_genes": 512,
+      "provenance": {
+        "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+        "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+      },
+      "publication_ready": false,
+      "ranked_states": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "resume_fingerprint": "a82657c1999c89fb369f6d1d2701fb27f26810ae730634f06a7a548ff2f1d036",
+      "run_id": "week3-scgpt-seed17-validator_off",
+      "scoring_version": "crn_v2_full_dropout_bucketed_encoder",
+      "seed": 17,
+      "status": "completed",
+      "timing": {
+        "mc_compute_multiplier": 19.39822134426524,
+        "wall_seconds": 5554.8973288749985
+      },
+      "validator_audit": {
+        "bucket_counts": {
+          "abstain": 2,
+          "data_deficient": 124,
+          "destabilizing_driver": 1,
+          "functional_driver": 1,
+          "unconfirmed": 0
+        },
+        "candidate_genes_without_outcome": [],
+        "candidate_limit": null,
+        "candidate_rows": 128,
+        "candidate_unique_genes": 128,
+        "confirmed_gene_count": 2,
+        "confirmed_genes": [
+          "IDH1",
+          "TP53"
+        ],
+        "evidence_blockers": [],
+        "evidence_ready": true,
+        "invalid_outcomes": [],
+        "minimum_confirmed_genes": 2,
+        "outcome_genes_without_candidate": [],
+        "reason_counts": {
+          "four-gene pilot gate outcome with incomplete publication provenance": 4,
+          "no independent protein evidence supplied for this pilot marker": 124
+        },
+        "source_reports": [
+          "data/pilot/three_day/four_gene_gate.json"
+        ],
+        "source_scientifically_complete": false,
+        "source_statuses": [
+          "blocked"
+        ],
+        "stage34_invoked": true,
+        "status": "complete",
+        "validator_rows": 128,
+        "validator_unique_genes": 128
+      }
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "validator_off",
+        "validator": false
+      },
+      "analysis_scope": "pilot_feasibility_not_full_cohort",
+      "artifacts": {
+        "embeddings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-validator_off/embeddings.npz",
+        "predictions": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-validator_off/predictions.jsonl",
+        "rankings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-validator_off/rankings.jsonl"
+      },
+      "backbone": "scGPT",
+      "execution_version": "exact_cpu_cuda_v2",
+      "metrics": {
+        "balanced_accuracy": 0.5166666666666666,
+        "macro_f1": 0.513073719652667
+      },
+      "n_final_mask_genes": 128,
+      "n_input_genes": 137,
+      "n_ranked_genes": 512,
+      "provenance": {
+        "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+        "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+      },
+      "publication_ready": false,
+      "ranked_states": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "resume_fingerprint": "7d3ff195c3cd8d4a8f52754d28dd7bc2ecdf9ac70f853859ffd572482dfc21e9",
+      "run_id": "week3-scgpt-seed42-validator_off",
+      "scoring_version": "crn_v2_full_dropout_bucketed_encoder",
+      "seed": 42,
+      "status": "completed",
+      "timing": {
+        "mc_compute_multiplier": 18.015207756644454,
+        "wall_seconds": 5365.1756305409945
+      },
+      "validator_audit": {
+        "bucket_counts": {
+          "abstain": 2,
+          "data_deficient": 124,
+          "destabilizing_driver": 1,
+          "functional_driver": 1,
+          "unconfirmed": 0
+        },
+        "candidate_genes_without_outcome": [],
+        "candidate_limit": null,
+        "candidate_rows": 128,
+        "candidate_unique_genes": 128,
+        "confirmed_gene_count": 2,
+        "confirmed_genes": [
+          "IDH1",
+          "TP53"
+        ],
+        "evidence_blockers": [],
+        "evidence_ready": true,
+        "invalid_outcomes": [],
+        "minimum_confirmed_genes": 2,
+        "outcome_genes_without_candidate": [],
+        "reason_counts": {
+          "four-gene pilot gate outcome with incomplete publication provenance": 4,
+          "no independent protein evidence supplied for this pilot marker": 124
+        },
+        "source_reports": [
+          "data/pilot/three_day/four_gene_gate.json"
+        ],
+        "source_scientifically_complete": false,
+        "source_statuses": [
+          "blocked"
+        ],
+        "stage34_invoked": true,
+        "status": "complete",
+        "validator_rows": 128,
+        "validator_unique_genes": 128
+      }
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "validator_off",
+        "validator": false
+      },
+      "analysis_scope": "pilot_feasibility_not_full_cohort",
+      "artifacts": {
+        "embeddings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-validator_off/embeddings.npz",
+        "predictions": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-validator_off/predictions.jsonl",
+        "rankings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-validator_off/rankings.jsonl"
+      },
+      "backbone": "scGPT",
+      "execution_version": "exact_cpu_cuda_v2",
+      "metrics": {
+        "balanced_accuracy": 0.5583333333333333,
+        "macro_f1": 0.5543831168831168
+      },
+      "n_final_mask_genes": 128,
+      "n_input_genes": 137,
+      "n_ranked_genes": 512,
+      "provenance": {
+        "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+        "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+      },
+      "publication_ready": false,
+      "ranked_states": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "resume_fingerprint": "8d88f08808f7a46809f0036b28811af0d31f2fbf2fa7eb96534d42ea75707ab5",
+      "run_id": "week3-scgpt-seed101-validator_off",
+      "scoring_version": "crn_v2_full_dropout_bucketed_encoder",
+      "seed": 101,
+      "status": "completed",
+      "timing": {
+        "mc_compute_multiplier": 17.886631688857378,
+        "wall_seconds": 5380.837755332992
+      },
+      "validator_audit": {
+        "bucket_counts": {
+          "abstain": 2,
+          "data_deficient": 124,
+          "destabilizing_driver": 1,
+          "functional_driver": 1,
+          "unconfirmed": 0
+        },
+        "candidate_genes_without_outcome": [],
+        "candidate_limit": null,
+        "candidate_rows": 128,
+        "candidate_unique_genes": 128,
+        "confirmed_gene_count": 2,
+        "confirmed_genes": [
+          "IDH1",
+          "TP53"
+        ],
+        "evidence_blockers": [],
+        "evidence_ready": true,
+        "invalid_outcomes": [],
+        "minimum_confirmed_genes": 2,
+        "outcome_genes_without_candidate": [],
+        "reason_counts": {
+          "four-gene pilot gate outcome with incomplete publication provenance": 4,
+          "no independent protein evidence supplied for this pilot marker": 124
+        },
+        "source_reports": [
+          "data/pilot/three_day/four_gene_gate.json"
+        ],
+        "source_scientifically_complete": false,
+        "source_statuses": [
+          "blocked"
+        ],
+        "stage34_invoked": true,
+        "status": "complete",
+        "validator_rows": 128,
+        "validator_unique_genes": 128
+      }
+    },
+    {
+      "ablation": {
+        "grn": false,
+        "mc_dropout": true,
+        "name": "grn_off",
+        "validator": true
+      },
+      "analysis_scope": "pilot_feasibility_not_full_cohort",
+      "artifacts": {
+        "embeddings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-grn_off/embeddings.npz",
+        "predictions": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-grn_off/predictions.jsonl",
+        "rankings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-grn_off/rankings.jsonl"
+      },
+      "backbone": "scGPT",
+      "execution_version": "exact_cpu_cuda_v2",
+      "metrics": {
+        "balanced_accuracy": 0.23333333333333334,
+        "macro_f1": 0.20967987378379743
+      },
+      "n_final_mask_genes": 2,
+      "n_input_genes": 2,
+      "n_ranked_genes": 8,
+      "provenance": {
+        "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+        "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+      },
+      "publication_ready": false,
+      "ranked_states": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "resume_fingerprint": "26478a06537dcbf8a2eae148138816df34fdad2b6c0909d7d5d5935a13cc1c70",
+      "run_id": "week3-scgpt-seed17-grn_off",
+      "scoring_version": "crn_v2_full_dropout_bucketed_encoder",
+      "seed": 17,
+      "status": "completed",
+      "timing": {
+        "mc_compute_multiplier": 21.410314060583957,
+        "wall_seconds": 20.87267216699547
+      },
+      "validator_audit": {
+        "bucket_counts": {
+          "abstain": 2,
+          "data_deficient": 124,
+          "destabilizing_driver": 1,
+          "functional_driver": 1,
+          "unconfirmed": 0
+        },
+        "candidate_genes_without_outcome": [],
+        "candidate_limit": null,
+        "candidate_rows": 128,
+        "candidate_unique_genes": 128,
+        "confirmed_gene_count": 2,
+        "confirmed_genes": [
+          "IDH1",
+          "TP53"
+        ],
+        "evidence_blockers": [],
+        "evidence_ready": true,
+        "invalid_outcomes": [],
+        "minimum_confirmed_genes": 2,
+        "outcome_genes_without_candidate": [],
+        "reason_counts": {
+          "four-gene pilot gate outcome with incomplete publication provenance": 4,
+          "no independent protein evidence supplied for this pilot marker": 124
+        },
+        "source_reports": [
+          "data/pilot/three_day/four_gene_gate.json"
+        ],
+        "source_scientifically_complete": false,
+        "source_statuses": [
+          "blocked"
+        ],
+        "stage34_invoked": true,
+        "status": "complete",
+        "validator_rows": 128,
+        "validator_unique_genes": 128
+      }
+    },
+    {
+      "ablation": {
+        "grn": false,
+        "mc_dropout": true,
+        "name": "grn_off",
+        "validator": true
+      },
+      "analysis_scope": "pilot_feasibility_not_full_cohort",
+      "artifacts": {
+        "embeddings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-grn_off/embeddings.npz",
+        "predictions": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-grn_off/predictions.jsonl",
+        "rankings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-grn_off/rankings.jsonl"
+      },
+      "backbone": "scGPT",
+      "execution_version": "exact_cpu_cuda_v2",
+      "metrics": {
+        "balanced_accuracy": 0.23333333333333334,
+        "macro_f1": 0.20967987378379743
+      },
+      "n_final_mask_genes": 2,
+      "n_input_genes": 2,
+      "n_ranked_genes": 8,
+      "provenance": {
+        "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+        "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+      },
+      "publication_ready": false,
+      "ranked_states": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "resume_fingerprint": "3c17c3a9b4b1ac6f467ee1e927ca3e1e22ea7138e292824a195e2f0003fdd5e6",
+      "run_id": "week3-scgpt-seed42-grn_off",
+      "scoring_version": "crn_v2_full_dropout_bucketed_encoder",
+      "seed": 42,
+      "status": "completed",
+      "timing": {
+        "mc_compute_multiplier": 20.846958020855922,
+        "wall_seconds": 20.543996666994644
+      },
+      "validator_audit": {
+        "bucket_counts": {
+          "abstain": 2,
+          "data_deficient": 124,
+          "destabilizing_driver": 1,
+          "functional_driver": 1,
+          "unconfirmed": 0
+        },
+        "candidate_genes_without_outcome": [],
+        "candidate_limit": null,
+        "candidate_rows": 128,
+        "candidate_unique_genes": 128,
+        "confirmed_gene_count": 2,
+        "confirmed_genes": [
+          "IDH1",
+          "TP53"
+        ],
+        "evidence_blockers": [],
+        "evidence_ready": true,
+        "invalid_outcomes": [],
+        "minimum_confirmed_genes": 2,
+        "outcome_genes_without_candidate": [],
+        "reason_counts": {
+          "four-gene pilot gate outcome with incomplete publication provenance": 4,
+          "no independent protein evidence supplied for this pilot marker": 124
+        },
+        "source_reports": [
+          "data/pilot/three_day/four_gene_gate.json"
+        ],
+        "source_scientifically_complete": false,
+        "source_statuses": [
+          "blocked"
+        ],
+        "stage34_invoked": true,
+        "status": "complete",
+        "validator_rows": 128,
+        "validator_unique_genes": 128
+      }
+    },
+    {
+      "ablation": {
+        "grn": false,
+        "mc_dropout": true,
+        "name": "grn_off",
+        "validator": true
+      },
+      "analysis_scope": "pilot_feasibility_not_full_cohort",
+      "artifacts": {
+        "embeddings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-grn_off/embeddings.npz",
+        "predictions": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-grn_off/predictions.jsonl",
+        "rankings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-grn_off/rankings.jsonl"
+      },
+      "backbone": "scGPT",
+      "execution_version": "exact_cpu_cuda_v2",
+      "metrics": {
+        "balanced_accuracy": 0.23333333333333334,
+        "macro_f1": 0.20967987378379743
+      },
+      "n_final_mask_genes": 2,
+      "n_input_genes": 2,
+      "n_ranked_genes": 8,
+      "provenance": {
+        "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+        "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+      },
+      "publication_ready": false,
+      "ranked_states": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "resume_fingerprint": "5305ecdab06ea3a1295c2b13517a0df947616ee50cb837388dce11ca80b653cc",
+      "run_id": "week3-scgpt-seed101-grn_off",
+      "scoring_version": "crn_v2_full_dropout_bucketed_encoder",
+      "seed": 101,
+      "status": "completed",
+      "timing": {
+        "mc_compute_multiplier": 19.450568205830816,
+        "wall_seconds": 20.566613708011573
+      },
+      "validator_audit": {
+        "bucket_counts": {
+          "abstain": 2,
+          "data_deficient": 124,
+          "destabilizing_driver": 1,
+          "functional_driver": 1,
+          "unconfirmed": 0
+        },
+        "candidate_genes_without_outcome": [],
+        "candidate_limit": null,
+        "candidate_rows": 128,
+        "candidate_unique_genes": 128,
+        "confirmed_gene_count": 2,
+        "confirmed_genes": [
+          "IDH1",
+          "TP53"
+        ],
+        "evidence_blockers": [],
+        "evidence_ready": true,
+        "invalid_outcomes": [],
+        "minimum_confirmed_genes": 2,
+        "outcome_genes_without_candidate": [],
+        "reason_counts": {
+          "four-gene pilot gate outcome with incomplete publication provenance": 4,
+          "no independent protein evidence supplied for this pilot marker": 124
+        },
+        "source_reports": [
+          "data/pilot/three_day/four_gene_gate.json"
+        ],
+        "source_scientifically_complete": false,
+        "source_statuses": [
+          "blocked"
+        ],
+        "stage34_invoked": true,
+        "status": "complete",
+        "validator_rows": 128,
+        "validator_unique_genes": 128
+      }
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": false,
+        "name": "mc_dropout_off",
+        "validator": true
+      },
+      "analysis_scope": "pilot_feasibility_not_full_cohort",
+      "artifacts": {
+        "embeddings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-mc_dropout_off/embeddings.npz",
+        "predictions": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-mc_dropout_off/predictions.jsonl",
+        "rankings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-mc_dropout_off/rankings.jsonl"
+      },
+      "backbone": "scGPT",
+      "execution_version": "exact_cpu_cuda_v2",
+      "metrics": {
+        "balanced_accuracy": 0.23333333333333334,
+        "macro_f1": 0.22439056572653798
+      },
+      "n_final_mask_genes": 2,
+      "n_input_genes": 8,
+      "n_ranked_genes": 8,
+      "provenance": {
+        "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+        "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+      },
+      "publication_ready": false,
+      "ranked_states": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "resume_fingerprint": "17ef6babc464a2d982b36e9a32b6e3920a2b7902b1710f3b4c12db18f8958305",
+      "run_id": "week3-scgpt-seed17-mc_dropout_off",
+      "scoring_version": "crn_v2_full_dropout_bucketed_encoder",
+      "seed": 17,
+      "status": "completed",
+      "timing": {
+        "mc_compute_multiplier": null,
+        "wall_seconds": 1.662764207998407
+      },
+      "validator_audit": {
+        "bucket_counts": {
+          "abstain": 2,
+          "data_deficient": 124,
+          "destabilizing_driver": 1,
+          "functional_driver": 1,
+          "unconfirmed": 0
+        },
+        "candidate_genes_without_outcome": [],
+        "candidate_limit": null,
+        "candidate_rows": 128,
+        "candidate_unique_genes": 128,
+        "confirmed_gene_count": 2,
+        "confirmed_genes": [
+          "IDH1",
+          "TP53"
+        ],
+        "evidence_blockers": [],
+        "evidence_ready": true,
+        "invalid_outcomes": [],
+        "minimum_confirmed_genes": 2,
+        "outcome_genes_without_candidate": [],
+        "reason_counts": {
+          "four-gene pilot gate outcome with incomplete publication provenance": 4,
+          "no independent protein evidence supplied for this pilot marker": 124
+        },
+        "source_reports": [
+          "data/pilot/three_day/four_gene_gate.json"
+        ],
+        "source_scientifically_complete": false,
+        "source_statuses": [
+          "blocked"
+        ],
+        "stage34_invoked": true,
+        "status": "complete",
+        "validator_rows": 128,
+        "validator_unique_genes": 128
+      }
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": false,
+        "name": "mc_dropout_off",
+        "validator": true
+      },
+      "analysis_scope": "pilot_feasibility_not_full_cohort",
+      "artifacts": {
+        "embeddings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-mc_dropout_off/embeddings.npz",
+        "predictions": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-mc_dropout_off/predictions.jsonl",
+        "rankings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-mc_dropout_off/rankings.jsonl"
+      },
+      "backbone": "scGPT",
+      "execution_version": "exact_cpu_cuda_v2",
+      "metrics": {
+        "balanced_accuracy": 0.23333333333333334,
+        "macro_f1": 0.22439056572653798
+      },
+      "n_final_mask_genes": 2,
+      "n_input_genes": 8,
+      "n_ranked_genes": 8,
+      "provenance": {
+        "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+        "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+      },
+      "publication_ready": false,
+      "ranked_states": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "resume_fingerprint": "7959abc733865b5cebce39cbd81d42e2b66b3ae36c17eaef30b95e4986de9da7",
+      "run_id": "week3-scgpt-seed42-mc_dropout_off",
+      "scoring_version": "crn_v2_full_dropout_bucketed_encoder",
+      "seed": 42,
+      "status": "completed",
+      "timing": {
+        "mc_compute_multiplier": null,
+        "wall_seconds": 1.8279512080043787
+      },
+      "validator_audit": {
+        "bucket_counts": {
+          "abstain": 2,
+          "data_deficient": 124,
+          "destabilizing_driver": 1,
+          "functional_driver": 1,
+          "unconfirmed": 0
+        },
+        "candidate_genes_without_outcome": [],
+        "candidate_limit": null,
+        "candidate_rows": 128,
+        "candidate_unique_genes": 128,
+        "confirmed_gene_count": 2,
+        "confirmed_genes": [
+          "IDH1",
+          "TP53"
+        ],
+        "evidence_blockers": [],
+        "evidence_ready": true,
+        "invalid_outcomes": [],
+        "minimum_confirmed_genes": 2,
+        "outcome_genes_without_candidate": [],
+        "reason_counts": {
+          "four-gene pilot gate outcome with incomplete publication provenance": 4,
+          "no independent protein evidence supplied for this pilot marker": 124
+        },
+        "source_reports": [
+          "data/pilot/three_day/four_gene_gate.json"
+        ],
+        "source_scientifically_complete": false,
+        "source_statuses": [
+          "blocked"
+        ],
+        "stage34_invoked": true,
+        "status": "complete",
+        "validator_rows": 128,
+        "validator_unique_genes": 128
+      }
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": false,
+        "name": "mc_dropout_off",
+        "validator": true
+      },
+      "analysis_scope": "pilot_feasibility_not_full_cohort",
+      "artifacts": {
+        "embeddings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-mc_dropout_off/embeddings.npz",
+        "predictions": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-mc_dropout_off/predictions.jsonl",
+        "rankings": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-mc_dropout_off/rankings.jsonl"
+      },
+      "backbone": "scGPT",
+      "execution_version": "exact_cpu_cuda_v2",
+      "metrics": {
+        "balanced_accuracy": 0.23333333333333334,
+        "macro_f1": 0.22439056572653798
+      },
+      "n_final_mask_genes": 2,
+      "n_input_genes": 8,
+      "n_ranked_genes": 8,
+      "provenance": {
+        "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+        "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+      },
+      "publication_ready": false,
+      "ranked_states": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "resume_fingerprint": "d0899a84e146dfb68f3bcc5b9945be589b427d4fc82a1f0e6ea915c1cda349d6",
+      "run_id": "week3-scgpt-seed101-mc_dropout_off",
+      "scoring_version": "crn_v2_full_dropout_bucketed_encoder",
+      "seed": 101,
+      "status": "completed",
+      "timing": {
+        "mc_compute_multiplier": null,
+        "wall_seconds": 1.679579207993811
+      },
+      "validator_audit": {
+        "bucket_counts": {
+          "abstain": 2,
+          "data_deficient": 124,
+          "destabilizing_driver": 1,
+          "functional_driver": 1,
+          "unconfirmed": 0
+        },
+        "candidate_genes_without_outcome": [],
+        "candidate_limit": null,
+        "candidate_rows": 128,
+        "candidate_unique_genes": 128,
+        "confirmed_gene_count": 2,
+        "confirmed_genes": [
+          "IDH1",
+          "TP53"
+        ],
+        "evidence_blockers": [],
+        "evidence_ready": true,
+        "invalid_outcomes": [],
+        "minimum_confirmed_genes": 2,
+        "outcome_genes_without_candidate": [],
+        "reason_counts": {
+          "four-gene pilot gate outcome with incomplete publication provenance": 4,
+          "no independent protein evidence supplied for this pilot marker": 124
+        },
+        "source_reports": [
+          "data/pilot/three_day/four_gene_gate.json"
+        ],
+        "source_scientifically_complete": false,
+        "source_statuses": [
+          "blocked"
+        ],
+        "stage34_invoked": true,
+        "status": "complete",
+        "validator_rows": 128,
+        "validator_unique_genes": 128
+      }
+    }
+  ],
+  "scientific_guidelines": [
+    "Use the same patient fold and the same seeds for every ablation.",
+    "Change exactly one of validator, GRN, or MC dropout at a time.",
+    "Fit probes on training patients only; never use test patients for fitting or ranking.",
+    "MC dropout must stay active for 20-50 passes and report mean, variance, and timing.",
+    "Do not report synthetic fixtures, blocked runs, or CPU smoke timing as scientific results.",
+    "Use CellFM and Geneformer only when measured scGPT timing fits the compute budget.",
+    "Keep checkpoint, vocabulary, split, config, seed, and evidence provenance with outputs."
+  ],
+  "seeds": [
+    17,
+    42,
+    101
+  ],
+  "selected_ablations": [
+    "all_on",
+    "validator_off",
+    "grn_off",
+    "mc_dropout_off"
+  ],
+  "status": "completed",
+  "validator_audit": {
+    "bucket_counts": {
+      "abstain": 2,
+      "data_deficient": 124,
+      "destabilizing_driver": 1,
+      "functional_driver": 1,
+      "unconfirmed": 0
+    },
+    "candidate_genes_without_outcome": [],
+    "candidate_limit": null,
+    "candidate_rows": 128,
+    "candidate_unique_genes": 128,
+    "confirmed_gene_count": 2,
+    "confirmed_genes": [
+      "IDH1",
+      "TP53"
+    ],
+    "evidence_blockers": [],
+    "evidence_ready": true,
+    "invalid_outcomes": [],
+    "minimum_confirmed_genes": 2,
+    "outcome_genes_without_candidate": [],
+    "reason_counts": {
+      "four-gene pilot gate outcome with incomplete publication provenance": 4,
+      "no independent protein evidence supplied for this pilot marker": 124
+    },
+    "source_reports": [
+      "data/pilot/three_day/four_gene_gate.json"
+    ],
+    "source_scientifically_complete": false,
+    "source_statuses": [
+      "blocked"
+    ],
+    "stage34_invoked": true,
+    "status": "complete",
+    "validator_rows": 128,
+    "validator_unique_genes": 128
+  },
+  "worker_scope": {
+    "full_scgpt_run_count": 12,
+    "is_partial": false,
+    "selected_run_count": 12
+  }
+}

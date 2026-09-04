@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import inspect
 import json
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
@@ -86,6 +87,15 @@ def _truncate_and_pad(
     return output_ids, output_values
 
 
+@dataclass(frozen=True)
+class PreparedScGPTBatch:
+    """GPU-resident model tensors reused across stochastic forward passes."""
+
+    src: Any
+    expression: Any
+    padding: Any
+
+
 class OfficialScGPTRunner:
     """Numpy-facing callable around a loaded official scGPT model."""
 
@@ -113,21 +123,31 @@ class OfficialScGPTRunner:
     def modules(self) -> Any:
         return self.model.modules()
 
-    def __call__(self, **kwargs: Any) -> dict[str, np.ndarray[Any, Any]]:
+    def prepare_inference_batch(
+        self,
+        *,
+        gene_ids: np.ndarray[Any, Any],
+        values: np.ndarray[Any, Any],
+        token_length: int | None = None,
+    ) -> PreparedScGPTBatch:
+        """Tokenize once and retain the immutable tensors on the run device."""
         import torch
 
-        gene_ids = np.asarray(kwargs["gene_ids"], dtype=np.int64)
-        raw_values = np.asarray(kwargs["values"], dtype=np.float32)
+        gene_ids = np.asarray(gene_ids, dtype=np.int64)
+        raw_values = np.asarray(values, dtype=np.float32)
         if self.value_transform == "rank_bin":
             values = _rank_bin(raw_values, self.n_input_bins)
         elif self.value_transform != "none":
             raise AdapterError(f"Unsupported scGPT value_transform: {self.value_transform}")
         if self.token_length is not None:
+            effective_length = self.token_length
+            if token_length is not None:
+                effective_length = max(2, min(effective_length, int(token_length)))
             gene_ids, values = _truncate_and_pad(
                 gene_ids,
                 raw_values,
                 values,
-                token_length=self.token_length,
+                token_length=effective_length,
                 cls_id=self.cls_id,
                 pad_id=self.pad_id,
                 pad_value=self.pad_value,
@@ -140,7 +160,60 @@ class OfficialScGPTRunner:
         src = torch.as_tensor(gene_ids, device=self.device)
         expression = torch.as_tensor(values, device=self.device)
         padding = src.eq(self.pad_id)
-        precision = str(kwargs.get("precision", "float32"))
+        return PreparedScGPTBatch(src=src, expression=expression, padding=padding)
+
+    def infer_prepared_batch(
+        self, prepared: PreparedScGPTBatch, *, precision: str = "float32"
+    ) -> dict[str, np.ndarray[Any, Any]]:
+        """Run only the encoder/cell-embedding path from cached tensors."""
+        import torch
+
+        dtype = {
+            "float32": torch.float32,
+            "float16": torch.float16,
+            "bfloat16": torch.bfloat16,
+        }[precision]
+        autocast_enabled = self.device.startswith("cuda") and precision != "float32"
+        with (
+            torch.inference_mode(),
+            torch.autocast(device_type="cuda", dtype=dtype, enabled=autocast_enabled),
+        ):
+            encode = getattr(self.model, "_encode", None)
+            get_cell_embedding = getattr(self.model, "_get_cell_emb_from_layer", None)
+            if callable(encode) and callable(get_cell_embedding):
+                encoded = encode(prepared.src, prepared.expression, prepared.padding)
+                embedding = get_cell_embedding(encoded, prepared.expression)
+            else:
+                result = self.model(
+                    prepared.src,
+                    prepared.expression,
+                    src_key_padding_mask=prepared.padding,
+                    CLS=False,
+                    CCE=False,
+                    MVC=False,
+                    ECS=False,
+                    do_sample=False,
+                )
+                embedding = result["cell_emb"] if isinstance(result, dict) else result
+        return {"cell_emb": embedding.detach().float().cpu().numpy()}
+
+    @staticmethod
+    def repeat_prepared_batch(prepared: PreparedScGPTBatch, repeats: int) -> PreparedScGPTBatch:
+        """Stack independent MC replicas while preserving pass-major order."""
+        if repeats < 1:
+            raise AdapterError("MC repeat count must be positive")
+        return PreparedScGPTBatch(
+            src=prepared.src.repeat((repeats, 1)),
+            expression=prepared.expression.repeat((repeats, 1)),
+            padding=prepared.padding.repeat((repeats, 1)),
+        )
+
+    def infer_prepared_batch_reference(
+        self, prepared: PreparedScGPTBatch, *, precision: str = "float32"
+    ) -> dict[str, np.ndarray[Any, Any]]:
+        """Reference public-forward path used by the compute equivalence gate."""
+        import torch
+
         dtype = {
             "float32": torch.float32,
             "float16": torch.float16,
@@ -152,9 +225,9 @@ class OfficialScGPTRunner:
             torch.autocast(device_type="cuda", dtype=dtype, enabled=autocast_enabled),
         ):
             result = self.model(
-                src,
-                expression,
-                src_key_padding_mask=padding,
+                prepared.src,
+                prepared.expression,
+                src_key_padding_mask=prepared.padding,
                 CLS=False,
                 CCE=False,
                 MVC=False,
@@ -163,6 +236,16 @@ class OfficialScGPTRunner:
             )
         embedding = result["cell_emb"] if isinstance(result, dict) else result
         return {"cell_emb": embedding.detach().float().cpu().numpy()}
+
+    def __call__(self, **kwargs: Any) -> dict[str, np.ndarray[Any, Any]]:
+        prepared = self.prepare_inference_batch(
+            gene_ids=np.asarray(kwargs["gene_ids"], dtype=np.int64),
+            values=np.asarray(kwargs["values"], dtype=np.float32),
+            token_length=kwargs.get("token_length"),
+        )
+        return self.infer_prepared_batch(
+            prepared, precision=str(kwargs.get("precision", "float32"))
+        )
 
 
 def load_official_scgpt(
@@ -260,6 +343,16 @@ def load_official_scgpt(
         raise AdapterError(
             "Strict checkpoint loading found missing instantiated-model weights: "
             + ", ".join(strict_missing[:10])
+        )
+    if str(getattr(model, "cell_emb_style", "cls")) != "cls":
+        raise AdapterError(
+            "Length-bucketed exact inference requires the checkpoint CLS cell embedding"
+        )
+    if bool(getattr(model, "use_batch_labels", False)) or bool(
+        getattr(model, "domain_spec_batchnorm", False)
+    ):
+        raise AdapterError(
+            "This checkpoint requires batch labels/domain normalization that the frozen run does not supply"
         )
     model.to(device)
     model.eval()

@@ -1,0 +1,29 @@
+# Memory-conservative A100 20 GB benchmark profile.
+python: "3.11"
+modality: neftel
+data_source: local_h5ad
+cell_data_path: data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad
+patient_id_column: Sample
+gene_id_column: var_names
+gene_id_type: HGNC
+split_file: splits/combined_full_cohort_neftel_patient_splits.json
+fold: 0
+checkpoint_path: artifacts/models/scGPT_pancancer/best_model.pt
+vocabulary_path: artifacts/models/scGPT_pancancer/vocab.json
+model_args_path: artifacts/models/scGPT_pancancer/args.json
+checkpoint_strict: true
+output_path: results/compute/a100_20gb_scgpt_benchmark.json
+seed: 20260802
+batch_size: 64
+token_length: 1200
+precision: bfloat16
+warmup_iterations: 2
+benchmark_cells: 1000
+requested_device: cuda
+value_transform: rank_bin
+n_input_bins: 51
+use_fast_transformer: false
+required_special_tokens: [<pad>, <cls>, <eoc>]
+grn_edge_list_path: data/import_20260820/TP53 Dataset(preprocessed)/prior/grn_pilot_train_prior.csv
+mc_dropout_passes: 20
+mc_pass_group_size: 2

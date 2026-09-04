@@ -1,0 +1,63 @@
+{
+  "byte_identical_files": 3,
+  "candidate_count": 128,
+  "checked_files": 6,
+  "files": [
+    {
+      "byte_identical": true,
+      "differing_fields": [],
+      "file": "candidates.jsonl",
+      "frozen_sha256": "9039678a0d2a6c4c162e08ecfe96c451df4e539c4651f708eb9a4170ca0c920c",
+      "identical": true,
+      "rebuilt_sha256": "9039678a0d2a6c4c162e08ecfe96c451df4e539c4651f708eb9a4170ca0c920c"
+    },
+    {
+      "byte_identical": false,
+      "differing_fields": [
+        "source_report"
+      ],
+      "file": "validator_outcomes.jsonl",
+      "frozen_sha256": "963b5c014a65cbedf51a82d263c91eaf5712f594b4d8d4951263915c4131ce36",
+      "identical": false,
+      "rebuilt_sha256": "5f914939f84c274c91d71193e2ef71d1122a548319772b750d0aa896a66b5edf"
+    },
+    {
+      "byte_identical": true,
+      "differing_fields": [],
+      "file": "patient_splits.json",
+      "frozen_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+      "identical": true,
+      "rebuilt_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff"
+    },
+    {
+      "byte_identical": false,
+      "differing_fields": [
+        "publication_ready"
+      ],
+      "file": "stage34_records.jsonl",
+      "frozen_sha256": "f9014995677c6a0b18b9e9d0d41f80b263441d7eb5d4b77faa0511f6ff0c6402",
+      "identical": false,
+      "rebuilt_sha256": "9c98a47175aba53e29b40dbd2c84f286c37e8d86317b1059a6002bc5ae297a47"
+    },
+    {
+      "byte_identical": false,
+      "differing_fields": [],
+      "file": "four_gene_gate.json",
+      "frozen_sha256": "a5db47f95f48b5b3cdc0e2bcb3ecda87c57d4a1979ffd38080e54abc75d5f585",
+      "identical": true,
+      "rebuilt_sha256": "8c74d663bfe1098df2e3df2cf8fcedff00b71f7a78cd044d8ff62f309523af21"
+    },
+    {
+      "byte_identical": true,
+      "differing_fields": [],
+      "file": "neftel_9patient_600cell.h5ad",
+      "frozen_sha256": "1e7d6bf05910dde6ddbe117f4ee5482d66cd9a509ac2a2dbe82f7c4093dd6f96",
+      "identical": true,
+      "rebuilt_sha256": "1e7d6bf05910dde6ddbe117f4ee5482d66cd9a509ac2a2dbe82f7c4093dd6f96"
+    }
+  ],
+  "identical_files": 4,
+  "rebuild_exit_code": 0,
+  "seed": 17,
+  "status": "completed_with_blockers"
+}

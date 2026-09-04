@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run or explicitly block the fixed 1,000-cell scGPT benchmark."""
+"""Run or explicitly block the fixed-size scGPT compute benchmark."""
 
 from __future__ import annotations
 
@@ -30,6 +30,7 @@ def _load_yaml(path: Path) -> dict[str, Any]:
 
 def _blocked(config: dict[str, Any], reason: str) -> dict[str, Any]:
     return {
+        "benchmark_version": "dynamic_bucketed_encoder_v2",
         "status": "blocked",
         "reason": reason,
         "benchmark_cells": int(config.get("benchmark_cells", 1000)),
@@ -160,28 +161,92 @@ def run_benchmark(config: dict[str, Any]) -> dict[str, Any]:
     )
     import torch
 
+    if device == "cpu":
+        cpu_threads = int(config.get("cpu_threads", 1))
+        if cpu_threads < 1:
+            raise AdapterError("cpu_threads must be positive")
+        torch.set_num_threads(cpu_threads)
+    batch_size = int(config.get("batch_size", 32))
+    precision = str(config.get("precision", "float32"))
+    cache_started = time.perf_counter()
+    cached = adapter.cache_inputs(prepared, batch_size)
+    cache_seconds = time.perf_counter() - cache_started
+    # The optimized encoder-only path must match scGPT's public forward before
+    # its timing is accepted. One cached batch is enough because both paths
+    # consume identical model tensors and differ only by the discarded decoder.
+    encoder_equivalence: dict[str, Any] = {"checked": False}
+    reference = getattr(model, "infer_prepared_batch_reference", None)
+    if callable(reference) and cached.batches:
+        first = cached.batches[0].payload
+        optimized = model.infer_prepared_batch(first, precision=precision)["cell_emb"]
+        expected = reference(first, precision=precision)["cell_emb"]
+        maximum_error = float(np.max(np.abs(optimized - expected)))
+        equivalent = bool(np.allclose(optimized, expected, rtol=1e-5, atol=1e-5))
+        encoder_equivalence = {
+            "checked": True,
+            "equivalent": equivalent,
+            "maximum_absolute_error": maximum_error,
+        }
+        if not equivalent:
+            raise AdapterError(
+                f"Encoder-only optimization differs from public scGPT forward: {maximum_error}"
+            )
+    # Exercise the largest dynamic batch at the configured MC grouping factor.
+    # A deterministic benchmark alone can fit while the grouped MC hot path
+    # later OOMs, especially on a 20 GB card.  This smoke gate catches that
+    # before the multi-day experiment starts.
+    mc_group_size = int(config.get("mc_pass_group_size", 1))
+    mc_memory_smoke: dict[str, Any] = {
+        "checked": False,
+        "pass_group_size": mc_group_size,
+    }
+
+    def _payload_shape(payload: Any) -> tuple[int, int]:
+        source = payload.src if hasattr(payload, "src") else payload["gene_ids"]
+        return int(source.shape[0]), int(source.shape[1])
+
+    repeat_batch = getattr(model, "repeat_prepared_batch", None)
+    if callable(repeat_batch) and cached.batches:
+        largest = max(cached.batches, key=lambda item: _payload_shape(item.payload)[1])
+        if device.startswith("cuda"):
+            torch.cuda.synchronize()
+            torch.cuda.reset_peak_memory_stats()
+        repeated = repeat_batch(largest.payload, mc_group_size)
+        repeated_output = model.infer_prepared_batch(repeated, precision=precision)["cell_emb"]
+        batch_rows, batch_tokens = _payload_shape(largest.payload)
+        expected_rows = batch_rows * mc_group_size
+        if repeated_output.shape[0] != expected_rows:
+            raise AdapterError("Grouped MC smoke output row count is incorrect")
+        if device.startswith("cuda"):
+            torch.cuda.synchronize()
+        mc_memory_smoke = {
+            "checked": True,
+            "pass_group_size": mc_group_size,
+            "batch_rows": batch_rows,
+            "token_length": batch_tokens,
+            "peak_allocated_bytes": int(torch.cuda.max_memory_allocated())
+            if device.startswith("cuda")
+            else None,
+            "peak_reserved_bytes": int(torch.cuda.max_memory_reserved())
+            if device.startswith("cuda")
+            else None,
+        }
     for _ in range(int(config.get("warmup_iterations", 2))):
-        adapter.infer(
-            prepared,
-            batch_size=int(config.get("batch_size", 32)),
-            precision=str(config.get("precision", "float32")),
-        )
+        adapter.infer_cached(cached, precision=precision)
     if device.startswith("cuda"):
         torch.cuda.synchronize()
         torch.cuda.reset_peak_memory_stats()
     started = time.perf_counter()
-    output = adapter.infer(
-        prepared,
-        batch_size=int(config.get("batch_size", 32)),
-        precision=str(config.get("precision", "float32")),
-    )
+    output = adapter.infer_cached(cached, precision=precision)
     if device.startswith("cuda"):
         torch.cuda.synchronize()
     duration = time.perf_counter() - started
     if output.shape[0] != requested:
         raise AdapterError("scGPT benchmark output row count is incorrect")
     report = prepared.report
+    batch_token_lengths = [_payload_shape(batch.payload)[1] for batch in cached.batches]
     return {
+        "benchmark_version": "dynamic_bucketed_encoder_v2",
         "status": "completed",
         "benchmark_cells": requested,
         "selection": {
@@ -200,6 +265,8 @@ def run_benchmark(config: dict[str, Any]) -> dict[str, Any]:
         },
         "timing": {
             "wall_clock_seconds": duration,
+            "compute_seconds_per_1000_cells": duration * 1000 / requested,
+            "projected_compute_seconds_per_10000_cells": duration * 10000 / requested,
             "gpu_synchronization": bool(device.startswith("cuda")),
             "peak_allocated_bytes": int(torch.cuda.max_memory_allocated())
             if device.startswith("cuda")
@@ -210,12 +277,18 @@ def run_benchmark(config: dict[str, Any]) -> dict[str, Any]:
             "cells_per_second": requested / duration,
             "gpu_seconds_per_1000_cells": duration * 1000 / requested,
             "projected_gpu_seconds_per_10000_cells": duration * 10000 / requested,
+            "input_cache_seconds": cache_seconds,
+            "batch_token_length_min": min(batch_token_lengths),
+            "batch_token_length_median": float(np.median(batch_token_lengths)),
+            "batch_token_length_max": max(batch_token_lengths),
         },
         "model": {
             "precision": config.get("precision"),
             "batch_size": config.get("batch_size"),
             "token_length": config.get("token_length"),
             "device": device,
+            "encoder_only_equivalence": encoder_equivalence,
+            "mc_group_memory_smoke": mc_memory_smoke,
         },
         "provenance": {**adapter.provenance(), **storage},
     }

@@ -1,0 +1,605 @@
+{
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "arm_summaries": {
+    "all_on": {
+      "balanced_accuracy": {
+        "mean": 0.21944444444444444,
+        "standard_deviation": 0.020971762320196506,
+        "values": [
+          0.2,
+          0.21666666666666667,
+          0.24166666666666664
+        ]
+      },
+      "completed_seeds": [
+        17,
+        42,
+        101
+      ],
+      "macro_f1": {
+        "mean": 0.2057973190490505,
+        "standard_deviation": 0.02261723844896055,
+        "values": [
+          0.18495399521961498,
+          0.20259156874195944,
+          0.22984639318557704
+        ]
+      },
+      "mean_embedding_variance": 0.0018163544203465183,
+      "n_final_mask_genes": [
+        2
+      ],
+      "n_input_genes": [
+        8
+      ]
+    },
+    "grn_off": {
+      "balanced_accuracy": {
+        "mean": 0.23333333333333334,
+        "standard_deviation": 0.0,
+        "values": [
+          0.23333333333333334,
+          0.23333333333333334,
+          0.23333333333333334
+        ]
+      },
+      "completed_seeds": [
+        17,
+        42,
+        101
+      ],
+      "macro_f1": {
+        "mean": 0.20967987378379743,
+        "standard_deviation": 0.0,
+        "values": [
+          0.20967987378379743,
+          0.20967987378379743,
+          0.20967987378379743
+        ]
+      },
+      "mean_embedding_variance": 0.0008317185177778205,
+      "n_final_mask_genes": [
+        2
+      ],
+      "n_input_genes": [
+        2
+      ]
+    },
+    "mc_dropout_off": {
+      "balanced_accuracy": {
+        "mean": 0.23333333333333334,
+        "standard_deviation": 0.0,
+        "values": [
+          0.23333333333333334,
+          0.23333333333333334,
+          0.23333333333333334
+        ]
+      },
+      "completed_seeds": [
+        17,
+        42,
+        101
+      ],
+      "macro_f1": {
+        "mean": 0.22439056572653798,
+        "standard_deviation": 0.0,
+        "values": [
+          0.22439056572653798,
+          0.22439056572653798,
+          0.22439056572653798
+        ]
+      },
+      "mean_embedding_variance": null,
+      "n_final_mask_genes": [
+        2
+      ],
+      "n_input_genes": [
+        8
+      ]
+    },
+    "validator_off": {
+      "balanced_accuracy": {
+        "mean": 0.5333333333333333,
+        "standard_deviation": 0.022047927592204968,
+        "values": [
+          0.5249999999999999,
+          0.5166666666666666,
+          0.5583333333333333
+        ]
+      },
+      "completed_seeds": [
+        17,
+        42,
+        101
+      ],
+      "macro_f1": {
+        "mean": 0.5302778199708024,
+        "standard_deviation": 0.021502010620158395,
+        "values": [
+          0.5233766233766234,
+          0.513073719652667,
+          0.5543831168831168
+        ]
+      },
+      "mean_embedding_variance": 0.00168654245013992,
+      "n_final_mask_genes": [
+        128
+      ],
+      "n_input_genes": [
+        137
+      ]
+    }
+  },
+  "artifacts": {
+    "metrics_csv": "reports/three-day-pilot/summary/pilot_metrics.csv"
+  },
+  "completed_evaluated_runs": 12,
+  "expected_runs": 12,
+  "limitations": [
+    "Nine-patient, 600-cell, 128-gene pilot; not a full-cohort estimate.",
+    "Only two test patients are available, so confidence intervals are exploratory.",
+    "Four-gene validator evidence has incomplete publication provenance.",
+    "Three seeds quantify run variation but do not overcome the small patient sample.",
+    "Validator-on arms classify with only the validator-confirmed genes, so they carry a much smaller gene set than validator-off; read the paired validator difference together with the size-matched shuffled-gene control, not on its own."
+  ],
+  "paired_component_differences": {
+    "grn_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [
+        -0.024725878564182457,
+        -0.0070883050418379945,
+        0.020166519401779603
+      ],
+      "mean_difference": -0.0038825547347469493,
+      "standard_deviation": 0.02261723844896055
+    },
+    "mc_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [
+        -0.03943657050692301,
+        -0.021798996984578545,
+        0.005455827459039053
+      ],
+      "mean_difference": -0.0185932466774875,
+      "standard_deviation": 0.02261723844896055
+    },
+    "validator_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [
+        -0.3384226281570084,
+        -0.3104821509107076,
+        -0.3245367236975398
+      ],
+      "mean_difference": -0.3244805009217519,
+      "standard_deviation": 0.013970323472924727
+    }
+  },
+  "publication_ready": false,
+  "status": "completed",
+  "top_ranked_genes": {
+    "all_on": {
+      "AC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.6907997913194549,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": 0.3149575263614424,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": -0.1667673984870998,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": -0.5954119222590164,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": 0.06036911170149782,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": 0.017790185057792847,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.6084217558543258,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": -0.04981153515071506,
+          "seeds": 3
+        }
+      ]
+    },
+    "grn_off": {
+      "AC": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": 0.36623766846220507,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": 0.2483406625547482,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": 0.06882539809216635,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": -0.6697869422219733,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": -0.0798020960464266,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": -0.09885343744462421,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.8997028732445267,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": -0.35693826077499274,
+          "seeds": 3
+        }
+      ]
+    },
+    "mc_dropout_off": {
+      "AC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.7739745890959286,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": 0.31711988876036445,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": -0.17705438676334562,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": -0.5815960982351235,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "TP53",
+          "mean_rank": 1,
+          "mean_score": 0.10581407470711908,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": 0.06417756539262165,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "IDH1",
+          "mean_rank": 1,
+          "mean_score": 0.7463687318256793,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 2,
+          "mean_score": 0.04633897531956479,
+          "seeds": 3
+        }
+      ]
+    },
+    "validator_off": {
+      "AC": [
+        {
+          "gene": "HOPX",
+          "mean_rank": 1,
+          "mean_score": 0.29805309726578044,
+          "seeds": 3
+        },
+        {
+          "gene": "HEPN1",
+          "mean_rank": 2,
+          "mean_score": 0.24120456884113642,
+          "seeds": 3
+        },
+        {
+          "gene": "S100A10",
+          "mean_rank": 3,
+          "mean_score": 0.16423947749739018,
+          "seeds": 3
+        },
+        {
+          "gene": "PMP22",
+          "mean_rank": 4,
+          "mean_score": 0.1491837290394255,
+          "seeds": 3
+        },
+        {
+          "gene": "METTL7B",
+          "mean_rank": 6.333333333333333,
+          "mean_score": 0.12754459320288947,
+          "seeds": 3
+        },
+        {
+          "gene": "LGALS1",
+          "mean_rank": 6.333333333333333,
+          "mean_score": 0.12749251922035318,
+          "seeds": 3
+        },
+        {
+          "gene": "TIMP4",
+          "mean_rank": 7,
+          "mean_score": 0.12115167451210511,
+          "seeds": 3
+        },
+        {
+          "gene": "IFI6",
+          "mean_rank": 7.666666666666667,
+          "mean_score": 0.11919809323345495,
+          "seeds": 3
+        },
+        {
+          "gene": "EMP3",
+          "mean_rank": 10.666666666666666,
+          "mean_score": 0.10066507891966747,
+          "seeds": 3
+        },
+        {
+          "gene": "IFITM3",
+          "mean_rank": 10.666666666666666,
+          "mean_score": 0.0986878041884838,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "RPL21",
+          "mean_rank": 1,
+          "mean_score": 0.46821490167172025,
+          "seeds": 3
+        },
+        {
+          "gene": "ANXA2",
+          "mean_rank": 2,
+          "mean_score": 0.4302250601574647,
+          "seeds": 3
+        },
+        {
+          "gene": "BNIP3",
+          "mean_rank": 3.3333333333333335,
+          "mean_score": 0.34393703630309047,
+          "seeds": 3
+        },
+        {
+          "gene": "LGALS3",
+          "mean_rank": 3.6666666666666665,
+          "mean_score": 0.339113540826546,
+          "seeds": 3
+        },
+        {
+          "gene": "DDIT3",
+          "mean_rank": 5,
+          "mean_score": 0.2940057737118773,
+          "seeds": 3
+        },
+        {
+          "gene": "HERPUD1",
+          "mean_rank": 6,
+          "mean_score": 0.22310135165324707,
+          "seeds": 3
+        },
+        {
+          "gene": "RPS4Y1",
+          "mean_rank": 7.666666666666667,
+          "mean_score": 0.10812897709784684,
+          "seeds": 3
+        },
+        {
+          "gene": "UBE2L6",
+          "mean_rank": 8,
+          "mean_score": 0.10158820660025984,
+          "seeds": 3
+        },
+        {
+          "gene": "PPA1",
+          "mean_rank": 8.333333333333334,
+          "mean_score": 0.09404272304640876,
+          "seeds": 3
+        },
+        {
+          "gene": "CHI3L1",
+          "mean_rank": 11.666666666666666,
+          "mean_score": 0.0744753948595158,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "TMSB15A",
+          "mean_rank": 1,
+          "mean_score": 0.23744292601821868,
+          "seeds": 3
+        },
+        {
+          "gene": "BTG2",
+          "mean_rank": 2,
+          "mean_score": 0.17974156138858174,
+          "seeds": 3
+        },
+        {
+          "gene": "NME1-NME2",
+          "mean_rank": 3,
+          "mean_score": 0.1489355094784361,
+          "seeds": 3
+        },
+        {
+          "gene": "GAD1",
+          "mean_rank": 4.666666666666667,
+          "mean_score": 0.12595181314794596,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 5.666666666666667,
+          "mean_score": 0.11265554644328954,
+          "seeds": 3
+        },
+        {
+          "gene": "DANCR",
+          "mean_rank": 6.333333333333333,
+          "mean_score": 0.10941305114940657,
+          "seeds": 3
+        },
+        {
+          "gene": "NNAT",
+          "mean_rank": 6,
+          "mean_score": 0.1048231301403183,
+          "seeds": 3
+        },
+        {
+          "gene": "EGFR",
+          "mean_rank": 8.333333333333334,
+          "mean_score": 0.0887722779515636,
+          "seeds": 3
+        },
+        {
+          "gene": "NDUFA12",
+          "mean_rank": 9.333333333333334,
+          "mean_score": 0.08279635694937978,
+          "seeds": 3
+        },
+        {
+          "gene": "STMN2",
+          "mean_rank": 9.666666666666666,
+          "mean_score": 0.08204116774203007,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "PLLP",
+          "mean_rank": 1,
+          "mean_score": 0.3869156018798154,
+          "seeds": 3
+        },
+        {
+          "gene": "CNTN1",
+          "mean_rank": 2,
+          "mean_score": 0.2889190747140298,
+          "seeds": 3
+        },
+        {
+          "gene": "CCND1",
+          "mean_rank": 3,
+          "mean_score": 0.21993933681389624,
+          "seeds": 3
+        },
+        {
+          "gene": "PLP1",
+          "mean_rank": 4,
+          "mean_score": 0.19369142136966683,
+          "seeds": 3
+        },
+        {
+          "gene": "FABP5",
+          "mean_rank": 5,
+          "mean_score": 0.17630277307181022,
+          "seeds": 3
+        },
+        {
+          "gene": "SCOC",
+          "mean_rank": 6,
+          "mean_score": 0.15557294261107008,
+          "seeds": 3
+        },
+        {
+          "gene": "POLR2K",
+          "mean_rank": 7.333333333333333,
+          "mean_score": 0.14405181062917585,
+          "seeds": 3
+        },
+        {
+          "gene": "APOD",
+          "mean_rank": 8,
+          "mean_score": 0.13952379820315183,
+          "seeds": 3
+        },
+        {
+          "gene": "FIBIN",
+          "mean_rank": 9,
+          "mean_score": 0.13255597680292894,
+          "seeds": 3
+        },
+        {
+          "gene": "PLAT",
+          "mean_rank": 9.666666666666666,
+          "mean_score": 0.13057040489667893,
+          "seeds": 3
+        }
+      ]
+    }
+  }
+}

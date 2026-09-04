@@ -94,6 +94,7 @@ def test_matrix_persists_embeddings_rankings_predictions_and_seeds(tmp_path: Pat
     assert result["status"] == "completed"
     assert result["completed_runs"] == 12
     assert {run["seed"] for run in result["runs"]} == {1, 2, 3}
+    assert [run["ablation"]["name"] for run in result["runs"][:3]] == ["all_on"] * 3
     first = Path(result["runs"][0]["artifacts"]["embeddings"])
     assert set(np.load(first).files) == {
         "embeddings",
@@ -109,6 +110,7 @@ def test_matrix_persists_embeddings_rankings_predictions_and_seeds(tmp_path: Pat
     assert (first.parent / "run.txt").is_file()
     assert result["validator_audit"]["status"] == "unavailable"
     assert result["runs"][0]["validator_audit"] == result["validator_audit"]
+    assert result["checkpointing"]["manifest_update"] == "after_each_arm_seed"
 
 
 def test_matrix_can_partition_workers_without_changing_full_design(tmp_path: Path) -> None:
@@ -121,12 +123,22 @@ def test_matrix_can_partition_workers_without_changing_full_design(tmp_path: Pat
             "rankings": [{"gene": "TP53", "score": 1.0}],
             "predictions": [
                 {
-                    "run_id": f"run-{seed}", "method": "scgpt_test", "fold": 0,
-                    "seed": seed, "patient_id": "p1", "cell_id": "c1",
-                    "true_state": "MES", "predicted_state": "MES", "split": "test",
-                    "split_hash": "split", "config_hash": "config", "model_hash": "model",
-                    "probability_AC": 0.0, "probability_MES": 1.0,
-                    "probability_NPC": 0.0, "probability_OPC": 0.0,
+                    "run_id": f"run-{seed}",
+                    "method": "scgpt_test",
+                    "fold": 0,
+                    "seed": seed,
+                    "patient_id": "p1",
+                    "cell_id": "c1",
+                    "true_state": "MES",
+                    "predicted_state": "MES",
+                    "split": "test",
+                    "split_hash": "split",
+                    "config_hash": "config",
+                    "model_hash": "model",
+                    "probability_AC": 0.0,
+                    "probability_MES": 1.0,
+                    "probability_NPC": 0.0,
+                    "probability_OPC": 0.0,
                 }
             ],
         }
@@ -244,3 +256,57 @@ def test_resume_fingerprint_protects_seed_and_checkpoint(tmp_path: Path) -> None
     assert json.loads(status.read_text())["completed_ranking_rows"] == 0
     assert "downstream" in json.loads(status.read_text())["stage_description"]
     assert status.with_suffix(".txt").is_file()
+
+
+def test_completed_runs_survive_a_partial_ablation_manifest(tmp_path: Path) -> None:
+    """A --ablation invocation rewrites the manifest; run.json must still count."""
+    from experiments.week3 import completed_run_records
+
+    for run_id in ("week3-scgpt-seed17-all_on", "week3-scgpt-seed17-validator_off"):
+        run_dir = tmp_path / run_id
+        run_dir.mkdir()
+        (run_dir / "run.json").write_text(
+            json.dumps({"run_id": run_id, "status": "completed", "metrics": {"macro_f1": 0.5}}),
+            encoding="utf-8",
+        )
+    # The manifest remembers only the arm from the most recent invocation.
+    (tmp_path / "manifest.json").write_text(
+        json.dumps(
+            {
+                "runs": [
+                    {
+                        "run_id": "week3-scgpt-seed17-validator_off",
+                        "status": "completed",
+                        "metrics": {"macro_f1": 0.5},
+                    }
+                ]
+            }
+        ),
+        encoding="utf-8",
+    )
+    records = completed_run_records(tmp_path)
+    assert [row["run_id"] for row in records] == [
+        "week3-scgpt-seed17-all_on",
+        "week3-scgpt-seed17-validator_off",
+    ]
+
+
+def test_completed_runs_ignore_blocked_and_unreadable_records(tmp_path: Path) -> None:
+    from experiments.week3 import completed_run_records
+
+    good = tmp_path / "week3-scgpt-seed17-all_on"
+    good.mkdir()
+    (good / "run.json").write_text(
+        json.dumps({"run_id": "week3-scgpt-seed17-all_on", "status": "completed"}), encoding="utf-8"
+    )
+    blocked = tmp_path / "week3-scgpt-seed17-grn_off"
+    blocked.mkdir()
+    (blocked / "run.json").write_text(
+        json.dumps({"run_id": "week3-scgpt-seed17-grn_off", "status": "blocked"}), encoding="utf-8"
+    )
+    broken = tmp_path / "week3-scgpt-seed17-mc_dropout_off"
+    broken.mkdir()
+    (broken / "run.json").write_text("{not json", encoding="utf-8")
+    assert [row["run_id"] for row in completed_run_records(tmp_path)] == [
+        "week3-scgpt-seed17-all_on"
+    ]

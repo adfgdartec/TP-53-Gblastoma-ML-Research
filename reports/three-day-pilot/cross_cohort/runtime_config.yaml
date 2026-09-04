@@ -1,0 +1,9 @@
+tcga_path: /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/data/pilot/three_day/cross_cohort/tcga_10patient.h5ad
+full_cohort_path: /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/data/pilot/three_day/cross_cohort/neftel9_cgga10.h5ad
+verdicts_path: /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/data/pilot/three_day/cross_cohort_verdicts.csv
+grn_train_prior_path: data/import_20260820/TP53 Dataset(preprocessed)/prior/grn_pilot_train_prior.csv
+grn_holdout_path: data/import_20260820/TP53 Dataset(preprocessed)/prior/grn_pilot_adit_holdout_check.csv
+seeds:
+- 17
+- 42
+- 101

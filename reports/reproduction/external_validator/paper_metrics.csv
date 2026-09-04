@@ -1,0 +1,4 @@
+endpoint,group_or_source,status,value,ci_lower,ci_upper,n,reason
+variant_auroc,clinvar,non_estimable,,,,,independent_input_file_absent_or_ambiguous
+variant_auroc,dms,non_estimable,,,,,independent_input_file_absent_or_ambiguous
+abstention_accuracy,all_requested_groups,non_estimable,,,,,independent_input_file_absent_or_ambiguous

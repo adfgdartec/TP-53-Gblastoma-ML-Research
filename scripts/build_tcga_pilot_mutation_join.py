@@ -161,8 +161,9 @@ def main(argv: list[str] | None = None) -> int:
     joined.to_csv(args.output, index=False)
     result = {
         "status": "completed",
-        "scope": "TCGA pilot mutation and CNA join built from raw ZIP members",
+        "scope": "All patients in the configured frozen internal TCGA H5AD",
         "pilot_patients": len(patients),
+        "internal_tcga_patients": len(patients),
         "joined_rows": int(len(joined)),
         "joined_patients": int(joined["patient_id"].nunique()),
         "genes": int(joined["gene_symbol"].nunique()),

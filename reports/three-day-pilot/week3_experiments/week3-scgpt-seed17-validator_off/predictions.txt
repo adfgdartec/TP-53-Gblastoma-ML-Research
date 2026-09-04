@@ -1,0 +1,17 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-validator_off/predictions.jsonl
+
+WHAT HAPPENED
+- The job finished and saved its result.
+
+WHY
+- The job saved one machine-readable record on each line.
+
+WHAT IS IMPORTANT
+- The JSON file is the exact machine-readable record.
+
+WHAT IS CONCERNING
+- The job saved one machine-readable record on each line.
+
+NEXT ACTIONS
+- Use these rows only with the matching run manifest, seed, and provenance.

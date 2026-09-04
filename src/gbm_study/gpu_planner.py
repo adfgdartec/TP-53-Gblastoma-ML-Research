@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import math
 from dataclasses import dataclass
-from typing import Any, Iterable
+from typing import Any, Callable, Iterable, cast
 
 
 class GPUPlanningError(ValueError):
@@ -120,7 +120,7 @@ def discover_cuda_devices(device_ids: tuple[int, ...] | None = None) -> tuple[CU
         properties = torch.cuda.get_device_properties(index)
         free_bytes, total_bytes = torch.cuda.mem_get_info(index)
         with torch.cuda.device(index):
-            supports_bfloat16 = bool(torch.cuda.is_bf16_supported())
+            supports_bfloat16 = bool(cast(Callable[[], bool], torch.cuda.is_bf16_supported)())
         devices.append(
             CUDADevice(
                 index=index,

@@ -12,7 +12,7 @@ import platform
 import subprocess
 import sys
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable, cast
 
 from gbm_study.plain_english import write_json_with_explanation
 
@@ -81,7 +81,7 @@ def _torch_report() -> dict[str, Any]:
         "cudnn_benchmark": bool(torch.backends.cudnn.benchmark),
         "mixed_precision_capability": {
             "float16": cuda_available,
-            "bfloat16": cuda_available and torch.cuda.is_bf16_supported(),
+            "bfloat16": cuda_available and cast(Callable[[], bool], torch.cuda.is_bf16_supported)(),
         },
     }
 

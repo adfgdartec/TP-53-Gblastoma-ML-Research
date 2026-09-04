@@ -35,6 +35,8 @@ def append_jsonl(path: Path, value: dict[str, Any]) -> None:
 
 def run(config_path: Path, output: Path) -> dict[str, Any]:
     config = yaml.safe_load(config_path.read_text(encoding="utf-8"))
+    analysis_scope = str(config.get("analysis_scope", "full_scale"))
+    publication_ready = bool(config.get("publication_ready", True))
     tcga_path = Path(config["tcga_path"])
     full_path = Path(config["full_cohort_path"])
     verdicts_path = Path(config["verdicts_path"])
@@ -64,6 +66,8 @@ def run(config_path: Path, output: Path) -> dict[str, Any]:
     except ValueError as exc:
         result: dict[str, Any] = {
             "status": "completed_with_blockers",
+            "analysis_scope": analysis_scope,
+            "publication_ready": publication_ready,
             "endpoint": "patient_level_IDH_mutation_status",
             "scope": "Week 4 integration preflight; no model arm was fit",
             "data": {
@@ -163,9 +167,14 @@ def run(config_path: Path, output: Path) -> dict[str, Any]:
     summary = summarize_runs(completed)
     result = {
         "status": "completed_with_blockers",
+        "analysis_scope": analysis_scope,
+        "publication_ready": publication_ready,
         "endpoint": "patient_level_IDH_mutation_status",
         "scope": "CPU tabular feature-mask analysis; not the blocked scGPT ablation matrix",
-        "training": "TCGA training split plus 27 IDH-wildtype Neftel patient pseudobulks",
+        "training": (
+            f"TCGA training split plus {len(data['neftel'][1])} IDH-wildtype "
+            "Neftel patient pseudobulks"
+        ),
         "internal_test": "stratified held-out TCGA patients",
         "external_test": f"{len(data['cgga'][1])} labeled CGGA patients never used for fitting",
         "normalization": "within-sample percentile ranks fixed without labels",
@@ -194,7 +203,7 @@ def run(config_path: Path, output: Path) -> dict[str, Any]:
             "GRN holdout contains one unique positive edge, so its AUROC is only a software sanity check.",
             "Only TP53 and IDH1 are confirmed; the headline comparison is exploratory and underpowered.",
             "The confirmed pair did not beat the seeded size-matched shuffled control, so the required call is no_result.",
-            "The all-on/validator-off/GRN-off/MC-off scGPT arms still require CUDA and an external endpoint compatible with CGGA labels.",
+            "This CPU tabular feature-mask analysis does not replace the separate scGPT ablation matrix.",
         ],
         "next_actions": [
             "Add authoritative CGGA state labels if the intended endpoint is AC/MES/NPC/OPC.",
@@ -213,8 +222,61 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", type=Path, default=Path("config/cross_cohort.yaml"))
     parser.add_argument("--output", type=Path, default=Path("reports/cross_cohort"))
+    parser.add_argument(
+        "--tcga",
+        type=Path,
+        default=None,
+        help="Override the internal TCGA H5AD (use the full barcode-preserving cohort).",
+    )
+    parser.add_argument(
+        "--full-cohort",
+        type=Path,
+        default=None,
+        help="Override the Neftel-plus-CGGA H5AD used for held-out CGGA evaluation.",
+    )
+    parser.add_argument(
+        "--verdicts",
+        type=Path,
+        default=None,
+        help="Use this freshly generated Stage 3/4 verdict CSV instead of the config path.",
+    )
+    parser.add_argument(
+        "--grn-holdout",
+        type=Path,
+        default=None,
+        help="Override the frozen held-out GRN edge CSV/JSONL.",
+    )
+    parser.add_argument(
+        "--pilot-scope",
+        action="store_true",
+        help="Stamp outputs as pilot feasibility results that are not publication-ready.",
+    )
     args = parser.parse_args()
-    result = run(args.config, args.output)
+    config_path = args.config
+    overrides = {
+        "tcga_path": args.tcga,
+        "full_cohort_path": args.full_cohort,
+        "verdicts_path": args.verdicts,
+        "grn_holdout_path": args.grn_holdout,
+    }
+    if any(value is not None for value in overrides.values()) or args.pilot_scope:
+        config = yaml.safe_load(args.config.read_text(encoding="utf-8"))
+        if not isinstance(config, dict):
+            raise ValueError("Cross-cohort config must be a YAML object")
+        for key, value in overrides.items():
+            if value is None:
+                continue
+            resolved = value.resolve()
+            if not resolved.is_file():
+                raise ValueError(f"Cross-cohort override file is absent: {resolved}")
+            config[key] = str(resolved)
+        if args.pilot_scope:
+            config["analysis_scope"] = "pilot_feasibility_not_full_cohort"
+            config["publication_ready"] = False
+        args.output.mkdir(parents=True, exist_ok=True)
+        config_path = args.output / "runtime_config.yaml"
+        config_path.write_text(yaml.safe_dump(config, sort_keys=False), encoding="utf-8")
+    result = run(config_path, args.output)
     print(json.dumps(result, indent=2, sort_keys=True))
     return 0 if result.get("status") == "completed" else 2
 

@@ -1,0 +1,1342 @@
+{
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "eligible_completed_runs": 12,
+  "evaluated_runs": 12,
+  "publication_ready": false,
+  "runs": [
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "all_on",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "f849a809b53037fa891aef4e0e6988a0e12c178ebad18f90ab2a94151634aaf1",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:43:41.000796+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.24166666666666664,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.2528940886699508,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.24166666666666664,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.21394056313444493,
+            "ci_2_5": 0.18263157894736842,
+            "ci_97_5": 0.22984639318557704,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.22984639318557704,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.24166666666666664,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                11,
+                7,
+                9,
+                3
+              ],
+              [
+                15,
+                8,
+                6,
+                1
+              ],
+              [
+                10,
+                5,
+                8,
+                7
+              ],
+              [
+                12,
+                3,
+                13,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.22984639318557704,
+          "multiclass_brier_score": 0.8355157125333871,
+          "multiclass_log_loss": 1.5308539329199422,
+          "per_state_f1": {
+            "AC": 0.28205128205128205,
+            "MES": 0.3018867924528302,
+            "NPC": 0.24242424242424243,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.22916666666666666,
+            "MES": 0.34782608695652173,
+            "NPC": 0.2222222222222222,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.36666666666666664,
+            "MES": 0.26666666666666666,
+            "NPC": 0.26666666666666666,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed101-all_on",
+      "seed": 101,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": false,
+        "mc_dropout": true,
+        "name": "grn_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "9b5b7f112bd5ce968a4a82f00fb0a84b8d2dde8832b90f194893ab359ad4a0eb",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:43:47.867091+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.22430213464696222,
+            "ci_2_5": 0.18888888888888888,
+            "ci_97_5": 0.23333333333333334,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.20967987378379743,
+            "ci_2_5": 0.16666666666666666,
+            "ci_97_5": 0.21399711399711396,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.20967987378379743,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                4,
+                14,
+                1,
+                11
+              ],
+              [
+                9,
+                10,
+                5,
+                6
+              ],
+              [
+                9,
+                11,
+                1,
+                9
+              ],
+              [
+                4,
+                9,
+                4,
+                13
+              ]
+            ]
+          },
+          "macro_f1": 0.20967987378379743,
+          "multiclass_brier_score": 0.7897323763239361,
+          "multiclass_log_loss": 1.465488578125004,
+          "per_state_f1": {
+            "AC": 0.14285714285714285,
+            "MES": 0.2702702702702703,
+            "NPC": 0.04878048780487805,
+            "OPC": 0.37681159420289856
+          },
+          "per_state_precision": {
+            "AC": 0.15384615384615385,
+            "MES": 0.22727272727272727,
+            "NPC": 0.09090909090909091,
+            "OPC": 0.3333333333333333
+          },
+          "per_state_recall": {
+            "AC": 0.13333333333333333,
+            "MES": 0.3333333333333333,
+            "NPC": 0.03333333333333333,
+            "OPC": 0.43333333333333335
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed101-grn_off",
+      "seed": 101,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": false,
+        "name": "mc_dropout_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "7aedc35adcda1121bd541b1a385276404d133298122e6e7fd6c2e5b24d7b943d",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:43:54.538813+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.23333333333333334,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.24963054187192119,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.2079533941236069,
+            "ci_2_5": 0.17406015037593986,
+            "ci_97_5": 0.22439056572653798,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.22439056572653798,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                3,
+                14,
+                3
+              ],
+              [
+                13,
+                7,
+                8,
+                2
+              ],
+              [
+                10,
+                5,
+                9,
+                6
+              ],
+              [
+                12,
+                2,
+                14,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.22439056572653798,
+          "multiclass_brier_score": 0.8496617428019332,
+          "multiclass_log_loss": 1.5621210724887507,
+          "per_state_f1": {
+            "AC": 0.26666666666666666,
+            "MES": 0.2978723404255319,
+            "NPC": 0.24,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.2222222222222222,
+            "MES": 0.4117647058823529,
+            "NPC": 0.2,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.23333333333333334,
+            "NPC": 0.3,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed101-mc_dropout_off",
+      "seed": 101,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "validator_off",
+        "validator": false
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "08bc6628e64d4d18b606fe7d6ab41317d045ae845c7dccfb5bc65fef99e8e28e",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:01.172791+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.5583333333333333,
+            "ci_2_5": 0.5310550082101806,
+            "ci_97_5": 0.6881944444444444,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5583333333333333,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.5342251950947603,
+            "ci_2_5": 0.5244226579520697,
+            "ci_97_5": 0.5543831168831168,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5543831168831168,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.5583333333333333,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                13,
+                1,
+                5,
+                11
+              ],
+              [
+                6,
+                20,
+                3,
+                1
+              ],
+              [
+                3,
+                4,
+                11,
+                12
+              ],
+              [
+                0,
+                0,
+                7,
+                23
+              ]
+            ]
+          },
+          "macro_f1": 0.5543831168831168,
+          "multiclass_brier_score": 0.5929093029774779,
+          "multiclass_log_loss": 1.1143147999878034,
+          "per_state_f1": {
+            "AC": 0.5,
+            "MES": 0.7272727272727273,
+            "NPC": 0.39285714285714285,
+            "OPC": 0.5974025974025974
+          },
+          "per_state_precision": {
+            "AC": 0.5909090909090909,
+            "MES": 0.8,
+            "NPC": 0.4230769230769231,
+            "OPC": 0.48936170212765956
+          },
+          "per_state_recall": {
+            "AC": 0.43333333333333335,
+            "MES": 0.6666666666666666,
+            "NPC": 0.36666666666666664,
+            "OPC": 0.7666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed101-validator_off",
+      "seed": 101,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "all_on",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "8db188e77ef2a294996ca82ee3eaa7e27737ae817078930dbc7b1c2b71d4b69f",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:07.804194+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.2,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.20591133004926107,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.2,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.17669172932330826,
+            "ci_2_5": 0.15986010223298358,
+            "ci_97_5": 0.18495399521961498,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.18495399521961498,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.2,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                5,
+                13,
+                2
+              ],
+              [
+                16,
+                4,
+                9,
+                1
+              ],
+              [
+                10,
+                6,
+                8,
+                6
+              ],
+              [
+                12,
+                3,
+                13,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.18495399521961498,
+          "multiclass_brier_score": 0.8470227735484595,
+          "multiclass_log_loss": 1.5503706308299594,
+          "per_state_f1": {
+            "AC": 0.2564102564102564,
+            "MES": 0.16666666666666666,
+            "NPC": 0.2191780821917808,
+            "OPC": 0.0975609756097561
+          },
+          "per_state_precision": {
+            "AC": 0.20833333333333334,
+            "MES": 0.2222222222222222,
+            "NPC": 0.18604651162790697,
+            "OPC": 0.18181818181818182
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.13333333333333333,
+            "NPC": 0.26666666666666666,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed17-all_on",
+      "seed": 17,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": false,
+        "mc_dropout": true,
+        "name": "grn_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "30f54d3a6ed999780e79bd423b8603dddabcbb7e59a48602c3613f3cd2ef5933",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:14.441940+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.22430213464696222,
+            "ci_2_5": 0.18888888888888888,
+            "ci_97_5": 0.23333333333333334,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.20967987378379743,
+            "ci_2_5": 0.16666666666666666,
+            "ci_97_5": 0.21399711399711396,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.20967987378379743,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                4,
+                14,
+                1,
+                11
+              ],
+              [
+                9,
+                10,
+                5,
+                6
+              ],
+              [
+                9,
+                11,
+                1,
+                9
+              ],
+              [
+                4,
+                9,
+                4,
+                13
+              ]
+            ]
+          },
+          "macro_f1": 0.20967987378379743,
+          "multiclass_brier_score": 0.7921154241841515,
+          "multiclass_log_loss": 1.471902328336427,
+          "per_state_f1": {
+            "AC": 0.14285714285714285,
+            "MES": 0.2702702702702703,
+            "NPC": 0.04878048780487805,
+            "OPC": 0.37681159420289856
+          },
+          "per_state_precision": {
+            "AC": 0.15384615384615385,
+            "MES": 0.22727272727272727,
+            "NPC": 0.09090909090909091,
+            "OPC": 0.3333333333333333
+          },
+          "per_state_recall": {
+            "AC": 0.13333333333333333,
+            "MES": 0.3333333333333333,
+            "NPC": 0.03333333333333333,
+            "OPC": 0.43333333333333335
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed17-grn_off",
+      "seed": 17,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": false,
+        "name": "mc_dropout_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "06c76bc17b4d21be13d439738185c64d7b5bb0b702dca0571750ad0a6d22eb10",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:21.089591+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.23333333333333334,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.24963054187192119,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.2079533941236069,
+            "ci_2_5": 0.17406015037593986,
+            "ci_97_5": 0.22439056572653798,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.22439056572653798,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                3,
+                14,
+                3
+              ],
+              [
+                13,
+                7,
+                8,
+                2
+              ],
+              [
+                10,
+                5,
+                9,
+                6
+              ],
+              [
+                12,
+                2,
+                14,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.22439056572653798,
+          "multiclass_brier_score": 0.8496617428019332,
+          "multiclass_log_loss": 1.5621210724887507,
+          "per_state_f1": {
+            "AC": 0.26666666666666666,
+            "MES": 0.2978723404255319,
+            "NPC": 0.24,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.2222222222222222,
+            "MES": 0.4117647058823529,
+            "NPC": 0.2,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.23333333333333334,
+            "NPC": 0.3,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed17-mc_dropout_off",
+      "seed": 17,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "validator_off",
+        "validator": false
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "8df2360bc56a92b2c18c796c65238fead9d70de7aef23ac8c37d3071134e1041",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:27.694073+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.5249999999999999,
+            "ci_2_5": 0.4986247947454844,
+            "ci_97_5": 0.6725694444444444,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5249999999999999,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.5056372549019609,
+            "ci_2_5": 0.49639410237619086,
+            "ci_97_5": 0.5233766233766234,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5233766233766234,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.5249999999999999,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                13,
+                1,
+                5,
+                11
+              ],
+              [
+                6,
+                19,
+                3,
+                2
+              ],
+              [
+                2,
+                5,
+                10,
+                13
+              ],
+              [
+                1,
+                0,
+                8,
+                21
+              ]
+            ]
+          },
+          "macro_f1": 0.5233766233766234,
+          "multiclass_brier_score": 0.6045226918432227,
+          "multiclass_log_loss": 1.1327374229092981,
+          "per_state_f1": {
+            "AC": 0.5,
+            "MES": 0.6909090909090909,
+            "NPC": 0.35714285714285715,
+            "OPC": 0.5454545454545454
+          },
+          "per_state_precision": {
+            "AC": 0.5909090909090909,
+            "MES": 0.76,
+            "NPC": 0.38461538461538464,
+            "OPC": 0.44680851063829785
+          },
+          "per_state_recall": {
+            "AC": 0.43333333333333335,
+            "MES": 0.6333333333333333,
+            "NPC": 0.3333333333333333,
+            "OPC": 0.7
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed17-validator_off",
+      "seed": 17,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "all_on",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "cb1da9280180763b8a25acafde03274e9a76178aeddd91309151545d5e6f024e",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:34.506596+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.21666666666666667,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.23238916256157638,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.21666666666666667,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.18392323394328206,
+            "ci_2_5": 0.17670565302144248,
+            "ci_97_5": 0.20259156874195944,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.20259156874195944,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.21666666666666667,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                4,
+                13,
+                3
+              ],
+              [
+                15,
+                5,
+                9,
+                1
+              ],
+              [
+                10,
+                4,
+                9,
+                7
+              ],
+              [
+                12,
+                6,
+                10,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.20259156874195944,
+          "multiclass_brier_score": 0.8454091141750403,
+          "multiclass_log_loss": 1.5472672589701209,
+          "per_state_f1": {
+            "AC": 0.2597402597402597,
+            "MES": 0.20408163265306123,
+            "NPC": 0.2535211267605634,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.2127659574468085,
+            "MES": 0.2631578947368421,
+            "NPC": 0.21951219512195122,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.16666666666666666,
+            "NPC": 0.3,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed42-all_on",
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": false,
+        "mc_dropout": true,
+        "name": "grn_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "ea1503af64590833b690512a24629a8a434f9a6c1babadeb47365dd8817c978b",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:41.237726+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.22430213464696222,
+            "ci_2_5": 0.18888888888888888,
+            "ci_97_5": 0.23333333333333334,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.20967987378379743,
+            "ci_2_5": 0.16666666666666666,
+            "ci_97_5": 0.21399711399711396,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.20967987378379743,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                4,
+                14,
+                1,
+                11
+              ],
+              [
+                9,
+                10,
+                5,
+                6
+              ],
+              [
+                9,
+                11,
+                1,
+                9
+              ],
+              [
+                4,
+                9,
+                4,
+                13
+              ]
+            ]
+          },
+          "macro_f1": 0.20967987378379743,
+          "multiclass_brier_score": 0.790016358209005,
+          "multiclass_log_loss": 1.4662149233751405,
+          "per_state_f1": {
+            "AC": 0.14285714285714285,
+            "MES": 0.2702702702702703,
+            "NPC": 0.04878048780487805,
+            "OPC": 0.37681159420289856
+          },
+          "per_state_precision": {
+            "AC": 0.15384615384615385,
+            "MES": 0.22727272727272727,
+            "NPC": 0.09090909090909091,
+            "OPC": 0.3333333333333333
+          },
+          "per_state_recall": {
+            "AC": 0.13333333333333333,
+            "MES": 0.3333333333333333,
+            "NPC": 0.03333333333333333,
+            "OPC": 0.43333333333333335
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed42-grn_off",
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": false,
+        "name": "mc_dropout_off",
+        "validator": true
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "d5fccf4f869703cebcb9a9583903793ed0ef97dd4952709a01f1f4bad66af48c",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:47.896941+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.23333333333333334,
+            "ci_2_5": 0.16805555555555557,
+            "ci_97_5": 0.24963054187192119,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.23333333333333334,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.2079533941236069,
+            "ci_2_5": 0.17406015037593986,
+            "ci_97_5": 0.22439056572653798,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.22439056572653798,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.23333333333333334,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                10,
+                3,
+                14,
+                3
+              ],
+              [
+                13,
+                7,
+                8,
+                2
+              ],
+              [
+                10,
+                5,
+                9,
+                6
+              ],
+              [
+                12,
+                2,
+                14,
+                2
+              ]
+            ]
+          },
+          "macro_f1": 0.22439056572653798,
+          "multiclass_brier_score": 0.8496617428019332,
+          "multiclass_log_loss": 1.5621210724887507,
+          "per_state_f1": {
+            "AC": 0.26666666666666666,
+            "MES": 0.2978723404255319,
+            "NPC": 0.24,
+            "OPC": 0.09302325581395349
+          },
+          "per_state_precision": {
+            "AC": 0.2222222222222222,
+            "MES": 0.4117647058823529,
+            "NPC": 0.2,
+            "OPC": 0.15384615384615385
+          },
+          "per_state_recall": {
+            "AC": 0.3333333333333333,
+            "MES": 0.23333333333333334,
+            "NPC": 0.3,
+            "OPC": 0.06666666666666667
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed42-mc_dropout_off",
+      "seed": 42,
+      "status": "completed"
+    },
+    {
+      "ablation": {
+        "grn": true,
+        "mc_dropout": true,
+        "name": "validator_off",
+        "validator": false
+      },
+      "evaluation_manifest": {
+        "bootstrap_replicates": 1000,
+        "bootstrap_seed": 17,
+        "evaluation_split": "test",
+        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "input_file_sha256": "909e7a893f0efb793540bb72796a615400ecb601425ca548b1d8906383e06b41",
+        "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+        "package_versions": {
+          "jsonschema": "4.25.0",
+          "numpy": "1.26.4",
+          "pandas": "2.1.3",
+          "pyarrow": "21.0.0",
+          "scikit-learn": "1.9.0",
+          "scipy": "1.16.1"
+        },
+        "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
+        "status": "completed",
+        "timestamp_utc": "2026-09-04T05:44:54.482817+00:00"
+      },
+      "metrics": {
+        "bootstrap": {
+          "balanced_accuracy": {
+            "bootstrap_median": 0.5166666666666666,
+            "ci_2_5": 0.4629105090311987,
+            "ci_97_5": 0.6881944444444444,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.5166666666666666,
+            "valid_replicates": 1000
+          },
+          "macro_f1": {
+            "bootstrap_median": 0.513073719652667,
+            "ci_2_5": 0.46206767361149736,
+            "ci_97_5": 0.5273624499967211,
+            "non_estimable_replicates": 0,
+            "point_estimate": 0.513073719652667,
+            "valid_replicates": 1000
+          }
+        },
+        "metric_units": "cell_state",
+        "point_estimate": {
+          "balanced_accuracy": 0.5166666666666666,
+          "confusion_matrix": {
+            "labels": [
+              "AC",
+              "MES",
+              "NPC",
+              "OPC"
+            ],
+            "values": [
+              [
+                13,
+                1,
+                5,
+                11
+              ],
+              [
+                7,
+                19,
+                3,
+                1
+              ],
+              [
+                3,
+                5,
+                9,
+                13
+              ],
+              [
+                1,
+                0,
+                8,
+                21
+              ]
+            ]
+          },
+          "macro_f1": 0.513073719652667,
+          "multiclass_brier_score": 0.6051539056086455,
+          "multiclass_log_loss": 1.1337460756832234,
+          "per_state_f1": {
+            "AC": 0.48148148148148145,
+            "MES": 0.6909090909090909,
+            "NPC": 0.32727272727272727,
+            "OPC": 0.5526315789473685
+          },
+          "per_state_precision": {
+            "AC": 0.5416666666666666,
+            "MES": 0.76,
+            "NPC": 0.36,
+            "OPC": 0.45652173913043476
+          },
+          "per_state_recall": {
+            "AC": 0.43333333333333335,
+            "MES": 0.6333333333333333,
+            "NPC": 0.3,
+            "OPC": 0.7
+          }
+        },
+        "status": "completed"
+      },
+      "run_id": "week3-scgpt-seed42-validator_off",
+      "seed": 42,
+      "status": "completed"
+    }
+  ],
+  "status": "completed",
+  "week3_manifest": "reports/reproduction/week3_experiments/manifest.json"
+}

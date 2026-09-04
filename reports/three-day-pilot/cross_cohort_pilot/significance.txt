@@ -1,0 +1,24 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: reports/three-day-pilot/cross_cohort_pilot/significance.json
+
+WHAT HAPPENED
+- The job finished and saved its result.
+
+WHY
+- The JSON file did not give a special reason.
+
+WHAT IS IMPORTANT
+- Confirmed-gene internal-to-external drop: None
+- Unconfirmed-gene internal-to-external drop: None
+- Confirmed-gene drop advantage: None
+- Shuffled-control drop: None
+- Did confirmed beat shuffled? None
+- Result call: None
+- Positive advantage means the target confirmed-gene arm lost less macro-F1 from internal to external patients than the comparator.
+
+WHAT IS CONCERNING
+- No blocking problem was recorded in this file.
+
+NEXT ACTIONS
+- Report the prespecified headline comparison with its confidence interval and Holm-adjusted p-value.
+- Keep blocked comparisons labeled non-estimable; do not replace them with zero.

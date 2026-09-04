@@ -28,9 +28,10 @@ def run_stage(
     started = datetime.now(timezone.utc)
     stdout_path = output_dir / f"{name}.stdout.txt"
     stderr_path = output_dir / f"{name}.stderr.txt"
-    with stdout_path.open("a", encoding="utf-8") as stdout_log, stderr_path.open(
-        "a", encoding="utf-8"
-    ) as stderr_log:
+    with (
+        stdout_path.open("a", encoding="utf-8") as stdout_log,
+        stderr_path.open("a", encoding="utf-8") as stderr_log,
+    ):
         process = subprocess.Popen(
             command,
             cwd=cwd,
@@ -76,8 +77,19 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--deadline-utc", default="2099-01-01T00:00:00Z")
     parser.add_argument("--session-id", default=None)
     parser.add_argument("--run-week3", action="store_true")
+    parser.add_argument(
+        "--allow-deadline-overrun",
+        action="store_true",
+        help="Continue after a measured deadline miss; intended for resumable CPU fallback runs.",
+    )
     parser.add_argument("--week3-config", type=Path, default=Path("config/week3_adit.yaml"))
     parser.add_argument("--week3-output", type=Path, default=None)
+    parser.add_argument(
+        "--week3-validator-outcomes",
+        type=Path,
+        default=None,
+        help="Override validator_outcomes_path in the copied runtime config.",
+    )
     parser.add_argument(
         "--archive-session",
         action="store_true",
@@ -147,9 +159,10 @@ def main(argv: list[str] | None = None) -> int:
 
     model_payload = yaml.safe_load(args.config.read_text(encoding="utf-8"))
     if not isinstance(model_payload, dict):
-        raise ValueError("A100 model config must be a YAML object")
+        raise ValueError("Compute model config must be a YAML object")
     token_length = int(model_payload.get("token_length", 1200))
     batch_size = int(model_payload.get("batch_size", 32))
+    requested_device = str(model_payload.get("requested_device", "cuda"))
 
     preflight_path = session / "preflight.json"
     stages = [
@@ -182,21 +195,6 @@ def main(argv: list[str] | None = None) -> int:
             ],
         ),
         (
-            "gpu_plan",
-            [
-                sys.executable,
-                "scripts/plan_gpu.py",
-                "--token-length",
-                str(token_length),
-                "--cells",
-                "10000",
-                "--batch-size",
-                str(batch_size),
-                "--output",
-                str(session / "gpu_plan.json"),
-            ],
-        ),
-        (
             "benchmark",
             [
                 sys.executable,
@@ -208,6 +206,25 @@ def main(argv: list[str] | None = None) -> int:
             ],
         ),
     ]
+    if requested_device.startswith("cuda"):
+        stages.insert(
+            2,
+            (
+                "gpu_plan",
+                [
+                    sys.executable,
+                    "scripts/plan_gpu.py",
+                    "--token-length",
+                    str(token_length),
+                    "--cells",
+                    "10000",
+                    "--batch-size",
+                    str(batch_size),
+                    "--output",
+                    str(session / "gpu_plan.json"),
+                ],
+            ),
+        )
 
     if args.run_week3:
         week3_output = args.week3_output or (session / "week3_experiments")
@@ -216,7 +233,27 @@ def main(argv: list[str] | None = None) -> int:
         if not isinstance(week3_payload, dict):
             raise ValueError("Week 3 runtime config must be a YAML object")
         week3_payload["week2_timing_path"] = str(session / "scgpt_benchmark.json")
+        if args.week3_validator_outcomes is not None:
+            validator_outcomes = args.week3_validator_outcomes.resolve()
+            if not validator_outcomes.is_file():
+                raise ValueError(f"Week 3 validator outcomes are absent: {validator_outcomes}")
+            week3_payload["validator_outcomes_path"] = str(validator_outcomes)
         week3_config.write_text(yaml.safe_dump(week3_payload, sort_keys=False), encoding="utf-8")
+        stages.append(
+            (
+                "runtime_projection",
+                [
+                    sys.executable,
+                    "scripts/project_week3_runtime.py",
+                    "--config",
+                    str(week3_config),
+                    "--benchmark",
+                    str(session / "scgpt_benchmark.json"),
+                    "--output",
+                    str(session / "runtime_projection.json"),
+                ],
+            )
+        )
         week3_command = [
             sys.executable,
             "scripts/run_week3_experiments.py",
@@ -239,7 +276,7 @@ def main(argv: list[str] | None = None) -> int:
     exit_code = 0
     for name, command in stages:
         prior = manifest.get("stages", {}).get(name, {})
-        if prior.get("status") == "completed":
+        if prior.get("status") in {"completed", "completed_with_warning"}:
             continue
         manifest["stages"][name] = {
             "status": "running",
@@ -248,9 +285,26 @@ def main(argv: list[str] | None = None) -> int:
         }
         atomic_json(session / "run_manifest.json", manifest)
         stage = run_stage(name, command, repo, session, env)
+        if (
+            name == "runtime_projection"
+            and stage["status"] != "completed"
+            and args.allow_deadline_overrun
+        ):
+            projection_path = session / "runtime_projection.json"
+            projection = (
+                json.loads(projection_path.read_text(encoding="utf-8"))
+                if projection_path.is_file()
+                else {}
+            )
+            if projection.get("status") == "misses_deadline":
+                stage["status"] = "completed_with_warning"
+                stage["warning"] = (
+                    "Measured runtime exceeds the deadline; continuing because "
+                    "--allow-deadline-overrun was selected."
+                )
         manifest["stages"][name] = stage
         atomic_json(session / "run_manifest.json", manifest)
-        if stage["status"] != "completed":
+        if stage["status"] not in {"completed", "completed_with_warning"}:
             exit_code = int(stage["returncode"] or 2)
             break
 

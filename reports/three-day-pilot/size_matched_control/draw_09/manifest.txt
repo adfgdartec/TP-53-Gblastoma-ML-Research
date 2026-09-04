@@ -1,0 +1,21 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: reports/three-day-pilot/size_matched_control/draw_09/manifest.json
+
+WHAT HAPPENED
+- The job finished and saved its result.
+
+WHY
+- The JSON file did not give a special reason.
+
+WHAT IS IMPORTANT
+- Runs that finished: 3
+- Runs that stopped: 0
+- Seeds: [17, 42, 101]
+- Backbones selected: ['scGPT']
+- Scope decision: Measured scGPT matrix estimate 1233171.354s exceeds budget 0.000s
+
+WHAT IS CONCERNING
+- No blocking problem was recorded in this file.
+
+NEXT ACTIONS
+- Check the saved files, then continue to the next planned step.

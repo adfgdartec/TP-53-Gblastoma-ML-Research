@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fail-closed A100, streaming-data, storage, and model-asset preflight."""
+"""Fail-closed compute, data, storage, and model-asset preflight."""
 
 from __future__ import annotations
 
@@ -12,7 +12,7 @@ import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable, cast
 
 from gbm_study.plain_english import write_json_with_explanation
 
@@ -33,7 +33,7 @@ def _yaml(path: Path) -> dict[str, Any]:
 
     payload = yaml.safe_load(path.read_text(encoding="utf-8"))
     if not isinstance(payload, dict):
-        raise ValueError("A100 model config must be a YAML object")
+        raise ValueError("Compute model config must be a YAML object")
     return payload
 
 
@@ -103,7 +103,7 @@ def inspect(
 
     scratch.mkdir(parents=True, exist_ok=True)
     if _inside(scratch, repo):
-        blockers.append("GBM_A100_SCRATCH must be outside the Git repository")
+        blockers.append("Compute scratch space must be outside the Git repository")
     disk = shutil.disk_usage(scratch)
     if disk.free < 10 * 1024**3:
         warnings.append(f"Scratch has less than 10 GiB free: {disk.free} bytes")
@@ -116,7 +116,7 @@ def inspect(
         if not value:
             blockers.append(f"{name} is not set")
         elif not _inside(Path(value), scratch):
-            blockers.append(f"{name} must be inside GBM_A100_SCRATCH")
+            blockers.append(f"{name} must be inside compute scratch space")
 
     local_data = sorted(
         str(path.relative_to(repo))
@@ -130,11 +130,14 @@ def inspect(
             + ", ".join(local_data[:10])
         )
 
+    requested_device = str(config.get("requested_device", "cuda"))
+    if requested_device != "cpu" and not requested_device.startswith("cuda"):
+        blockers.append("requested_device must be cpu or cuda")
     try:
         import torch
 
         cuda_available = bool(torch.cuda.is_available())
-        if not cuda_available:
+        if requested_device.startswith("cuda") and not cuda_available:
             blockers.append("CUDA-enabled PyTorch is unavailable")
         gpu = {
             "torch": torch.__version__,
@@ -144,35 +147,38 @@ def inspect(
             "devices": [
                 torch.cuda.get_device_name(index) for index in range(torch.cuda.device_count())
             ],
-            "bf16_supported": bool(cuda_available and torch.cuda.is_bf16_supported()),
+            "bf16_supported": bool(
+                cuda_available and cast(Callable[[], bool], torch.cuda.is_bf16_supported)()
+            ),
         }
     except ImportError as exc:
         blockers.append(f"PyTorch is unavailable: {exc}")
         gpu = {"cuda_available": False}
 
-    try:
-        nvidia_smi = (
-            subprocess.run(
-                [
-                    "nvidia-smi",
-                    "--query-gpu=name,memory.total,driver_version",
-                    "--format=csv,noheader",
-                ],
-                check=True,
-                capture_output=True,
-                text=True,
+    nvidia_smi: list[str] = []
+    if requested_device.startswith("cuda"):
+        try:
+            nvidia_smi = (
+                subprocess.run(
+                    [
+                        "nvidia-smi",
+                        "--query-gpu=name,memory.total,driver_version",
+                        "--format=csv,noheader",
+                    ],
+                    check=True,
+                    capture_output=True,
+                    text=True,
+                )
+                .stdout.strip()
+                .splitlines()
             )
-            .stdout.strip()
-            .splitlines()
-        )
-    except (OSError, subprocess.CalledProcessError) as exc:
-        blockers.append(f"nvidia-smi failed: {exc}")
-        nvidia_smi = []
+        except (OSError, subprocess.CalledProcessError) as exc:
+            blockers.append(f"nvidia-smi failed: {exc}")
 
     deadline = datetime.fromisoformat(deadline_utc.replace("Z", "+00:00"))
     remaining = max(0.0, (deadline - datetime.now(timezone.utc)).total_seconds())
     if remaining <= 0:
-        blockers.append("The configured A100 shutdown deadline has passed")
+        blockers.append("The configured compute deadline has passed")
 
     packages = {
         name: _version(name)
@@ -212,6 +218,7 @@ def inspect(
         "warnings": warnings,
         "config": str(config_path),
         "data_source": data_source,
+        "requested_device": requested_device,
         "assets": asset_paths,
         "local_dataset_files": local_data,
         "scratch": {

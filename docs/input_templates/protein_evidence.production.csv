@@ -1,0 +1,1 @@
+schema_version,evidence_id,variant_id,gene,protein_accession,evidence_status,alphafold_source,alphafold_version,plddt_score,esm1b_source,esm1b_version,esm1b_score,stability_source,stability_version,delta_delta_g

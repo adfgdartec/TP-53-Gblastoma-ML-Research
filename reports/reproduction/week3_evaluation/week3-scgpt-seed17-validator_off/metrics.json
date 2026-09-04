@@ -1,0 +1,80 @@
+{
+  "bootstrap": {
+    "balanced_accuracy": {
+      "bootstrap_median": 0.5249999999999999,
+      "ci_2_5": 0.4986247947454844,
+      "ci_97_5": 0.6725694444444444,
+      "non_estimable_replicates": 0,
+      "point_estimate": 0.5249999999999999,
+      "valid_replicates": 1000
+    },
+    "macro_f1": {
+      "bootstrap_median": 0.5056372549019609,
+      "ci_2_5": 0.49639410237619086,
+      "ci_97_5": 0.5233766233766234,
+      "non_estimable_replicates": 0,
+      "point_estimate": 0.5233766233766234,
+      "valid_replicates": 1000
+    }
+  },
+  "metric_units": "cell_state",
+  "point_estimate": {
+    "balanced_accuracy": 0.5249999999999999,
+    "confusion_matrix": {
+      "labels": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "values": [
+        [
+          13,
+          1,
+          5,
+          11
+        ],
+        [
+          6,
+          19,
+          3,
+          2
+        ],
+        [
+          2,
+          5,
+          10,
+          13
+        ],
+        [
+          1,
+          0,
+          8,
+          21
+        ]
+      ]
+    },
+    "macro_f1": 0.5233766233766234,
+    "multiclass_brier_score": 0.6045226918432227,
+    "multiclass_log_loss": 1.1327374229092981,
+    "per_state_f1": {
+      "AC": 0.5,
+      "MES": 0.6909090909090909,
+      "NPC": 0.35714285714285715,
+      "OPC": 0.5454545454545454
+    },
+    "per_state_precision": {
+      "AC": 0.5909090909090909,
+      "MES": 0.76,
+      "NPC": 0.38461538461538464,
+      "OPC": 0.44680851063829785
+    },
+    "per_state_recall": {
+      "AC": 0.43333333333333335,
+      "MES": 0.6333333333333333,
+      "NPC": 0.3333333333333333,
+      "OPC": 0.7
+    }
+  },
+  "status": "completed"
+}
