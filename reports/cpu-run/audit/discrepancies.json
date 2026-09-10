@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-09T22:41:14Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "reports/cpu-evidence/stage34_report.json",
+      "reports/cpu-evidence/week3_validator_outcomes.jsonl",
+      "reports/cpu-run/paper-pipeline/cross_cohort/results.json",
+      "config/cross_cohort.yaml"
+    ]
+  },
+  "a_93_internal_patients": {
+    "status": "RESOLVED - see barcode_blast_radius.json",
+    "finding": "the internal arm is TCGA-only (config/cross_cohort.yaml sets tcga_path and no Neftel path); results.json records internal_test as 'stratified held-out TCGA patients'. 93 is a stratified subset of the 160 synthetic barcodes. 27 Neftel + 160 TCGA was never the arithmetic.",
+    "action": "moot - the transfer analysis is withdrawn"
+  },
+  "b_67_vs_32": {
+    "status": "RESOLVED - they measure different things; neither is wrong",
+    "67": {
+      "key": "stage34_report.confirmable_count_primary",
+      "definition_recorded_in_file": "missense and pLDDT >= configured floor",
+      "meaning": "FEASIBILITY: candidates that are missense AND carry pLDDT >= the floor, i.e. how many could in principle be tested"
+    },
+    "32": {
+      "key": "count of functional_driver in week3_validator_outcomes.jsonl",
+      "meaning": "OUTCOME: candidates whose variant-effect score actually cleared the cutoff"
+    },
+    "which_is_correct": "both, for their own question. 67 is the pre-registration feasibility gate (>=15 required, >=20 preferred, recorded as satisfied); 32 is the result. They are not comparable and must not be reported as if they were.",
+    "internal_inconsistency_found": {
+      "issue": "the 'confirmable' definition requires pLDDT >= 70, but the operative decision rule does not read pLDDT at all (see plddt_binding.json)",
+      "consequence": "3 genes (CCNG1, GATM, ZBTB16) were confirmed despite pLDDT below the floor, so they are counted in the 32 but excluded from the 67",
+      "recommendation": "state the feasibility count with its definition, or drop it"
+    }
+  },
+  "c_holm_rows": {
+    "status": "SKIPPED at user direction - moot, transfer analysis withdrawn"
+  }
+}

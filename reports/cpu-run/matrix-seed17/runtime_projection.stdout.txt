@@ -1,0 +1,99 @@
+{
+  "arms": {
+    "all_on": {
+      "affected_training_cell_gene_pairs": 56835,
+      "embedding_cell_slots": 131520,
+      "embedding_passes": 20,
+      "projected_gpu_seconds_per_seed_before_safety_factor": 88515.59318445725,
+      "ranked_genes": 32,
+      "ranking_cell_slots": 2282880,
+      "ranking_passes_per_gene": 40,
+      "single_pass_equivalent_cell_slots": 2414400,
+      "status": "runnable"
+    },
+    "grn_off": {
+      "affected_training_cell_gene_pairs": 56835,
+      "embedding_cell_slots": 131520,
+      "embedding_passes": 20,
+      "projected_gpu_seconds_per_seed_before_safety_factor": 88515.59318445725,
+      "ranked_genes": 32,
+      "ranking_cell_slots": 2282880,
+      "ranking_passes_per_gene": 40,
+      "single_pass_equivalent_cell_slots": 2414400,
+      "status": "runnable"
+    },
+    "mc_dropout_off": {
+      "affected_training_cell_gene_pairs": 56835,
+      "embedding_cell_slots": 6576,
+      "embedding_passes": 1,
+      "projected_gpu_seconds_per_seed_before_safety_factor": 2333.4329336499068,
+      "ranked_genes": 32,
+      "ranking_cell_slots": 57072,
+      "ranking_passes_per_gene": 1,
+      "single_pass_equivalent_cell_slots": 63648,
+      "status": "runnable"
+    },
+    "validator_off": {
+      "affected_training_cell_gene_pairs": 174300,
+      "embedding_cell_slots": 131520,
+      "embedding_passes": 20,
+      "projected_gpu_seconds_per_seed_before_safety_factor": 261464.15179615622,
+      "ranked_genes": 91,
+      "ranking_cell_slots": 7000320,
+      "ranking_passes_per_gene": 40,
+      "single_pass_equivalent_cell_slots": 7131840,
+      "status": "runnable"
+    }
+  },
+  "benchmark": {
+    "batch_size": 16,
+    "cells_per_second": 27.276549962995137,
+    "peak_reserved_bytes": null,
+    "version": "dynamic_bucketed_encoder_v2"
+  },
+  "can_finish_compute_matrix_by_deadline": false,
+  "can_start_gpu_matrix": false,
+  "cohort": {
+    "affected_training_cell_gene_pairs": 174300,
+    "candidate_genes": 91,
+    "candidate_genes_mapped_to_h5ad_and_vocabulary": 91,
+    "cells": 6576,
+    "confirmed_genes_mapped": 32,
+    "minimum_confirmed_genes": 20,
+    "training_cells": 3791
+  },
+  "deadline_hours": 72.0,
+  "fixed_minutes_per_runnable_run": 3.0,
+  "fixed_seconds_per_mc_ranked_gene": 0.0,
+  "fixed_seconds_per_non_mc_ranked_gene": 0.0,
+  "input_sha256": {
+    "candidate_genes_path": "6362d9e16dd63183ed6031af38b3437a473a018c1a976275c0e450db3aa05911",
+    "cell_data_path": "f8c8c3cfba50fb7172cd92b8ee8e57c861eee95fcc6ad4ae222e2f903c02a3eb",
+    "split_file": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
+    "validator_outcomes_path": "2282bf889bf46fb2bd87d1c43080f21b64ea236a909e46c93535b584feb99dab",
+    "vocabulary_path": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+  },
+  "per_gene_overhead_hours": 0.0,
+  "projected_compute_hours": 496.5323674860607,
+  "projected_gpu_hours": 496.5323674860607,
+  "projection_method": "affected-cell exact count; measured optimized throughput; MC grouping speedup ignored",
+  "raw_projected_compute_hours": 367.35730924893386,
+  "raw_projected_gpu_hours": 367.35730924893386,
+  "reserved_postprocessing_hours": 8.0,
+  "safety_factor": 1.35,
+  "scientific_blockers": [],
+  "scope_decision": {
+    "backbones": [
+      "scGPT"
+    ],
+    "reason": "CellFM/Geneformer are not admitted without configured runners and measured spare budget"
+  },
+  "seeds": [
+    17,
+    42,
+    101
+  ],
+  "status": "misses_deadline",
+  "usable_compute_hours": 64.0,
+  "usable_gpu_hours": 64.0
+}

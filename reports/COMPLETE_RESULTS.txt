@@ -1,0 +1,472 @@
+COMPLETE MEASURED RESULTS - EVERY VALUE, ONE DOCUMENT
+==============================================================================
+run root : reports/cpu-run
+evidence : reports/cpu-evidence
+Every number below is read from a JSON/JSONL artifact on disk at generation time.
+
+==============================================================================
+1. PROVENANCE AND SCOPE
+==============================================================================
+
+
+1.1 Run manifest
+----------------
+source: reports/cpu-run/week3_experiments/manifest.json
+
+  status                                     completed
+  analysis_scope                             full_scale
+  publication_ready                          True
+  config_hash                                defe58adff63e64ed3f719b7cea74a883672429ec85d2c62413a2dd9d709c2ac
+  configured_seeds                           [17, 42, 101]
+  completed_runs                             4
+  blocked_runs                               0
+  backbones                                  ['scGPT']
+  backbone_reason                            Measured scGPT matrix estimate 6042284.864s exceeds budget 86400.000s
+  checkpoint_sha256                          9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300
+  vocabulary_sha256                          ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4
+
+1.2 Cohorts
+-----------
+source: reports/cpu-run/paper-pipeline/cohort_characteristics/manifest.json
+
+  cohort               patients  obs   unit  IDHmut  IDHwt  AC    MES   NPC   OPC 
+  -------------------  --------  ----  ----  ------  -----  ----  ----  ----  ----
+  CGGA combined bulk   1018      1018  -     531     435    -     -     -     -   
+  Neftel scRNA-seq     27        6576  -     0       0      1929  1614  1986  1047
+  TCGA-GBM pilot bulk  160       160   -     20      140    -     -     -     -   
+  (3 rows)
+
+==============================================================================
+2. CELL-STATE CLASSIFICATION (CHANCE = 0.2500)
+==============================================================================
+
+
+2.1 Every run: macro-F1 and balanced accuracy with patient-clustered CIs
+------------------------------------------------------------------------
+source: reports/cpu-run/week3_evaluation/summary.json
+
+  run_id                              arm             seed  macroF1  f1_lo   f1_hi   balacc  ba_lo   ba_hi   patients  degenerate
+  ----------------------------------  --------------  ----  -------  ------  ------  ------  ------  ------  --------  ----------
+  week3-scgpt-seed17-all_on           all_on          17    0.4764   0.4122  0.5319  0.5057  0.4364  0.5863  6         False     
+  week3-scgpt-seed42-all_on           all_on          42    0.4700   0.4019  0.5255  0.4985  0.4273  0.5923  6         False     
+  week3-scgpt-seed101-all_on          all_on          101   0.4757   0.4122  0.5237  0.5093  0.4331  0.5726  6         False     
+  week3-scgpt-seed17-grn_off          grn_off         17    0.4687   0.4085  0.5122  0.4933  0.4250  0.5971  6         False     
+  week3-scgpt-seed42-grn_off          grn_off         42    0.4872   0.4232  0.5339  0.5120  0.4428  0.6184  6         False     
+  week3-scgpt-seed101-grn_off         grn_off         101   0.4861   0.4292  0.5312  0.5086  0.4469  0.6130  6         False     
+  week3-scgpt-seed17-mc_dropout_off   mc_dropout_off  17    0.4614   0.3941  0.5175  0.4934  0.4223  0.5969  6         False     
+  week3-scgpt-seed42-mc_dropout_off   mc_dropout_off  42    0.4614   0.3941  0.5175  0.4934  0.4223  0.5969  6         False     
+  week3-scgpt-seed101-mc_dropout_off  mc_dropout_off  101   0.4614   0.3941  0.5175  0.4934  0.4223  0.5969  6         False     
+  week3-scgpt-seed17-validator_off    validator_off   17    0.6541   0.6073  0.6971  0.6473  0.6007  0.7141  6         False     
+  week3-scgpt-seed42-validator_off    validator_off   42    0.6619   0.6153  0.7031  0.6560  0.6056  0.7149  6         False     
+  week3-scgpt-seed101-validator_off   validator_off   101   0.6590   0.6119  0.7064  0.6528  0.6054  0.7197  6         False     
+  (12 rows)
+
+2.2 Arm summary across seeds
+----------------------------
+source: reports/cpu-run/summary/summary.json
+
+  arm             seeds  macroF1_mean  macroF1_sd  balacc_mean  balacc_sd
+  --------------  -----  ------------  ----------  -----------  ---------
+  all_on          3      0.4740        0.0035      0.5045       0.0055   
+  grn_off         3      0.4807        0.0104      0.5047       0.0100   
+  mc_dropout_off  3      0.4614        0.0000      0.4934       0.0000   
+  validator_off   3      0.6583        0.0040      0.6520       0.0044   
+  (4 rows)
+
+2.3 Paired one-variable differences (all_on minus ablated arm)
+--------------------------------------------------------------
+source: reports/cpu-run/summary/summary.json
+
+  comparison              per-seed differences       mean     sd    
+  ----------------------  -------------------------  -------  ------
+  grn_on_minus_off        0.0078, -0.0173, -0.0104   -0.0066  0.0129
+  mc_on_minus_off         0.0151, 0.0086, 0.0143     0.0127   0.0035
+  validator_on_minus_off  -0.1776, -0.1919, -0.1833  -0.1843  0.0072
+  (3 rows)
+
+2.4 Per-state precision / recall / F1
+-------------------------------------
+source: reports/cpu-run/week3_evaluation/*/metrics.json
+
+  run_id                              state  precision  recall  f1    
+  ----------------------------------  -----  ---------  ------  ------
+  week3-scgpt-seed17-all_on           AC     0.8130     0.6461  0.7200
+  week3-scgpt-seed17-all_on           MES    0.6730     0.4965  0.5714
+  week3-scgpt-seed17-all_on           NPC    0.4359     0.6581  0.5244
+  week3-scgpt-seed17-all_on           OPC    0.0563     0.2222  0.0899
+  week3-scgpt-seed42-all_on           AC     0.8035     0.6436  0.7147
+  week3-scgpt-seed42-all_on           MES    0.6452     0.4895  0.5567
+  week3-scgpt-seed42-all_on           NPC    0.4342     0.6387  0.5170
+  week3-scgpt-seed42-all_on           OPC    0.0577     0.2222  0.0916
+  week3-scgpt-seed101-all_on          AC     0.8099     0.6385  0.7141
+  week3-scgpt-seed101-all_on          MES    0.6356     0.5000  0.5597
+  week3-scgpt-seed101-all_on          NPC    0.4435     0.6581  0.5299
+  week3-scgpt-seed101-all_on          OPC    0.0625     0.2407  0.0992
+  week3-scgpt-seed17-grn_off          AC     0.8009     0.6436  0.7137
+  week3-scgpt-seed17-grn_off          MES    0.6151     0.5140  0.5600
+  week3-scgpt-seed17-grn_off          NPC    0.4444     0.5935  0.5083
+  week3-scgpt-seed17-grn_off          OPC    0.0585     0.2222  0.0927
+  week3-scgpt-seed42-grn_off          AC     0.8096     0.6587  0.7264
+  week3-scgpt-seed42-grn_off          MES    0.6375     0.5350  0.5817
+  week3-scgpt-seed42-grn_off          NPC    0.4804     0.6323  0.5460
+  week3-scgpt-seed42-grn_off          OPC    0.0603     0.2222  0.0949
+  week3-scgpt-seed101-grn_off         AC     0.8137     0.6599  0.7288
+  week3-scgpt-seed101-grn_off         MES    0.6337     0.5385  0.5822
+  week3-scgpt-seed101-grn_off         NPC    0.4804     0.6323  0.5460
+  week3-scgpt-seed101-grn_off         OPC    0.0556     0.2037  0.0873
+  week3-scgpt-seed17-mc_dropout_off   AC     0.8045     0.6272  0.7049
+  week3-scgpt-seed17-mc_dropout_off   MES    0.6227     0.4790  0.5415
+  week3-scgpt-seed17-mc_dropout_off   NPC    0.4202     0.6452  0.5089
+  week3-scgpt-seed17-mc_dropout_off   OPC    0.0566     0.2222  0.0902
+  week3-scgpt-seed42-mc_dropout_off   AC     0.8045     0.6272  0.7049
+  week3-scgpt-seed42-mc_dropout_off   MES    0.6227     0.4790  0.5415
+  week3-scgpt-seed42-mc_dropout_off   NPC    0.4202     0.6452  0.5089
+  week3-scgpt-seed42-mc_dropout_off   OPC    0.0566     0.2222  0.0902
+  week3-scgpt-seed101-mc_dropout_off  AC     0.8045     0.6272  0.7049
+  week3-scgpt-seed101-mc_dropout_off  MES    0.6227     0.4790  0.5415
+  week3-scgpt-seed101-mc_dropout_off  NPC    0.4202     0.6452  0.5089
+  week3-scgpt-seed101-mc_dropout_off  OPC    0.0566     0.2222  0.0902
+  week3-scgpt-seed17-validator_off    AC     0.8678     0.8766  0.8722
+  week3-scgpt-seed17-validator_off    MES    0.7342     0.7727  0.7530
+  week3-scgpt-seed17-validator_off    NPC    0.6963     0.6065  0.6483
+  week3-scgpt-seed17-validator_off    OPC    0.3529     0.3333  0.3429
+  week3-scgpt-seed42-validator_off    AC     0.8731     0.8753  0.8742
+  week3-scgpt-seed42-validator_off    MES    0.7393     0.7832  0.7606
+  week3-scgpt-seed42-validator_off    NPC    0.6901     0.6323  0.6599
+  week3-scgpt-seed42-validator_off    OPC    0.3750     0.3333  0.3529
+  week3-scgpt-seed101-validator_off   AC     0.8684     0.8728  0.8706
+  week3-scgpt-seed101-validator_off   MES    0.7294     0.7727  0.7504
+  week3-scgpt-seed101-validator_off   NPC    0.7101     0.6323  0.6689
+  week3-scgpt-seed101-validator_off   OPC    0.3600     0.3333  0.3462
+  (48 rows)
+
+2.5 Confusion matrices (rows = true state, columns = predicted)
+---------------------------------------------------------------
+source: reports/cpu-run/week3_evaluation/summary.json
+
+  run_id                              true_state  pred_AC  pred_MES  pred_NPC  pred_OPC
+  ----------------------------------  ----------  -------  --------  --------  --------
+  week3-scgpt-seed17-all_on           AC          513      62        66        153     
+  week3-scgpt-seed17-all_on           MES         84       142       41        19      
+  week3-scgpt-seed17-all_on           NPC         17       7         102       29      
+  week3-scgpt-seed17-all_on           OPC         17       0         25        12      
+  week3-scgpt-seed42-all_on           AC          511      68        68        147     
+  week3-scgpt-seed42-all_on           MES         90       140       38        18      
+  week3-scgpt-seed42-all_on           NPC         17       8         99        31      
+  week3-scgpt-seed42-all_on           OPC         18       1         23        12      
+  week3-scgpt-seed101-all_on          AC          507      73        65        149     
+  week3-scgpt-seed101-all_on          MES         89       143       38        16      
+  week3-scgpt-seed101-all_on          NPC         15       8         102       30      
+  week3-scgpt-seed101-all_on          OPC         15       1         25        13      
+  week3-scgpt-seed17-grn_off          AC          511      78        59        146     
+  week3-scgpt-seed17-grn_off          MES         90       147       34        15      
+  week3-scgpt-seed17-grn_off          NPC         20       11        92        32      
+  week3-scgpt-seed17-grn_off          OPC         17       3         22        12      
+  week3-scgpt-seed42-grn_off          AC          523      74        57        140     
+  week3-scgpt-seed42-grn_off          MES         89       153       27        17      
+  week3-scgpt-seed42-grn_off          NPC         17       10        98        30      
+  week3-scgpt-seed42-grn_off          OPC         17       3         22        12      
+  week3-scgpt-seed101-grn_off         AC          524      77        52        141     
+  week3-scgpt-seed101-grn_off         MES         84       154       31        17      
+  week3-scgpt-seed101-grn_off         NPC         19       9         98        29      
+  week3-scgpt-seed101-grn_off         OPC         17       3         23        11      
+  week3-scgpt-seed17-mc_dropout_off   AC          498      71        71        154     
+  week3-scgpt-seed17-mc_dropout_off   MES         91       137       41        17      
+  week3-scgpt-seed17-mc_dropout_off   NPC         15       11        100       29      
+  week3-scgpt-seed17-mc_dropout_off   OPC         15       1         26        12      
+  week3-scgpt-seed42-mc_dropout_off   AC          498      71        71        154     
+  week3-scgpt-seed42-mc_dropout_off   MES         91       137       41        17      
+  week3-scgpt-seed42-mc_dropout_off   NPC         15       11        100       29      
+  week3-scgpt-seed42-mc_dropout_off   OPC         15       1         26        12      
+  week3-scgpt-seed101-mc_dropout_off  AC          498      71        71        154     
+  week3-scgpt-seed101-mc_dropout_off  MES         91       137       41        17      
+  week3-scgpt-seed101-mc_dropout_off  NPC         15       11        100       29      
+  week3-scgpt-seed101-mc_dropout_off  OPC         15       1         26        12      
+  week3-scgpt-seed17-validator_off    AC          696      70        18        10      
+  week3-scgpt-seed17-validator_off    MES         55       221       10        0       
+  week3-scgpt-seed17-validator_off    NPC         28       10        94        23      
+  week3-scgpt-seed17-validator_off    OPC         23       0         13        18      
+  week3-scgpt-seed42-validator_off    AC          695      69        20        10      
+  week3-scgpt-seed42-validator_off    MES         53       224       9         0       
+  week3-scgpt-seed42-validator_off    NPC         27       10        98        20      
+  week3-scgpt-seed42-validator_off    OPC         21       0         15        18      
+  week3-scgpt-seed101-validator_off   AC          693      72        18        11      
+  week3-scgpt-seed101-validator_off   MES         57       221       8         0       
+  week3-scgpt-seed101-validator_off   NPC         26       10        98        21      
+  week3-scgpt-seed101-validator_off   OPC         22       0         14        18      
+  (48 rows)
+
+==============================================================================
+3. MC-DROPOUT GENE RANKING
+==============================================================================
+
+
+3.1 Top 10 per state - validator_off, seed 17
+---------------------------------------------
+source: reports/cpu-run/week3_experiments/week3-scgpt-seed17-validator_off/rankings.jsonl
+
+  state  rank  gene     score     mc_mean   mc_variance  passes
+  -----  ----  -------  --------  --------  -----------  ------
+  AC     1     HEPN1    0.706419  0.706419  0.001217     20    
+  AC     2     ATP1A2   0.440961  0.440961  0.001753     20    
+  AC     3     GATM     0.340318  0.340318  0.000764     20    
+  AC     4     HOPX     0.309275  0.309275  0.000817     20    
+  AC     5     MT3      0.286212  0.286212  0.001071     20    
+  AC     6     GFAP     0.230685  0.230685  0.000730     20    
+  AC     7     PMP22    0.225579  0.225579  0.000926     20    
+  AC     8     EGFR     0.155215  0.155215  0.000272     20    
+  AC     9     SPARCL1  0.145869  0.145869  0.000440     20    
+  AC     10    ZFP36    0.125288  0.125288  0.000102     20    
+  MES    1     ANXA2    0.405118  0.405118  0.002688     20    
+  MES    2     BNIP3    0.306607  0.306607  0.000679     20    
+  MES    3     LGALS3   0.292049  0.292049  0.000516     20    
+  MES    4     DDIT3    0.253649  0.253650  0.001299     20    
+  MES    5     ANXA1    0.214889  0.214889  0.001399     20    
+  MES    6     S100A10  0.211151  0.211151  0.000163     20    
+  MES    7     TAGLN2   0.210860  0.210860  0.000388     20    
+  MES    8     LGALS1   0.195175  0.195175  0.000392     20    
+  MES    9     RPL21    0.182116  0.182116  0.000078     20    
+  MES    10    CLIC1    0.164321  0.164321  0.000468     20    
+  NPC    1     STMN2    0.319374  0.319374  0.000024     20    
+  NPC    2     EGFR     0.170523  0.170523  0.000253     20    
+  NPC    3     GSTA4    0.150017  0.150017  0.000058     20    
+  NPC    4     BTG2     0.124934  0.124934  0.000103     20    
+  NPC    5     GAD1     0.115493  0.115493  0.001242     20    
+  NPC    6     DANCR    0.073053  0.073052  0.000536     20    
+  NPC    7     POLR2K   0.063668  0.063668  0.000671     20    
+  NPC    8     BEX1     0.063143  0.063143  0.001214     20    
+  NPC    9     NXPH1    0.062490  0.062490  0.000362     20    
+  NPC    10    BEX4     0.046392  0.046393  0.001207     20    
+  OPC    1     LHFPL3   0.356732  0.356732  0.000212     20    
+  OPC    2     PGRMC1   0.300560  0.300560  0.000271     20    
+  OPC    3     PDGFRA   0.250661  0.250661  0.000233     20    
+  OPC    4     IDH1     0.194353  0.194353  0.000985     20    
+  OPC    5     GSTA4    0.149437  0.149437  0.000271     20    
+  OPC    6     DANCR    0.117814  0.117814  0.000612     20    
+  OPC    7     BEX1     0.117357  0.117357  0.000278     20    
+  OPC    8     GAD1     0.116863  0.116863  0.000439     20    
+  OPC    9     NXPH1    0.113196  0.113196  0.000202     20    
+  OPC    10    CPSF3    0.083097  0.083097  0.000386     20    
+  (40 rows)
+
+3.2 Top 10 per state - all_on, seed 17
+--------------------------------------
+source: reports/cpu-run/week3_experiments/week3-scgpt-seed17-all_on/rankings.jsonl
+
+  state  rank  gene    score     mc_mean   mc_variance  passes
+  -----  ----  ------  --------  --------  -----------  ------
+  AC     1     ATP1A2  0.902734  0.902734  0.001183     20    
+  AC     2     GATM    0.786809  0.786809  0.000962     20    
+  AC     3     TIMP1   0.600512  0.600512  0.000337     20    
+  AC     4     EGFR    0.407474  0.407474  0.000253     20    
+  AC     5     ANXA1   0.250319  0.250319  0.000723     20    
+  AC     6     IRF9    0.138309  0.138309  0.000723     20    
+  AC     7     PHGDH   0.126237  0.126237  0.000604     20    
+  AC     8     PSMB8   0.098587  0.098587  0.000107     20    
+  AC     9     IDH1    0.086697  0.086697  0.001278     20    
+  AC     10    NAA20   0.073252  0.073252  0.000465     20    
+  MES    1     ANXA1   0.798337  0.798337  0.002006     20    
+  MES    2     TIMP1   0.771770  0.771770  0.000873     20    
+  MES    3     EFEMP1  0.205520  0.205520  0.000095     20    
+  MES    4     NFKBIA  0.186079  0.186079  0.000206     20    
+  MES    5     PSMB8   0.103815  0.103815  0.001028     20    
+  MES    6     CCNG1   0.070696  0.070696  0.000283     20    
+  MES    7     NAA20   0.070207  0.070207  0.000324     20    
+  MES    8     IRF9    0.069016  0.069016  0.001071     20    
+  MES    9     RGS2    0.068321  0.068321  0.000037     20    
+  MES    10    TANK    0.042557  0.042557  0.000081     20    
+  NPC    1     GAD1    0.446474  0.446474  0.001998     20    
+  NPC    2     EGFR    0.184671  0.184671  0.000351     20    
+  NPC    3     NXPH1   0.173194  0.173194  0.000578     20    
+  NPC    4     TP53    0.088248  0.088248  0.000140     20    
+  NPC    5     BPGM    0.068857  0.068857  0.000120     20    
+  NPC    6     CKS2    0.058260  0.058260  0.000110     20    
+  NPC    7     RGS2    0.042795  0.042795  0.000038     20    
+  NPC    8     UROD    0.032064  0.032064  0.000205     20    
+  NPC    9     CCNG1   0.031059  0.031059  0.000076     20    
+  NPC    10    CDKN2C  0.025536  0.025536  0.000053     20    
+  OPC    1     PDGFRA  0.564816  0.564816  0.000415     20    
+  OPC    2     IDH1    0.329638  0.329638  0.001486     20    
+  OPC    3     SEC11C  0.204249  0.204250  0.000193     20    
+  OPC    4     GAD1    0.185236  0.185236  0.000889     20    
+  OPC    5     CPSF3   0.173975  0.173975  0.000480     20    
+  OPC    6     CKS2    0.148642  0.148642  0.000473     20    
+  OPC    7     NAA20   0.137668  0.137668  0.000247     20    
+  OPC    8     GATM    0.127781  0.127782  0.000931     20    
+  OPC    9     NXPH1   0.111721  0.111721  0.000175     20    
+  OPC    10    TP53    0.100356  0.100356  0.000478     20    
+  (40 rows)
+
+==============================================================================
+4. STRUCTURAL VALIDATOR
+==============================================================================
+
+
+4.1 Outcome buckets
+-------------------
+source: reports/cpu-evidence/week3_validator_outcomes.jsonl
+
+  outcome            count
+  -----------------  -----
+  abstain            2372 
+  data_deficient     99   
+  functional_driver  32   
+  (3 rows)
+  
+  candidates            2503
+  confirmed             32
+  coverage              1.28%
+
+4.2 Confirmed gene set
+----------------------
+source: reports/cpu-evidence/week3_validator_outcomes.jsonl
+
+  ANXA1       ATP1A2      BPGM        BRIX1       CCNG1       CDKN2C      CKS2        CMAS      
+  CPSF3       DERL2       EFEMP1      EGFR        GAD1        GATM        IDH1        IRF9      
+  KLF10       LTA4H       NAA20       NFKBIA      NXPH1       PDGFRA      PHGDH       PSMB8     
+  RGS2        SEC11C      TANK        TIMP1       TP53        UROD        ZBTB16      ZNF32     
+
+4.3 Stage 3/4 report
+--------------------
+source: reports/cpu-evidence/stage34_report.json
+
+  status                                     completed_with_blockers
+  scientifically_complete                    False
+  confirmable_count_primary                  67
+  feasibility.branch                         gbm_only
+  feasibility.decision_count                 67
+  feasibility.minimum_required               15
+  feasibility.preferred_count                20
+  feasibility.triggered                      False
+
+4.4 Evidence source-removal ablation
+------------------------------------
+source: reports/cpu-run/paper-pipeline/stage34/evidence_ablations.json
+
+  arm            destab  functional  abstain  data_deficient  unconfirmed  estimability                                                                                                                                                             
+  -------------  ------  ----------  -------  --------------  -----------  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  drop_ddg       0       32          2372     99              0            {'non_estimable': True, 'reason': 'No missense candidate has an observed ddg value, so removing that source cannot measure its contribution.', 'status': 'non_estimable'}
+  drop_esm1b     0       0           2372     131             0            {'non_estimable': False, 'reason': 'At least one eligible record contains the removed source.', 'status': 'estimable'}                                                   
+  drop_plddt     0       32          2372     99              0            {'non_estimable': False, 'reason': 'At least one eligible record contains the removed source.', 'status': 'estimable'}                                                   
+  full_evidence  0       32          2372     99              0            {'non_estimable': False, 'reason': 'Frozen full-evidence validator reference.', 'status': 'reference_arm'}                                                               
+  (4 rows)
+
+==============================================================================
+5. EXTERNAL VARIANT VALIDATION (INDEPENDENT LABELS)
+==============================================================================
+
+
+5.1 Variant AUROC
+-----------------
+source: reports/cpu-evidence/external_validator/results.json
+
+  source   auroc   ci_lo   ci_hi   variants  positive  negative  excluded  calibration
+  -------  ------  ------  ------  --------  --------  --------  --------  -----------
+  clinvar  0.9626  0.9523  0.9724  1106      559       547       0         estimated  
+  dms      0.8069  0.7955  0.8178  7448      2590      4858      0         estimated  
+  (2 rows)
+  abstention                                 non_estimable
+  abstention_reason                          independent_input_file_absent_or_ambiguous
+
+==============================================================================
+6. INTERNAL TO EXTERNAL TRANSFER
+==============================================================================
+
+
+6.1 Arm means
+-------------
+source: reports/cpu-run/paper-pipeline/cross_cohort/results.json
+
+  arm                            internal_macroF1  external_macroF1  drop    external_IDH_auroc
+  -----------------------------  ----------------  ----------------  ------  ------------------
+  all_genes                      0.4823            0.3105            0.1719  0.2069            
+  confirmed_genes                0.4894            0.3915            0.0978  0.4928            
+  shuffled_size_matched_control  0.5322            0.3124            0.2198  0.4847            
+  unconfirmed_genes              0.4881            0.3105            0.1776  0.2061            
+  (4 rows)
+
+6.2 Proposal metrics
+--------------------
+source: reports/cpu-run/paper-pipeline/cross_cohort/results.json
+
+  abstention_accuracy                        blocked: no independent gold abstain/non-abstain verdicts
+  grn_edge_auroc                             {'auroc': 1.0, 'held_out_edges': 1, 'limitation': 'This is a prior-confidence sanity check
+  internal_to_external_performance_drop      completed for the IDH endpoint
+  macro_f1                                   completed for the IDH endpoint
+  variant_auroc                              blocked: no independent benign/pathogenic variant-effect labels and scores
+  status                                     completed_with_blockers
+
+6.3 Significance of the confirmed-gene advantage
+------------------------------------------------
+source: reports/cpu-run/paper-pipeline/cross_cohort/significance.json
+
+  comparator         target_drop  comp_drop  advantage  ci_lo    ci_hi   p_raw_1s  p_holm_1s  p_holm_2s
+  -----------------  -----------  ---------  ---------  -------  ------  --------  ---------  ---------
+  unconfirmed_genes  0.0978       0.1776     0.0797     -0.0693  0.2181  0.147     0.294      0.595    
+  (1 rows)
+  
+  internal patients 93   external patients 966
+  holm family size  3
+  replicates        bootstrap 2000, permutation 10000
+
+==============================================================================
+7. CONVENTIONAL BASELINES, SAME COHORT AND SPLIT
+==============================================================================
+
+  method       seed  status          macroF1  ci_lo   ci_hi   balacc  patients/reason                             
+  -----------  ----  --------------  -------  ------  ------  ------  --------------------------------------------
+  pca_logreg   17    completed       0.5185   0.4415  0.5552  0.5349  6                                           
+  pca_logreg   42    completed       0.5185   0.4415  0.5552  0.5349  6                                           
+  pca_logreg   101   completed       0.5185   0.4415  0.5552  0.5349  6                                           
+  harmony_knn  17    completed       0.4383   0.3851  0.4604  0.4686  6                                           
+  harmony_knn  42    completed       0.4383   0.3851  0.4604  0.4686  6                                           
+  harmony_knn  101   completed       0.4381   0.3843  0.4605  0.4680  6                                           
+  scvi_probe   17    not_applicable  -        -       -       -       scVI input must be finite, non-negative, int
+  scvi_probe   42    not_applicable  -        -       -       -       scVI input must be finite, non-negative, int
+  scvi_probe   101   not_applicable  -        -       -       -       scVI input must be finite, non-negative, int
+  (9 rows)
+
+==============================================================================
+8. DONOR / BATCH AUDIT
+==============================================================================
+
+
+8.1 Silhouette
+--------------
+source: reports/cpu-run/paper-pipeline/donor_batch_audit/donor_batch_audit.json
+
+  dimensions  donor    cell_state
+  ----------  -------  ----------
+  20-D        0.1509   0.0777    
+  2-D         -0.2067  0.0497    
+  (2 rows)
+  n_cells                                    6576
+  n_donors                                   27
+  state_column                               derived_state
+  batch_risk_interpretation                  donor explains more separation than available cell-assignment labels
+
+==============================================================================
+9. PAPER REQUIREMENT STATUS
+==============================================================================
+
+
+9.1 Requirements
+----------------
+source: reports/cpu-run/paper_results.json
+
+  requirement                            status         reason                                                  
+  -------------------------------------  -------------  --------------------------------------------------------
+  abstention_accuracy_and_calibration    non_estimable  independent_input_file_absent_or_ambiguous              
+  cohort_characteristics                 completed      None                                                    
+  confirmed_vs_unconfirmed_significance  completed      -                                                       
+  external_macro_f1                      completed      -                                                       
+  full_scgpt_ablation_matrix             completed      -                                                       
+  grn_edge_auroc                         completed      -                                                       
+  internal_to_external_performance_drop  completed      -                                                       
+  protein_evidence_ablations             non_estimable  Validator evidence-ablation matrix is not scientifically
+  validator_confirmed_gene_set           non_estimable  Validator has no scientifically complete confirmed-gene 
+  variant_auroc                          completed      -                                                       
+  (10 rows)
+  
+  completed 7 of 10
+  paper_ready False

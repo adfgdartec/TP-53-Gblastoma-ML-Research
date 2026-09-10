@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/scripts/run_external_validator_metrics.py", line 308, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/scripts/run_external_validator_metrics.py", line 292, in main
+    result = run(
+             ^^^^
+  File "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/scripts/run_external_validator_metrics.py", line 117, in run
+    read_table(path),
+    ^^^^^^^^^^^^^^^^
+  File "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/src/evaluation/external_validator.py", line 130, in read_table
+    raise ValueError(f"Unsupported table type: {path}")
+ValueError: Unsupported table type: /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/data/external/clinvar/variant_summary.txt.gz

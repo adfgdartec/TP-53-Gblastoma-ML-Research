@@ -1,0 +1,17 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: reports/three-day-pilot-300/validator_evidence_ablations.json
+
+WHAT HAPPENED
+- The job did the parts it could do, but some parts could not run.
+
+WHY
+- {'type': 'pilot_scope_not_publication_ready', 'reason': 'Evidence-source transitions are estimable for this pilot, but the input is not a full-scale publication-ready evidence set.'}
+
+WHAT IS IMPORTANT
+- The JSON file is the exact machine-readable record.
+
+WHAT IS CONCERNING
+- {'type': 'pilot_scope_not_publication_ready', 'reason': 'Evidence-source transitions are estimable for this pilot, but the input is not a full-scale publication-ready evidence set.'}
+
+NEXT ACTIONS
+- Fix the reason listed above, then run the same command again. The job can resume from its checkpoint.

@@ -1,0 +1,12 @@
+{
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "publication_ready": false,
+  "reason": "[Errno 2] No such file or directory: 'reports/cpu-run/week3_experiments/manifest.json'",
+  "status": "failed"
+}
+{
+  "analysis_scope": "pilot_feasibility_not_full_cohort",
+  "publication_ready": false,
+  "reason": "This summarizer only accepts the frozen three-day pilot scope",
+  "status": "failed"
+}

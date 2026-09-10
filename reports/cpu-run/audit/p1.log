@@ -1,0 +1,289 @@
+=== R3 ===
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+POOL SOURCE : data/pilot/internal_candidate_universe.jsonl
+POOL SIZE   : 1414   (universe 1566 minus panel 158)
+PANEL SIZE  : 158
+MATCHING    : uniform
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+REFERENCE   : macro-F1 0.646999
+  draw   1/100: 0.539641
+  draw   2/100: 0.545205
+  draw   3/100: 0.549234
+  draw   4/100: 0.545807
+  draw   5/100: 0.615269
+  draw   6/100: 0.522220
+  draw   7/100: 0.582729
+  draw   8/100: 0.577234
+  draw   9/100: 0.597598
+  draw  10/100: 0.525905
+  draw  11/100: 0.602154
+  draw  12/100: 0.504445
+  draw  13/100: 0.515813
+  draw  14/100: 0.554897
+  draw  15/100: 0.611282
+  draw  16/100: 0.542733
+  draw  17/100: 0.616210
+  draw  18/100: 0.584059
+  draw  19/100: 0.577441
+  draw  20/100: 0.545589
+  draw  21/100: 0.616733
+  draw  22/100: 0.562927
+  draw  23/100: 0.564556
+  draw  24/100: 0.450791
+  draw  25/100: 0.483833
+  draw  26/100: 0.553209
+  draw  27/100: 0.584259
+  draw  28/100: 0.591657
+  draw  29/100: 0.624888
+  draw  30/100: 0.572963
+  draw  31/100: 0.610279
+  draw  32/100: 0.619217
+  draw  33/100: 0.565800
+  draw  34/100: 0.583295
+  draw  35/100: 0.524803
+  draw  36/100: 0.522511
+  draw  37/100: 0.584001
+  draw  38/100: 0.562310
+  draw  39/100: 0.528585
+  draw  40/100: 0.510730
+  draw  41/100: 0.553545
+  draw  42/100: 0.510843
+  draw  43/100: 0.623351
+  draw  44/100: 0.561734
+  draw  45/100: 0.578404
+  draw  46/100: 0.517010
+  draw  47/100: 0.487505
+  draw  48/100: 0.583124
+  draw  49/100: 0.535886
+  draw  50/100: 0.533884
+  draw  51/100: 0.587984
+  draw  52/100: 0.575216
+  draw  53/100: 0.490402
+  draw  54/100: 0.571430
+  draw  55/100: 0.548412
+  draw  56/100: 0.672417
+  draw  57/100: 0.591342
+  draw  58/100: 0.590730
+  draw  59/100: 0.603494
+  draw  60/100: 0.504658
+  draw  61/100: 0.564752
+  draw  62/100: 0.521551
+  draw  63/100: 0.567341
+  draw  64/100: 0.552887
+  draw  65/100: 0.552790
+  draw  66/100: 0.590781
+  draw  67/100: 0.577418
+  draw  68/100: 0.595152
+  draw  69/100: 0.562851
+  draw  70/100: 0.594530
+  draw  71/100: 0.550153
+  draw  72/100: 0.563109
+  draw  73/100: 0.597249
+  draw  74/100: 0.571983
+  draw  75/100: 0.522069
+  draw  76/100: 0.596609
+  draw  77/100: 0.608956
+  draw  78/100: 0.604515
+  draw  79/100: 0.577673
+  draw  80/100: 0.524748
+  draw  81/100: 0.557096
+  draw  82/100: 0.582537
+  draw  83/100: 0.570513
+  draw  84/100: 0.571344
+  draw  85/100: 0.576054
+  draw  86/100: 0.555125
+  draw  87/100: 0.486475
+  draw  88/100: 0.588695
+  draw  89/100: 0.636407
+  draw  90/100: 0.605445
+  draw  91/100: 0.576776
+  draw  92/100: 0.586247
+  draw  93/100: 0.479744
+  draw  94/100: 0.519807
+  draw  95/100: 0.606014
+  draw  96/100: 0.533943
+  draw  97/100: 0.565681
+  draw  98/100: 0.590799
+  draw  99/100: 0.540458
+  draw 100/100: 0.514675
+{
+  "draws_at_or_above_panel": 1,
+  "panel_percentile": 99.0,
+  "empirical_p_add_one": 0.019801980198019802,
+  "panel_beats_null": true
+}
+{
+  "panel_mean_expression": 0.2899278889846817,
+  "panel_mean_variance": 0.2055858229565097,
+  "pool_mean_expression": 0.27104166208413455,
+  "pool_mean_variance": 0.19566375282734952,
+  "drawn_mean_expression_avg": 0.2690302000036612,
+  "drawn_mean_variance_avg": 0.19431123807114234,
+  "residual_imbalance": {
+    "definition": "standardised mean difference: (drawn-panel mean minus reference-panel mean) divided by the pool standard deviation on that axis. |SMD| under 0.1 is conventionally negligible, 0.1-0.25 small.",
+    "expression_raw_gap": -0.020897688981020512,
+    "variance_raw_gap": -0.011274584885367367,
+    "expression_smd": -0.07702994246960797,
+    "variance_smd": -0.0815552202764445,
+    "unmatched_baseline_expression_smd": -0.069615591127726,
+    "unmatched_baseline_variance_smd": -0.07177174354615919
+  },
+  "match_distance_summary": null
+}
+=== R1 ===
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+POOL SOURCE : data/pilot/internal_candidate_universe.jsonl
+POOL SIZE   : 1316   (universe 1566 minus panel 261)
+PANEL SIZE  : 261
+MATCHING    : uniform
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+REFERENCE   : macro-F1 0.646559
+  draw   1/100: 0.611498
+  draw   2/100: 0.633274
+  draw   3/100: 0.605576
+  draw   4/100: 0.632698
+  draw   5/100: 0.560014
+  draw   6/100: 0.617548
+  draw   7/100: 0.632968
+  draw   8/100: 0.611346
+  draw   9/100: 0.586450
+  draw  10/100: 0.619218
+  draw  11/100: 0.632006
+  draw  12/100: 0.634689
+  draw  13/100: 0.630906
+  draw  14/100: 0.624498
+  draw  15/100: 0.648169
+  draw  16/100: 0.622961
+  draw  17/100: 0.581862
+  draw  18/100: 0.585747
+  draw  19/100: 0.632515
+  draw  20/100: 0.582741
+  draw  21/100: 0.645756
+  draw  22/100: 0.625377
+  draw  23/100: 0.640729
+  draw  24/100: 0.587398
+  draw  25/100: 0.598468
+  draw  26/100: 0.615276
+  draw  27/100: 0.628616
+  draw  28/100: 0.627180
+  draw  29/100: 0.660810
+  draw  30/100: 0.622312
+  draw  31/100: 0.612437
+  draw  32/100: 0.587171
+  draw  33/100: 0.605387
+  draw  34/100: 0.616937
+  draw  35/100: 0.630303
+  draw  36/100: 0.648914
+  draw  37/100: 0.620125
+  draw  38/100: 0.635944
+  draw  39/100: 0.616804
+  draw  40/100: 0.555777
+  draw  41/100: 0.613051
+  draw  42/100: 0.650686
+  draw  43/100: 0.660222
+  draw  44/100: 0.585294
+  draw  45/100: 0.629041
+  draw  46/100: 0.616491
+  draw  47/100: 0.606261
+  draw  48/100: 0.589390
+  draw  49/100: 0.559341
+  draw  50/100: 0.631995
+  draw  51/100: 0.596149
+  draw  52/100: 0.593416
+  draw  53/100: 0.601711
+  draw  54/100: 0.607373
+  draw  55/100: 0.690204
+  draw  56/100: 0.662300
+  draw  57/100: 0.571533
+  draw  58/100: 0.597032
+  draw  59/100: 0.583257
+  draw  60/100: 0.609472
+  draw  61/100: 0.583719
+  draw  62/100: 0.620068
+  draw  63/100: 0.603881
+  draw  64/100: 0.640256
+  draw  65/100: 0.670747
+  draw  66/100: 0.638220
+  draw  67/100: 0.655430
+  draw  68/100: 0.639421
+  draw  69/100: 0.590511
+  draw  70/100: 0.624644
+  draw  71/100: 0.589982
+  draw  72/100: 0.638079
+  draw  73/100: 0.618207
+  draw  74/100: 0.646079
+  draw  75/100: 0.657574
+  draw  76/100: 0.635335
+  draw  77/100: 0.642908
+  draw  78/100: 0.593369
+  draw  79/100: 0.611937
+  draw  80/100: 0.619869
+  draw  81/100: 0.599121
+  draw  82/100: 0.602671
+  draw  83/100: 0.635538
+  draw  84/100: 0.603862
+  draw  85/100: 0.696946
+  draw  86/100: 0.662555
+  draw  87/100: 0.615675
+  draw  88/100: 0.630382
+  draw  89/100: 0.612620
+  draw  90/100: 0.652880
+  draw  91/100: 0.605266
+  draw  92/100: 0.609730
+  draw  93/100: 0.622378
+  draw  94/100: 0.617037
+  draw  95/100: 0.616376
+  draw  96/100: 0.607879
+  draw  97/100: 0.627454
+  draw  98/100: 0.602312
+  draw  99/100: 0.649934
+  draw 100/100: 0.616795
+{
+  "draws_at_or_above_panel": 14,
+  "panel_percentile": 86.0,
+  "empirical_p_add_one": 0.1485148514851485,
+  "panel_beats_null": true
+}
+{
+  "panel_mean_expression": 0.2808384370347489,
+  "panel_mean_variance": 0.19750470717555638,
+  "pool_mean_expression": 0.2708660681370864,
+  "pool_mean_variance": 0.1962781856114332,
+  "drawn_mean_expression_avg": 0.2696999392792479,
+  "drawn_mean_variance_avg": 0.19491092533704574,
+  "residual_imbalance": {
+    "definition": "standardised mean difference: (drawn-panel mean minus reference-panel mean) divided by the pool standard deviation on that axis. |SMD| under 0.1 is conventionally negligible, 0.1-0.25 small.",
+    "expression_raw_gap": -0.01113849775550102,
+    "variance_raw_gap": -0.0025937818385106393,
+    "expression_smd": -0.04129793727803322,
+    "variance_smd": -0.01868786027883948,
+    "unmatched_baseline_expression_smd": -0.03697430966807702,
+    "unmatched_baseline_variance_smd": -0.008836928102048431
+  },
+  "match_distance_summary": null
+}
+P1_DONE

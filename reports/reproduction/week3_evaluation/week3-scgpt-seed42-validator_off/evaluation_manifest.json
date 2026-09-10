@@ -2,7 +2,7 @@
   "bootstrap_replicates": 1000,
   "bootstrap_seed": 17,
   "evaluation_split": "test",
-  "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+  "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
   "input_file_sha256": "909e7a893f0efb793540bb72796a615400ecb601425ca548b1d8906383e06b41",
   "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
   "package_versions": {
@@ -16,5 +16,5 @@
   "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
   "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
   "status": "completed",
-  "timestamp_utc": "2026-09-04T05:44:54.482817+00:00"
+  "timestamp_utc": "2026-09-05T13:31:22.423613+00:00"
 }

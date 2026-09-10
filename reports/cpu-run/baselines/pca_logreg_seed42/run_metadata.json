@@ -1,0 +1,36 @@
+{
+  "baseline": {
+    "C": 0.1,
+    "class_weight": "balanced",
+    "coefficient_norm": 0.3362735562412533,
+    "components": 2,
+    "convergence_status": true,
+    "max_iter": 1000,
+    "method": "pca_logreg",
+    "model_hash": "fd91ce48e35a850fba1e1b201aae87471b59cd82d8de3978a524ba1ca854f45b",
+    "seed": 42
+  },
+  "config_hash": "e3b6ba9602f1a5e2fbd32f8c9aee247a8817dc69d5bd642199c2e6a602221c68",
+  "fold": 0,
+  "method": "pca_logreg",
+  "model_hash": "978880e67323404fd672a128b5f6cb8c9625e5594b181180081147a0fa62bf13",
+  "run_id": "pca_logreg_fold0_seed42",
+  "runtime": {
+    "git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.11.9 (main, Jul 30 2025, 13:48:57) [Clang 17.0.0 (clang-1700.0.13.5)]"
+  },
+  "seed": 42,
+  "split_hash": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
+  "status": "completed",
+  "validation_selection": {
+    "candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "rule": "validation_cell_accuracy_max",
+    "selected_C": 0.1,
+    "selected_validation_accuracy": 0.6356951871657754
+  }
+}

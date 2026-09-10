@@ -1,0 +1,60 @@
+{
+  "rule_independence_of_confirmed_set": {
+    "r1_confirmed": 282,
+    "single_variant": 130,
+    "multi_variant_all_pass": 39,
+    "rule_independent_total": 169,
+    "rule_independent_fraction": 0.5993,
+    "rule_dependent": 113,
+    "rule_dependent_fraction": 0.4007,
+    "gate_genes": {
+      "IDH1": {
+        "n_variants": 3,
+        "confirmed_under_r1": true,
+        "class": "multi_all_pass"
+      },
+      "TP53": {
+        "n_variants": 62,
+        "confirmed_under_r1": true,
+        "class": "multi_straddling"
+      },
+      "EGFR": {
+        "n_variants": 51,
+        "confirmed_under_r1": true,
+        "class": "multi_straddling"
+      },
+      "RPRM": {
+        "n_variants": 1,
+        "confirmed_under_r1": false,
+        "class": "not_confirmed"
+      }
+    }
+  },
+  "spread_model_eligible_vs_all": {
+    "all": {
+      "n": 594,
+      "mean": 0.39845454545454545,
+      "straddling": 268,
+      "straddle_fraction": 0.4512,
+      "percentiles": {
+        "p25": 0.110725,
+        "p50": 0.34229999999999994,
+        "p75": 0.671875,
+        "p90": 0.8725600000000001
+      }
+    },
+    "model_eligible": {
+      "n": 488,
+      "mean": 0.422297131147541,
+      "straddling": 243,
+      "straddle_fraction": 0.498,
+      "percentiles": {
+        "p25": 0.116025,
+        "p50": 0.40800000000000003,
+        "p75": 0.7226250000000001,
+        "p90": 0.8798400000000001
+      }
+    },
+    "differs_materially": false
+  }
+}

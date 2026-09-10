@@ -1,0 +1,99 @@
+{
+  "config": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/config/model_m4_cpu_3thread.yaml",
+  "finished_utc": "2026-09-08T04:10:14.131135+00:00",
+  "session": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42",
+  "stages": {
+    "benchmark": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/benchmark_scgpt.py",
+        "--config",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/config/model_m4_cpu_3thread.yaml",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/scgpt_benchmark.json"
+      ],
+      "finished_utc": "2026-09-06T13:23:11.474903+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T13:22:55.044979+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/benchmark.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/benchmark.stdout.txt"
+    },
+    "environment": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/check_environment.py",
+        "--config",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/config/model_m4_cpu_3thread.yaml",
+        "--json-out",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/environment.json",
+        "--environment-export",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/environment_export.json"
+      ],
+      "finished_utc": "2026-09-06T13:22:55.043892+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T13:22:53.038537+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/environment.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/environment.stdout.txt"
+    },
+    "preflight": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/a100_preflight.py",
+        "--config",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/config/model_m4_cpu_3thread.yaml",
+        "--scratch",
+        "/private/tmp/gbm-a100-run",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/preflight.json",
+        "--deadline-utc",
+        "2099-01-01T00:00:00Z"
+      ],
+      "finished_utc": "2026-09-06T13:22:53.037053+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T13:22:47.170352+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/preflight.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/preflight.stdout.txt"
+    },
+    "runtime_projection": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/project_week3_runtime.py",
+        "--config",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/week3_runtime_config.yaml",
+        "--benchmark",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/scgpt_benchmark.json",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/runtime_projection.json"
+      ],
+      "finished_utc": "2026-09-06T13:23:14.361517+00:00",
+      "returncode": 2,
+      "started_utc": "2026-09-06T13:23:11.476441+00:00",
+      "status": "completed_with_warning",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/runtime_projection.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/runtime_projection.stdout.txt",
+      "warning": "Measured runtime exceeds the deadline; continuing because --allow-deadline-overrun was selected."
+    },
+    "week3_experiments": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/run_week3_experiments.py",
+        "--config",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/week3_runtime_config.yaml",
+        "--output",
+        "reports/cpu-run/week3_experiments",
+        "--seed",
+        "42"
+      ],
+      "finished_utc": "2026-09-08T04:10:14.123532+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T13:23:14.362697+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/week3_experiments.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/matrix-seed42/week3_experiments.stdout.txt"
+    }
+  },
+  "status": "completed"
+}

@@ -1,0 +1,80 @@
+{
+  "config": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/config/model_m4_cpu_3thread.yaml",
+  "finished_utc": "2026-09-06T03:40:54.847728+00:00",
+  "session": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42",
+  "stages": {
+    "benchmark": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/benchmark_scgpt.py",
+        "--config",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/config/model_m4_cpu_3thread.yaml",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/scgpt_benchmark.json"
+      ],
+      "finished_utc": "2026-09-06T03:40:52.399031+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:38:07.256647+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/benchmark.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/benchmark.stdout.txt"
+    },
+    "environment": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/check_environment.py",
+        "--config",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/config/model_m4_cpu_3thread.yaml",
+        "--json-out",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/environment.json",
+        "--environment-export",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/environment_export.json"
+      ],
+      "finished_utc": "2026-09-06T03:38:07.254950+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:38:03.061323+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/environment.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/environment.stdout.txt"
+    },
+    "preflight": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/a100_preflight.py",
+        "--config",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/config/model_m4_cpu_3thread.yaml",
+        "--scratch",
+        "/private/tmp/gbm-a100-run",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/preflight.json",
+        "--deadline-utc",
+        "2099-01-01T00:00:00Z"
+      ],
+      "finished_utc": "2026-09-06T03:38:03.059154+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:37:45.968750+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/preflight.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/preflight.stdout.txt"
+    },
+    "runtime_projection": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/project_week3_runtime.py",
+        "--config",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/week3_runtime_config.yaml",
+        "--benchmark",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/scgpt_benchmark.json",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/runtime_projection.json"
+      ],
+      "finished_utc": "2026-09-06T03:40:54.846515+00:00",
+      "returncode": 2,
+      "started_utc": "2026-09-06T03:40:52.401925+00:00",
+      "status": "failed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/runtime_projection.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed42/runtime_projection.stdout.txt"
+    }
+  },
+  "status": "blocked"
+}

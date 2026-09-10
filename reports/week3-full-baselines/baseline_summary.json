@@ -1,0 +1,129 @@
+{
+  "chance_macro_f1": 0.25,
+  "cohort": {
+    "cells": 6576,
+    "distinct_test_patients": 6,
+    "patients": 27,
+    "test_cells": 1289,
+    "train_cells": 3791,
+    "validation_cells": 1496
+  },
+  "methods": {
+    "harmony_knn": {
+      "balanced_accuracy_mean": 0.46838870534531535,
+      "balanced_accuracy_sd": 0.00032289145949110956,
+      "macro_f1_mean": 0.4382540455068871,
+      "macro_f1_sd": 0.00011270700450021567,
+      "runs": [
+        {
+          "balanced_accuracy": 0.4685751268163716,
+          "balanced_accuracy_ci": [
+            0.42778756382218097,
+            0.481930859325805
+          ],
+          "distinct_test_patients": 6,
+          "interval_degenerate": false,
+          "macro_f1": 0.4383191169262749,
+          "macro_f1_ci": [
+            0.3850734757192714,
+            0.46040089104641174
+          ],
+          "seed": 17
+        },
+        {
+          "balanced_accuracy": 0.4685751268163716,
+          "balanced_accuracy_ci": [
+            0.42778756382218097,
+            0.481930859325805
+          ],
+          "distinct_test_patients": 6,
+          "interval_degenerate": false,
+          "macro_f1": 0.4383191169262749,
+          "macro_f1_ci": [
+            0.3850734757192714,
+            0.46040089104641174
+          ],
+          "seed": 42
+        },
+        {
+          "balanced_accuracy": 0.4680158624032029,
+          "balanced_accuracy_ci": [
+            0.427323812115756,
+            0.4822320641450821
+          ],
+          "distinct_test_patients": 6,
+          "interval_degenerate": false,
+          "macro_f1": 0.43812390266811163,
+          "macro_f1_ci": [
+            0.38429784376139997,
+            0.460522836128532
+          ],
+          "seed": 101
+        }
+      ],
+      "status": "completed"
+    },
+    "pca_logreg": {
+      "balanced_accuracy_mean": 0.5349407054188885,
+      "balanced_accuracy_sd": 0.0,
+      "macro_f1_mean": 0.5185090865740508,
+      "macro_f1_sd": 0.0,
+      "runs": [
+        {
+          "balanced_accuracy": 0.5349407054188885,
+          "balanced_accuracy_ci": [
+            0.4516861742606629,
+            0.5681264574162179
+          ],
+          "distinct_test_patients": 6,
+          "interval_degenerate": false,
+          "macro_f1": 0.5185090865740508,
+          "macro_f1_ci": [
+            0.4415021590986876,
+            0.5551671030427566
+          ],
+          "seed": 17
+        },
+        {
+          "balanced_accuracy": 0.5349407054188885,
+          "balanced_accuracy_ci": [
+            0.4516861742606629,
+            0.5681264574162179
+          ],
+          "distinct_test_patients": 6,
+          "interval_degenerate": false,
+          "macro_f1": 0.5185090865740508,
+          "macro_f1_ci": [
+            0.4415021590986876,
+            0.5551671030427566
+          ],
+          "seed": 42
+        },
+        {
+          "balanced_accuracy": 0.5349407054188885,
+          "balanced_accuracy_ci": [
+            0.4516861742606629,
+            0.5681264574162179
+          ],
+          "distinct_test_patients": 6,
+          "interval_degenerate": false,
+          "macro_f1": 0.5185090865740508,
+          "macro_f1_ci": [
+            0.4415021590986876,
+            0.5551671030427566
+          ],
+          "seed": 101
+        }
+      ],
+      "status": "completed"
+    },
+    "scvi_probe": {
+      "binding_blocker": "layers['counts'] in the cohort H5AD is log-normalized, not raw counts: max value 3.17 and 32.2% of entries are non-integer. The data check at scvi_probe.py:48 runs before the scvi-tools import at :50, so installing scvi-tools would not make this run.",
+      "reason": "scVI input must be finite, non-negative, integer-like raw counts",
+      "status": "not_applicable"
+    }
+  },
+  "note": "Independently reproduces reports/baselines_combined to six decimal places and adds patient-clustered bootstrap intervals, which that run did not carry.",
+  "scope": "full 27-patient Neftel cohort, 6,576 cells, patient-level split 15/6/6",
+  "status": "completed_with_blockers"
+}

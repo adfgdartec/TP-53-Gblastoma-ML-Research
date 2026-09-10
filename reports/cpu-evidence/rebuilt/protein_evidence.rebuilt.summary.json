@@ -1,0 +1,10 @@
+{
+  "delta_delta_g": "not supplied; the functional-driver branch does not require it",
+  "evidence_complete": 88,
+  "evidence_partial": 652,
+  "genes": 740,
+  "output": "reports/cpu-evidence/rebuilt/protein_evidence.rebuilt.csv",
+  "status": "completed",
+  "variant_effect_transformation": "score = -am_pathogenicity so that lower is more damaging, matching the validator's ESM1b comparison direction",
+  "variant_selection_rule": "most recurrent missense variant per gene in the cohort; ties by protein position then HGVSp_Short"
+}

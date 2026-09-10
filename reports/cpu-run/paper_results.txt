@@ -1,0 +1,22 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: reports/cpu-run/paper_results.json
+
+WHAT HAPPENED
+- The job did the parts it could do, but some parts could not run.
+
+WHY
+- validator_confirmed_gene_set: Validator has no scientifically complete confirmed-gene set
+- protein_evidence_ablations: Validator evidence-ablation matrix is not scientifically complete
+- abstention_accuracy_and_calibration: independent_input_file_absent_or_ambiguous
+
+WHAT IS IMPORTANT
+- The JSON file is the exact machine-readable record.
+
+WHAT IS CONCERNING
+- validator_confirmed_gene_set: Validator has no scientifically complete confirmed-gene set
+- protein_evidence_ablations: Validator evidence-ablation matrix is not scientifically complete
+- abstention_accuracy_and_calibration: independent_input_file_absent_or_ambiguous
+
+NEXT ACTIONS
+- Resolve each of the 3 blocked requirements and rebuild this manifest.
+- A null but estimable result is complete; report it rather than rerunning for significance.

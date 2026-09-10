@@ -1,0 +1,92 @@
+{
+  "benchmark": "scripts/benchmark_scgpt.py, 128 training cells, batch 16, float32",
+  "concurrent_worker_plan": {
+    "aggregate_cells_per_second": 284.178,
+    "cores_used": 9,
+    "speedup_vs_one_ten_thread_worker": 3.53,
+    "threads_each": 3,
+    "workers": 3
+  },
+  "config": "config/model_m4_cpu_three_day_pilot_300.yaml with cpu_threads swept",
+  "fastest_cells_per_second": 94.726,
+  "fastest_threads": 3,
+  "finding": "scGPT CPU inference on the 309-gene panel peaks at 3 threads (94.726 cells/s, 3 replicates) and is 15% slower at 10 threads (80.438 cells/s). One worker cannot use the whole machine, so the three validator_off seeds must be run as three concurrent 3-thread workers rather than one after another.",
+  "machine": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "processor": "arm"
+  },
+  "measured_utc": "2026-09-05T01:30:09Z",
+  "panel": {
+    "candidate_genes": 300,
+    "model_input_genes": 309
+  },
+  "points": [
+    {
+      "cells_per_second_median": 61.541,
+      "cells_per_second_runs": [
+        61.541
+      ],
+      "cpu_threads": 1,
+      "replicates": 1
+    },
+    {
+      "cells_per_second_median": 82.244,
+      "cells_per_second_runs": [
+        87.967,
+        80.252,
+        82.244
+      ],
+      "cpu_threads": 2,
+      "replicates": 3
+    },
+    {
+      "cells_per_second_median": 94.726,
+      "cells_per_second_runs": [
+        94.164,
+        95.537,
+        94.726
+      ],
+      "cpu_threads": 3,
+      "replicates": 3
+    },
+    {
+      "cells_per_second_median": 93.574,
+      "cells_per_second_runs": [
+        95.281,
+        93.574,
+        91.9
+      ],
+      "cpu_threads": 4,
+      "replicates": 3
+    },
+    {
+      "cells_per_second_median": 81.976,
+      "cells_per_second_runs": [
+        81.976
+      ],
+      "cpu_threads": 5,
+      "replicates": 1
+    },
+    {
+      "cells_per_second_median": 88.93,
+      "cells_per_second_runs": [
+        88.93
+      ],
+      "cpu_threads": 8,
+      "replicates": 1
+    },
+    {
+      "cells_per_second_median": 80.438,
+      "cells_per_second_runs": [
+        80.438,
+        78.663,
+        82.32
+      ],
+      "cpu_threads": 10,
+      "replicates": 3
+    }
+  ],
+  "status": "completed",
+  "ten_thread_cells_per_second": 80.438,
+  "ten_thread_penalty_vs_fastest": 0.1508
+}

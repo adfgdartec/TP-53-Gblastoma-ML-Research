@@ -1,0 +1,81 @@
+{
+  "cells_in_split": 1289,
+  "distinct_patients_in_split": 6,
+  "finding": "A zero-width interval means the patient clusters could not vary, not that the estimate is precise. Collapsed at patient counts: [1]; the full 6-patient split gives a real interval.",
+  "metric": "macro_f1",
+  "patient_counts_with_a_collapsed_interval": [
+    1
+  ],
+  "predictions": "reports/week3-full-baselines/harmony_knn_seed17/predictions.jsonl",
+  "replicates": 400,
+  "split": "test",
+  "status": "completed",
+  "sweep": [
+    {
+      "cells": 355,
+      "ci_2_5": 0.39051102575765234,
+      "ci_97_5": 0.39051102575765234,
+      "ci_width": 0.0,
+      "interval_degenerate": true,
+      "non_estimable_replicates": 0,
+      "patients": 1,
+      "status": "completed",
+      "valid_replicates": 400
+    },
+    {
+      "cells": 491,
+      "ci_2_5": 0.39051102575765234,
+      "ci_97_5": 0.45370509832048295,
+      "ci_width": 0.063194,
+      "interval_degenerate": false,
+      "non_estimable_replicates": 94,
+      "patients": 2,
+      "status": "completed",
+      "valid_replicates": 306
+    },
+    {
+      "cells": 705,
+      "ci_2_5": 0.36454279401561646,
+      "ci_97_5": 0.4591045340187844,
+      "ci_width": 0.094562,
+      "interval_degenerate": false,
+      "non_estimable_replicates": 15,
+      "patients": 3,
+      "status": "completed",
+      "valid_replicates": 385
+    },
+    {
+      "cells": 895,
+      "ci_2_5": 0.3520481151792571,
+      "ci_97_5": 0.46020667491971357,
+      "ci_width": 0.108159,
+      "interval_degenerate": false,
+      "non_estimable_replicates": 1,
+      "patients": 4,
+      "status": "completed",
+      "valid_replicates": 399
+    },
+    {
+      "cells": 1168,
+      "ci_2_5": 0.37822969579455473,
+      "ci_97_5": 0.46621066727267974,
+      "ci_width": 0.087981,
+      "interval_degenerate": false,
+      "non_estimable_replicates": 0,
+      "patients": 5,
+      "status": "completed",
+      "valid_replicates": 400
+    },
+    {
+      "cells": 1289,
+      "ci_2_5": 0.3850109577077277,
+      "ci_97_5": 0.4607970490859696,
+      "ci_width": 0.075786,
+      "interval_degenerate": false,
+      "non_estimable_replicates": 0,
+      "patients": 6,
+      "status": "completed",
+      "valid_replicates": 400
+    }
+  ]
+}

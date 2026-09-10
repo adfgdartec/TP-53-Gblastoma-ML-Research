@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-09T02:11:42Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "sysctl hw.* (live query)",
+      "torch.backends.mps (live query)",
+      "config/model_m4_cpu_3thread.yaml (checkpoint + vocabulary paths)",
+      "artifacts/models/scGPT_pancancer/best_model.pt"
+    ],
+    "method": "1000 synthetic cells, token_length 256, identical inputs on both devices, 1 warmup + 1 timed repetition, torch.inference_mode, float32"
+  },
+  "machine": {
+    "brand": "Apple M4",
+    "logical_cores": 10,
+    "physical_cores": 10,
+    "performance_cores": 4,
+    "efficiency_cores": 6,
+    "perflevel_names": [
+      "Performance",
+      "Efficiency"
+    ],
+    "ram_bytes": 25769803776,
+    "ram_gib": 24.0,
+    "memory_free_percent_at_measurement": 45
+  },
+  "accelerator": {
+    "mps_is_available": true,
+    "mps_is_built": true,
+    "scgpt_forward_runs_under_mps": true,
+    "blocker_found": "aten::_nested_tensor_from_mask_left_aligned is not implemented for MPS",
+    "workaround": "set enable_nested_tensor=False AND use_nested_tensor=False on every TransformerEncoder module; this disables PyTorch's nested-tensor fast path and uses the padded encoder path, which is mathematically identical",
+    "numerical_agreement_vs_cpu": {
+      "max_abs_diff": 9.5367431640625e-06,
+      "tolerance": 0.0001,
+      "agrees": true
+    }
+  },
+  "throughput_cells_per_second": {
+    "cpu_4_threads_batch64": 55.66,
+    "cpu_4_threads_batch64_second_measurement": 61.11,
+    "mps_batch32": 109.37,
+    "mps_batch64": 114.24,
+    "mps_batch128": 112.53,
+    "mps_batch256": 106.28,
+    "mps_best": 115.52,
+    "mps_speedup_vs_cpu": 2.05
+  },
+  "seconds_per_1000_cells": {
+    "cpu_4_threads": 17.965,
+    "mps_batch64": 8.657
+  },
+  "chosen_configuration": {
+    "device": "mps",
+    "batch_size": 64,
+    "reason": "highest measured throughput; 128 and 256 regress, 32 is below peak",
+    "thread_policy": {
+      "single_blas_heavy_job": "OMP/MKL/OPENBLAS/VECLIB/NUMEXPR = 4 (performance-core count), torch.set_num_threads(4)",
+      "process_pool": "all five thread vars = 1 inside each worker; joblib(loky) owns the cores, n_jobs <= 4",
+      "never": "both process-level and thread-level parallelism at once"
+    }
+  },
+  "prior_estimate_status": {
+    "value_seconds": 6042284.864,
+    "source": "reports/cpu-run/week3_experiments/manifest.json -> backbone_scope.reason",
+    "verdict": "void as a CPU-only figure",
+    "note": "computed from a CPU benchmark; MPS is 2.05x faster and was never tested. The figure also covers the full 1,566-gene universe, not the 91-gene panel that actually ran."
+  },
+  "embedding_cache_finding": {
+    "masking_site": "model input",
+    "evidence": "src/models/scgpt_internal.py:496-500 sets masked_values[:, column] = 0.0 and calls _infer() on the modified input",
+    "consequence_for_gene_ranking": "a cached full-cohort embedding CANNOT serve the ranking loop; every masked gene needs its own forward pass",
+    "consequence_for_phase_3_1": "the shuffled control does not rank genes. One draw needs one embedding pass over the cohort plus a probe fit/predict, not 32 genes x 2 x 20 MC passes. This is where the two orders of magnitude are, not in an embedding cache."
+  },
+  "cpu_core_finding": {
+    "issue": "prior runs used 3 workers x 3 threads = 9 threads assuming 10 equal cores",
+    "reality": "4 performance + 6 efficiency cores",
+    "consequence": "a 9-thread synchronized pool is paced by the efficiency cores; process-level parallelism should not exceed 4"
+  }
+}

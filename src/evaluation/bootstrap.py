@@ -43,6 +43,8 @@ def patient_bootstrap(
                 "metric": metric,
                 "sampled_patients": json.dumps(sampled.tolist()),
                 "sampled_cell_count": int(len(sampled_rows)),
+                "distinct_patients": len(patients),
+                "distinct_sampled_patients": int(len(set(sampled.tolist()))),
                 "required_classes_represented": has_all,
                 "valid": False,
                 "estimate": None,
@@ -82,16 +84,45 @@ def patient_bootstrap(
 
 
 def summarize_bootstrap(distribution: pd.DataFrame) -> dict[str, Any]:
-    """Summarize bootstrap estimates without converting non-estimable values to zero."""
+    """Summarize bootstrap estimates without converting non-estimable values to zero.
+
+    A patient-cluster bootstrap resamples patients, so its interval can only be
+    as wide as the patients allow. With one distinct patient every replicate is
+    the same table and the interval collapses to a point. That is arithmetic,
+    not a confidence statement, so it is labelled rather than published as a
+    zero-width CI: ``interval_degenerate`` says the width is zero and
+    ``degenerate_reason`` says why.
+    """
     summaries: dict[str, Any] = {}
     for metric, group in distribution.groupby("metric", sort=True):
         valid = group.loc[group["valid"], "estimate"].to_numpy(dtype=float)
+        lower = float(np.percentile(valid, 2.5)) if len(valid) else None
+        upper = float(np.percentile(valid, 97.5)) if len(valid) else None
+        patients = int(group["distinct_patients"].iloc[0]) if "distinct_patients" in group else None
+        degenerate = lower is not None and upper is not None and upper <= lower
+        if not degenerate:
+            reason = None
+        elif patients == 1:
+            reason = (
+                "one distinct patient_id reached the evaluator, so every bootstrap "
+                "replicate resamples the same rows"
+            )
+        else:
+            reason = (
+                f"every bootstrap replicate returned the same estimate across "
+                f"{patients} patient clusters"
+                if patients
+                else "every bootstrap replicate returned the same estimate"
+            )
         summaries[metric] = {
             "point_estimate": None,
             "bootstrap_median": float(np.median(valid)) if len(valid) else None,
-            "ci_2_5": float(np.percentile(valid, 2.5)) if len(valid) else None,
-            "ci_97_5": float(np.percentile(valid, 97.5)) if len(valid) else None,
+            "ci_2_5": lower,
+            "ci_97_5": upper,
             "valid_replicates": int(len(valid)),
             "non_estimable_replicates": int(len(group) - len(valid)),
+            "distinct_patients": patients,
+            "interval_degenerate": degenerate,
+            "degenerate_reason": reason,
         }
     return summaries

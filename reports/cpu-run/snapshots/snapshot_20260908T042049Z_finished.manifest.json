@@ -1,0 +1,81 @@
+{
+  "archive": "reports/cpu-run/snapshots/snapshot_20260908T042049Z_finished.tar.gz",
+  "archive_bytes": 29752306,
+  "files_archived": 554,
+  "has_benchmark": true,
+  "has_panel_decision": true,
+  "has_paper_results": true,
+  "has_results_table": true,
+  "has_week3_evaluation": true,
+  "includes_large_binaries": false,
+  "label": "finished",
+  "run_root": "reports/cpu-run",
+  "runs": [
+    {
+      "run_id": "week3-scgpt-seed101-all_on",
+      "state": "completed",
+      "status": "completed"
+    },
+    {
+      "run_id": "week3-scgpt-seed101-grn_off",
+      "state": "completed",
+      "status": "completed"
+    },
+    {
+      "run_id": "week3-scgpt-seed101-mc_dropout_off",
+      "state": "completed",
+      "status": "completed"
+    },
+    {
+      "run_id": "week3-scgpt-seed101-validator_off",
+      "state": "completed",
+      "status": "completed"
+    },
+    {
+      "run_id": "week3-scgpt-seed17-all_on",
+      "state": "completed",
+      "status": "completed"
+    },
+    {
+      "run_id": "week3-scgpt-seed17-grn_off",
+      "state": "completed",
+      "status": "completed"
+    },
+    {
+      "run_id": "week3-scgpt-seed17-mc_dropout_off",
+      "state": "completed",
+      "status": "completed"
+    },
+    {
+      "run_id": "week3-scgpt-seed17-validator_off",
+      "state": "completed",
+      "status": "completed"
+    },
+    {
+      "run_id": "week3-scgpt-seed42-all_on",
+      "state": "completed",
+      "status": "completed"
+    },
+    {
+      "run_id": "week3-scgpt-seed42-grn_off",
+      "state": "completed",
+      "status": "completed"
+    },
+    {
+      "run_id": "week3-scgpt-seed42-mc_dropout_off",
+      "state": "completed",
+      "status": "completed"
+    },
+    {
+      "run_id": "week3-scgpt-seed42-validator_off",
+      "state": "completed",
+      "status": "completed"
+    }
+  ],
+  "runs_blocked": 0,
+  "runs_completed": 12,
+  "runs_ranking": 0,
+  "snapshot_utc": "20260908T042049Z",
+  "status": "completed",
+  "uncompressed_bytes": 233502891
+}

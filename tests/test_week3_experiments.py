@@ -310,3 +310,123 @@ def test_completed_runs_ignore_blocked_and_unreadable_records(tmp_path: Path) ->
     assert [row["run_id"] for row in completed_run_records(tmp_path)] == [
         "week3-scgpt-seed17-all_on"
     ]
+
+
+def _stub_runner(config: object, ablation: object, seed: int, backbone: str) -> dict[str, object]:
+    """Minimal eval-compatible runner for manifest-shape tests."""
+    return {
+        "embeddings": np.ones((1, 2), dtype=np.float32),
+        "rankings": [{"gene": "TP53", "score": 1.0}],
+        "predictions": [
+            {
+                "run_id": f"run-{seed}",
+                "method": "scgpt_test",
+                "fold": 0,
+                "seed": seed,
+                "patient_id": "p1",
+                "cell_id": "c1",
+                "true_state": "MES",
+                "predicted_state": "MES",
+                "split": "test",
+                "split_hash": "split",
+                "config_hash": "config",
+                "model_hash": "model",
+                "probability_AC": 0.0,
+                "probability_MES": 1.0,
+                "probability_NPC": 0.0,
+                "probability_OPC": 0.0,
+            }
+        ],
+    }
+
+
+def test_successive_ablation_calls_accumulate_in_one_manifest(tmp_path: Path) -> None:
+    """One arm per terminal must not erase the arms the other terminals wrote."""
+    timing = tmp_path / "timing.json"
+    timing.write_text(json.dumps({"status": "blocked"}), encoding="utf-8")
+    config = {"seeds": [17, 42, 101], "week2_timing_path": str(timing)}
+    output = tmp_path / "matrix"
+
+    first = run_matrix(
+        config, _stub_runner, output, selected_seeds=[17], selected_ablations=["all_on"]
+    )
+    assert first["completed_runs"] == 1
+
+    second = run_matrix(
+        config, _stub_runner, output, selected_seeds=[17], selected_ablations=["grn_off"]
+    )
+    assert second["completed_runs"] == 2
+    # This invocation's arm comes first, then the arm adopted from disk.
+    assert [run["run_id"] for run in second["runs"]] == [
+        "week3-scgpt-seed17-grn_off",
+        "week3-scgpt-seed17-all_on",
+    ]
+    assert second["runs_this_invocation"] == ["week3-scgpt-seed17-grn_off"]
+    assert second["runs_adopted_from_disk"] == ["week3-scgpt-seed17-all_on"]
+    assert second["selected_ablations"] == ["grn_off"]
+
+    persisted = json.loads((output / "manifest.json").read_text(encoding="utf-8"))
+    assert persisted["completed_runs"] == 2
+
+
+def test_manifest_never_adopts_runs_from_a_different_config(tmp_path: Path) -> None:
+    """A rerun with a different gene panel must not inherit the old panel's runs."""
+    timing = tmp_path / "timing.json"
+    timing.write_text(json.dumps({"status": "blocked"}), encoding="utf-8")
+    output = tmp_path / "matrix"
+
+    run_matrix(
+        {"seeds": [17, 42, 101], "week2_timing_path": str(timing), "estimated_rank_genes": 128},
+        _stub_runner,
+        output,
+        selected_seeds=[17],
+        selected_ablations=["all_on"],
+    )
+    rerun = run_matrix(
+        {"seeds": [17, 42, 101], "week2_timing_path": str(timing), "estimated_rank_genes": 300},
+        _stub_runner,
+        output,
+        selected_seeds=[17],
+        selected_ablations=["grn_off"],
+    )
+    assert rerun["completed_runs"] == 1
+    assert rerun["runs_adopted_from_disk"] == []
+    assert [run["run_id"] for run in rerun["runs"]] == ["week3-scgpt-seed17-grn_off"]
+
+
+def test_zero_gpu_budget_is_reported_as_no_budget_not_an_overrun() -> None:
+    timing = {
+        "status": "completed",
+        "timing": {"projected_gpu_seconds_per_10000_cells": 10.0},
+    }
+    scope = select_backbones(timing, seeds=3, ablations=4, budget_gpu_seconds=0.0)
+    assert scope["backbones"] == ["scGPT"]
+    assert "No GPU budget is configured" in scope["reason"]
+    assert "exceeds budget" not in scope["reason"]
+
+    overrun = select_backbones(timing, seeds=3, ablations=4, budget_gpu_seconds=1.0)
+    assert "exceeds budget" in overrun["reason"]
+
+
+def _hammer_manifest(target: Path, tag: int) -> None:
+    """Rewrite one manifest repeatedly; the spawn start method must pickle this."""
+    from gbm_study.plain_english import write_json_with_explanation
+
+    for _ in range(40):
+        write_json_with_explanation(target, {"status": "running", "writer": tag})
+
+
+def test_concurrent_writers_never_publish_a_torn_manifest(tmp_path: Path) -> None:
+    """Seed workers run in parallel terminals against one output directory."""
+    import multiprocessing as mp
+
+    target = tmp_path / "manifest.json"
+    processes = [mp.Process(target=_hammer_manifest, args=(target, tag)) for tag in range(4)]
+    for process in processes:
+        process.start()
+    for process in processes:
+        process.join()
+        assert process.exitcode == 0
+    # Every published version parses: no writer renamed another's partial file.
+    assert json.loads(target.read_text(encoding="utf-8"))["status"] == "running"
+    assert not list(tmp_path.glob("*.tmp"))

@@ -1,0 +1,65 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-10T03:55:59Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "reports/cpu-evidence/week3_validator_outcomes.jsonl",
+      "reports/cpu-evidence/rebuilt/week3_validator_outcomes.jsonl",
+      "reports/cpu-evidence/v2/week3_validator_outcomes.jsonl",
+      "reports/cpu-run/audit/join_v2.json",
+      "reports/cpu-run/audit/join_integrity.json"
+    ]
+  },
+  "framing": "the progression quantifies how much an undetected patient-linkage defect inflated an apparent methodological ceiling. It is a result, not an erratum.",
+  "progression": [
+    {
+      "row": 1,
+      "join": "broken patient join",
+      "confirmed": 32,
+      "denominator_all_candidates": 2503,
+      "percent": 1.28,
+      "testable_candidates": 49,
+      "percent_over_testable": 65.31,
+      "cause": "the patient filter matched 21 of 160 barcodes because the TCGA expression H5AD carried SYNTHESIZED contiguous barcodes; 2,016 candidates abstained with alteration_type defaulted to 'other' at build_stage34_inputs_from_combined_data.py:209",
+      "status": "superseded - linkage artifact"
+    },
+    {
+      "row": 2,
+      "join": "gene-level MAF rebuild",
+      "confirmed": 180,
+      "denominator_all_candidates": 2503,
+      "percent": 7.19,
+      "testable_candidates": 744,
+      "percent_over_testable": 24.19,
+      "cause": "patient identity ignored entirely to bypass the broken join; recovered 744 testable genes but lost the amplification/deletion distinction because the MAF carries no CNV",
+      "status": "superseded - partial correction"
+    },
+    {
+      "row": 3,
+      "join": "real cBioPortal patient-level join",
+      "confirmed": 282,
+      "denominator_all_candidates": 2503,
+      "percent": 11.27,
+      "testable_candidates": 1177,
+      "percent_over_testable": 23.96,
+      "cause": "gbm_tcga_pan_can_atlas_2018, 558 real patients across 20 tissue-source sites, CNV retained from data_cna.txt; integrity verified by four checks",
+      "status": "CURRENT"
+    },
+    {
+      "row": 4,
+      "join": "real join, model-eligible denominator",
+      "confirmed": 250,
+      "denominator_model_eligible": 1566,
+      "percent": 15.96,
+      "cause": "restricted to genes present in both the Neftel H5AD and the scGPT vocabulary - the population the classification claims actually draw from",
+      "status": "CURRENT"
+    }
+  ],
+  "headline": {
+    "old_paper_figure": "1.28%",
+    "corrected_figure": "11.27%",
+    "over_testable_candidates": "23.96%",
+    "inflation_factor": 8.8,
+    "sentence": "An undetected patient-linkage defect understated structural-evidence coverage by 8.8-fold: 1.28% of candidates appeared confirmable where the true figure is 11.27%, or 23.96% of candidates that carry a testable missense variant."
+  }
+}

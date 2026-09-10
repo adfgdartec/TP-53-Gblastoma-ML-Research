@@ -1,0 +1,20 @@
+{
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 17,
+  "evaluation_split": "test",
+  "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+  "input_file_sha256": "8321231896b66d7fe3fbe691ad9567ef15c6a200cf2b3b947744fffeb899df83",
+  "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
+  "package_versions": {
+    "jsonschema": "4.25.0",
+    "numpy": "1.26.4",
+    "pandas": "2.1.3",
+    "pyarrow": "21.0.0",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.16.1"
+  },
+  "split_file_sha256": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
+  "split_hash": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
+  "status": "completed",
+  "timestamp_utc": "2026-09-05T13:25:51.190399+00:00"
+}

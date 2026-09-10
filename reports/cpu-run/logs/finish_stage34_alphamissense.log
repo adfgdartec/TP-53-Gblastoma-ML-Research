@@ -1,0 +1,66 @@
+{
+  "bucket_counts": {
+    "abstain": 2372,
+    "data_deficient": 99,
+    "destabilizing_driver": 0,
+    "functional_driver": 32,
+    "unconfirmed": 0
+  },
+  "candidate_count": 2503,
+  "comparison": {
+    "reason": "Real and shuffled bucket counts are identical by design; provide frozen independent outcomes or a locked downstream metric.",
+    "result_call": "no_result",
+    "status": "blocked_missing_independent_truth_or_downstream_metric"
+  },
+  "confirmable_count_primary": 67,
+  "feasibility": {
+    "branch": "gbm_only",
+    "decision_count": 67,
+    "minimum_required": 15,
+    "pool_candidate_files": [],
+    "preferred_count": 20,
+    "requested_cancer_types": [
+      "lower_grade_glioma",
+      "melanoma",
+      "lung_adenocarcinoma"
+    ],
+    "status": "not_needed",
+    "triggered": false
+  },
+  "full_report": "reports/cpu-run/paper-pipeline/stage34/results.json",
+  "scientifically_complete": false,
+  "status": "completed_with_blockers"
+}
+{
+  "bucket_counts": {
+    "abstain": 2372,
+    "data_deficient": 99,
+    "destabilizing_driver": 0,
+    "functional_driver": 32,
+    "unconfirmed": 0
+  },
+  "candidate_count": 2503,
+  "comparison": {
+    "reason": "Real and shuffled bucket counts are identical by design; provide frozen independent outcomes or a locked downstream metric.",
+    "result_call": "no_result",
+    "status": "blocked_missing_independent_truth_or_downstream_metric"
+  },
+  "confirmable_count_primary": 67,
+  "feasibility": {
+    "branch": "gbm_only",
+    "decision_count": 67,
+    "minimum_required": 15,
+    "pool_candidate_files": [],
+    "preferred_count": 20,
+    "requested_cancer_types": [
+      "lower_grade_glioma",
+      "melanoma",
+      "lung_adenocarcinoma"
+    ],
+    "status": "not_needed",
+    "triggered": false
+  },
+  "full_report": "reports/cpu-run/paper-pipeline/stage34/results.json",
+  "scientifically_complete": false,
+  "status": "completed_with_blockers"
+}

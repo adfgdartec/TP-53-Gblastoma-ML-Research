@@ -1,0 +1,17 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed17/run_manifest.json
+
+WHAT HAPPENED
+- The job could not finish. It stopped instead of making up an answer.
+
+WHY
+- The JSON file did not give a special reason.
+
+WHAT IS IMPORTANT
+- The JSON file is the exact machine-readable record.
+
+WHAT IS CONCERNING
+- Read the JSON for details before using this result.
+
+NEXT ACTIONS
+- Fix the reason listed above, then run the same command again. The job can resume from its checkpoint.

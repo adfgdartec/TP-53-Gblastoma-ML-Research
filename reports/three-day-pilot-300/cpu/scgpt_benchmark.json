@@ -1,0 +1,65 @@
+{
+  "benchmark_cells": 128,
+  "benchmark_version": "dynamic_bucketed_encoder_v2",
+  "mapping": {
+    "dropped": 0,
+    "duplicated": 0,
+    "genes_after": 309,
+    "genes_before": 309,
+    "retained": 309,
+    "unmapped": 0
+  },
+  "model": {
+    "batch_size": 16,
+    "device": "cpu",
+    "encoder_only_equivalence": {
+      "checked": true,
+      "equivalent": true,
+      "maximum_absolute_error": 0.0
+    },
+    "mc_group_memory_smoke": {
+      "batch_rows": 16,
+      "checked": true,
+      "pass_group_size": 1,
+      "peak_allocated_bytes": null,
+      "peak_reserved_bytes": null,
+      "token_length": 256
+    },
+    "precision": "float32",
+    "token_length": 256
+  },
+  "provenance": {
+    "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+    "local_input_bytes": 209793234,
+    "local_input_files": 5,
+    "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+  },
+  "selection": {
+    "data_source": "local_h5ad",
+    "patients_represented": [
+      "BT771",
+      "BT786",
+      "MGH100",
+      "MGH110",
+      "MGH66"
+    ],
+    "seed": 20260903,
+    "training_patients_only": true
+  },
+  "status": "completed",
+  "timing": {
+    "batch_token_length_max": 256,
+    "batch_token_length_median": 192.0,
+    "batch_token_length_min": 128,
+    "cells_per_second": 92.72655838942416,
+    "compute_seconds_per_1000_cells": 10.784396804638163,
+    "gpu_seconds_per_1000_cells": 10.784396804638163,
+    "gpu_synchronization": false,
+    "input_cache_seconds": 0.002139249991159886,
+    "peak_allocated_bytes": null,
+    "peak_reserved_bytes": null,
+    "projected_compute_seconds_per_10000_cells": 107.84396804638163,
+    "projected_gpu_seconds_per_10000_cells": 107.84396804638163,
+    "wall_clock_seconds": 1.380402790993685
+  }
+}

@@ -1,0 +1,19 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cohort_characteristics/manifest.json
+
+WHAT HAPPENED
+- The job finished and saved its result.
+
+WHY
+- The JSON file did not give a special reason.
+
+WHAT IS IMPORTANT
+- The JSON file is the exact machine-readable record.
+
+WHAT IS CONCERNING
+- Neftel IDH status is unavailable in the authoritative Neftel H5AD and is reported as missing.
+- TCGA is the frozen 160-sample pilot, not a claimed 592-patient full cohort.
+- Bulk CGGA rows do not receive AC/MES/NPC/OPC cell-state labels.
+
+NEXT ACTIONS
+- Check the saved files, then continue to the next planned step.

@@ -4,6 +4,9 @@
       "bootstrap_median": 0.2,
       "ci_2_5": 0.16805555555555557,
       "ci_97_5": 0.20591133004926107,
+      "degenerate_reason": null,
+      "distinct_patients": 2,
+      "interval_degenerate": false,
       "non_estimable_replicates": 0,
       "point_estimate": 0.2,
       "valid_replicates": 1000
@@ -12,6 +15,9 @@
       "bootstrap_median": 0.17669172932330826,
       "ci_2_5": 0.15986010223298358,
       "ci_97_5": 0.18495399521961498,
+      "degenerate_reason": null,
+      "distinct_patients": 2,
+      "interval_degenerate": false,
       "non_estimable_replicates": 0,
       "point_estimate": 0.18495399521961498,
       "valid_replicates": 1000

@@ -30,3 +30,13 @@ TP53 Dataset(preprocessed)*/
 *.ckpt
 *.safetensors
 artifacts/models/
+
+# Regenerable model intermediates. The frozen scGPT checkpoint reproduces these
+# exactly; the results themselves are the JSON/JSONL artifacts alongside them.
+# Excluding them keeps ~768 MB of embeddings out of the repository.
+*.npz
+
+# Raw source matrices staged under reports/ during the pipeline run. These duplicate
+# the (already ignored) data/ tree and one exceeds GitHub's 100 MB hard limit, which
+# would reject the push outright. Extraction manifests are kept for provenance.
+reports/**/raw_tcga/*.txt

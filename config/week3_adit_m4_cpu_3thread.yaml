@@ -1,0 +1,39 @@
+# Apple Silicon CPU fallback. Same estimator/seeds; slower execution settings.
+cell_data_path: data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad
+split_file: splits/combined_full_cohort_neftel_patient_splits.json
+patient_id_column: Sample
+gene_id_column: var_names
+state_key: derived_state
+gene_id_type: HGNC
+fold: 0
+seed: 17
+target_states: [AC, MES, NPC, OPC]
+requested_device: cpu
+cpu_threads: 3
+checkpoint_path: artifacts/models/scGPT_pancancer/best_model.pt
+vocabulary_path: artifacts/models/scGPT_pancancer/vocab.json
+model_args_path: artifacts/models/scGPT_pancancer/args.json
+candidate_genes_path: data/pilot/internal_candidate_universe.jsonl
+validator_outcomes_path: data/pilot/week3_validator_outcomes.jsonl
+minimum_confirmed_genes: 20
+grn_train_prior_path: data/import_20260820/TP53 Dataset(preprocessed)/prior/grn_pilot_train_prior.csv
+week2_timing_path: results/compute/current_scgpt_benchmark.json
+seeds: [17, 42, 101]
+batch_size: 16
+token_length: 256
+precision: float32
+value_transform: rank_bin
+n_input_bins: 51
+checkpoint_strict: true
+use_fast_transformer: false
+mc_dropout_passes: 20
+mc_pass_group_size: 1
+checkpoint_every_genes: 1
+runtime_deadline_hours: 72
+runtime_reserve_hours: 8
+runtime_projection_safety_factor: 1.35
+runtime_projection_fixed_minutes_per_run: 3
+estimated_rank_genes: 2503
+backbone_budget_gpu_seconds: 86400
+cellfm_runner: null
+geneformer_runner: null

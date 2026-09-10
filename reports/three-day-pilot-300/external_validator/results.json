@@ -1,0 +1,47 @@
+{
+  "abstention": {
+    "discovery": "no_matching_file_discovered",
+    "metric": "abstention_accuracy",
+    "reason": "independent_input_file_absent_or_ambiguous",
+    "status": "non_estimable"
+  },
+  "bootstrap": {
+    "iterations": 2000,
+    "seed": 17
+  },
+  "calibration_plot": {
+    "metric": "calibration_plot",
+    "reason": "no_probability_calibration_rows",
+    "status": "non_estimable"
+  },
+  "discovery": {
+    "abstention": [],
+    "clinvar": [],
+    "dms": []
+  },
+  "outputs": {
+    "abstention_predictions_csv": "reports/three-day-pilot-300/external_validator/abstention_predictions_normalized.csv",
+    "calibration_bins_csv": "reports/three-day-pilot-300/external_validator/calibration_bins.csv",
+    "paper_metrics_csv": "reports/three-day-pilot-300/external_validator/paper_metrics.csv",
+    "variant_predictions_csv": "reports/three-day-pilot-300/external_validator/variant_predictions_normalized.csv"
+  },
+  "provenance": {},
+  "scientific_guardrail": "Independent labels are mandatory; validator outputs are never accepted as their own truth.",
+  "status": "completed_with_blockers",
+  "variant_external_validation": {
+    "clinvar": {
+      "discovery": "no_matching_file_discovered",
+      "metric": "variant_auroc",
+      "reason": "independent_input_file_absent_or_ambiguous",
+      "source": "clinvar",
+      "status": "non_estimable"
+    },
+    "dms": {
+      "discovery": "no_matching_file_discovered",
+      "metric": "variant_auroc",
+      "reason": "independent_input_file_absent_or_ambiguous",
+      "source": "dms",
+      "status": "non_estimable"
+    }
+  }
+}

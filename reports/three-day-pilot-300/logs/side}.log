@@ -1,0 +1,6 @@
+300-GENE PILOT LANE: side} 
+started    : 2026-09-05T03:36:38Z
+host       : Darwin Mac.home 25.6.0 Darwin Kernel Version 25.6.0: Fri Jul 31 19:11:03 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T8132 arm64
+git commit : 8436138aa4728ba082212b2f99660b787ef2ee3f
+config     : config/week3_adit_m4_three_day_pilot_300.yaml
+output root: reports/three-day-pilot-300

@@ -1,0 +1,120 @@
+{
+  "provenance": {
+    "panel": "reports/cpu-run/audit/r0_panel.jsonl",
+    "rankings": "reports/cpu-run/audit/r0_ranking/week3-scgpt-seed17-mc_dropout_off/rankings.jsonl",
+    "design": "8 canonical markers forced in + 192 uniform-random model-eligible genes, NO variance screen; masking-delta ranking with MC dropout off (single deterministic pass)",
+    "control_note": "the 200-gene panel was declared confirmed in a separate control-only outcomes file so the validator-on path would rank all 200; no threshold was retuned"
+  },
+  "top10_per_state": {
+    "AC": [
+      "PON2",
+      "HOPX",
+      "GFAP",
+      "PMP22",
+      "METTL7B",
+      "ANXA5",
+      "DKK3",
+      "SCRG1",
+      "MRPS28",
+      "CD99"
+    ],
+    "MES": [
+      "ALDOA",
+      "LGALS3",
+      "ANXA2",
+      "TAGLN2",
+      "S100A10",
+      "BNIP3",
+      "GSN",
+      "RPS4Y1",
+      "SAT1",
+      "NOL3"
+    ],
+    "NPC": [
+      "B4GALNT1",
+      "STMN1",
+      "STMN2",
+      "ZNF441",
+      "ARL4D",
+      "GSTA4",
+      "AKAP7",
+      "CHGB",
+      "LBH",
+      "TMEM208"
+    ],
+    "OPC": [
+      "LHFPL3",
+      "SCRG1",
+      "PDGFRA",
+      "RAB33A",
+      "NDUFA12",
+      "RGCC",
+      "SNHG8",
+      "TADA1",
+      "ALG8",
+      "GSTA4"
+    ]
+  },
+  "canonical_marker_ranks": {
+    "GFAP": {
+      "AC": 3,
+      "MES": 196,
+      "NPC": 191,
+      "OPC": 48
+    },
+    "HOPX": {
+      "AC": 2,
+      "MES": 176,
+      "NPC": 182,
+      "OPC": 187
+    },
+    "ANXA2": {
+      "AC": 53,
+      "MES": 3,
+      "NPC": 185,
+      "OPC": 195
+    },
+    "LGALS3": {
+      "AC": 16,
+      "MES": 2,
+      "NPC": 190,
+      "OPC": 188
+    },
+    "S100A10": {
+      "AC": 21,
+      "MES": 5,
+      "NPC": 183,
+      "OPC": 180
+    },
+    "STMN2": {
+      "AC": 196,
+      "MES": 194,
+      "NPC": 3,
+      "OPC": 175
+    },
+    "PDGFRA": {
+      "AC": 200,
+      "MES": 192,
+      "NPC": 13,
+      "OPC": 3
+    },
+    "LHFPL3": {
+      "AC": 198,
+      "MES": 200,
+      "NPC": 176,
+      "OPC": 1
+    }
+  },
+  "markers_in_any_top10": [
+    "ANXA2",
+    "GFAP",
+    "HOPX",
+    "LGALS3",
+    "LHFPL3",
+    "PDGFRA",
+    "S100A10",
+    "STMN2"
+  ],
+  "n_markers_in_any_top10": 8,
+  "markers_in_panel": 8
+}

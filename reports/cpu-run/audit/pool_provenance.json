@@ -1,0 +1,145 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-10T00:05:50Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "config/week3_adit.yaml",
+      "config/week3_adit_20gb.yaml",
+      "config/week3_adit_m4_cpu.yaml",
+      "config/week3_adit_m4_cpu_3thread.yaml",
+      "config/week3_adit_m4_cpu_evidence.yaml",
+      "config/week3_adit_m4_cpu_run.yaml",
+      "config/week3_adit_m4_three_day_pilot.yaml",
+      "config/week3_adit_m4_three_day_pilot_300.yaml",
+      "config/week3_adit_m4_three_day_pilot_projection.yaml",
+      "config/week3_adit_m4_three_day_pilot_projection_300.yaml",
+      "reports/cpu-run/runtime_week3.yaml",
+      "reports/cpu-run/audit/runtime_180null.yaml",
+      "scripts/run_shuffled_control_fast.py",
+      "src/models/scgpt_internal.py"
+    ]
+  },
+  "why": "candidate_genes_path resolved to the 91-gene analysis panel in one experiment and the full 2,503-gene universe in another. This lists every gene-set consumer so the intended universe can be checked per experiment.",
+  "configs": [
+    {
+      "config": "config/week3_adit.yaml",
+      "candidate_genes_path": "data/pilot/internal_candidate_universe.jsonl",
+      "genes_in_file": 2503
+    },
+    {
+      "config": "config/week3_adit_20gb.yaml",
+      "candidate_genes_path": "data/pilot/internal_candidate_universe.jsonl",
+      "genes_in_file": 2503
+    },
+    {
+      "config": "config/week3_adit_m4_cpu.yaml",
+      "candidate_genes_path": "data/pilot/internal_candidate_universe.jsonl",
+      "genes_in_file": 2503
+    },
+    {
+      "config": "config/week3_adit_m4_cpu_3thread.yaml",
+      "candidate_genes_path": "data/pilot/internal_candidate_universe.jsonl",
+      "genes_in_file": 2503
+    },
+    {
+      "config": "config/week3_adit_m4_cpu_evidence.yaml",
+      "candidate_genes_path": "data/pilot/internal_candidate_universe.jsonl",
+      "genes_in_file": 2503
+    },
+    {
+      "config": "config/week3_adit_m4_cpu_run.yaml",
+      "candidate_genes_path": "data/pilot/internal_candidate_panel_confirmed_first.jsonl",
+      "genes_in_file": 300
+    },
+    {
+      "config": "config/week3_adit_m4_three_day_pilot.yaml",
+      "candidate_genes_path": "data/pilot/three_day/candidates.jsonl",
+      "genes_in_file": 128
+    },
+    {
+      "config": "config/week3_adit_m4_three_day_pilot_300.yaml",
+      "candidate_genes_path": "data/pilot/three_day_300/candidates.jsonl",
+      "genes_in_file": 300
+    },
+    {
+      "config": "config/week3_adit_m4_three_day_pilot_projection.yaml",
+      "candidate_genes_path": "data/pilot/three_day/candidates.jsonl",
+      "genes_in_file": 128
+    },
+    {
+      "config": "config/week3_adit_m4_three_day_pilot_projection_300.yaml",
+      "candidate_genes_path": "data/pilot/three_day_300/candidates.jsonl",
+      "genes_in_file": 300
+    },
+    {
+      "config": "reports/cpu-run/runtime_week3.yaml",
+      "candidate_genes_path": "reports/cpu-run/candidate_panel.jsonl",
+      "genes_in_file": 91
+    },
+    {
+      "config": "reports/cpu-run/audit/runtime_180null.yaml",
+      "candidate_genes_path": "data/pilot/internal_candidate_universe.jsonl",
+      "genes_in_file": 2503
+    }
+  ],
+  "experiments": [
+    {
+      "experiment": "scGPT ablation arms (all_on, grn_off, mc_dropout_off)",
+      "consumer": "src/models/scgpt_internal.py:_candidate_genes with validator=True",
+      "candidate_genes_path": "reports/cpu-run/candidate_panel.jsonl (91 genes)",
+      "resulting_set": "the 32 validator-confirmed genes intersected with the panel",
+      "intended_universe": "yes - these arms are defined as classifying on confirmed genes only",
+      "status": "CORRECT"
+    },
+    {
+      "experiment": "scGPT validator_off arm",
+      "consumer": "src/models/scgpt_internal.py:_candidate_genes with validator=False",
+      "candidate_genes_path": "reports/cpu-run/candidate_panel.jsonl (91 genes)",
+      "resulting_set": "all 91 panel genes",
+      "intended_universe": "yes - the panel is the declared analysis panel",
+      "status": "CORRECT"
+    },
+    {
+      "experiment": "MC-dropout ranking loop",
+      "consumer": "src/models/scgpt_internal.py ranking loop over final_genes",
+      "resulting_set": "the same per-arm gene set as above; ranks only genes already in the panel",
+      "intended_universe": "yes - ranking is scoped to the panel by design",
+      "status": "CORRECT",
+      "caveat": "the ranking can therefore never surface a gene outside the 91, which bounds the marker-recovery claim to that panel"
+    },
+    {
+      "experiment": "shuffled control, 32-size, n=100 (audit/shuffled_control_full.json)",
+      "consumer": "scripts/run_shuffled_control_fast.py:142",
+      "candidate_genes_path": "reports/cpu-run/candidate_panel.jsonl (91 genes)",
+      "resulting_pool": "59 genes = 91 panel minus 32 confirmed",
+      "intended_universe": "NO",
+      "status": "INVALID - the pool is the 59 highest-variance genes from the training screen, so the null compared mutation-selected genes against variance-selected genes",
+      "action": "every percentile from this artifact is discarded"
+    },
+    {
+      "experiment": "shuffled control, 160-size, n=100 (audit/shuffled_control_180.json)",
+      "consumer": "scripts/run_shuffled_control_fast.py:142",
+      "candidate_genes_path": "data/pilot/internal_candidate_universe.jsonl (2,503 genes)",
+      "resulting_pool": "candidate universe intersected with the cohort, minus the confirmed set",
+      "intended_universe": "yes",
+      "status": "VALID",
+      "note": "the correct universe was forced by the constraint that a 160-gene draw cannot come from a 59-gene pool, not by design"
+    },
+    {
+      "experiment": "cross-cohort panels (all_genes / confirmed / unconfirmed / shuffled)",
+      "consumer": "src/evaluation/cross_cohort.py via config/cross_cohort.yaml",
+      "candidate_genes_path": "n/a - panels come from the verdicts CSV",
+      "intended_universe": "moot",
+      "status": "WITHDRAWN - depends on synthetic TCGA patient identity and synthetic IDH labels"
+    },
+    {
+      "experiment": "pilot size-matched control (reports/three-day-pilot/size_matched_control)",
+      "consumer": "scripts/run_pilot_size_matched_control.py",
+      "candidate_genes_path": "data/pilot/three_day/candidates.jsonl (128 genes)",
+      "resulting_pool": "126 genes = 128 minus 2 confirmed",
+      "intended_universe": "NO - same defect as the 32-size control, at pilot scale",
+      "status": "INVALID - the pilot p = 0.952 inherits it"
+    }
+  ],
+  "systemic_lesson": "pool_size was written into the control artifact (59) and nothing read it. Every null artifact must now record pool_size, pool_source_path and the first 20 pool members, and print pool_size before drawing."
+}

@@ -1,0 +1,258 @@
+{
+  "analysis_scope": "full_scale",
+  "arms": {
+    "all_genes": {
+      "external_idh_mutation_auroc": {
+        "mean": 0.20685470196477407,
+        "standard_deviation": 0.006078645675493555,
+        "values": [
+          0.19985280429465116,
+          0.20993138082559476,
+          0.21077992077407623
+        ]
+      },
+      "external_macro_f1": {
+        "mean": 0.31049250535331907,
+        "standard_deviation": 0.0,
+        "values": [
+          0.31049250535331907,
+          0.31049250535331907,
+          0.31049250535331907
+        ]
+      },
+      "internal_macro_f1": {
+        "mean": 0.48234950726001785,
+        "standard_deviation": 0.05074919716343397,
+        "values": [
+          0.525691699604743,
+          0.49483352468427094,
+          0.42652329749103945
+        ]
+      },
+      "internal_to_external_macro_f1_drop": {
+        "mean": 0.17185700190669873,
+        "standard_deviation": 0.05074919716343397,
+        "values": [
+          0.21519919425142398,
+          0.18434101933095187,
+          0.11603079213772038
+        ]
+      }
+    },
+    "confirmed_genes": {
+      "external_idh_mutation_auroc": {
+        "mean": 0.49278668889033206,
+        "standard_deviation": 0.05439498662264406,
+        "values": [
+          0.44989934411325416,
+          0.474489685477412,
+          0.5539710370803299
+        ]
+      },
+      "external_macro_f1": {
+        "mean": 0.39154926123590084,
+        "standard_deviation": 0.07741121528235365,
+        "values": [
+          0.379448051948052,
+          0.4742984108583297,
+          0.3209013209013209
+        ]
+      },
+      "internal_macro_f1": {
+        "mean": 0.4893904348854294,
+        "standard_deviation": 0.06773966565071975,
+        "values": [
+          0.561128526645768,
+          0.42652329749103945,
+          0.48051948051948057
+        ]
+      },
+      "internal_to_external_macro_f1_drop": {
+        "mean": 0.09784117364952848,
+        "standard_deviation": 0.12658895575875012,
+        "values": [
+          0.18168047469771598,
+          -0.047775113367290234,
+          0.15961815961815967
+        ]
+      }
+    },
+    "shuffled_size_matched_control": {
+      "external_idh_mutation_auroc": {
+        "mean": 0.48472555937975764,
+        "standard_deviation": 0.156598585788113,
+        "values": [
+          0.6351191635820507,
+          0.4964737969998052,
+          0.3225837175574171
+        ]
+      },
+      "external_macro_f1": {
+        "mean": 0.31243484373375513,
+        "standard_deviation": 0.00470416463290457,
+        "values": [
+          0.3090128755364807,
+          0.31049250535331907,
+          0.3177991503114656
+        ]
+      },
+      "internal_macro_f1": {
+        "mean": 0.5321931467125584,
+        "standard_deviation": 0.12885368551271234,
+        "values": [
+          0.4357366771159875,
+          0.6785304247990815,
+          0.48231233822260566
+        ]
+      },
+      "internal_to_external_macro_f1_drop": {
+        "mean": 0.21975830297880314,
+        "standard_deviation": 0.12979654434738153,
+        "values": [
+          0.1267238015795068,
+          0.3680379194457625,
+          0.16451318791114006
+        ]
+      }
+    },
+    "unconfirmed_genes": {
+      "external_idh_mutation_auroc": {
+        "mean": 0.20606677201261267,
+        "standard_deviation": 0.008330252100178827,
+        "values": [
+          0.20135939563175098,
+          0.20115591921553347,
+          0.2156850011905535
+        ]
+      },
+      "external_macro_f1": {
+        "mean": 0.31049250535331907,
+        "standard_deviation": 0.0,
+        "values": [
+          0.31049250535331907,
+          0.31049250535331907,
+          0.31049250535331907
+        ]
+      },
+      "internal_macro_f1": {
+        "mean": 0.48807132167748435,
+        "standard_deviation": 0.05846098217225619,
+        "values": [
+          0.5428571428571428,
+          0.49483352468427094,
+          0.42652329749103945
+        ]
+      },
+      "internal_to_external_macro_f1_drop": {
+        "mean": 0.1775788163241653,
+        "standard_deviation": 0.05846098217225619,
+        "values": [
+          0.23236463750382375,
+          0.18434101933095187,
+          0.11603079213772038
+        ]
+      }
+    }
+  },
+  "blockers": [
+    "CGGA has zero AC/MES/NPC/OPC labels, so external four-state macro-F1 cannot be calculated.",
+    "Variant-effect AUROC needs independent positive and negative labels plus variant scores; these are absent.",
+    "Abstention accuracy needs independent gold verdicts; reusing validator outputs as truth would be circular.",
+    "GRN holdout contains one unique positive edge, so its AUROC is only a software sanity check.",
+    "Only TP53 and IDH1 are confirmed; the headline comparison is exploratory and underpowered.",
+    "The confirmed pair did not beat the seeded size-matched shuffled control, so the required call is no_result.",
+    "This CPU tabular feature-mask analysis does not replace the separate scGPT ablation matrix."
+  ],
+  "data": {
+    "cgga_labeled_samples": 966,
+    "common_genes": 1721,
+    "confirmed_genes": [
+      "ANXA1",
+      "ATP1A2",
+      "BPGM",
+      "BRIX1",
+      "CCNG1",
+      "CDKN2C",
+      "CKS2",
+      "CMAS",
+      "CPSF3",
+      "DERL2",
+      "EFEMP1",
+      "EGFR",
+      "GAD1",
+      "GATM",
+      "IDH1",
+      "IRF9",
+      "KLF10",
+      "LTA4H",
+      "NAA20",
+      "NFKBIA",
+      "NXPH1",
+      "PDGFRA",
+      "PHGDH",
+      "PSMB8",
+      "RGS2",
+      "SEC11C",
+      "TANK",
+      "TIMP1",
+      "TP53",
+      "UROD",
+      "ZBTB16",
+      "ZNF32"
+    ],
+    "neftel_pseudobulk_samples": 27,
+    "tcga_samples": 160,
+    "unconfirmed_gene_count": 1632
+  },
+  "endpoint": "patient_level_IDH_mutation_status",
+  "external_test": "966 labeled CGGA patients never used for fitting",
+  "headline": {
+    "confirmed_beats_shuffled": true,
+    "confirmed_drop_advantage": 0.07973764267463683,
+    "confirmed_gene_drop": 0.09784117364952848,
+    "interpretation": "Positive means the confirmed-gene model lost less performance externally.",
+    "result_call": "candidate_result",
+    "shuffled_control_drop": 0.21975830297880314,
+    "unconfirmed_gene_drop": 0.1775788163241653
+  },
+  "internal_test": "stratified held-out TCGA patients",
+  "next_actions": [
+    "Add authoritative CGGA state labels if the intended endpoint is AC/MES/NPC/OPC.",
+    "Add ClinVar/DMS-labeled benign and pathogenic variants with model scores for variant AUROC.",
+    "Add independently adjudicated validator outcomes for abstention accuracy.",
+    "Replace the one-edge GRN holdout with a frozen larger positive set and matched negatives.",
+    "Expand confirmed protein evidence beyond TP53 and IDH1 before treating the headline number as paper-ready.",
+    "Do not make the paper claim unless the confirmed arm beats the prespecified shuffled control."
+  ],
+  "normalization": "within-sample percentile ranks fixed without labels",
+  "proposal_metrics": {
+    "abstention_accuracy": "blocked: no independent gold abstain/non-abstain verdicts",
+    "grn_edge_auroc": {
+      "auroc": 1.0,
+      "held_out_edges": 1,
+      "limitation": "This is a prior-confidence sanity check with one unique held-out positive, not a learned GRN result.",
+      "negative_edges": 144,
+      "status": "completed"
+    },
+    "internal_to_external_performance_drop": "completed for the IDH endpoint",
+    "macro_f1": "completed for the IDH endpoint",
+    "variant_auroc": "blocked: no independent benign/pathogenic variant-effect labels and scores"
+  },
+  "provenance": {
+    "config_sha256": "d49886532268933a00bbe6c4d752360e3c8f0451e34e31fda8e6fc166cdbc3a9",
+    "full_cohort_sha256": "2dae279547ec170501bc363c02e4234682b06388ac60ea12a51436701a765fac",
+    "grn_holdout_sha256": "1e597a3d371c77d15159553a5434300e11cc0f3cd4b79bd0368eacf032348ec7",
+    "grn_train_sha256": "c734cbb6b0fb0c159b17beafa20947dd06f5f8c86a4a779955f1e713d08c3841",
+    "tcga_sha256": "d9542ce4fc71bdd196aa111f83061041c53ef7ec26590a37cd76b0b0380cf132",
+    "verdicts_sha256": "2a3926154e3593d6db053ba7842b45441d9ff7869e219ba849304e61d77610c0"
+  },
+  "publication_ready": true,
+  "scope": "CPU tabular feature-mask analysis; not the blocked scGPT ablation matrix",
+  "seeds": [
+    17,
+    42,
+    101
+  ],
+  "status": "completed_with_blockers",
+  "training": "TCGA training split plus 27 IDH-wildtype Neftel patient pseudobulks"
+}

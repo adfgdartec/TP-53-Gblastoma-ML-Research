@@ -1,0 +1,20 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/patient_gene_mutation_join.json
+
+WHAT HAPPENED
+- The job finished and saved its result.
+
+WHY
+- The JSON file did not give a special reason.
+
+WHAT IS IMPORTANT
+- The JSON file is the exact machine-readable record.
+
+WHAT IS CONCERNING
+- This join contains raw-mutation missense and CNA amplification/deletion calls.
+- No silencing call is created because the supplied ZIP files contain no methylation/silencing source.
+- CNA amplification threshold is absolute value >= the configured threshold of 2.0.
+
+NEXT ACTIONS
+- Add a methylation or validated expression-silencing source before using silencing as a label.
+- Use the provenance columns in this join for Stage 3 variant/abstention evaluation.

@@ -1,0 +1,140 @@
+{
+  "run_root": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run",
+  "layout": "full",
+  "tasks": [
+    {
+      "task": "cohort_characteristics",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/cohort_characteristics/manifest.json"
+    },
+    {
+      "task": "donor_batch_audit",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/donor_batch_audit/donor_batch_audit.json"
+    },
+    {
+      "task": "mutation_join",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/stage34/patient_gene_mutation_join.json"
+    },
+    {
+      "task": "mutation_join_coverage",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/stage34/mutation_join_coverage.json"
+    },
+    {
+      "task": "stage34_validator",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/stage34/results.json"
+    },
+    {
+      "task": "validator_evidence_ablations",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/stage34/evidence_ablations.json"
+    },
+    {
+      "task": "external_validator",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/external_validator/results.json"
+    },
+    {
+      "task": "scgpt_week3_matrix",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/week3_experiments/manifest.json"
+    },
+    {
+      "task": "week3_evaluation",
+      "status": "completed_with_blockers",
+      "artifact": "reports/cpu-run/week3_evaluation/summary.json",
+      "evaluated_runs": 0
+    },
+    {
+      "task": "cross_cohort",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/cross_cohort/results.json"
+    },
+    {
+      "task": "cross_cohort_significance",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/cross_cohort/significance.json"
+    },
+    {
+      "task": "paper_results_manifest",
+      "status": "completed_with_blockers",
+      "artifact": "reports/cpu-run/paper_results.json",
+      "paper_ready": false,
+      "blocker_count": 9
+    }
+  ]
+}
+{
+  "run_root": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run",
+  "layout": "full",
+  "tasks": [
+    {
+      "task": "cohort_characteristics",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/cohort_characteristics/manifest.json"
+    },
+    {
+      "task": "donor_batch_audit",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/donor_batch_audit/donor_batch_audit.json"
+    },
+    {
+      "task": "mutation_join",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/stage34/patient_gene_mutation_join.json"
+    },
+    {
+      "task": "mutation_join_coverage",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/stage34/mutation_join_coverage.json"
+    },
+    {
+      "task": "stage34_validator",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/stage34/results.json"
+    },
+    {
+      "task": "validator_evidence_ablations",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/stage34/evidence_ablations.json"
+    },
+    {
+      "task": "external_validator",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/external_validator/results.json"
+    },
+    {
+      "task": "scgpt_week3_matrix",
+      "status": "completed",
+      "artifact": "reports/cpu-run/week3_experiments/manifest.json",
+      "completed_runs": 4,
+      "blocked_runs": 0
+    },
+    {
+      "task": "week3_evaluation",
+      "status": "completed",
+      "artifact": "reports/cpu-run/week3_evaluation/summary.json",
+      "evaluated_runs": 12
+    },
+    {
+      "task": "cross_cohort",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/cross_cohort/results.json"
+    },
+    {
+      "task": "cross_cohort_significance",
+      "status": "not_run",
+      "artifact": "reports/cpu-run/cross_cohort/significance.json"
+    },
+    {
+      "task": "paper_results_manifest",
+      "status": "completed_with_blockers",
+      "artifact": "reports/cpu-run/paper_results.json",
+      "paper_ready": false,
+      "blocker_count": 7
+    }
+  ]
+}

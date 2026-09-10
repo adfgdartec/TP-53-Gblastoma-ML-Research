@@ -1,0 +1,17 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: reports/cpu-run/paper-pipeline/stage34/evidence_ablations.json
+
+WHAT HAPPENED
+- The job did the parts it could do, but some parts could not run.
+
+WHY
+- {'arm': 'drop_ddg', 'type': 'non_estimable_missing_source_coverage', 'reason': 'No missense candidate has an observed ddg value, so removing that source cannot measure its contribution.'}
+
+WHAT IS IMPORTANT
+- The JSON file is the exact machine-readable record.
+
+WHAT IS CONCERNING
+- {'arm': 'drop_ddg', 'type': 'non_estimable_missing_source_coverage', 'reason': 'No missense candidate has an observed ddg value, so removing that source cannot measure its contribution.'}
+
+NEXT ACTIONS
+- Fix the reason listed above, then run the same command again. The job can resume from its checkpoint.

@@ -1,0 +1,180 @@
+{
+  "blockers": [],
+  "comparisons": {
+    "confirmed_genes_vs_all_genes": {
+      "bootstrap": {
+        "ci_2_5": -0.07092682529780742,
+        "ci_97_5": 0.21429506549071653,
+        "median": 0.07348455354487518,
+        "non_estimable_replicates": 0,
+        "replicates_requested": 2000,
+        "valid_replicates": 2000
+      },
+      "comparator_arm": "all_genes",
+      "interpretation": "Positive advantage means the target confirmed-gene arm lost less macro-F1 from internal to external patients than the comparator.",
+      "patient_counts": {
+        "external_cgga": 966,
+        "internal_tcga": 93
+      },
+      "permutation": {
+        "alternative": "confirmed arm has a smaller performance drop",
+        "holm_family_size": 3,
+        "p_value_one_sided_holm": 0.29417058294170584,
+        "p_value_one_sided_raw": 0.1608839116088391,
+        "p_value_two_sided_holm": 0.5945405459454055,
+        "p_value_two_sided_raw": 0.32986701329867013,
+        "replicates": 10000
+      },
+      "point_estimate": {
+        "comparator_internal_to_external_macro_f1_drop": 0.17185700190669873,
+        "confirmed_drop_advantage": 0.07401582825717025,
+        "target_internal_to_external_macro_f1_drop": 0.09784117364952848
+      },
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed",
+      "target_arm": "confirmed_genes"
+    },
+    "confirmed_genes_vs_shuffled_size_matched_control": {
+      "bootstrap": {
+        "ci_2_5": -0.009282435459479415,
+        "ci_97_5": 0.24180317600579543,
+        "median": 0.11946534491744792,
+        "non_estimable_replicates": 0,
+        "replicates_requested": 2000,
+        "valid_replicates": 2000
+      },
+      "comparator_arm": "shuffled_size_matched_control",
+      "interpretation": "Positive advantage means the target confirmed-gene arm lost less macro-F1 from internal to external patients than the comparator.",
+      "patient_counts": {
+        "external_cgga": 966,
+        "internal_tcga": 93
+      },
+      "permutation": {
+        "alternative": "confirmed arm has a smaller performance drop",
+        "holm_family_size": 3,
+        "p_value_one_sided_holm": 0.11668833116688332,
+        "p_value_one_sided_raw": 0.038896110388961104,
+        "p_value_two_sided_holm": 0.23727627237276272,
+        "p_value_two_sided_raw": 0.0790920907909209,
+        "replicates": 10000
+      },
+      "point_estimate": {
+        "comparator_internal_to_external_macro_f1_drop": 0.21975830297880314,
+        "confirmed_drop_advantage": 0.12191712932927466,
+        "target_internal_to_external_macro_f1_drop": 0.09784117364952848
+      },
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed",
+      "target_arm": "confirmed_genes"
+    },
+    "confirmed_genes_vs_unconfirmed_genes": {
+      "bootstrap": {
+        "ci_2_5": -0.0692892855149099,
+        "ci_97_5": 0.21806661804066543,
+        "median": 0.07782253784473084,
+        "non_estimable_replicates": 0,
+        "replicates_requested": 2000,
+        "valid_replicates": 2000
+      },
+      "comparator_arm": "unconfirmed_genes",
+      "interpretation": "Positive advantage means the target confirmed-gene arm lost less macro-F1 from internal to external patients than the comparator.",
+      "patient_counts": {
+        "external_cgga": 966,
+        "internal_tcga": 93
+      },
+      "permutation": {
+        "alternative": "confirmed arm has a smaller performance drop",
+        "holm_family_size": 3,
+        "p_value_one_sided_holm": 0.29417058294170584,
+        "p_value_one_sided_raw": 0.14708529147085292,
+        "p_value_two_sided_holm": 0.5945405459454055,
+        "p_value_two_sided_raw": 0.29727027297270275,
+        "replicates": 10000
+      },
+      "point_estimate": {
+        "comparator_internal_to_external_macro_f1_drop": 0.1775788163241653,
+        "confirmed_drop_advantage": 0.07973764267463683,
+        "target_internal_to_external_macro_f1_drop": 0.09784117364952848
+      },
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "status": "completed",
+      "target_arm": "confirmed_genes"
+    }
+  },
+  "estimand": "Mean across seeds of (comparator internal-external macro-F1 drop minus confirmed internal-external macro-F1 drop)",
+  "headline": {
+    "bootstrap": {
+      "ci_2_5": -0.0692892855149099,
+      "ci_97_5": 0.21806661804066543,
+      "median": 0.07782253784473084,
+      "non_estimable_replicates": 0,
+      "replicates_requested": 2000,
+      "valid_replicates": 2000
+    },
+    "comparator_arm": "unconfirmed_genes",
+    "interpretation": "Positive advantage means the target confirmed-gene arm lost less macro-F1 from internal to external patients than the comparator.",
+    "patient_counts": {
+      "external_cgga": 966,
+      "internal_tcga": 93
+    },
+    "permutation": {
+      "alternative": "confirmed arm has a smaller performance drop",
+      "holm_family_size": 3,
+      "p_value_one_sided_holm": 0.29417058294170584,
+      "p_value_one_sided_raw": 0.14708529147085292,
+      "p_value_two_sided_holm": 0.5945405459454055,
+      "p_value_two_sided_raw": 0.29727027297270275,
+      "replicates": 10000
+    },
+    "point_estimate": {
+      "comparator_internal_to_external_macro_f1_drop": 0.1775788163241653,
+      "confirmed_drop_advantage": 0.07973764267463683,
+      "target_internal_to_external_macro_f1_drop": 0.09784117364952848
+    },
+    "seeds": [
+      17,
+      42,
+      101
+    ],
+    "status": "completed",
+    "target_arm": "confirmed_genes"
+  },
+  "multiplicity_correction": "Holm family-wise error control across estimable comparisons",
+  "next_actions": [
+    "Report the prespecified headline comparison with its confidence interval and Holm-adjusted p-value.",
+    "Keep blocked comparisons labeled non-estimable; do not replace them with zero."
+  ],
+  "provenance": {
+    "input_sha256": {
+      "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/predictions/all_genes_seed101.jsonl": "7d987d7290e03134fcf90aced3703e90e183a8e4f1e6b6bfb1ac75a1ec51cd2a",
+      "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/predictions/all_genes_seed17.jsonl": "e81c96534478ac5bb452d702fa9162e7176c8424186974481150e329a818e76f",
+      "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/predictions/all_genes_seed42.jsonl": "9a5472ec7b9519afb41e19dd7884434fd20a1505748d1c96093411307d56c35d",
+      "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/predictions/confirmed_genes_seed101.jsonl": "3c0776adf5575643547b0671c7fbf61d5522c636b83caa25142ec2078fedaa6e",
+      "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/predictions/confirmed_genes_seed17.jsonl": "28fef4392a6bf8b6e214994a49fe79e367f66cf71587a48da9f47cd224dcd016",
+      "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/predictions/confirmed_genes_seed42.jsonl": "303f3370209c8d68eb5d5e6b51cf7ec85298f75848ff14534cf9500546b13e2b",
+      "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/predictions/shuffled_size_matched_control_seed101.jsonl": "dc861613d453911fbb2632e4de6ebf90b5cb242caa4aa29d2f18982f9d5d0c7c",
+      "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/predictions/shuffled_size_matched_control_seed17.jsonl": "245f44a66a1640ba21105df5bc55546bdbf6383ff0f2f40411d80b22cbc5118d",
+      "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/predictions/shuffled_size_matched_control_seed42.jsonl": "ea54c113b372c59b7b9e68d5d3211b07b18db99f398974b4a0ef1367ab27d876",
+      "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/predictions/unconfirmed_genes_seed101.jsonl": "00a0ff025b34d7601933e0d648425863fecc9a341f3d4b223c51badf3aeb6e16",
+      "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/predictions/unconfirmed_genes_seed17.jsonl": "c5b3172487664f6861ba0ea3d51a5036704d0207139015069a3488fd95c16759",
+      "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/predictions/unconfirmed_genes_seed42.jsonl": "e7cf9983261d2d4b449c6e0d1406dc42cc8fb42b86702d6a9d22099d4b490456",
+      "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/runs.jsonl": "2d8c988aa51306bae4d9805a2c88ebca68de9c6b1ae2881a095c0cbf942019e9"
+    },
+    "runs_path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/runs.jsonl"
+  },
+  "random_seed": 20260903,
+  "resampling_unit": "patient; draws and arm swaps are shared across seeds",
+  "status": "completed"
+}

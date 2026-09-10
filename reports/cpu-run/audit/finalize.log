@@ -1,0 +1,17 @@
+[04:59:52Z] waiting for P1 and P3
+[05:25:41Z] waiting for P1 and P3
+[12:37:45Z] waiting for P1 and P3
+[20:42:49Z] no workers alive; finalizing with P1=1 P3=1
+[20:42:49Z] regenerating paper numbers
+updated reports/cpu-run/audit/paper_ready_numbers.json
+[20:42:49Z] regenerating ALL_RESULTS.txt
+wrote reports/cpu-run/ALL_RESULTS.txt (2710 lines)
+wrote reports/COMPLETE_RESULTS.txt (472 lines)
+[20:42:50Z] writing RESULTS_CHANGES.md
+wrote RESULTS_CHANGES.md (116 lines)
+[20:42:50Z] writing PAPER_REWRITE_BRIEF.md
+wrote PAPER_REWRITE_BRIEF.md (365 lines)
+[20:42:50Z] writing docs/PAPER_TEMPLATE_UNFINISHED_SECTIONS.md
+wrote docs/PAPER_TEMPLATE_UNFINISHED_SECTIONS.md (216 lines)
+[20:42:50Z] committing on audit/final-20260910T204250Z
+Switched to a new branch 'audit/final-20260910T204250Z'

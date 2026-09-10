@@ -1,0 +1,18 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: reports/cpu-evidence/v2/week3_validator_outcomes.jsonl
+
+WHAT HAPPENED
+- The job finished and saved its result.
+
+WHY
+- Frozen real Stage 3/4 outcomes consumed by the Week 3 validator-on arm.
+
+WHAT IS IMPORTANT
+- The JSON file is the exact machine-readable record.
+
+WHAT IS CONCERNING
+- Frozen real Stage 3/4 outcomes consumed by the Week 3 validator-on arm.
+
+NEXT ACTIONS
+- Replace this file only by rerunning Stage 3/4 after independent protein evidence is added.
+- A zero-confirmed outcome is a valid data result and causes the validator-on arm to remain blocked rather than inventing genes.

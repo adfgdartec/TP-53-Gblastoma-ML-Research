@@ -1,0 +1,39 @@
+{
+  "alteration_type_counts": {
+    "amplification": 2823,
+    "deletion": 2337,
+    "missense": 632
+  },
+  "genes": 4493,
+  "internal_tcga_patients": 160,
+  "joined_patients": 33,
+  "joined_rows": 5792,
+  "limitations": [
+    "This join contains raw-mutation missense and CNA amplification/deletion calls.",
+    "No silencing call is created because the supplied ZIP files contain no methylation/silencing source.",
+    "CNA amplification threshold is absolute value >= the configured threshold of 2.0."
+  ],
+  "next_actions": [
+    "Add a methylation or validated expression-silencing source before using silencing as a label.",
+    "Use the provenance columns in this join for Stage 3 variant/abstention evaluation."
+  ],
+  "output": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/patient_gene_mutation_join.csv",
+  "output_sha256": "2c5eff612a9801324b4414896b51b905e210668cb415a6febf283030aabd53d0",
+  "pilot_patients": 160,
+  "scope": "All patients in the configured frozen internal TCGA H5AD",
+  "sources": {
+    "cna": {
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/raw_tcga/data_cna.txt",
+      "sha256": "639b0fdcadd6181d48268c7e998d9d2afdd886774d9b8936a94c77e8a3940acd"
+    },
+    "mutations": {
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/raw_tcga/data_mutations.txt",
+      "sha256": "638a2bcd467b7ced884939a6d4a7bce6d025b999e4b80dbe347b5bbdb9f6ccf9"
+    },
+    "pilot": {
+      "path": "data/import_20260820/TP53 Dataset(preprocessed)/pilot/tcga_pilot_subsample.h5ad",
+      "sha256": "d9542ce4fc71bdd196aa111f83061041c53ef7ec26590a37cd76b0b0380cf132"
+    }
+  },
+  "status": "completed"
+}

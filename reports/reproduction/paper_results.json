@@ -40,11 +40,10 @@
       "exists": true,
       "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/reproduction/week3_experiments/manifest.json",
       "reported_status": "completed",
-      "sha256": "eeeb8868acc96e238877522b118edc3fa952f270a743da6369062abc531f38cb"
+      "sha256": "1b26c13beb721a8c2e03833588792506a2112f296bd8c592f37070c8e29d20cc"
     }
   },
   "blockers": [
-    "full_scgpt_ablation_matrix: The full three-seed, four-arm scGPT matrix is incomplete",
     "validator_confirmed_gene_set: Validator has no scientifically complete confirmed-gene set",
     "protein_evidence_ablations: Validator evidence-ablation matrix is not scientifically complete",
     "variant_auroc: Both independent ClinVar and DMS AUROCs must be estimable",
@@ -52,7 +51,7 @@
   ],
   "limitations": [],
   "next_actions": [
-    "Resolve each of the 5 blocked requirements and rebuild this manifest.",
+    "Resolve each of the 4 blocked requirements and rebuild this manifest.",
     "A null but estimable result is complete; report it rather than rerunning for significance."
   ],
   "paper_ready": false,
@@ -158,27 +157,12 @@
       "value": "completed for the IDH endpoint"
     },
     "full_scgpt_ablation_matrix": {
-      "completed_run_count": 9,
+      "completed_run_count": 12,
       "completed_seeds": [
         17,
         42,
         101
       ],
-      "missing_runs": [
-        {
-          "ablation": "validator_off",
-          "seed": 17
-        },
-        {
-          "ablation": "validator_off",
-          "seed": 42
-        },
-        {
-          "ablation": "validator_off",
-          "seed": 101
-        }
-      ],
-      "reason": "The full three-seed, four-arm scGPT matrix is incomplete",
       "required_ablations": [
         "all_on",
         "grn_off",
@@ -186,7 +170,7 @@
         "validator_off"
       ],
       "source": "week3",
-      "status": "non_estimable"
+      "status": "completed"
     },
     "grn_edge_auroc": {
       "source": "cross_cohort",

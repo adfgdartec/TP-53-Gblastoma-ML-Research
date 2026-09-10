@@ -1,0 +1,41 @@
+[03:37:44Z] device cpu | budget 72h | workers 3 | output /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run
+[03:37:44Z] profile config/model_m4_cpu_3thread.yaml / config/week3_adit_m4_cpu_3thread.yaml
+[03:37:44Z] START environment_check
+[03:37:45Z] END   environment_check (exit 0)
+[03:37:45Z] matrix budget 69.5h of 72h
+[03:37:45Z] reusing the panel from a previous run of this output tree (/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/runtime_week3.yaml)
+[03:37:45Z] panel sized to 91 genes
+[03:37:45Z] PHASE 2 starting: 3 GPU lane(s) + cpu_pipeline + baselines
+[03:37:45Z] START snapshot_start
+[03:37:46Z] END   snapshot_start (exit 0)
+[03:37:46Z] snapshot lane armed: :45 every hour, plus 15 min before the 72h deadline
+[03:40:55Z] lane gpu_seed17 exit 2
+[03:40:55Z] lane gpu_seed42 exit 2
+[03:40:55Z] lane gpu_seed101 exit 2
+[03:40:55Z] lane cpu_pipeline exit 2
+[03:50:19Z] lane baselines exit 0
+[03:50:19Z] START snapshot_phase2
+[04:05:53Z] END   snapshot_phase2 (exit 0)
+[04:05:53Z] PHASE 2 done (lane failures: 0)
+[04:05:53Z] START week3_evaluation
+[04:05:53Z] END   week3_evaluation (exit 0)
+[04:05:53Z] START week3_summary
+[04:05:54Z] END   week3_summary (exit 2)
+[04:05:54Z] size-matched control skipped (--control-draws 0); reusing reports/three-day-pilot/size_matched_control
+[04:05:54Z] START bootstrap_diagnosis
+[04:24:47Z] END   bootstrap_diagnosis (exit 0)
+[04:24:47Z] START paper_results
+[04:24:47Z] END   paper_results (exit 0)
+[04:24:47Z] START figures
+[04:24:48Z] END   figures (exit 0)
+[04:24:48Z] START status_board
+[04:24:48Z] END   status_board (exit 0)
+[04:24:48Z] START results_table
+[04:24:49Z] END   results_table (exit 0)
+[04:24:49Z] START readiness
+[04:24:51Z] END   readiness (exit 0)
+[04:24:51Z] START snapshot_final
+[04:24:54Z] END   snapshot_final (exit 0)
+[04:24:54Z] FINISHED. Read /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/ALL_RESULTS.txt and /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper_results.json
+[04:24:54Z] upload: /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/snapshots/snapshot_20260906T042451Z_final.tar.gz
+[04:24:54Z] panel 91 genes | GPU workers 3 | logs in /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/logs

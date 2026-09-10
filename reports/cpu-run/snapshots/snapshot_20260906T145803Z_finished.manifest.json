@@ -1,0 +1,48 @@
+{
+  "archive": "reports/cpu-run/snapshots/snapshot_20260906T145803Z_finished.tar.gz",
+  "archive_bytes": 28406032,
+  "files_archived": 358,
+  "has_benchmark": true,
+  "has_panel_decision": true,
+  "has_paper_results": true,
+  "has_results_table": true,
+  "has_week3_evaluation": true,
+  "includes_large_binaries": false,
+  "label": "finished",
+  "run_root": "reports/cpu-run",
+  "runs": [
+    {
+      "completed_genes": 11,
+      "ranked_rows": 44,
+      "run_id": "week3-scgpt-seed101-all_on",
+      "stage": "ranking_genes",
+      "state": "ranking",
+      "torn_trailing_line": false,
+      "total_genes": 32
+    },
+    {
+      "completed_genes": 11,
+      "ranked_rows": 44,
+      "run_id": "week3-scgpt-seed17-all_on",
+      "stage": "ranking_genes",
+      "state": "ranking",
+      "torn_trailing_line": false,
+      "total_genes": 32
+    },
+    {
+      "completed_genes": 11,
+      "ranked_rows": 44,
+      "run_id": "week3-scgpt-seed42-all_on",
+      "stage": "ranking_genes",
+      "state": "ranking",
+      "torn_trailing_line": false,
+      "total_genes": 32
+    }
+  ],
+  "runs_blocked": 0,
+  "runs_completed": 0,
+  "runs_ranking": 3,
+  "snapshot_utc": "20260906T145803Z",
+  "status": "completed",
+  "uncompressed_bytes": 220646706
+}

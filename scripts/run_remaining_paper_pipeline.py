@@ -124,6 +124,16 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--clinvar", type=Path)
     parser.add_argument("--dms", type=Path)
     parser.add_argument("--abstention-gold", type=Path)
+    parser.add_argument(
+        "--stage34-config",
+        type=Path,
+        default=Path("config/stage34.yaml"),
+        help=(
+            "Stage 3/4 config, which selects the validator thresholds. Point this at a "
+            "config matching the supplied evidence: the default assumes ESM1b scores, "
+            "and running it against a different variant-effect scale confirms nothing."
+        ),
+    )
     parser.add_argument("--hours", type=float, default=72.0)
     args = parser.parse_args(argv)
 
@@ -296,6 +306,8 @@ def main(argv: list[str] | None = None) -> int:
                     str(records),
                     "--candidates",
                     "data/pilot/internal_candidate_universe.jsonl",
+                    "--config",
+                    str(args.stage34_config),
                     "--output",
                     str(stage34_report),
                 ],
@@ -322,6 +334,8 @@ def main(argv: list[str] | None = None) -> int:
                     str(records),
                     "--candidates",
                     "data/pilot/internal_candidate_universe.jsonl",
+                    "--config",
+                    str(args.stage34_config),
                     "--output",
                     str(stage34_dir / "evidence_ablations.json"),
                 ],

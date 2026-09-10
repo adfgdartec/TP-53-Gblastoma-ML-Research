@@ -1,0 +1,256 @@
+{
+  "analysis_scope": "full_scale",
+  "arms": {
+    "drop_ddg": {
+      "bucket_counts": {
+        "abstain": 2372,
+        "data_deficient": 99,
+        "destabilizing_driver": 0,
+        "functional_driver": 32,
+        "unconfirmed": 0
+      },
+      "changed_from_full_count": 0,
+      "changed_from_full_fraction": 0.0,
+      "confirmed_count": 32,
+      "estimability": {
+        "non_estimable": true,
+        "reason": "No missense candidate has an observed ddg value, so removing that source cannot measure its contribution.",
+        "status": "non_estimable"
+      },
+      "removed_evidence": "ddg",
+      "source_coverage_before_removal": {
+        "eligible_missense_count": 131,
+        "missing_count": 131,
+        "observed_count": 0,
+        "observed_fraction": 0.0
+      },
+      "transition_counts": {
+        "abstain->abstain": 2372,
+        "data_deficient->data_deficient": 99,
+        "functional_driver->functional_driver": 32
+      }
+    },
+    "drop_esm1b": {
+      "bucket_counts": {
+        "abstain": 2372,
+        "data_deficient": 131,
+        "destabilizing_driver": 0,
+        "functional_driver": 0,
+        "unconfirmed": 0
+      },
+      "changed_from_full_count": 32,
+      "changed_from_full_fraction": 0.01278465840990811,
+      "confirmed_count": 0,
+      "estimability": {
+        "non_estimable": false,
+        "reason": "At least one eligible record contains the removed source.",
+        "status": "estimable"
+      },
+      "removed_evidence": "esm1b",
+      "source_coverage_before_removal": {
+        "eligible_missense_count": 131,
+        "missing_count": 49,
+        "observed_count": 82,
+        "observed_fraction": 0.6259541984732825
+      },
+      "transition_counts": {
+        "abstain->abstain": 2372,
+        "data_deficient->data_deficient": 99,
+        "functional_driver->data_deficient": 32
+      }
+    },
+    "drop_plddt": {
+      "bucket_counts": {
+        "abstain": 2372,
+        "data_deficient": 99,
+        "destabilizing_driver": 0,
+        "functional_driver": 32,
+        "unconfirmed": 0
+      },
+      "changed_from_full_count": 0,
+      "changed_from_full_fraction": 0.0,
+      "confirmed_count": 32,
+      "estimability": {
+        "non_estimable": false,
+        "reason": "At least one eligible record contains the removed source.",
+        "status": "estimable"
+      },
+      "removed_evidence": "plddt",
+      "source_coverage_before_removal": {
+        "eligible_missense_count": 131,
+        "missing_count": 46,
+        "observed_count": 85,
+        "observed_fraction": 0.648854961832061
+      },
+      "transition_counts": {
+        "abstain->abstain": 2372,
+        "data_deficient->data_deficient": 99,
+        "functional_driver->functional_driver": 32
+      }
+    },
+    "full_evidence": {
+      "bucket_counts": {
+        "abstain": 2372,
+        "data_deficient": 99,
+        "destabilizing_driver": 0,
+        "functional_driver": 32,
+        "unconfirmed": 0
+      },
+      "changed_from_full_count": 0,
+      "changed_from_full_fraction": 0.0,
+      "confirmed_count": 32,
+      "estimability": {
+        "non_estimable": false,
+        "reason": "Frozen full-evidence validator reference.",
+        "status": "reference_arm"
+      },
+      "removed_evidence": null,
+      "source_coverage_before_removal": null,
+      "transition_counts": {
+        "abstain->abstain": 2372,
+        "data_deficient->data_deficient": 99,
+        "functional_driver->functional_driver": 32
+      }
+    }
+  },
+  "blockers": [
+    {
+      "arm": "drop_ddg",
+      "reason": "No missense candidate has an observed ddg value, so removing that source cannot measure its contribution.",
+      "type": "non_estimable_missing_source_coverage"
+    }
+  ],
+  "candidate_count": 2503,
+  "full_report": "reports/cpu-run/paper-pipeline/stage34/evidence_ablations.json",
+  "publication_ready": true,
+  "scientifically_complete": false,
+  "status": "completed_with_blockers"
+}
+{
+  "analysis_scope": "full_scale",
+  "arms": {
+    "drop_ddg": {
+      "bucket_counts": {
+        "abstain": 2372,
+        "data_deficient": 99,
+        "destabilizing_driver": 0,
+        "functional_driver": 32,
+        "unconfirmed": 0
+      },
+      "changed_from_full_count": 0,
+      "changed_from_full_fraction": 0.0,
+      "confirmed_count": 32,
+      "estimability": {
+        "non_estimable": true,
+        "reason": "No missense candidate has an observed ddg value, so removing that source cannot measure its contribution.",
+        "status": "non_estimable"
+      },
+      "removed_evidence": "ddg",
+      "source_coverage_before_removal": {
+        "eligible_missense_count": 131,
+        "missing_count": 131,
+        "observed_count": 0,
+        "observed_fraction": 0.0
+      },
+      "transition_counts": {
+        "abstain->abstain": 2372,
+        "data_deficient->data_deficient": 99,
+        "functional_driver->functional_driver": 32
+      }
+    },
+    "drop_esm1b": {
+      "bucket_counts": {
+        "abstain": 2372,
+        "data_deficient": 131,
+        "destabilizing_driver": 0,
+        "functional_driver": 0,
+        "unconfirmed": 0
+      },
+      "changed_from_full_count": 32,
+      "changed_from_full_fraction": 0.01278465840990811,
+      "confirmed_count": 0,
+      "estimability": {
+        "non_estimable": false,
+        "reason": "At least one eligible record contains the removed source.",
+        "status": "estimable"
+      },
+      "removed_evidence": "esm1b",
+      "source_coverage_before_removal": {
+        "eligible_missense_count": 131,
+        "missing_count": 49,
+        "observed_count": 82,
+        "observed_fraction": 0.6259541984732825
+      },
+      "transition_counts": {
+        "abstain->abstain": 2372,
+        "data_deficient->data_deficient": 99,
+        "functional_driver->data_deficient": 32
+      }
+    },
+    "drop_plddt": {
+      "bucket_counts": {
+        "abstain": 2372,
+        "data_deficient": 99,
+        "destabilizing_driver": 0,
+        "functional_driver": 32,
+        "unconfirmed": 0
+      },
+      "changed_from_full_count": 0,
+      "changed_from_full_fraction": 0.0,
+      "confirmed_count": 32,
+      "estimability": {
+        "non_estimable": false,
+        "reason": "At least one eligible record contains the removed source.",
+        "status": "estimable"
+      },
+      "removed_evidence": "plddt",
+      "source_coverage_before_removal": {
+        "eligible_missense_count": 131,
+        "missing_count": 46,
+        "observed_count": 85,
+        "observed_fraction": 0.648854961832061
+      },
+      "transition_counts": {
+        "abstain->abstain": 2372,
+        "data_deficient->data_deficient": 99,
+        "functional_driver->functional_driver": 32
+      }
+    },
+    "full_evidence": {
+      "bucket_counts": {
+        "abstain": 2372,
+        "data_deficient": 99,
+        "destabilizing_driver": 0,
+        "functional_driver": 32,
+        "unconfirmed": 0
+      },
+      "changed_from_full_count": 0,
+      "changed_from_full_fraction": 0.0,
+      "confirmed_count": 32,
+      "estimability": {
+        "non_estimable": false,
+        "reason": "Frozen full-evidence validator reference.",
+        "status": "reference_arm"
+      },
+      "removed_evidence": null,
+      "source_coverage_before_removal": null,
+      "transition_counts": {
+        "abstain->abstain": 2372,
+        "data_deficient->data_deficient": 99,
+        "functional_driver->functional_driver": 32
+      }
+    }
+  },
+  "blockers": [
+    {
+      "arm": "drop_ddg",
+      "reason": "No missense candidate has an observed ddg value, so removing that source cannot measure its contribution.",
+      "type": "non_estimable_missing_source_coverage"
+    }
+  ],
+  "candidate_count": 2503,
+  "full_report": "reports/cpu-run/paper-pipeline/stage34/evidence_ablations.json",
+  "publication_ready": true,
+  "scientifically_complete": false,
+  "status": "completed_with_blockers"
+}

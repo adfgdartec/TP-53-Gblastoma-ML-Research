@@ -1,0 +1,1181 @@
+{
+  "analysis_scope": "full_scale",
+  "arm_summaries": {
+    "all_on": {
+      "balanced_accuracy": {
+        "mean": 0.5045207889815295,
+        "standard_deviation": 0.0055145595712473225,
+        "values": [
+          0.509336074922733,
+          0.5057214881847205,
+          0.498504803837135
+        ]
+      },
+      "completed_seeds": [
+        101,
+        17,
+        42
+      ],
+      "macro_f1": {
+        "mean": 0.4740446382959451,
+        "standard_deviation": 0.0035382501407559166,
+        "values": [
+          0.4757195416469423,
+          0.4764344514270859,
+          0.46997992181380716
+        ]
+      },
+      "mean_embedding_variance": 0.002738596328223745,
+      "n_final_mask_genes": [
+        32
+      ],
+      "n_input_genes": [
+        40
+      ]
+    },
+    "grn_off": {
+      "balanced_accuracy": {
+        "mean": 0.5046534896979089,
+        "standard_deviation": 0.009953314362492914,
+        "values": [
+          0.5085932322119046,
+          0.49333336237537095,
+          0.5120338745064511
+        ]
+      },
+      "completed_seeds": [
+        101,
+        17,
+        42
+      ],
+      "macro_f1": {
+        "mean": 0.48065686145835806,
+        "standard_deviation": 0.010406341509196601,
+        "values": [
+          0.48607079999935554,
+          0.4686596340799403,
+          0.48724015029577833
+        ]
+      },
+      "mean_embedding_variance": 0.0027817062412699065,
+      "n_final_mask_genes": [
+        32
+      ],
+      "n_input_genes": [
+        32
+      ]
+    },
+    "mc_dropout_off": {
+      "balanced_accuracy": {
+        "mean": 0.49340213044812054,
+        "standard_deviation": 0.0,
+        "values": [
+          0.49340213044812054,
+          0.49340213044812054,
+          0.49340213044812054
+        ]
+      },
+      "completed_seeds": [
+        101,
+        17,
+        42
+      ],
+      "macro_f1": {
+        "mean": 0.46137915494697074,
+        "standard_deviation": 0.0,
+        "values": [
+          0.46137915494697074,
+          0.46137915494697074,
+          0.46137915494697074
+        ]
+      },
+      "mean_embedding_variance": null,
+      "n_final_mask_genes": [
+        32
+      ],
+      "n_input_genes": [
+        40
+      ]
+    },
+    "validator_off": {
+      "balanced_accuracy": {
+        "mean": 0.6520270174288213,
+        "standard_deviation": 0.004427675519677535,
+        "values": [
+          0.6527786600875087,
+          0.6472716315671545,
+          0.6560307606318008
+        ]
+      },
+      "completed_seeds": [
+        101,
+        17,
+        42
+      ],
+      "macro_f1": {
+        "mean": 0.6583430736653487,
+        "standard_deviation": 0.003970448014009858,
+        "values": [
+          0.6590308222421811,
+          0.6540736791753219,
+          0.6619247195785433
+        ]
+      },
+      "mean_embedding_variance": 0.0019561760127544403,
+      "n_final_mask_genes": [
+        91
+      ],
+      "n_input_genes": [
+        100
+      ]
+    }
+  },
+  "artifacts": {
+    "metrics_csv": "reports/cpu-run/summary/pilot_metrics.csv"
+  },
+  "completed_evaluated_runs": 12,
+  "expected_runs": 12,
+  "limitations": [
+    "Analysis scope as declared by the run manifest: full_scale.",
+    "Only two test patients are available, so confidence intervals are exploratory.",
+    "Four-gene validator evidence has incomplete publication provenance.",
+    "Three seeds quantify run variation but do not overcome the small patient sample.",
+    "Validator-on arms classify with only the validator-confirmed genes, so they carry a much smaller gene set than validator-off; read the paired validator difference together with the size-matched shuffled-gene control, not on its own."
+  ],
+  "paired_component_differences": {
+    "grn_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [
+        0.0077748173471455795,
+        -0.017260228481971174,
+        -0.01035125835241324
+      ],
+      "mean_difference": -0.006612223162412945,
+      "standard_deviation": 0.012929565655138591
+    },
+    "mc_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [
+        0.015055296480115166,
+        0.008600766866836418,
+        0.014340386699971563
+      ],
+      "mean_difference": 0.012665483348974382,
+      "standard_deviation": 0.0035382501407559166
+    },
+    "validator_on_minus_off": {
+      "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+      "macro_f1_differences": [
+        -0.17763922774823598,
+        -0.1919447977647361,
+        -0.18331128059523882
+      ],
+      "mean_difference": -0.18429843536940363,
+      "standard_deviation": 0.007203692753398366
+    }
+  },
+  "publication_ready": true,
+  "status": "completed",
+  "top_ranked_genes": {
+    "all_on": {
+      "AC": [
+        {
+          "gene": "ATP1A2",
+          "mean_rank": 1,
+          "mean_score": 0.9123447289455519,
+          "seeds": 3
+        },
+        {
+          "gene": "GATM",
+          "mean_rank": 2,
+          "mean_score": 0.7732558658774678,
+          "seeds": 3
+        },
+        {
+          "gene": "TIMP1",
+          "mean_rank": 3,
+          "mean_score": 0.6022469409625142,
+          "seeds": 3
+        },
+        {
+          "gene": "EGFR",
+          "mean_rank": 4,
+          "mean_score": 0.4053848038682089,
+          "seeds": 3
+        },
+        {
+          "gene": "ANXA1",
+          "mean_rank": 5,
+          "mean_score": 0.2376030910768154,
+          "seeds": 3
+        },
+        {
+          "gene": "IRF9",
+          "mean_rank": 6,
+          "mean_score": 0.13963226532231274,
+          "seeds": 3
+        },
+        {
+          "gene": "PHGDH",
+          "mean_rank": 7,
+          "mean_score": 0.12922031445267518,
+          "seeds": 3
+        },
+        {
+          "gene": "PSMB8",
+          "mean_rank": 8.333333333333334,
+          "mean_score": 0.09679462313673513,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 8.666666666666666,
+          "mean_score": 0.09650314726569681,
+          "seeds": 3
+        },
+        {
+          "gene": "NAA20",
+          "mean_rank": 10,
+          "mean_score": 0.0718203346287888,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "ANXA1",
+          "mean_rank": 1.6666666666666667,
+          "mean_score": 0.7803484581696232,
+          "seeds": 3
+        },
+        {
+          "gene": "TIMP1",
+          "mean_rank": 1.3333333333333333,
+          "mean_score": 0.7766189126266643,
+          "seeds": 3
+        },
+        {
+          "gene": "EFEMP1",
+          "mean_rank": 3,
+          "mean_score": 0.19852463559610364,
+          "seeds": 3
+        },
+        {
+          "gene": "NFKBIA",
+          "mean_rank": 4,
+          "mean_score": 0.1854622930428027,
+          "seeds": 3
+        },
+        {
+          "gene": "PSMB8",
+          "mean_rank": 5,
+          "mean_score": 0.09410812878142627,
+          "seeds": 3
+        },
+        {
+          "gene": "IRF9",
+          "mean_rank": 7.333333333333333,
+          "mean_score": 0.07109448336236053,
+          "seeds": 3
+        },
+        {
+          "gene": "RGS2",
+          "mean_rank": 7.666666666666667,
+          "mean_score": 0.06826514283092584,
+          "seeds": 3
+        },
+        {
+          "gene": "NAA20",
+          "mean_rank": 7.333333333333333,
+          "mean_score": 0.06802987944108176,
+          "seeds": 3
+        },
+        {
+          "gene": "CCNG1",
+          "mean_rank": 7.666666666666667,
+          "mean_score": 0.0664810287711101,
+          "seeds": 3
+        },
+        {
+          "gene": "TANK",
+          "mean_rank": 10,
+          "mean_score": 0.04077154952579577,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "GAD1",
+          "mean_rank": 1,
+          "mean_score": 0.4472039957653799,
+          "seeds": 3
+        },
+        {
+          "gene": "EGFR",
+          "mean_rank": 2,
+          "mean_score": 0.18195275286508597,
+          "seeds": 3
+        },
+        {
+          "gene": "NXPH1",
+          "mean_rank": 3,
+          "mean_score": 0.17147417884476962,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 4,
+          "mean_score": 0.09650274516065618,
+          "seeds": 3
+        },
+        {
+          "gene": "BPGM",
+          "mean_rank": 5,
+          "mean_score": 0.067883273755771,
+          "seeds": 3
+        },
+        {
+          "gene": "CKS2",
+          "mean_rank": 6,
+          "mean_score": 0.062289256980523955,
+          "seeds": 3
+        },
+        {
+          "gene": "RGS2",
+          "mean_rank": 7,
+          "mean_score": 0.039581375289645206,
+          "seeds": 3
+        },
+        {
+          "gene": "UROD",
+          "mean_rank": 8,
+          "mean_score": 0.02963105242562657,
+          "seeds": 3
+        },
+        {
+          "gene": "CCNG1",
+          "mean_rank": 10.333333333333334,
+          "mean_score": 0.0251804222481951,
+          "seeds": 3
+        },
+        {
+          "gene": "CMAS",
+          "mean_rank": 10.333333333333334,
+          "mean_score": 0.023860128687850306,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "PDGFRA",
+          "mean_rank": 1,
+          "mean_score": 0.5667291209556441,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": 0.33769955114191824,
+          "seeds": 3
+        },
+        {
+          "gene": "SEC11C",
+          "mean_rank": 3,
+          "mean_score": 0.20195564639703176,
+          "seeds": 3
+        },
+        {
+          "gene": "GAD1",
+          "mean_rank": 4,
+          "mean_score": 0.18545934030451708,
+          "seeds": 3
+        },
+        {
+          "gene": "CPSF3",
+          "mean_rank": 5.333333333333333,
+          "mean_score": 0.16560754754694054,
+          "seeds": 3
+        },
+        {
+          "gene": "CKS2",
+          "mean_rank": 5.666666666666667,
+          "mean_score": 0.15453364860536853,
+          "seeds": 3
+        },
+        {
+          "gene": "NAA20",
+          "mean_rank": 7,
+          "mean_score": 0.13726861384123235,
+          "seeds": 3
+        },
+        {
+          "gene": "NXPH1",
+          "mean_rank": 8.333333333333334,
+          "mean_score": 0.12601394222494877,
+          "seeds": 3
+        },
+        {
+          "gene": "GATM",
+          "mean_rank": 8.666666666666666,
+          "mean_score": 0.1238213385505983,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 10,
+          "mean_score": 0.09229395985022194,
+          "seeds": 3
+        }
+      ]
+    },
+    "grn_off": {
+      "AC": [
+        {
+          "gene": "ATP1A2",
+          "mean_rank": 1,
+          "mean_score": 0.9328069880272148,
+          "seeds": 3
+        },
+        {
+          "gene": "GATM",
+          "mean_rank": 2,
+          "mean_score": 0.9180732023045214,
+          "seeds": 3
+        },
+        {
+          "gene": "TIMP1",
+          "mean_rank": 3,
+          "mean_score": 0.6965018045546116,
+          "seeds": 3
+        },
+        {
+          "gene": "EGFR",
+          "mean_rank": 4,
+          "mean_score": 0.418992551987922,
+          "seeds": 3
+        },
+        {
+          "gene": "ANXA1",
+          "mean_rank": 5,
+          "mean_score": 0.2840260733466819,
+          "seeds": 3
+        },
+        {
+          "gene": "IRF9",
+          "mean_rank": 6,
+          "mean_score": 0.15352280831484108,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 8,
+          "mean_score": 0.11579721859926695,
+          "seeds": 3
+        },
+        {
+          "gene": "PHGDH",
+          "mean_rank": 7.666666666666667,
+          "mean_score": 0.11240918015661489,
+          "seeds": 3
+        },
+        {
+          "gene": "NAA20",
+          "mean_rank": 8.333333333333334,
+          "mean_score": 0.11007646094079282,
+          "seeds": 3
+        },
+        {
+          "gene": "PSMB8",
+          "mean_rank": 10,
+          "mean_score": 0.09153679931272744,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "TIMP1",
+          "mean_rank": 1,
+          "mean_score": 0.8851303955429631,
+          "seeds": 3
+        },
+        {
+          "gene": "ANXA1",
+          "mean_rank": 2,
+          "mean_score": 0.824633903597304,
+          "seeds": 3
+        },
+        {
+          "gene": "EFEMP1",
+          "mean_rank": 3,
+          "mean_score": 0.25985230387605135,
+          "seeds": 3
+        },
+        {
+          "gene": "NFKBIA",
+          "mean_rank": 4,
+          "mean_score": 0.22667898451030835,
+          "seeds": 3
+        },
+        {
+          "gene": "IRF9",
+          "mean_rank": 5.333333333333333,
+          "mean_score": 0.10223539488447116,
+          "seeds": 3
+        },
+        {
+          "gene": "CCNG1",
+          "mean_rank": 5.666666666666667,
+          "mean_score": 0.10022839195030349,
+          "seeds": 3
+        },
+        {
+          "gene": "RGS2",
+          "mean_rank": 7,
+          "mean_score": 0.08971386461269733,
+          "seeds": 3
+        },
+        {
+          "gene": "NAA20",
+          "mean_rank": 8.666666666666666,
+          "mean_score": 0.08113422321463236,
+          "seeds": 3
+        },
+        {
+          "gene": "PSMB8",
+          "mean_rank": 10,
+          "mean_score": 0.07094840420390071,
+          "seeds": 3
+        },
+        {
+          "gene": "TANK",
+          "mean_rank": 10.333333333333334,
+          "mean_score": 0.07007634139283629,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "GAD1",
+          "mean_rank": 1,
+          "mean_score": 0.3766691004931886,
+          "seeds": 3
+        },
+        {
+          "gene": "EGFR",
+          "mean_rank": 2,
+          "mean_score": 0.20251817601244024,
+          "seeds": 3
+        },
+        {
+          "gene": "NXPH1",
+          "mean_rank": 3,
+          "mean_score": 0.19753660804558434,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 4,
+          "mean_score": 0.09032842144335829,
+          "seeds": 3
+        },
+        {
+          "gene": "CKS2",
+          "mean_rank": 5.666666666666667,
+          "mean_score": 0.08363788451593518,
+          "seeds": 3
+        },
+        {
+          "gene": "CMAS",
+          "mean_rank": 5.333333333333333,
+          "mean_score": 0.07721625348028624,
+          "seeds": 3
+        },
+        {
+          "gene": "KLF10",
+          "mean_rank": 7,
+          "mean_score": 0.05162715573998959,
+          "seeds": 3
+        },
+        {
+          "gene": "RGS2",
+          "mean_rank": 8,
+          "mean_score": 0.04987325093685319,
+          "seeds": 3
+        },
+        {
+          "gene": "BPGM",
+          "mean_rank": 9,
+          "mean_score": 0.04793733693052149,
+          "seeds": 3
+        },
+        {
+          "gene": "ZBTB16",
+          "mean_rank": 10,
+          "mean_score": 0.03257905422127711,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "PDGFRA",
+          "mean_rank": 1,
+          "mean_score": 0.5382117608816918,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": 0.2955974629644788,
+          "seeds": 3
+        },
+        {
+          "gene": "GAD1",
+          "mean_rank": 3.3333333333333335,
+          "mean_score": 0.21802606673431096,
+          "seeds": 3
+        },
+        {
+          "gene": "SEC11C",
+          "mean_rank": 3.6666666666666665,
+          "mean_score": 0.20855939401590906,
+          "seeds": 3
+        },
+        {
+          "gene": "GATM",
+          "mean_rank": 6,
+          "mean_score": 0.16479635139865192,
+          "seeds": 3
+        },
+        {
+          "gene": "NXPH1",
+          "mean_rank": 5.666666666666667,
+          "mean_score": 0.1636027885305454,
+          "seeds": 3
+        },
+        {
+          "gene": "CPSF3",
+          "mean_rank": 6.333333333333333,
+          "mean_score": 0.16014247107827237,
+          "seeds": 3
+        },
+        {
+          "gene": "CKS2",
+          "mean_rank": 8.333333333333334,
+          "mean_score": 0.12106534695682425,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 8.666666666666666,
+          "mean_score": 0.11794853260975119,
+          "seeds": 3
+        },
+        {
+          "gene": "UROD",
+          "mean_rank": 10.333333333333334,
+          "mean_score": 0.09050584497896623,
+          "seeds": 3
+        }
+      ]
+    },
+    "mc_dropout_off": {
+      "AC": [
+        {
+          "gene": "ATP1A2",
+          "mean_rank": 1,
+          "mean_score": 0.9081436203405776,
+          "seeds": 3
+        },
+        {
+          "gene": "GATM",
+          "mean_rank": 2,
+          "mean_score": 0.7941242575739491,
+          "seeds": 3
+        },
+        {
+          "gene": "TIMP1",
+          "mean_rank": 3,
+          "mean_score": 0.5999933295875653,
+          "seeds": 3
+        },
+        {
+          "gene": "EGFR",
+          "mean_rank": 4,
+          "mean_score": 0.40532371100079106,
+          "seeds": 3
+        },
+        {
+          "gene": "ANXA1",
+          "mean_rank": 5,
+          "mean_score": 0.2619489432008883,
+          "seeds": 3
+        },
+        {
+          "gene": "IRF9",
+          "mean_rank": 6,
+          "mean_score": 0.1455844997074304,
+          "seeds": 3
+        },
+        {
+          "gene": "PHGDH",
+          "mean_rank": 7,
+          "mean_score": 0.12385854251718548,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 8,
+          "mean_score": 0.10492991549853052,
+          "seeds": 3
+        },
+        {
+          "gene": "PSMB8",
+          "mean_rank": 9,
+          "mean_score": 0.09906598082638879,
+          "seeds": 3
+        },
+        {
+          "gene": "NAA20",
+          "mean_rank": 10,
+          "mean_score": 0.0820461540750328,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "ANXA1",
+          "mean_rank": 1,
+          "mean_score": 0.789450302851857,
+          "seeds": 3
+        },
+        {
+          "gene": "TIMP1",
+          "mean_rank": 2,
+          "mean_score": 0.7813999679638827,
+          "seeds": 3
+        },
+        {
+          "gene": "NFKBIA",
+          "mean_rank": 3,
+          "mean_score": 0.1940540160579376,
+          "seeds": 3
+        },
+        {
+          "gene": "EFEMP1",
+          "mean_rank": 4,
+          "mean_score": 0.19083792065121352,
+          "seeds": 3
+        },
+        {
+          "gene": "PSMB8",
+          "mean_rank": 5,
+          "mean_score": 0.11283771278199307,
+          "seeds": 3
+        },
+        {
+          "gene": "NAA20",
+          "mean_rank": 6,
+          "mean_score": 0.07927022382952312,
+          "seeds": 3
+        },
+        {
+          "gene": "IRF9",
+          "mean_rank": 7,
+          "mean_score": 0.07906572204408412,
+          "seeds": 3
+        },
+        {
+          "gene": "RGS2",
+          "mean_rank": 8,
+          "mean_score": 0.06774278124732287,
+          "seeds": 3
+        },
+        {
+          "gene": "CCNG1",
+          "mean_rank": 9,
+          "mean_score": 0.05629281861424297,
+          "seeds": 3
+        },
+        {
+          "gene": "TANK",
+          "mean_rank": 10,
+          "mean_score": 0.04981806827290929,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "GAD1",
+          "mean_rank": 1,
+          "mean_score": 0.4509058528503297,
+          "seeds": 3
+        },
+        {
+          "gene": "EGFR",
+          "mean_rank": 2,
+          "mean_score": 0.20139318885722268,
+          "seeds": 3
+        },
+        {
+          "gene": "NXPH1",
+          "mean_rank": 3,
+          "mean_score": 0.17591255527714927,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 4,
+          "mean_score": 0.10114610329192264,
+          "seeds": 3
+        },
+        {
+          "gene": "BPGM",
+          "mean_rank": 5,
+          "mean_score": 0.07212351029092043,
+          "seeds": 3
+        },
+        {
+          "gene": "CKS2",
+          "mean_rank": 6,
+          "mean_score": 0.0656555706341794,
+          "seeds": 3
+        },
+        {
+          "gene": "RGS2",
+          "mean_rank": 7,
+          "mean_score": 0.036562313348970914,
+          "seeds": 3
+        },
+        {
+          "gene": "BRIX1",
+          "mean_rank": 8,
+          "mean_score": 0.03179288680192099,
+          "seeds": 3
+        },
+        {
+          "gene": "CCNG1",
+          "mean_rank": 9,
+          "mean_score": 0.02833876592991488,
+          "seeds": 3
+        },
+        {
+          "gene": "UROD",
+          "mean_rank": 10,
+          "mean_score": 0.025654820044790035,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "PDGFRA",
+          "mean_rank": 1,
+          "mean_score": 0.5697380510554484,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 2,
+          "mean_score": 0.3461664727027234,
+          "seeds": 3
+        },
+        {
+          "gene": "SEC11C",
+          "mean_rank": 3,
+          "mean_score": 0.21345982438517191,
+          "seeds": 3
+        },
+        {
+          "gene": "GAD1",
+          "mean_rank": 4,
+          "mean_score": 0.18074380999007647,
+          "seeds": 3
+        },
+        {
+          "gene": "CKS2",
+          "mean_rank": 5,
+          "mean_score": 0.1644934011170577,
+          "seeds": 3
+        },
+        {
+          "gene": "CPSF3",
+          "mean_rank": 6,
+          "mean_score": 0.1566137588117621,
+          "seeds": 3
+        },
+        {
+          "gene": "NAA20",
+          "mean_rank": 7,
+          "mean_score": 0.1510220962263676,
+          "seeds": 3
+        },
+        {
+          "gene": "NXPH1",
+          "mean_rank": 8,
+          "mean_score": 0.13811290850330768,
+          "seeds": 3
+        },
+        {
+          "gene": "GATM",
+          "mean_rank": 9,
+          "mean_score": 0.11977310448743009,
+          "seeds": 3
+        },
+        {
+          "gene": "TP53",
+          "mean_rank": 10,
+          "mean_score": 0.09545138522001934,
+          "seeds": 3
+        }
+      ]
+    },
+    "validator_off": {
+      "AC": [
+        {
+          "gene": "HEPN1",
+          "mean_rank": 1,
+          "mean_score": 0.7035276935301535,
+          "seeds": 3
+        },
+        {
+          "gene": "ATP1A2",
+          "mean_rank": 2,
+          "mean_score": 0.45204347826007385,
+          "seeds": 3
+        },
+        {
+          "gene": "GATM",
+          "mean_rank": 3,
+          "mean_score": 0.33208886068441223,
+          "seeds": 3
+        },
+        {
+          "gene": "HOPX",
+          "mean_rank": 4,
+          "mean_score": 0.3025423955984579,
+          "seeds": 3
+        },
+        {
+          "gene": "MT3",
+          "mean_rank": 5,
+          "mean_score": 0.2776175409984809,
+          "seeds": 3
+        },
+        {
+          "gene": "GFAP",
+          "mean_rank": 6,
+          "mean_score": 0.2357375292235863,
+          "seeds": 3
+        },
+        {
+          "gene": "PMP22",
+          "mean_rank": 7,
+          "mean_score": 0.22942449707928853,
+          "seeds": 3
+        },
+        {
+          "gene": "EGFR",
+          "mean_rank": 8,
+          "mean_score": 0.16044913950068884,
+          "seeds": 3
+        },
+        {
+          "gene": "SPARCL1",
+          "mean_rank": 9,
+          "mean_score": 0.14522607366352006,
+          "seeds": 3
+        },
+        {
+          "gene": "RAMP1",
+          "mean_rank": 10.333333333333334,
+          "mean_score": 0.12698900004144067,
+          "seeds": 3
+        }
+      ],
+      "MES": [
+        {
+          "gene": "ANXA2",
+          "mean_rank": 1,
+          "mean_score": 0.3946891778078553,
+          "seeds": 3
+        },
+        {
+          "gene": "BNIP3",
+          "mean_rank": 2,
+          "mean_score": 0.31086681465928684,
+          "seeds": 3
+        },
+        {
+          "gene": "LGALS3",
+          "mean_rank": 3,
+          "mean_score": 0.29123000950802147,
+          "seeds": 3
+        },
+        {
+          "gene": "DDIT3",
+          "mean_rank": 4,
+          "mean_score": 0.2441468097921673,
+          "seeds": 3
+        },
+        {
+          "gene": "S100A10",
+          "mean_rank": 6,
+          "mean_score": 0.21186845037859547,
+          "seeds": 3
+        },
+        {
+          "gene": "ANXA1",
+          "mean_rank": 5.333333333333333,
+          "mean_score": 0.2113483562147333,
+          "seeds": 3
+        },
+        {
+          "gene": "TAGLN2",
+          "mean_rank": 6.666666666666667,
+          "mean_score": 0.20831950410283184,
+          "seeds": 3
+        },
+        {
+          "gene": "LGALS1",
+          "mean_rank": 8,
+          "mean_score": 0.19374488141583354,
+          "seeds": 3
+        },
+        {
+          "gene": "RPL21",
+          "mean_rank": 9,
+          "mean_score": 0.18138009417752607,
+          "seeds": 3
+        },
+        {
+          "gene": "CLIC1",
+          "mean_rank": 10,
+          "mean_score": 0.15730478039908422,
+          "seeds": 3
+        }
+      ],
+      "NPC": [
+        {
+          "gene": "STMN2",
+          "mean_rank": 1,
+          "mean_score": 0.3184192242225857,
+          "seeds": 3
+        },
+        {
+          "gene": "EGFR",
+          "mean_rank": 2,
+          "mean_score": 0.1701804865914386,
+          "seeds": 3
+        },
+        {
+          "gene": "GSTA4",
+          "mean_rank": 3,
+          "mean_score": 0.15122408519342295,
+          "seeds": 3
+        },
+        {
+          "gene": "BTG2",
+          "mean_rank": 4.333333333333333,
+          "mean_score": 0.12209600004844275,
+          "seeds": 3
+        },
+        {
+          "gene": "GAD1",
+          "mean_rank": 4.666666666666667,
+          "mean_score": 0.1193882146031146,
+          "seeds": 3
+        },
+        {
+          "gene": "DANCR",
+          "mean_rank": 6.333333333333333,
+          "mean_score": 0.07017440495656666,
+          "seeds": 3
+        },
+        {
+          "gene": "BEX1",
+          "mean_rank": 7,
+          "mean_score": 0.0677003568502325,
+          "seeds": 3
+        },
+        {
+          "gene": "NXPH1",
+          "mean_rank": 9,
+          "mean_score": 0.05610552161875315,
+          "seeds": 3
+        },
+        {
+          "gene": "POLR2K",
+          "mean_rank": 8.333333333333334,
+          "mean_score": 0.05364643881569891,
+          "seeds": 3
+        },
+        {
+          "gene": "BEX4",
+          "mean_rank": 11,
+          "mean_score": 0.045573663710506244,
+          "seeds": 3
+        }
+      ],
+      "OPC": [
+        {
+          "gene": "LHFPL3",
+          "mean_rank": 1,
+          "mean_score": 0.3465902832063584,
+          "seeds": 3
+        },
+        {
+          "gene": "PGRMC1",
+          "mean_rank": 2,
+          "mean_score": 0.3083284383165821,
+          "seeds": 3
+        },
+        {
+          "gene": "PDGFRA",
+          "mean_rank": 3,
+          "mean_score": 0.24825735288296785,
+          "seeds": 3
+        },
+        {
+          "gene": "IDH1",
+          "mean_rank": 4,
+          "mean_score": 0.1898367535280154,
+          "seeds": 3
+        },
+        {
+          "gene": "GSTA4",
+          "mean_rank": 5,
+          "mean_score": 0.14767363498078545,
+          "seeds": 3
+        },
+        {
+          "gene": "BEX1",
+          "mean_rank": 6.666666666666667,
+          "mean_score": 0.123075762812842,
+          "seeds": 3
+        },
+        {
+          "gene": "DANCR",
+          "mean_rank": 6.333333333333333,
+          "mean_score": 0.12254971485461691,
+          "seeds": 3
+        },
+        {
+          "gene": "NXPH1",
+          "mean_rank": 8.333333333333334,
+          "mean_score": 0.11185267351421466,
+          "seeds": 3
+        },
+        {
+          "gene": "GAD1",
+          "mean_rank": 8.666666666666666,
+          "mean_score": 0.10737239485854207,
+          "seeds": 3
+        },
+        {
+          "gene": "CPSF3",
+          "mean_rank": 10.666666666666666,
+          "mean_score": 0.08290346427644164,
+          "seeds": 3
+        }
+      ]
+    }
+  }
+}

@@ -59,10 +59,21 @@ def select_backbones(
     # One unmasked inference plus one inference per ranked gene.
     estimate = float(value) * seeds * pass_factor * (1 + ranking_genes)
     if estimate > budget_gpu_seconds:
+        # A zero budget is how a CPU-only config declares "no GPU here" rather
+        # than an overrun, so say which of the two this is.
+        reason = (
+            "No GPU budget is configured, so only the scGPT backbone runs "
+            f"(measured scGPT matrix estimate {estimate:.3f}s)"
+            if budget_gpu_seconds <= 0
+            else (
+                f"Measured scGPT matrix estimate {estimate:.3f}s exceeds "
+                f"budget {budget_gpu_seconds:.3f}s"
+            )
+        )
         return {
             "backbones": ["scGPT"],
             "branch": "phase1_scgpt_only",
-            "reason": f"Measured scGPT matrix estimate {estimate:.3f}s exceeds budget {budget_gpu_seconds:.3f}s",
+            "reason": reason,
             "estimated_scgpt_gpu_seconds": estimate,
         }
     return {
@@ -120,11 +131,11 @@ CONFIRMED_OUTCOMES = {"destabilizing_driver", "functional_driver"}
 def completed_run_records(week3_dir: Path) -> list[dict[str, Any]]:
     """Every completed run in an output directory, manifest gaps included.
 
-    ``run_matrix`` rewrites ``manifest.json`` with only the runs of the current
-    invocation, so a directory built by successive ``--ablation`` calls has a
-    manifest that under-reports the arms whose artifacts are sitting next to it.
-    Each run also writes its own ``run.json``, which is the authoritative record,
-    so read those and let the manifest fill in anything they lack.
+    ``run_matrix`` now folds prior same-design runs back into ``manifest.json``,
+    but manifests written before that fix under-report the arms whose artifacts
+    are sitting next to them. Each run also writes its own ``run.json``, which is
+    the authoritative per-run record, so read those and let the manifest fill in
+    anything they lack.
     """
     records: dict[str, dict[str, Any]] = {}
     manifest_path = week3_dir / "manifest.json"
@@ -276,7 +287,35 @@ def run_matrix(
     audit = validator_audit(config)
     runs: list[dict[str, Any]] = []
 
+    def merged_runs() -> tuple[list[dict[str, Any]], list[str]]:
+        """This invocation's runs plus the same-design runs already on disk.
+
+        A partial ``--ablation`` call used to rewrite ``manifest.json`` with only
+        the arms it ran, so a directory filled by successive calls reported a
+        fraction of the arms sitting next to it. Sibling ``run.json`` files are
+        the authoritative per-run record, so fold them back in. Only runs of the
+        same design are adopted: a record whose ``config_hash`` differs belongs
+        to a different panel or cohort and must not be mixed in. Records written
+        before ``config_hash`` existed carry no hash and are adopted as legacy.
+        """
+        seen = {str(run["run_id"]) for run in runs}
+        adopted: list[dict[str, Any]] = []
+        for run in completed_run_records(output):
+            run_id = str(run["run_id"])
+            if run_id in seen:
+                continue
+            disk_hash = run.get("config_hash")
+            if disk_hash is not None and disk_hash != config_hash:
+                continue
+            seen.add(run_id)
+            adopted.append(run)
+        # This invocation keeps its arm-major execution order; adopted runs
+        # follow in a stable order of their own.
+        adopted.sort(key=lambda run: str(run["run_id"]))
+        return list(runs) + adopted, [str(run["run_id"]) for run in adopted]
+
     def manifest(status: str) -> dict[str, Any]:
+        all_runs, adopted = merged_runs()
         return {
             "status": status,
             "analysis_scope": str(config.get("analysis_scope", "full_scale")),
@@ -294,9 +333,11 @@ def run_matrix(
             "ablation_design": "one_variable_at_a_time",
             "backbone_scope": scope,
             "validator_audit": audit,
-            "runs": list(runs),
-            "completed_runs": sum(run["status"] == "completed" for run in runs),
-            "blocked_runs": sum(run["status"] != "completed" for run in runs),
+            "runs": all_runs,
+            "runs_this_invocation": [str(run["run_id"]) for run in runs],
+            "runs_adopted_from_disk": adopted,
+            "completed_runs": sum(run["status"] == "completed" for run in all_runs),
+            "blocked_runs": sum(run["status"] != "completed" for run in all_runs),
             "scientific_guidelines": SCIENTIFIC_GUIDELINES,
             "checkpointing": {
                 "enabled": True,
@@ -360,6 +401,7 @@ def run_matrix(
                     _write_jsonl(run_dir / "predictions.jsonl", predictions)
                     record = {
                         "status": "completed",
+                        "config_hash": config_hash,
                         "analysis_scope": str(config.get("analysis_scope", "full_scale")),
                         "publication_ready": bool(config.get("publication_ready", True)),
                         "run_id": run_id,
@@ -377,6 +419,7 @@ def run_matrix(
                 except (ImportError, OSError, RuntimeError, ValueError, KeyError) as exc:
                     record = {
                         "status": "blocked",
+                        "config_hash": config_hash,
                         "analysis_scope": str(config.get("analysis_scope", "full_scale")),
                         "publication_ready": bool(config.get("publication_ready", True)),
                         "run_id": run_id,
@@ -389,9 +432,10 @@ def run_matrix(
                 _write_json(run_dir / "run.json", record)
                 runs.append(record)
                 _write_json(output / "manifest.json", manifest("running"))
+    final_runs, _ = merged_runs()
     final_status = (
         "completed"
-        if runs and all(run["status"] == "completed" for run in runs)
+        if final_runs and all(run["status"] == "completed" for run in final_runs)
         else "completed_with_blockers"
     )
     result = manifest(final_status)

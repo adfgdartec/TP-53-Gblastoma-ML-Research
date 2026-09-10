@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 from typing import Any, Mapping
 
@@ -210,11 +211,15 @@ def explain(payload: Mapping[str, Any], *, source: str) -> str:
 
 def write_json_with_explanation(path: Path, payload: Mapping[str, Any]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    temporary = path.with_suffix(path.suffix + ".tmp")
+    # The temporary name carries this process's id. Concurrent seed workers
+    # write the same manifest, and a shared temporary name would let one
+    # process rename a file another is still filling, publishing torn JSON.
+    marker = f".{os.getpid()}.tmp"
+    temporary = path.with_suffix(path.suffix + marker)
     temporary.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     temporary.replace(path)
     text_path = companion_path(path)
-    text_temporary = text_path.with_suffix(text_path.suffix + ".tmp")
+    text_temporary = text_path.with_suffix(text_path.suffix + marker)
     text_temporary.write_text(explain(payload, source=str(path)), encoding="utf-8")
     text_temporary.replace(text_path)
 

@@ -1,0 +1,46 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-09T23:25:18Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "reports/cpu-evidence/rebuilt/gene_level_mutation_join.csv",
+      "data/external/alphamissense/*_aa_substitutions.csv",
+      "config/validator_alphamissense.yaml"
+    ]
+  },
+  "threshold": {
+    "stored_as": -0.5643,
+    "equivalent_am_pathogenicity": 0.5643,
+    "origin": "AlphaMissense published likely-pathogenic boundary; frozen"
+  },
+  "gene_level": {
+    "scored_genes": 672,
+    "confirmed_genes": 180,
+    "fraction": 0.2679,
+    "note": "a gene confirms if its selected variant clears the cutoff"
+  },
+  "variant_level_ours": {
+    "cohort_missense_variants_with_a_score": 1293,
+    "clearing_cutoff": 451,
+    "fraction": 0.3488
+  },
+  "base_rate_all_substitutions": {
+    "n_substitutions": 5816033,
+    "clearing_cutoff": 2480730,
+    "fraction": 0.4265,
+    "note": "every possible substitution across the same 721 proteins"
+  },
+  "size_matched_random_draw": {
+    "n_draws": 1000,
+    "draw_size": 1293,
+    "mean_fraction": 0.4272,
+    "percentile_2_5": 0.3991,
+    "percentile_97_5": 0.454
+  },
+  "verdict": {
+    "observed_fraction": 0.3488,
+    "random_expectation": 0.4272,
+    "enrichment_ratio": 0.816,
+    "above_random_95ci": false
+  }
+}

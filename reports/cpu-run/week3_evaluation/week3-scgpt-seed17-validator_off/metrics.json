@@ -1,0 +1,86 @@
+{
+  "bootstrap": {
+    "balanced_accuracy": {
+      "bootstrap_median": 0.6434919210541843,
+      "ci_2_5": 0.600719450792674,
+      "ci_97_5": 0.7140623734813604,
+      "degenerate_reason": null,
+      "distinct_patients": 6,
+      "interval_degenerate": false,
+      "non_estimable_replicates": 0,
+      "point_estimate": 0.6472716315671545,
+      "valid_replicates": 1000
+    },
+    "macro_f1": {
+      "bootstrap_median": 0.6512732341041279,
+      "ci_2_5": 0.6072714247015086,
+      "ci_97_5": 0.6970741983518537,
+      "degenerate_reason": null,
+      "distinct_patients": 6,
+      "interval_degenerate": false,
+      "non_estimable_replicates": 0,
+      "point_estimate": 0.6540736791753219,
+      "valid_replicates": 1000
+    }
+  },
+  "metric_units": "cell_state",
+  "point_estimate": {
+    "balanced_accuracy": 0.6472716315671545,
+    "confusion_matrix": {
+      "labels": [
+        "AC",
+        "MES",
+        "NPC",
+        "OPC"
+      ],
+      "values": [
+        [
+          696,
+          70,
+          18,
+          10
+        ],
+        [
+          55,
+          221,
+          10,
+          0
+        ],
+        [
+          28,
+          10,
+          94,
+          23
+        ],
+        [
+          23,
+          0,
+          13,
+          18
+        ]
+      ]
+    },
+    "macro_f1": 0.6540736791753219,
+    "multiclass_brier_score": 0.28373435315079343,
+    "multiclass_log_loss": 0.5066196225906464,
+    "per_state_f1": {
+      "AC": 0.8721804511278195,
+      "MES": 0.7529812606473595,
+      "NPC": 0.6482758620689655,
+      "OPC": 0.34285714285714286
+    },
+    "per_state_precision": {
+      "AC": 0.8678304239401496,
+      "MES": 0.7342192691029901,
+      "NPC": 0.6962962962962963,
+      "OPC": 0.35294117647058826
+    },
+    "per_state_recall": {
+      "AC": 0.8765743073047859,
+      "MES": 0.7727272727272727,
+      "NPC": 0.6064516129032258,
+      "OPC": 0.3333333333333333
+    }
+  },
+  "status": "completed"
+}

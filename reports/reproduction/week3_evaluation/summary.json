@@ -15,7 +15,7 @@
         "bootstrap_replicates": 1000,
         "bootstrap_seed": 17,
         "evaluation_split": "test",
-        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
         "input_file_sha256": "f849a809b53037fa891aef4e0e6988a0e12c178ebad18f90ab2a94151634aaf1",
         "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
         "package_versions": {
@@ -29,7 +29,7 @@
         "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "status": "completed",
-        "timestamp_utc": "2026-09-04T05:43:41.000796+00:00"
+        "timestamp_utc": "2026-09-05T13:30:12.315877+00:00"
       },
       "metrics": {
         "bootstrap": {
@@ -37,6 +37,9 @@
             "bootstrap_median": 0.24166666666666664,
             "ci_2_5": 0.16805555555555557,
             "ci_97_5": 0.2528940886699508,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.24166666666666664,
             "valid_replicates": 1000
@@ -45,6 +48,9 @@
             "bootstrap_median": 0.21394056313444493,
             "ci_2_5": 0.18263157894736842,
             "ci_97_5": 0.22984639318557704,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.22984639318557704,
             "valid_replicates": 1000
@@ -126,7 +132,7 @@
         "bootstrap_replicates": 1000,
         "bootstrap_seed": 17,
         "evaluation_split": "test",
-        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
         "input_file_sha256": "9b5b7f112bd5ce968a4a82f00fb0a84b8d2dde8832b90f194893ab359ad4a0eb",
         "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
         "package_versions": {
@@ -140,7 +146,7 @@
         "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "status": "completed",
-        "timestamp_utc": "2026-09-04T05:43:47.867091+00:00"
+        "timestamp_utc": "2026-09-05T13:30:18.570611+00:00"
       },
       "metrics": {
         "bootstrap": {
@@ -148,6 +154,9 @@
             "bootstrap_median": 0.22430213464696222,
             "ci_2_5": 0.18888888888888888,
             "ci_97_5": 0.23333333333333334,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.23333333333333334,
             "valid_replicates": 1000
@@ -156,6 +165,9 @@
             "bootstrap_median": 0.20967987378379743,
             "ci_2_5": 0.16666666666666666,
             "ci_97_5": 0.21399711399711396,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.20967987378379743,
             "valid_replicates": 1000
@@ -237,7 +249,7 @@
         "bootstrap_replicates": 1000,
         "bootstrap_seed": 17,
         "evaluation_split": "test",
-        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
         "input_file_sha256": "7aedc35adcda1121bd541b1a385276404d133298122e6e7fd6c2e5b24d7b943d",
         "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
         "package_versions": {
@@ -251,7 +263,7 @@
         "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "status": "completed",
-        "timestamp_utc": "2026-09-04T05:43:54.538813+00:00"
+        "timestamp_utc": "2026-09-05T13:30:24.917958+00:00"
       },
       "metrics": {
         "bootstrap": {
@@ -259,6 +271,9 @@
             "bootstrap_median": 0.23333333333333334,
             "ci_2_5": 0.16805555555555557,
             "ci_97_5": 0.24963054187192119,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.23333333333333334,
             "valid_replicates": 1000
@@ -267,6 +282,9 @@
             "bootstrap_median": 0.2079533941236069,
             "ci_2_5": 0.17406015037593986,
             "ci_97_5": 0.22439056572653798,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.22439056572653798,
             "valid_replicates": 1000
@@ -348,7 +366,7 @@
         "bootstrap_replicates": 1000,
         "bootstrap_seed": 17,
         "evaluation_split": "test",
-        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
         "input_file_sha256": "08bc6628e64d4d18b606fe7d6ab41317d045ae845c7dccfb5bc65fef99e8e28e",
         "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
         "package_versions": {
@@ -362,7 +380,7 @@
         "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "status": "completed",
-        "timestamp_utc": "2026-09-04T05:44:01.172791+00:00"
+        "timestamp_utc": "2026-09-05T13:30:31.234734+00:00"
       },
       "metrics": {
         "bootstrap": {
@@ -370,6 +388,9 @@
             "bootstrap_median": 0.5583333333333333,
             "ci_2_5": 0.5310550082101806,
             "ci_97_5": 0.6881944444444444,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.5583333333333333,
             "valid_replicates": 1000
@@ -378,6 +399,9 @@
             "bootstrap_median": 0.5342251950947603,
             "ci_2_5": 0.5244226579520697,
             "ci_97_5": 0.5543831168831168,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.5543831168831168,
             "valid_replicates": 1000
@@ -459,7 +483,7 @@
         "bootstrap_replicates": 1000,
         "bootstrap_seed": 17,
         "evaluation_split": "test",
-        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
         "input_file_sha256": "8db188e77ef2a294996ca82ee3eaa7e27737ae817078930dbc7b1c2b71d4b69f",
         "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
         "package_versions": {
@@ -473,7 +497,7 @@
         "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "status": "completed",
-        "timestamp_utc": "2026-09-04T05:44:07.804194+00:00"
+        "timestamp_utc": "2026-09-05T13:30:37.603229+00:00"
       },
       "metrics": {
         "bootstrap": {
@@ -481,6 +505,9 @@
             "bootstrap_median": 0.2,
             "ci_2_5": 0.16805555555555557,
             "ci_97_5": 0.20591133004926107,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.2,
             "valid_replicates": 1000
@@ -489,6 +516,9 @@
             "bootstrap_median": 0.17669172932330826,
             "ci_2_5": 0.15986010223298358,
             "ci_97_5": 0.18495399521961498,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.18495399521961498,
             "valid_replicates": 1000
@@ -570,7 +600,7 @@
         "bootstrap_replicates": 1000,
         "bootstrap_seed": 17,
         "evaluation_split": "test",
-        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
         "input_file_sha256": "30f54d3a6ed999780e79bd423b8603dddabcbb7e59a48602c3613f3cd2ef5933",
         "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
         "package_versions": {
@@ -584,7 +614,7 @@
         "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "status": "completed",
-        "timestamp_utc": "2026-09-04T05:44:14.441940+00:00"
+        "timestamp_utc": "2026-09-05T13:30:43.980147+00:00"
       },
       "metrics": {
         "bootstrap": {
@@ -592,6 +622,9 @@
             "bootstrap_median": 0.22430213464696222,
             "ci_2_5": 0.18888888888888888,
             "ci_97_5": 0.23333333333333334,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.23333333333333334,
             "valid_replicates": 1000
@@ -600,6 +633,9 @@
             "bootstrap_median": 0.20967987378379743,
             "ci_2_5": 0.16666666666666666,
             "ci_97_5": 0.21399711399711396,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.20967987378379743,
             "valid_replicates": 1000
@@ -681,7 +717,7 @@
         "bootstrap_replicates": 1000,
         "bootstrap_seed": 17,
         "evaluation_split": "test",
-        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
         "input_file_sha256": "06c76bc17b4d21be13d439738185c64d7b5bb0b702dca0571750ad0a6d22eb10",
         "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
         "package_versions": {
@@ -695,7 +731,7 @@
         "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "status": "completed",
-        "timestamp_utc": "2026-09-04T05:44:21.089591+00:00"
+        "timestamp_utc": "2026-09-05T13:30:50.377017+00:00"
       },
       "metrics": {
         "bootstrap": {
@@ -703,6 +739,9 @@
             "bootstrap_median": 0.23333333333333334,
             "ci_2_5": 0.16805555555555557,
             "ci_97_5": 0.24963054187192119,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.23333333333333334,
             "valid_replicates": 1000
@@ -711,6 +750,9 @@
             "bootstrap_median": 0.2079533941236069,
             "ci_2_5": 0.17406015037593986,
             "ci_97_5": 0.22439056572653798,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.22439056572653798,
             "valid_replicates": 1000
@@ -792,7 +834,7 @@
         "bootstrap_replicates": 1000,
         "bootstrap_seed": 17,
         "evaluation_split": "test",
-        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
         "input_file_sha256": "8df2360bc56a92b2c18c796c65238fead9d70de7aef23ac8c37d3071134e1041",
         "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
         "package_versions": {
@@ -806,7 +848,7 @@
         "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "status": "completed",
-        "timestamp_utc": "2026-09-04T05:44:27.694073+00:00"
+        "timestamp_utc": "2026-09-05T13:30:56.775686+00:00"
       },
       "metrics": {
         "bootstrap": {
@@ -814,6 +856,9 @@
             "bootstrap_median": 0.5249999999999999,
             "ci_2_5": 0.4986247947454844,
             "ci_97_5": 0.6725694444444444,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.5249999999999999,
             "valid_replicates": 1000
@@ -822,6 +867,9 @@
             "bootstrap_median": 0.5056372549019609,
             "ci_2_5": 0.49639410237619086,
             "ci_97_5": 0.5233766233766234,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.5233766233766234,
             "valid_replicates": 1000
@@ -903,7 +951,7 @@
         "bootstrap_replicates": 1000,
         "bootstrap_seed": 17,
         "evaluation_split": "test",
-        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
         "input_file_sha256": "cb1da9280180763b8a25acafde03274e9a76178aeddd91309151545d5e6f024e",
         "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
         "package_versions": {
@@ -917,7 +965,7 @@
         "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "status": "completed",
-        "timestamp_utc": "2026-09-04T05:44:34.506596+00:00"
+        "timestamp_utc": "2026-09-05T13:31:03.200836+00:00"
       },
       "metrics": {
         "bootstrap": {
@@ -925,6 +973,9 @@
             "bootstrap_median": 0.21666666666666667,
             "ci_2_5": 0.16805555555555557,
             "ci_97_5": 0.23238916256157638,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.21666666666666667,
             "valid_replicates": 1000
@@ -933,6 +984,9 @@
             "bootstrap_median": 0.18392323394328206,
             "ci_2_5": 0.17670565302144248,
             "ci_97_5": 0.20259156874195944,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.20259156874195944,
             "valid_replicates": 1000
@@ -1014,7 +1068,7 @@
         "bootstrap_replicates": 1000,
         "bootstrap_seed": 17,
         "evaluation_split": "test",
-        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
         "input_file_sha256": "ea1503af64590833b690512a24629a8a434f9a6c1babadeb47365dd8817c978b",
         "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
         "package_versions": {
@@ -1028,7 +1082,7 @@
         "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "status": "completed",
-        "timestamp_utc": "2026-09-04T05:44:41.237726+00:00"
+        "timestamp_utc": "2026-09-05T13:31:09.615226+00:00"
       },
       "metrics": {
         "bootstrap": {
@@ -1036,6 +1090,9 @@
             "bootstrap_median": 0.22430213464696222,
             "ci_2_5": 0.18888888888888888,
             "ci_97_5": 0.23333333333333334,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.23333333333333334,
             "valid_replicates": 1000
@@ -1044,6 +1101,9 @@
             "bootstrap_median": 0.20967987378379743,
             "ci_2_5": 0.16666666666666666,
             "ci_97_5": 0.21399711399711396,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.20967987378379743,
             "valid_replicates": 1000
@@ -1125,7 +1185,7 @@
         "bootstrap_replicates": 1000,
         "bootstrap_seed": 17,
         "evaluation_split": "test",
-        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
         "input_file_sha256": "d5fccf4f869703cebcb9a9583903793ed0ef97dd4952709a01f1f4bad66af48c",
         "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
         "package_versions": {
@@ -1139,7 +1199,7 @@
         "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "status": "completed",
-        "timestamp_utc": "2026-09-04T05:44:47.896941+00:00"
+        "timestamp_utc": "2026-09-05T13:31:16.030033+00:00"
       },
       "metrics": {
         "bootstrap": {
@@ -1147,6 +1207,9 @@
             "bootstrap_median": 0.23333333333333334,
             "ci_2_5": 0.16805555555555557,
             "ci_97_5": 0.24963054187192119,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.23333333333333334,
             "valid_replicates": 1000
@@ -1155,6 +1218,9 @@
             "bootstrap_median": 0.2079533941236069,
             "ci_2_5": 0.17406015037593986,
             "ci_97_5": 0.22439056572653798,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.22439056572653798,
             "valid_replicates": 1000
@@ -1236,7 +1302,7 @@
         "bootstrap_replicates": 1000,
         "bootstrap_seed": 17,
         "evaluation_split": "test",
-        "evaluator_git_commit": "ec2b554e74980922b6b279e149343dc5d186f72c",
+        "evaluator_git_commit": "8436138aa4728ba082212b2f99660b787ef2ee3f",
         "input_file_sha256": "909e7a893f0efb793540bb72796a615400ecb601425ca548b1d8906383e06b41",
         "metric_config_hash": "f52c48c00056e6b78a151fde5b02a781b0f3e940d942335702cc7bb266ac6d14",
         "package_versions": {
@@ -1250,7 +1316,7 @@
         "split_file_sha256": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "split_hash": "b9b8aadf127e78b4d07bbc04e5f21fc692da3aab7a91e21545baab14f4dc2dff",
         "status": "completed",
-        "timestamp_utc": "2026-09-04T05:44:54.482817+00:00"
+        "timestamp_utc": "2026-09-05T13:31:22.423613+00:00"
       },
       "metrics": {
         "bootstrap": {
@@ -1258,6 +1324,9 @@
             "bootstrap_median": 0.5166666666666666,
             "ci_2_5": 0.4629105090311987,
             "ci_97_5": 0.6881944444444444,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.5166666666666666,
             "valid_replicates": 1000
@@ -1266,6 +1335,9 @@
             "bootstrap_median": 0.513073719652667,
             "ci_2_5": 0.46206767361149736,
             "ci_97_5": 0.5273624499967211,
+            "degenerate_reason": null,
+            "distinct_patients": 2,
+            "interval_degenerate": false,
             "non_estimable_replicates": 0,
             "point_estimate": 0.513073719652667,
             "valid_replicates": 1000

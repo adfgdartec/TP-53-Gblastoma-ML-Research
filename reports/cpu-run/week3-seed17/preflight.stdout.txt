@@ -1,0 +1,81 @@
+{
+  "assets": {
+    "checkpoint_path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/artifacts/models/scGPT_pancancer/best_model.pt",
+    "model_args_path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/artifacts/models/scGPT_pancancer/args.json",
+    "split_file": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/splits/combined_full_cohort_neftel_patient_splits.json",
+    "vocabulary_path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/artifacts/models/scGPT_pancancer/vocab.json"
+  },
+  "blockers": [],
+  "config": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/config/model_m4_cpu_3thread.yaml",
+  "data_source": "local_h5ad",
+  "deadline_utc": "2099-01-01T00:00:00+00:00",
+  "gpu": {
+    "bf16_supported": false,
+    "cuda_available": false,
+    "cuda_runtime": null,
+    "device_count": 0,
+    "devices": [],
+    "torch": "2.3.1"
+  },
+  "local_dataset_files": [
+    ".venv-scgpt/lib/python3.11/site-packages/scanpy/datasets/10x_pbmc68k_reduced.h5ad",
+    "TP53 Dataset(preprocessed) 2/cgga(raw data)/CGGA.mRNAseq_325.RSEM-genes.20200506.txt.zip",
+    "TP53 Dataset(preprocessed) 2/cgga(raw data)/CGGA.mRNAseq_325_clinical.20200506.txt.zip",
+    "TP53 Dataset(preprocessed) 2/cgga(raw data)/CGGA.mRNAseq_693.RSEM-genes.20200506.txt.zip",
+    "TP53 Dataset(preprocessed) 2/cgga(raw data)/CGGA.mRNAseq_693_clinical.20200506.txt.zip",
+    "TP53 Dataset(preprocessed) 2/pilot/cgga_pilot_subsample.h5ad",
+    "TP53 Dataset(preprocessed) 2/pilot/pilot_subsample.h5ad",
+    "TP53 Dataset(preprocessed)-20260817T015910Z-1-001.zip",
+    "data/TP53 Dataset(preprocessed)-20260820T001259Z-1-001.zip",
+    "data/TP53 Dataset(preprocessed)-20260820T001259Z-1-003.zip",
+    "data/TP53_combined_old_new_20260820.zip",
+    "data/import_20260820/TP53 Dataset(preprocessed)/pilot/cgga_pilot_subsample.h5ad",
+    "data/import_20260820/TP53 Dataset(preprocessed)/pilot/pilot_subsample.h5ad",
+    "data/import_20260820/TP53 Dataset(preprocessed)/pilot/tcga_pilot_subsample.h5ad",
+    "data/import_20260820/TP53 Dataset(preprocessed)/processed/analysis_ready_combined.h5ad",
+    "data/import_20260820/TP53 Dataset(preprocessed)/processed/cgga_bulk_clean.h5ad",
+    "data/import_20260820/TP53 Dataset(preprocessed)/processed/full_cohort.h5ad",
+    "data/import_20260820/TP53 Dataset(preprocessed)/processed/full_cohort_with_states.h5ad",
+    "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad",
+    "data/import_20260820/TP53 Dataset(preprocessed)/raw/cgga/CGGA.mRNAseq_325.RSEM-genes.20200506.txt.zip",
+    "data/import_20260820/TP53 Dataset(preprocessed)/raw/cgga/CGGA.mRNAseq_325_clinical.20200506.txt.zip",
+    "data/import_20260820/TP53 Dataset(preprocessed)/raw/cgga/CGGA.mRNAseq_693.RSEM-genes.20200506.txt.zip",
+    "data/import_20260820/TP53 Dataset(preprocessed)/raw/cgga/CGGA.mRNAseq_693_clinical.20200506.txt.zip",
+    "data/neftel_qc-002.h5ad",
+    "data/pilot/pilot_balanced_idh_hvg.h5ad",
+    "data/pilot/three_day/cross_cohort/neftel9_cgga10.h5ad",
+    "data/pilot/three_day/cross_cohort/tcga_10patient.h5ad",
+    "data/pilot/three_day/neftel_9patient_600cell.h5ad",
+    "data/pilot/three_day_300/neftel_9patient_600cell.h5ad",
+    "data/raw/neftel/neftel_qc.h5ad",
+    "data/simulation/week3/sample_cohort.h5ad",
+    "gbm-results.zip",
+    "reports/cpu-run/snapshots/snapshot_20260906T033746Z_phase2-start.tar.gz"
+  ],
+  "nvidia_smi": [],
+  "packages": {
+    "anndata": "0.12.6",
+    "datasets": "4.8.5",
+    "numpy": "1.26.4",
+    "pyarrow": "21.0.0",
+    "scanpy": "1.11.5",
+    "scgpt": "0.2.4",
+    "torch": "2.3.1",
+    "torchtext": "0.18.0"
+  },
+  "python": "3.11.9 (main, Jul 30 2025, 13:48:57) [Clang 17.0.0 (clang-1700.0.13.5)]",
+  "remaining_seconds": 2282242931.889356,
+  "requested_device": "cpu",
+  "scratch": {
+    "caches": {
+      "HF_DATASETS_CACHE": "/private/tmp/gbm-a100-run/huggingface/datasets",
+      "HF_HOME": "/private/tmp/gbm-a100-run/huggingface",
+      "TRANSFORMERS_CACHE": "/private/tmp/gbm-a100-run/huggingface/transformers"
+    },
+    "free_bytes": 187729592320,
+    "path": "/private/tmp/gbm-a100-run",
+    "total_bytes": 994662584320
+  },
+  "status": "passed",
+  "warnings": []
+}

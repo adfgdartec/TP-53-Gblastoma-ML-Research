@@ -1,0 +1,18 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: reports/cpu-evidence/rebuilt/stage34_report.json
+
+WHAT HAPPENED
+- The job did the parts it could do, but some parts could not run.
+
+WHY
+- comparison: Real and shuffled bucket counts are identical by design; provide frozen independent outcomes or a locked downstream metric.
+
+WHAT IS IMPORTANT
+- Outcome buckets: destabilizing_driver=0, functional_driver=180, abstain=1759, unconfirmed=0, data_deficient=564
+- Feasibility branch: gbm_only (decision count 73, minimum 15)
+
+WHAT IS CONCERNING
+- comparison: Real and shuffled bucket counts are identical by design; provide frozen independent outcomes or a locked downstream metric.
+
+NEXT ACTIONS
+- Fix the reason listed above, then run the same command again. The job can resume from its checkpoint.

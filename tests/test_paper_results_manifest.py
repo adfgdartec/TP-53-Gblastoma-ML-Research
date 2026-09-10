@@ -110,3 +110,36 @@ def test_week3_requires_every_arm_for_three_seeds(tmp_path: Path) -> None:
     week3 = _write(tmp_path / "week3.json", {"status": "completed", "runs": runs})
     result = build_paper_results_manifest({"week3": week3})
     assert result["requirements"]["full_scgpt_ablation_matrix"]["status"] == "completed"
+
+
+def test_week3_readiness_counts_run_records_a_partial_manifest_omits(tmp_path: Path) -> None:
+    """A --ablation invocation used to leave a manifest listing only its own arm."""
+    experiments = tmp_path / "week3_experiments"
+    experiments.mkdir()
+    arms = ("all_on", "validator_off", "grn_off", "mc_dropout_off")
+    records = [
+        {
+            "run_id": f"week3-scgpt-seed{seed}-{arm}",
+            "status": "completed",
+            "backbone": "scGPT",
+            "seed": seed,
+            "ablation": {"name": arm},
+        }
+        for seed in (17, 42, 101)
+        for arm in arms
+    ]
+    for record in records:
+        run_dir = experiments / str(record["run_id"])
+        run_dir.mkdir()
+        _write(run_dir / "run.json", record)
+    # The manifest remembers only the arm from the most recent invocation.
+    manifest = _write(
+        experiments / "manifest.json",
+        {"runs": [row for row in records if row["ablation"]["name"] == "grn_off"]},
+    )
+
+    result = build_paper_results_manifest({"week3": manifest})
+    matrix = result["requirements"]["full_scgpt_ablation_matrix"]
+    assert matrix["status"] == "completed"
+    assert matrix["completed_run_count"] == 12
+    assert matrix["completed_seeds"] == [17, 42, 101]

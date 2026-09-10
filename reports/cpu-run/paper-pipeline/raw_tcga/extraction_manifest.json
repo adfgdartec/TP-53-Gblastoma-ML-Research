@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "cna": {
+      "archive": "data/TP53 Dataset(preprocessed)-20260820T001259Z-1-001.zip",
+      "archive_sha256": "22f01ac7999222ccd225c8160913b1c749e2b689f7a748a4673c7213cdf5f729",
+      "bytes": 57746144,
+      "member": "TP53 Dataset(preprocessed)/raw/tcga/data_cna.txt",
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/raw_tcga/data_cna.txt",
+      "sha256": "639b0fdcadd6181d48268c7e998d9d2afdd886774d9b8936a94c77e8a3940acd"
+    },
+    "mutations": {
+      "archive": "data/TP53 Dataset(preprocessed)-20260820T001259Z-1-003.zip",
+      "archive_sha256": "a2eff46998020606f6e9aa7b2380828f052342463431b40fd7e52db29111456b",
+      "bytes": 126144196,
+      "member": "TP53 Dataset(preprocessed)/raw/tcga/data_mutations.txt",
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/raw_tcga/data_mutations.txt",
+      "sha256": "638a2bcd467b7ced884939a6d4a7bce6d025b999e4b80dbe347b5bbdb9f6ccf9"
+    }
+  },
+  "status": "completed"
+}

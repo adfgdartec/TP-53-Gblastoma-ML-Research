@@ -1,0 +1,882 @@
+[preflight:stderr] /Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+[preflight:stderr]   warnings.warn("flash_attn is not installed")
+[preflight:stderr] Matplotlib is building the font cache; this may take a moment.
+[preflight:stderr] /Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+[preflight:stderr]   warnings.warn("flash_attn is not installed")
+[preflight:stderr] /Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+[preflight:stderr] /!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+[preflight:stderr] Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+[preflight:stderr]   warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+[preflight:stderr] /Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+[preflight:stderr] /!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+[preflight:stderr] Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+[preflight:stderr]   warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+[preflight:stdout] {
+[preflight:stdout]   "assets": {
+[preflight:stdout]     "checkpoint_path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/artifacts/models/scGPT_pancancer/best_model.pt",
+[preflight:stdout]     "model_args_path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/artifacts/models/scGPT_pancancer/args.json",
+[preflight:stdout]     "split_file": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/splits/combined_full_cohort_neftel_patient_splits.json",
+[preflight:stdout]     "vocabulary_path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/artifacts/models/scGPT_pancancer/vocab.json"
+[preflight:stdout]   },
+[preflight:stdout]   "blockers": [],
+[preflight:stdout]   "config": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/config/model_m4_cpu_3thread.yaml",
+[preflight:stdout]   "data_source": "local_h5ad",
+[preflight:stdout]   "deadline_utc": "2099-01-01T00:00:00+00:00",
+[preflight:stdout]   "gpu": {
+[preflight:stdout]     "bf16_supported": false,
+[preflight:stdout]     "cuda_available": false,
+[preflight:stdout]     "cuda_runtime": null,
+[preflight:stdout]     "device_count": 0,
+[preflight:stdout]     "devices": [],
+[preflight:stdout]     "torch": "2.3.1"
+[preflight:stdout]   },
+[preflight:stdout]   "local_dataset_files": [
+[preflight:stdout]     ".venv-scgpt/lib/python3.11/site-packages/scanpy/datasets/10x_pbmc68k_reduced.h5ad",
+[preflight:stdout]     "TP53 Dataset(preprocessed) 2/cgga(raw data)/CGGA.mRNAseq_325.RSEM-genes.20200506.txt.zip",
+[preflight:stdout]     "TP53 Dataset(preprocessed) 2/cgga(raw data)/CGGA.mRNAseq_325_clinical.20200506.txt.zip",
+[preflight:stdout]     "TP53 Dataset(preprocessed) 2/cgga(raw data)/CGGA.mRNAseq_693.RSEM-genes.20200506.txt.zip",
+[preflight:stdout]     "TP53 Dataset(preprocessed) 2/cgga(raw data)/CGGA.mRNAseq_693_clinical.20200506.txt.zip",
+[preflight:stdout]     "TP53 Dataset(preprocessed) 2/pilot/cgga_pilot_subsample.h5ad",
+[preflight:stdout]     "TP53 Dataset(preprocessed) 2/pilot/pilot_subsample.h5ad",
+[preflight:stdout]     "TP53 Dataset(preprocessed)-20260817T015910Z-1-001.zip",
+[preflight:stdout]     "data/TP53 Dataset(preprocessed)-20260820T001259Z-1-001.zip",
+[preflight:stdout]     "data/TP53 Dataset(preprocessed)-20260820T001259Z-1-003.zip",
+[preflight:stdout]     "data/TP53_combined_old_new_20260820.zip",
+[preflight:stdout]     "data/import_20260820/TP53 Dataset(preprocessed)/pilot/cgga_pilot_subsample.h5ad",
+[preflight:stdout]     "data/import_20260820/TP53 Dataset(preprocessed)/pilot/pilot_subsample.h5ad",
+[preflight:stdout]     "data/import_20260820/TP53 Dataset(preprocessed)/pilot/tcga_pilot_subsample.h5ad",
+[preflight:stdout]     "data/import_20260820/TP53 Dataset(preprocessed)/processed/analysis_ready_combined.h5ad",
+[preflight:stdout]     "data/import_20260820/TP53 Dataset(preprocessed)/processed/cgga_bulk_clean.h5ad",
+[preflight:stdout]     "data/import_20260820/TP53 Dataset(preprocessed)/processed/full_cohort.h5ad",
+[preflight:stdout]     "data/import_20260820/TP53 Dataset(preprocessed)/processed/full_cohort_with_states.h5ad",
+[preflight:stdout]     "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad",
+[preflight:stdout]     "data/import_20260820/TP53 Dataset(preprocessed)/raw/cgga/CGGA.mRNAseq_325.RSEM-genes.20200506.txt.zip",
+[preflight:stdout]     "data/import_20260820/TP53 Dataset(preprocessed)/raw/cgga/CGGA.mRNAseq_325_clinical.20200506.txt.zip",
+[preflight:stdout]     "data/import_20260820/TP53 Dataset(preprocessed)/raw/cgga/CGGA.mRNAseq_693.RSEM-genes.20200506.txt.zip",
+[preflight:stdout]     "data/import_20260820/TP53 Dataset(preprocessed)/raw/cgga/CGGA.mRNAseq_693_clinical.20200506.txt.zip",
+[preflight:stdout]     "data/neftel_qc-002.h5ad",
+[preflight:stdout]     "data/pilot/pilot_balanced_idh_hvg.h5ad",
+[preflight:stdout]     "data/pilot/three_day/cross_cohort/neftel9_cgga10.h5ad",
+[preflight:stdout]     "data/pilot/three_day/cross_cohort/tcga_10patient.h5ad",
+[preflight:stdout]     "data/pilot/three_day/neftel_9patient_600cell.h5ad",
+[preflight:stdout]     "data/pilot/three_day_300/neftel_9patient_600cell.h5ad",
+[preflight:stdout]     "data/raw/neftel/neftel_qc.h5ad",
+[preflight:stdout]     "data/simulation/week3/sample_cohort.h5ad",
+[preflight:stdout]     "gbm-results.zip",
+[preflight:stdout]     "reports/cpu-run/snapshots/snapshot_20260906T033746Z_phase2-start.tar.gz"
+[preflight:stdout]   ],
+[preflight:stdout]   "nvidia_smi": [],
+[preflight:stdout]   "packages": {
+[preflight:stdout]     "anndata": "0.12.6",
+[preflight:stdout]     "datasets": "4.8.5",
+[preflight:stdout]     "numpy": "1.26.4",
+[preflight:stdout]     "pyarrow": "21.0.0",
+[preflight:stdout]     "scanpy": "1.11.5",
+[preflight:stdout]     "scgpt": "0.2.4",
+[preflight:stdout]     "torch": "2.3.1",
+[preflight:stdout]     "torchtext": "0.18.0"
+[preflight:stdout]   },
+[preflight:stdout]   "python": "3.11.9 (main, Jul 30 2025, 13:48:57) [Clang 17.0.0 (clang-1700.0.13.5)]",
+[preflight:stdout]   "remaining_seconds": 2282242931.889356,
+[preflight:stdout]   "requested_device": "cpu",
+[preflight:stdout]   "scratch": {
+[preflight:stdout]     "caches": {
+[preflight:stdout]       "HF_DATASETS_CACHE": "/private/tmp/gbm-a100-run/huggingface/datasets",
+[preflight:stdout]       "HF_HOME": "/private/tmp/gbm-a100-run/huggingface",
+[preflight:stdout]       "TRANSFORMERS_CACHE": "/private/tmp/gbm-a100-run/huggingface/transformers"
+[preflight:stdout]     },
+[preflight:stdout]     "free_bytes": 187729592320,
+[preflight:stdout]     "path": "/private/tmp/gbm-a100-run",
+[preflight:stdout]     "total_bytes": 994662584320
+[preflight:stdout]   },
+[preflight:stdout]   "status": "passed",
+[preflight:stdout]   "warnings": []
+[preflight:stdout] }
+[environment:stdout] {
+[environment:stdout]   "checkpoint": {
+[environment:stdout]     "incompatible_shapes": {},
+[environment:stdout]     "path": "artifacts/models/scGPT_pancancer/best_model.pt",
+[environment:stdout]     "sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+[environment:stdout]     "tensor_shapes": {
+[environment:stdout]       "decoder.fc.0.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "decoder.fc.0.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "decoder.fc.2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "decoder.fc.2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "decoder.fc.4.bias": [
+[environment:stdout]         1
+[environment:stdout]       ],
+[environment:stdout]       "decoder.fc.4.weight": [
+[environment:stdout]         1,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "encoder.embedding.weight": [
+[environment:stdout]         60697,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "encoder.enc_norm.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "encoder.enc_norm.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "flag_encoder.weight": [
+[environment:stdout]         2,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "mvc_decoder.W.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "mvc_decoder.gene2query.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "mvc_decoder.gene2query.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.0.linear1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.0.linear1.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.0.linear2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.0.linear2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.0.norm1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.0.norm1.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.0.norm2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.0.norm2.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.0.self_attn.Wqkv.bias": [
+[environment:stdout]         1536
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.0.self_attn.Wqkv.weight": [
+[environment:stdout]         1536,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.0.self_attn.out_proj.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.0.self_attn.out_proj.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.1.linear1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.1.linear1.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.1.linear2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.1.linear2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.1.norm1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.1.norm1.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.1.norm2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.1.norm2.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.1.self_attn.Wqkv.bias": [
+[environment:stdout]         1536
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.1.self_attn.Wqkv.weight": [
+[environment:stdout]         1536,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.1.self_attn.out_proj.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.1.self_attn.out_proj.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.10.linear1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.10.linear1.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.10.linear2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.10.linear2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.10.norm1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.10.norm1.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.10.norm2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.10.norm2.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.10.self_attn.Wqkv.bias": [
+[environment:stdout]         1536
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.10.self_attn.Wqkv.weight": [
+[environment:stdout]         1536,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.10.self_attn.out_proj.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.10.self_attn.out_proj.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.11.linear1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.11.linear1.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.11.linear2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.11.linear2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.11.norm1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.11.norm1.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.11.norm2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.11.norm2.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.11.self_attn.Wqkv.bias": [
+[environment:stdout]         1536
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.11.self_attn.Wqkv.weight": [
+[environment:stdout]         1536,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.11.self_attn.out_proj.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.11.self_attn.out_proj.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.2.linear1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.2.linear1.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.2.linear2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.2.linear2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.2.norm1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.2.norm1.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.2.norm2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.2.norm2.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.2.self_attn.Wqkv.bias": [
+[environment:stdout]         1536
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.2.self_attn.Wqkv.weight": [
+[environment:stdout]         1536,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.2.self_attn.out_proj.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.2.self_attn.out_proj.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.3.linear1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.3.linear1.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.3.linear2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.3.linear2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.3.norm1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.3.norm1.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.3.norm2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.3.norm2.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.3.self_attn.Wqkv.bias": [
+[environment:stdout]         1536
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.3.self_attn.Wqkv.weight": [
+[environment:stdout]         1536,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.3.self_attn.out_proj.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.3.self_attn.out_proj.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.4.linear1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.4.linear1.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.4.linear2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.4.linear2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.4.norm1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.4.norm1.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.4.norm2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.4.norm2.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.4.self_attn.Wqkv.bias": [
+[environment:stdout]         1536
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.4.self_attn.Wqkv.weight": [
+[environment:stdout]         1536,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.4.self_attn.out_proj.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.4.self_attn.out_proj.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.5.linear1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.5.linear1.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.5.linear2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.5.linear2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.5.norm1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.5.norm1.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.5.norm2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.5.norm2.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.5.self_attn.Wqkv.bias": [
+[environment:stdout]         1536
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.5.self_attn.Wqkv.weight": [
+[environment:stdout]         1536,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.5.self_attn.out_proj.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.5.self_attn.out_proj.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.6.linear1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.6.linear1.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.6.linear2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.6.linear2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.6.norm1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.6.norm1.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.6.norm2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.6.norm2.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.6.self_attn.Wqkv.bias": [
+[environment:stdout]         1536
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.6.self_attn.Wqkv.weight": [
+[environment:stdout]         1536,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.6.self_attn.out_proj.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.6.self_attn.out_proj.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.7.linear1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.7.linear1.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.7.linear2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.7.linear2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.7.norm1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.7.norm1.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.7.norm2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.7.norm2.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.7.self_attn.Wqkv.bias": [
+[environment:stdout]         1536
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.7.self_attn.Wqkv.weight": [
+[environment:stdout]         1536,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.7.self_attn.out_proj.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.7.self_attn.out_proj.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.8.linear1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.8.linear1.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.8.linear2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.8.linear2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.8.norm1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.8.norm1.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.8.norm2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.8.norm2.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.8.self_attn.Wqkv.bias": [
+[environment:stdout]         1536
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.8.self_attn.Wqkv.weight": [
+[environment:stdout]         1536,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.8.self_attn.out_proj.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.8.self_attn.out_proj.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.9.linear1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.9.linear1.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.9.linear2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.9.linear2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.9.norm1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.9.norm1.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.9.norm2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.9.norm2.weight": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.9.self_attn.Wqkv.bias": [
+[environment:stdout]         1536
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.9.self_attn.Wqkv.weight": [
+[environment:stdout]         1536,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.9.self_attn.out_proj.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "transformer_encoder.layers.9.self_attn.out_proj.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "value_encoder.linear1.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "value_encoder.linear1.weight": [
+[environment:stdout]         512,
+[environment:stdout]         1
+[environment:stdout]       ],
+[environment:stdout]       "value_encoder.linear2.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "value_encoder.linear2.weight": [
+[environment:stdout]         512,
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "value_encoder.norm.bias": [
+[environment:stdout]         512
+[environment:stdout]       ],
+[environment:stdout]       "value_encoder.norm.weight": [
+[environment:stdout]         512
+[environment:stdout]       ]
+[environment:stdout]     }
+[environment:stdout]   },
+[environment:stdout]   "config_path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/config/model_m4_cpu_3thread.yaml",
+[environment:stdout]   "determinism": {
+[environment:stdout]     "requested_device": "cpu",
+[environment:stdout]     "seed": 20260802
+[environment:stdout]   },
+[environment:stdout]   "environment_export": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed17/environment_export.json",
+[environment:stdout]   "operating_system": "macOS-26.6.2-arm64-arm-64bit",
+[environment:stdout]   "package_versions": {
+[environment:stdout]     "anndata": "0.12.6",
+[environment:stdout]     "scanpy": "1.11.5",
+[environment:stdout]     "scgpt": "0.2.4",
+[environment:stdout]     "torch": "2.3.1"
+[environment:stdout]   },
+[environment:stdout]   "python_version": "3.11.9",
+[environment:stdout]   "scgpt": {
+[environment:stdout]     "git_commit": null,
+[environment:stdout]     "version": "0.2.4"
+[environment:stdout]   },
+[environment:stdout]   "status": "passed",
+[environment:stdout]   "torch": {
+[environment:stdout]     "cuda_available": false,
+[environment:stdout]     "cuda_runtime": null,
+[environment:stdout]     "cudnn_benchmark": false,
+[environment:stdout]     "cudnn_deterministic": false,
+[environment:stdout]     "cudnn_version": null,
+[environment:stdout]     "deterministic_algorithms": false,
+[environment:stdout]     "devices": [],
+[environment:stdout]     "gpu_count": 0,
+[environment:stdout]     "installed": true,
+[environment:stdout]     "mixed_precision_capability": {
+[environment:stdout]       "bfloat16": false,
+[environment:stdout]       "float16": false
+[environment:stdout]     },
+[environment:stdout]     "version": "2.3.1"
+[environment:stdout]   },
+[environment:stdout]   "vocabulary": {
+[environment:stdout]     "missing_special_tokens": [],
+[environment:stdout]     "path": "artifacts/models/scGPT_pancancer/vocab.json",
+[environment:stdout]     "sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4",
+[environment:stdout]     "size": 60697
+[environment:stdout]   }
+[environment:stdout] }
+[benchmark:stderr] /Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+[benchmark:stderr]   warnings.warn("flash_attn is not installed")
+[benchmark:stderr] /Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+[benchmark:stderr]   warnings.warn("flash_attn is not installed")
+[benchmark:stderr] /Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+[benchmark:stderr] /!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+[benchmark:stderr] Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+[benchmark:stderr]   warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+[benchmark:stderr] /Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+[benchmark:stderr] /!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+[benchmark:stderr] Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+[benchmark:stderr]   warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+[benchmark:stderr] /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+[benchmark:stderr]   output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+[benchmark:stdout] {
+[benchmark:stdout]   "benchmark_cells": 128,
+[benchmark:stdout]   "benchmark_version": "dynamic_bucketed_encoder_v2",
+[benchmark:stdout]   "mapping": {
+[benchmark:stdout]     "dropped": 1142,
+[benchmark:stdout]     "duplicated": 0,
+[benchmark:stdout]     "genes_after": 16126,
+[benchmark:stdout]     "genes_before": 17268,
+[benchmark:stdout]     "retained": 16126,
+[benchmark:stdout]     "unmapped": 1142
+[benchmark:stdout]   },
+[benchmark:stdout]   "model": {
+[benchmark:stdout]     "batch_size": 16,
+[benchmark:stdout]     "device": "cpu",
+[benchmark:stdout]     "encoder_only_equivalence": {
+[benchmark:stdout]       "checked": true,
+[benchmark:stdout]       "equivalent": true,
+[benchmark:stdout]       "maximum_absolute_error": 0.0
+[benchmark:stdout]     },
+[benchmark:stdout]     "mc_group_memory_smoke": {
+[benchmark:stdout]       "batch_rows": 16,
+[benchmark:stdout]       "checked": true,
+[benchmark:stdout]       "pass_group_size": 1,
+[benchmark:stdout]       "peak_allocated_bytes": null,
+[benchmark:stdout]       "peak_reserved_bytes": null,
+[benchmark:stdout]       "token_length": 1200
+[benchmark:stdout]     },
+[benchmark:stdout]     "precision": "float32",
+[benchmark:stdout]     "token_length": 1200
+[benchmark:stdout]   },
+[benchmark:stdout]   "provenance": {
+[benchmark:stdout]     "checkpoint_sha256": "9192da0a69b99f7904c2074a7ecec92c11424a5839ae486774b9b0e095c0b300",
+[benchmark:stdout]     "local_input_bytes": 2025391313,
+[benchmark:stdout]     "local_input_files": 5,
+[benchmark:stdout]     "vocabulary_sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+[benchmark:stdout]   },
+[benchmark:stdout]   "selection": {
+[benchmark:stdout]     "data_source": "local_h5ad",
+[benchmark:stdout]     "patients_represented": [
+[benchmark:stdout]       "BT771",
+[benchmark:stdout]       "BT786",
+[benchmark:stdout]       "BT830",
+[benchmark:stdout]       "BT920",
+[benchmark:stdout]       "MGH100",
+[benchmark:stdout]       "MGH101",
+[benchmark:stdout]       "MGH102",
+[benchmark:stdout]       "MGH105",
+[benchmark:stdout]       "MGH110",
+[benchmark:stdout]       "MGH121",
+[benchmark:stdout]       "MGH125",
+[benchmark:stdout]       "MGH136",
+[benchmark:stdout]       "MGH152",
+[benchmark:stdout]       "MGH66"
+[benchmark:stdout]     ],
+[benchmark:stdout]     "seed": 20260802,
+[benchmark:stdout]     "training_patients_only": true
+[benchmark:stdout]   },
+[benchmark:stdout]   "status": "completed",
+[benchmark:stdout]   "timing": {
+[benchmark:stdout]     "batch_token_length_max": 1200,
+[benchmark:stdout]     "batch_token_length_median": 1200.0,
+[benchmark:stdout]     "batch_token_length_min": 1200,
+[benchmark:stdout]     "cells_per_second": 2.29376085338833,
+[benchmark:stdout]     "compute_seconds_per_1000_cells": 435.965239585812,
+[benchmark:stdout]     "gpu_seconds_per_1000_cells": 435.965239585812,
+[benchmark:stdout]     "gpu_synchronization": false,
+[benchmark:stdout]     "input_cache_seconds": 0.13115679199108854,
+[benchmark:stdout]     "peak_allocated_bytes": null,
+[benchmark:stdout]     "peak_reserved_bytes": null,
+[benchmark:stdout]     "projected_compute_seconds_per_10000_cells": 4359.65239585812,
+[benchmark:stdout]     "projected_gpu_seconds_per_10000_cells": 4359.65239585812,
+[benchmark:stdout]     "wall_clock_seconds": 55.80355066698394
+[benchmark:stdout]   }
+[benchmark:stdout] }
+[runtime_projection:stdout] {
+[runtime_projection:stdout]   "arms": {
+[runtime_projection:stdout]     "all_on": {
+[runtime_projection:stdout]       "affected_training_cell_gene_pairs": 56835,
+[runtime_projection:stdout]       "embedding_cell_slots": 131520,
+[runtime_projection:stdout]       "embedding_passes": 20,
+[runtime_projection:stdout]       "projected_gpu_seconds_per_seed_before_safety_factor": 1052594.4744559845,
+[runtime_projection:stdout]       "ranked_genes": 32,
+[runtime_projection:stdout]       "ranking_cell_slots": 2282880,
+[runtime_projection:stdout]       "ranking_passes_per_gene": 40,
+[runtime_projection:stdout]       "single_pass_equivalent_cell_slots": 2414400,
+[runtime_projection:stdout]       "status": "runnable"
+[runtime_projection:stdout]     },
+[runtime_projection:stdout]     "grn_off": {
+[runtime_projection:stdout]       "affected_training_cell_gene_pairs": 56835,
+[runtime_projection:stdout]       "embedding_cell_slots": 131520,
+[runtime_projection:stdout]       "embedding_passes": 20,
+[runtime_projection:stdout]       "projected_gpu_seconds_per_seed_before_safety_factor": 1052594.4744559845,
+[runtime_projection:stdout]       "ranked_genes": 32,
+[runtime_projection:stdout]       "ranking_cell_slots": 2282880,
+[runtime_projection:stdout]       "ranking_passes_per_gene": 40,
+[runtime_projection:stdout]       "single_pass_equivalent_cell_slots": 2414400,
+[runtime_projection:stdout]       "status": "runnable"
+[runtime_projection:stdout]     },
+[runtime_projection:stdout]     "mc_dropout_off": {
+[runtime_projection:stdout]       "affected_training_cell_gene_pairs": 56835,
+[runtime_projection:stdout]       "embedding_cell_slots": 6576,
+[runtime_projection:stdout]       "embedding_passes": 1,
+[runtime_projection:stdout]       "projected_gpu_seconds_per_seed_before_safety_factor": 27748.315569157767,
+[runtime_projection:stdout]       "ranked_genes": 32,
+[runtime_projection:stdout]       "ranking_cell_slots": 57072,
+[runtime_projection:stdout]       "ranking_passes_per_gene": 1,
+[runtime_projection:stdout]       "single_pass_equivalent_cell_slots": 63648,
+[runtime_projection:stdout]       "status": "runnable"
+[runtime_projection:stdout]     },
+[runtime_projection:stdout]     "validator_off": {
+[runtime_projection:stdout]       "affected_training_cell_gene_pairs": 174300,
+[runtime_projection:stdout]       "embedding_cell_slots": 131520,
+[runtime_projection:stdout]       "embedding_passes": 20,
+[runtime_projection:stdout]       "projected_gpu_seconds_per_seed_before_safety_factor": 3109234.334287678,
+[runtime_projection:stdout]       "ranked_genes": 91,
+[runtime_projection:stdout]       "ranking_cell_slots": 7000320,
+[runtime_projection:stdout]       "ranking_passes_per_gene": 40,
+[runtime_projection:stdout]       "single_pass_equivalent_cell_slots": 7131840,
+[runtime_projection:stdout]       "status": "runnable"
+[runtime_projection:stdout]     }
+[runtime_projection:stdout]   },
+[runtime_projection:stdout]   "benchmark": {
+[runtime_projection:stdout]     "batch_size": 16,
+[runtime_projection:stdout]     "cells_per_second": 2.29376085338833,
+[runtime_projection:stdout]     "peak_reserved_bytes": null,
+[runtime_projection:stdout]     "version": "dynamic_bucketed_encoder_v2"
+[runtime_projection:stdout]   },
+[runtime_projection:stdout]   "can_finish_compute_matrix_by_deadline": false,
+[runtime_projection:stdout]   "can_start_gpu_matrix": false,
+[runtime_projection:stdout]   "cohort": {
+[runtime_projection:stdout]     "affected_training_cell_gene_pairs": 174300,
+[runtime_projection:stdout]     "candidate_genes": 91,
+[runtime_projection:stdout]     "candidate_genes_mapped_to_h5ad_and_vocabulary": 91,
+[runtime_projection:stdout]     "cells": 6576,
+[runtime_projection:stdout]     "confirmed_genes_mapped": 32,
+[runtime_projection:stdout]     "minimum_confirmed_genes": 20,
+[runtime_projection:stdout]     "training_cells": 3791
+[runtime_projection:stdout]   },
+[runtime_projection:stdout]   "deadline_hours": 72.0,
+[runtime_projection:stdout]   "fixed_minutes_per_runnable_run": 3.0,
+[runtime_projection:stdout]   "fixed_seconds_per_mc_ranked_gene": 0.0,
+[runtime_projection:stdout]   "fixed_seconds_per_non_mc_ranked_gene": 0.0,
+[runtime_projection:stdout]   "input_sha256": {
+[runtime_projection:stdout]     "candidate_genes_path": "6362d9e16dd63183ed6031af38b3437a473a018c1a976275c0e450db3aa05911",
+[runtime_projection:stdout]     "cell_data_path": "f8c8c3cfba50fb7172cd92b8ee8e57c861eee95fcc6ad4ae222e2f903c02a3eb",
+[runtime_projection:stdout]     "split_file": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
+[runtime_projection:stdout]     "validator_outcomes_path": "2282bf889bf46fb2bd87d1c43080f21b64ea236a909e46c93535b584feb99dab",
+[runtime_projection:stdout]     "vocabulary_path": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+[runtime_projection:stdout]   },
+[runtime_projection:stdout]   "per_gene_overhead_hours": 0.0,
+[runtime_projection:stdout]   "projected_compute_hours": 5898.043048614906,
+[runtime_projection:stdout]   "projected_gpu_hours": 5898.043048614906,
+[runtime_projection:stdout]   "projection_method": "affected-cell exact count; measured optimized throughput; MC grouping speedup ignored",
+[runtime_projection:stdout]   "raw_projected_compute_hours": 4368.4763323073375,
+[runtime_projection:stdout]   "raw_projected_gpu_hours": 4368.4763323073375,
+[runtime_projection:stdout]   "reserved_postprocessing_hours": 8.0,
+[runtime_projection:stdout]   "safety_factor": 1.35,
+[runtime_projection:stdout]   "scientific_blockers": [],
+[runtime_projection:stdout]   "scope_decision": {
+[runtime_projection:stdout]     "backbones": [
+[runtime_projection:stdout]       "scGPT"
+[runtime_projection:stdout]     ],
+[runtime_projection:stdout]     "reason": "CellFM/Geneformer are not admitted without configured runners and measured spare budget"
+[runtime_projection:stdout]   },
+[runtime_projection:stdout]   "seeds": [
+[runtime_projection:stdout]     17,
+[runtime_projection:stdout]     42,
+[runtime_projection:stdout]     101
+[runtime_projection:stdout]   ],
+[runtime_projection:stdout]   "status": "misses_deadline",
+[runtime_projection:stdout]   "usable_compute_hours": 64.0,
+[runtime_projection:stdout]   "usable_gpu_hours": 64.0
+[runtime_projection:stdout] }
+{
+  "status": "blocked",
+  "session": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/week3-seed17",
+  "archive": null
+}

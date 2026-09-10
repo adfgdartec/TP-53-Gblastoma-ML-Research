@@ -1,0 +1,61 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-10T02:35:17Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "data/external/cbioportal_gbm/patient_gene_mutation_join.csv",
+      "data/external/alphamissense/*_aa_substitutions.csv",
+      "config/validator_alphamissense.yaml"
+    ]
+  },
+  "cutoff": 0.5643,
+  "genes_with_scored_variant": 1082,
+  "multi_variant_genes": 594,
+  "variants_per_multi_gene": {
+    "median": 3.0,
+    "max": 62
+  },
+  "within_gene_range": {
+    "n": 594,
+    "mean": 0.39845454545454545,
+    "sd": 0.30862412376305165,
+    "percentiles": {
+      "p10": 0.030880000000000005,
+      "p25": 0.110725,
+      "p50": 0.34229999999999994,
+      "p75": 0.671875,
+      "p90": 0.8725600000000001,
+      "p100": 0.9418
+    },
+    "fraction_above": {
+      "0.3": 0.5420875420875421,
+      "0.5": 0.38215488215488214,
+      "0.7": 0.234006734006734,
+      "0.9": 0.06565656565656566
+    }
+  },
+  "cutoff_partition": {
+    "straddling_rule_dependent": 268,
+    "all_variants_pass": 39,
+    "all_variants_fail": 287,
+    "predicted_from_3d": 268,
+    "agrees": true
+  },
+  "examples": {
+    "TP53": {
+      "n_variants": 62,
+      "min": 0.0841,
+      "max": 0.9997
+    },
+    "EGFR": {
+      "n_variants": 51,
+      "min": 0.0612,
+      "max": 0.9993
+    },
+    "IDH1": {
+      "n_variants": 3,
+      "min": 0.9873,
+      "max": 0.9977
+    }
+  }
+}

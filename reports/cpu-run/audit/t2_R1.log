@@ -1,0 +1,58 @@
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+POOL SOURCE : data/pilot/internal_candidate_universe.jsonl
+POOL SIZE   : 1316   (universe 1566 minus panel 261)
+PANEL SIZE  : 261
+MATCHING    : uniform
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+REFERENCE   : macro-F1 0.646559
+  draw   1/15: 0.611498
+  draw   2/15: 0.633274
+  draw   3/15: 0.605576
+  draw   4/15: 0.632698
+  draw   5/15: 0.560014
+  draw   6/15: 0.617548
+  draw   7/15: 0.632968
+  draw   8/15: 0.611346
+  draw   9/15: 0.586450
+  draw  10/15: 0.619218
+  draw  11/15: 0.632006
+  draw  12/15: 0.634689
+  draw  13/15: 0.630906
+  draw  14/15: 0.624498
+  draw  15/15: 0.648169
+{
+  "draws_at_or_above_panel": 1,
+  "panel_percentile": 93.33333333333333,
+  "empirical_p_add_one": 0.125,
+  "panel_beats_null": true
+}
+{
+  "panel_mean_expression": 0.2808384370347489,
+  "panel_mean_variance": 0.19750470717555638,
+  "pool_mean_expression": 0.2708660681370864,
+  "pool_mean_variance": 0.1962781856114332,
+  "drawn_mean_expression_avg": 0.27138852233698113,
+  "drawn_mean_variance_avg": 0.19555581898870214,
+  "residual_imbalance": {
+    "definition": "standardised mean difference: (drawn-panel mean minus reference-panel mean) divided by the pool standard deviation on that axis. |SMD| under 0.1 is conventionally negligible, 0.1-0.25 small.",
+    "expression_raw_gap": -0.009449914697767792,
+    "variance_raw_gap": -0.0019488881868542363,
+    "expression_smd": -0.03503721893542045,
+    "variance_smd": -0.014041485522901808,
+    "unmatched_baseline_expression_smd": -0.03697430966807702,
+    "unmatched_baseline_variance_smd": -0.008836928102048431
+  },
+  "match_distance_summary": null
+}

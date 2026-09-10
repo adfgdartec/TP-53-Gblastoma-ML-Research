@@ -1,0 +1,15 @@
+{
+  "abstain_count": 2372,
+  "abstain_fraction": 0.9476628046344386,
+  "candidate_count": 2503,
+  "data_deficient_count": 131,
+  "data_deficient_fraction": 0.05233719536556133,
+  "next_actions": [
+    "Report this coverage rather than silently dropping deficient candidates.",
+    "Add independent protein evidence and rerun Stage 3/4 to improve coverage."
+  ],
+  "scope": "candidate_level_stage34_assignments",
+  "source_report": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/results.json",
+  "status": "completed",
+  "usable_non_abstain_non_deficient_count": 0
+}

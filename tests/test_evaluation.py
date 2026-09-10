@@ -294,3 +294,62 @@ def test_configured_evaluation_split_excludes_training_rows(tmp_path: Path) -> N
     metrics = json.loads((output / "metrics.json").read_text(encoding="utf-8"))
     assert manifest["evaluation_split"] == "test"
     assert metrics["point_estimate"]["macro_f1"] == 1.0
+
+
+def _one_patient_frame(patients: int) -> pd.DataFrame:
+    """One cell per state per patient, always predicted correctly."""
+    states = ["AC", "MES", "NPC", "OPC"]
+    rows = []
+    for index in range(patients):
+        for state in states:
+            probabilities = {f"probability_{label}": 0.0 for label in states}
+            probabilities[f"probability_{state}"] = 1.0
+            rows.append(
+                {
+                    "patient_id": f"p{index}",
+                    "true_label": state,
+                    "predicted_label": state,
+                    **probabilities,
+                }
+            )
+    return pd.DataFrame(rows)
+
+
+def test_single_patient_interval_is_labelled_degenerate_not_published_as_a_ci() -> None:
+    """Kiran's harmony_knn signature: 1000 valid replicates, zero width."""
+    from evaluation.bootstrap import summarize_bootstrap
+
+    distribution = patient_bootstrap(_one_patient_frame(1), ("macro_f1",), 200, 7, "cell_state")
+    summary = summarize_bootstrap(distribution)["macro_f1"]
+    assert summary["valid_replicates"] == 200
+    assert summary["non_estimable_replicates"] == 0
+    assert summary["ci_2_5"] == summary["ci_97_5"]
+    assert summary["distinct_patients"] == 1
+    assert summary["interval_degenerate"] is True
+    assert "one distinct patient_id" in summary["degenerate_reason"]
+
+
+def test_several_patients_give_a_real_interval() -> None:
+    """The same code path is not degenerate once the clusters can vary."""
+    from evaluation.bootstrap import summarize_bootstrap
+
+    frame = _one_patient_frame(6)
+    # Make one patient wrong so replicates that include it score differently.
+    frame.loc[frame["patient_id"] == "p0", "predicted_label"] = "AC"
+    distribution = patient_bootstrap(frame, ("macro_f1",), 200, 7, "cell_state")
+    summary = summarize_bootstrap(distribution)["macro_f1"]
+    assert summary["distinct_patients"] == 6
+    assert summary["interval_degenerate"] is False
+    assert summary["degenerate_reason"] is None
+    assert summary["ci_97_5"] > summary["ci_2_5"]
+
+
+def test_identical_estimates_across_many_patients_are_still_labelled() -> None:
+    """A perfect classifier scores 1.0 every replicate; that is not a CI either."""
+    from evaluation.bootstrap import summarize_bootstrap
+
+    distribution = patient_bootstrap(_one_patient_frame(6), ("macro_f1",), 100, 3, "cell_state")
+    summary = summarize_bootstrap(distribution)["macro_f1"]
+    assert summary["distinct_patients"] == 6
+    assert summary["interval_degenerate"] is True
+    assert "6 patient clusters" in summary["degenerate_reason"]

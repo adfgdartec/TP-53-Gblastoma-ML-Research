@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-10T05:20:43Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "reports/cpu-run/week3_experiments/week3-scgpt-seed17-validator_off/rankings.jsonl",
+      "reports/cpu-run/audit/variant_selection_sensitivity.json"
+    ],
+    "question": "how much of the 91-gene classification panel is in the corrected R1 confirmed set?"
+  },
+  "panel_genes_in_rankings": 91,
+  "r1_confirmed": 282,
+  "panel_and_r1_confirmed": 21,
+  "panel_fraction_confirmed": 0.2308,
+  "intersection": [
+    "ATP1A2",
+    "BPGM",
+    "BRIX1",
+    "CD9",
+    "CPSF3",
+    "CSRP2",
+    "DERL2",
+    "EGFR",
+    "GATM",
+    "IDH1",
+    "LGALS3BP",
+    "LTA4H",
+    "NFKBIA",
+    "PCNA",
+    "PDGFRA",
+    "PSMB8",
+    "RGS2",
+    "S100A10",
+    "STMN2",
+    "TP53",
+    "ZNF32"
+  ]
+}

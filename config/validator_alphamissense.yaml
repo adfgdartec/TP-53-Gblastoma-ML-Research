@@ -1,0 +1,29 @@
+# Validator thresholds for the AlphaMissense-sourced evidence run.
+#
+# config/validator.yaml (the ESM1b-sourced original) is UNCHANGED and remains
+# the frozen reference. This file exists because the supplied variant-effect
+# scores are AlphaMissense, not ESM1b, and the two are on different scales.
+schema_version: "1.0.0"
+validator_version: "1.0.0"
+require_complete_evidence_provenance: true
+plddt_floor: 70.0
+# AlphaMissense's own published likely-pathogenic boundary is 0.564. Evidence
+# rows carry -am_pathogenicity so that lower is more damaging, matching the
+# comparison direction, hence -0.5643 here. This number is the source's
+# calibration, not ours, and was fixed before any verdict was inspected.
+esm1b_cutoff: -0.5643
+ddg_cutoff: 1.0
+threshold_change_log:
+  - date: "2026-08-10"
+    change: "initial configuration"
+    reason: "Frozen before the gate run; not tuned after observing verdicts."
+  - date: "2026-09-06"
+    change: "esm1b_cutoff -10.0 -> -0.5643 for the AlphaMissense-sourced run"
+    reason: >-
+      The project could not obtain ESM1b scores, so AlphaMissense per-substitution
+      pathogenicity was downloaded instead (CC-BY-4.0, AlphaFold DB). ESM1b's -10.0
+      cutoff is meaningless on AlphaMissense's 0-1 scale. The replacement is
+      AlphaMissense's published likely-pathogenic boundary (0.564), negated to match
+      the low-is-damaging comparison. It was taken from the source publication before
+      any candidate verdict was inspected, and no value was tried and discarded. The
+      substitution is declared in every evidence row's esm1b_source column.

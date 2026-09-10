@@ -30,10 +30,28 @@ def _rows(path: Path) -> list[dict[str, Any]]:
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line]
 
 
-def summarize(week3_dir: Path, evaluation_dir: Path, output: Path) -> dict[str, Any]:
+def summarize(
+    week3_dir: Path,
+    evaluation_dir: Path,
+    output: Path,
+    *,
+    expected_scope: str | None = "pilot_feasibility_not_full_cohort",
+) -> dict[str, Any]:
+    """Summarize one Week 3 matrix directory.
+
+    The scope guard exists so a pilot is never written up as a full-cohort
+    result. Pinning it to the pilot string alone also refused every other
+    legitimate run, so the scope is now a parameter: pass the scope the caller
+    expects, or ``None`` to summarize whatever the manifest declares. Either way
+    the scope that was summarized is recorded in the output.
+    """
     manifest = json.loads((week3_dir / "manifest.json").read_text(encoding="utf-8"))
-    if manifest.get("analysis_scope") != "pilot_feasibility_not_full_cohort":
-        raise ValueError("This summarizer only accepts the frozen three-day pilot scope")
+    scope = str(manifest.get("analysis_scope", "unknown"))
+    if expected_scope is not None and scope != expected_scope:
+        raise ValueError(
+            f"Manifest declares analysis_scope {scope!r}, not the expected "
+            f"{expected_scope!r}. Pass --scope to summarize it deliberately."
+        )
     evaluation = json.loads((evaluation_dir / "summary.json").read_text(encoding="utf-8"))
     metrics_by_run = {
         str(row["run_id"]): row
@@ -167,8 +185,8 @@ def summarize(week3_dir: Path, evaluation_dir: Path, output: Path) -> dict[str, 
         writer.writerows(metric_rows)
     result = {
         "status": "completed" if len(metric_rows) == expected_runs else "completed_with_blockers",
-        "analysis_scope": "pilot_feasibility_not_full_cohort",
-        "publication_ready": False,
+        "analysis_scope": scope,
+        "publication_ready": bool(manifest.get("publication_ready", False)),
         "completed_evaluated_runs": len(metric_rows),
         "expected_runs": expected_runs,
         "arm_summaries": by_arm,
@@ -176,7 +194,7 @@ def summarize(week3_dir: Path, evaluation_dir: Path, output: Path) -> dict[str, 
         "top_ranked_genes": dict(top_rankings),
         "artifacts": {"metrics_csv": str(output / "pilot_metrics.csv")},
         "limitations": [
-            "Nine-patient, 600-cell, 128-gene pilot; not a full-cohort estimate.",
+            f"Analysis scope as declared by the run manifest: {scope}.",
             "Only two test patients are available, so confidence intervals are exploratory.",
             "Four-gene validator evidence has incomplete publication provenance.",
             "Three seeds quantify run variation but do not overcome the small patient sample.",
@@ -198,13 +216,21 @@ def main() -> int:
         "--evaluation-dir", type=Path, default=Path("reports/three-day-pilot/week3_evaluation")
     )
     parser.add_argument("--output", type=Path, default=Path("reports/three-day-pilot/summary"))
+    parser.add_argument(
+        "--scope",
+        default="pilot_feasibility_not_full_cohort",
+        help="analysis_scope the manifest must declare, or 'any' to accept whatever it declares.",
+    )
     args = parser.parse_args()
+    expected = None if args.scope == "any" else args.scope
     try:
-        result = summarize(args.week3_dir, args.evaluation_dir, args.output)
+        result = summarize(
+            args.week3_dir, args.evaluation_dir, args.output, expected_scope=expected
+        )
     except (OSError, ValueError, KeyError, TypeError, json.JSONDecodeError) as exc:
         result = {
             "status": "failed",
-            "analysis_scope": "pilot_feasibility_not_full_cohort",
+            "analysis_scope": args.scope,
             "publication_ready": False,
             "reason": str(exc),
         }

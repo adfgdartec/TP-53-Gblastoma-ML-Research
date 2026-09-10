@@ -1,0 +1,4 @@
+endpoint,group_or_source,status,value,ci_lower,ci_upper,n,reason
+variant_auroc,clinvar,estimated,0.9626324103174578,0.9522703901410106,0.9723716850798301,1106.0,
+variant_auroc,dms,estimated,0.8069325206521585,0.7955345595431443,0.817826207123163,7448.0,
+abstention_accuracy,all_requested_groups,non_estimable,,,,,independent_input_file_absent_or_ambiguous

@@ -1,0 +1,1165 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-10T04:04:53Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "rule": "every entry is COMPUTED (read from a named artifact) or PENDING (with reason). Nothing is ASSERTED. Two conversational figures were found wrong today and both are recorded as corrections rather than carried forward.",
+    "audit_dir": "reports/cpu-run/audit",
+    "changes_log": "reports/cpu-run/audit/CHANGES.md",
+    "regenerated_utc": "2026-09-10T20:42:49Z"
+  },
+  "CLAIM_1_HEADLINE": {
+    "statement": "On identical data and an identical frozen threshold, the validator-confirmed gene set varies 2.6-fold across six defensible rules for choosing which variant represents a gene. That implementation choice is almost never reported.",
+    "six_rule_counts": {
+      "value": {
+        "R1_most_recurrent": 282,
+        "R2_highest_pathogenicity": 437,
+        "R3_lowest_pathogenicity": 169,
+        "R4_first_by_coordinate": 278,
+        "R5_any_variant_passes": 437,
+        "R6_all_variants_pass": 169
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+      "status": "survives",
+      "key": "confirmed_counts"
+    },
+    "spread_fold": {
+      "value": 2.59,
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+      "status": "survives",
+      "key": "437/169"
+    },
+    "jaccard_matrix_full": {
+      "value": {
+        "R1_most_recurrent": {
+          "R1_most_recurrent": 1.0,
+          "R2_highest_pathogenicity": 0.6453,
+          "R3_lowest_pathogenicity": 0.5993,
+          "R4_first_by_coordinate": 0.9788,
+          "R5_any_variant_passes": 0.6453,
+          "R6_all_variants_pass": 0.5993
+        },
+        "R2_highest_pathogenicity": {
+          "R1_most_recurrent": 0.6453,
+          "R2_highest_pathogenicity": 1.0,
+          "R3_lowest_pathogenicity": 0.3867,
+          "R4_first_by_coordinate": 0.6362,
+          "R5_any_variant_passes": 1.0,
+          "R6_all_variants_pass": 0.3867
+        },
+        "R3_lowest_pathogenicity": {
+          "R1_most_recurrent": 0.5993,
+          "R2_highest_pathogenicity": 0.3867,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_first_by_coordinate": 0.6079,
+          "R5_any_variant_passes": 0.3867,
+          "R6_all_variants_pass": 1.0
+        },
+        "R4_first_by_coordinate": {
+          "R1_most_recurrent": 0.9788,
+          "R2_highest_pathogenicity": 0.6362,
+          "R3_lowest_pathogenicity": 0.6079,
+          "R4_first_by_coordinate": 1.0,
+          "R5_any_variant_passes": 0.6362,
+          "R6_all_variants_pass": 0.6079
+        },
+        "R5_any_variant_passes": {
+          "R1_most_recurrent": 0.6453,
+          "R2_highest_pathogenicity": 1.0,
+          "R3_lowest_pathogenicity": 0.3867,
+          "R4_first_by_coordinate": 0.6362,
+          "R5_any_variant_passes": 1.0,
+          "R6_all_variants_pass": 0.3867
+        },
+        "R6_all_variants_pass": {
+          "R1_most_recurrent": 0.5993,
+          "R2_highest_pathogenicity": 0.3867,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_first_by_coordinate": 0.6079,
+          "R5_any_variant_passes": 0.3867,
+          "R6_all_variants_pass": 1.0
+        }
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+      "status": "survives",
+      "key": "jaccard"
+    },
+    "multi_variant_fraction": {
+      "value": {
+        "scored_genes": 1082,
+        "multi_variant": 594,
+        "fraction": 0.549,
+        "variants_per_multi_gene_median": 3.0,
+        "max": 62
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/within_gene_spread.json",
+      "status": "survives"
+    },
+    "within_gene_spread_percentiles": {
+      "value": {
+        "p10": 0.030880000000000005,
+        "p25": 0.110725,
+        "p50": 0.34229999999999994,
+        "p75": 0.671875,
+        "p90": 0.8725600000000001,
+        "p100": 0.9418
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/within_gene_spread.json",
+      "status": "survives",
+      "key": "within_gene_range.percentiles"
+    },
+    "within_gene_spread_mean_sd": {
+      "value": {
+        "mean": 0.39845454545454545,
+        "sd": 0.30862412376305165,
+        "fraction_above": {
+          "0.3": 0.5420875420875421,
+          "0.5": 0.38215488215488214,
+          "0.7": 0.234006734006734,
+          "0.9": 0.06565656565656566
+        }
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/within_gene_spread.json",
+      "status": "survives"
+    },
+    "straddle_count_two_derivations": {
+      "value": {
+        "from_rule_difference_437_minus_169": 268,
+        "from_cutoff_partition": 268,
+        "agree_exactly": true
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/variant_selection_sensitivity.json + reports/cpu-run/audit/within_gene_spread.json",
+      "status": "survives"
+    },
+    "rule_dependent_fraction_of_confirmed": {
+      "value": {
+        "r1_confirmed": 282,
+        "single_variant": 130,
+        "multi_all_pass": 39,
+        "rule_independent": 169,
+        "rule_independent_fraction": 0.5993,
+        "rule_dependent": 113,
+        "rule_dependent_fraction": 0.4007
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/within_gene_spread_addendum.json",
+      "status": "survives",
+      "note": "CORRECTION: an earlier conversational figure of 39/282 = 14% omitted the 130 single-variant genes. Correct value 169/282 = 59.9% rule-independent, 113/282 = 40.1% dependent."
+    },
+    "identity_169": {
+      "value": {
+        "r1_rule_independent": 169,
+        "r3_and_r6_confirmed": 169,
+        "same_genes": true,
+        "why": "R3/R6 confirm only when EVERY variant clears the cutoff, which is exactly the 130 single-variant genes plus the 39 multi-variant all-pass genes"
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/within_gene_spread_addendum.json + reports/cpu-run/audit/variant_selection_sensitivity.json",
+      "status": "survives"
+    },
+    "baseline_reproduces_exactly": {
+      "value": {
+        "pipeline": 282,
+        "direct_R1": 282,
+        "agreement": 282,
+        "pipeline_only": [],
+        "direct_only": [],
+        "exact_reproduction": true
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/baseline_reconciliation.json",
+      "status": "survives",
+      "key": "after_fix"
+    },
+    "four_gene_gate_all_six_rules": {
+      "value": {
+        "TP53": {
+          "R1_most_recurrent": true,
+          "R2_highest_pathogenicity": true,
+          "R3_lowest_pathogenicity": false,
+          "R4_first_by_coordinate": true,
+          "R5_any_variant_passes": true,
+          "R6_all_variants_pass": false
+        },
+        "IDH1": {
+          "R1_most_recurrent": true,
+          "R2_highest_pathogenicity": true,
+          "R3_lowest_pathogenicity": true,
+          "R4_first_by_coordinate": true,
+          "R5_any_variant_passes": true,
+          "R6_all_variants_pass": true
+        },
+        "EGFR": {
+          "R1_most_recurrent": true,
+          "R2_highest_pathogenicity": true,
+          "R3_lowest_pathogenicity": false,
+          "R4_first_by_coordinate": false,
+          "R5_any_variant_passes": true,
+          "R6_all_variants_pass": false
+        },
+        "RPRM": {
+          "R1_most_recurrent": false,
+          "R2_highest_pathogenicity": false,
+          "R3_lowest_pathogenicity": false,
+          "R4_first_by_coordinate": false,
+          "R5_any_variant_passes": false,
+          "R6_all_variants_pass": false
+        }
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+      "status": "survives",
+      "key": "four_gene_gate",
+      "note": "IDH1 confirms under all six. RPRM under none. TP53 and EGFR are rule-dependent. Two of four pre-registered gate genes have rule-dependent verdicts."
+    },
+    "eligible_subset_3f_ii": {
+      "value": {
+        "all": {
+          "n": 594,
+          "mean": 0.39845454545454545,
+          "straddling": 268,
+          "straddle_fraction": 0.4512,
+          "percentiles": {
+            "p25": 0.110725,
+            "p50": 0.34229999999999994,
+            "p75": 0.671875,
+            "p90": 0.8725600000000001
+          }
+        },
+        "model_eligible": {
+          "n": 488,
+          "mean": 0.422297131147541,
+          "straddling": 243,
+          "straddle_fraction": 0.498,
+          "percentiles": {
+            "p25": 0.116025,
+            "p50": 0.40800000000000003,
+            "p75": 0.7226250000000001,
+            "p90": 0.8798400000000001
+          }
+        },
+        "differs_materially": false
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/within_gene_spread_addendum.json",
+      "status": "survives",
+      "note": "the model-eligible subset is marginally MORE rule-sensitive: straddle fraction 0.498 vs 0.451, mean range 0.4223 vs 0.3985. Restricting to it does not soften the claim."
+    },
+    "THREE_EXACT_CONCORDANCES": "268=268 (straddle), 169=169 (rule-independent == R3/R6), 282=282 (R1 reproduces the pipeline). Each is two independent computations agreeing exactly."
+  },
+  "CLAIM_2_backbone_beats_baselines": {
+    "scgpt_validator_off": {
+      "value": {
+        "mean": 0.658343,
+        "sd": 0.00397,
+        "ci_seed17": [
+          0.6118854376428106,
+          0.7063898092206454
+        ],
+        "n_seeds": 3,
+        "panel_genes": 91
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/week3_evaluation/summary.json",
+      "status": "survives"
+    },
+    "all_four_arms": {
+      "value": {
+        "all_on": {
+          "mean": 0.474045,
+          "sd": 0.003538
+        },
+        "grn_off": {
+          "mean": 0.480657,
+          "sd": 0.010406
+        },
+        "mc_dropout_off": {
+          "mean": 0.461379,
+          "sd": 0.0
+        },
+        "validator_off": {
+          "mean": 0.658343,
+          "sd": 0.00397
+        }
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/week3_evaluation/summary.json",
+      "status": "survives"
+    },
+    "paired_ablation_differences": {
+      "value": {
+        "grn_on_minus_off": {
+          "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+          "macro_f1_differences": [
+            0.0077748173471455795,
+            -0.017260228481971174,
+            -0.01035125835241324
+          ],
+          "mean_difference": -0.006612223162412945,
+          "standard_deviation": 0.012929565655138591
+        },
+        "mc_on_minus_off": {
+          "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+          "macro_f1_differences": [
+            0.015055296480115166,
+            0.008600766866836418,
+            0.014340386699971563
+          ],
+          "mean_difference": 0.012665483348974382,
+          "standard_deviation": 0.0035382501407559166
+        },
+        "validator_on_minus_off": {
+          "interpretation": "Positive means the enabled component had higher pilot macro-F1.",
+          "macro_f1_differences": [
+            -0.17763922774823598,
+            -0.1919447977647361,
+            -0.18331128059523882
+          ],
+          "mean_difference": -0.18429843536940363,
+          "standard_deviation": 0.007203692753398366
+        }
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/summary/summary.json",
+      "status": "survives",
+      "key": "paired_component_differences"
+    },
+    "baselines": {
+      "value": {
+        "pca_logreg": {
+          "macro_f1": 0.5185090865740508,
+          "ci": [
+            0.4415021590986876,
+            0.5551671030427566
+          ]
+        },
+        "harmony_knn": {
+          "macro_f1": 0.4383191169262749,
+          "ci": [
+            0.3850734757192714,
+            0.46040089104641174
+          ]
+        }
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/baselines/eval/*/metrics.json",
+      "status": "survives"
+    },
+    "scvi_probe": {
+      "value": "not_applicable - layers['counts'] is log-normalised (max 3.17, 32.2% non-integer)",
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/baselines/scvi_probe_seed17/run_error.json",
+      "status": "survives"
+    },
+    "chance": {
+      "value": 0.25,
+      "provenance": "COMPUTED",
+      "source": "four balanced states",
+      "status": "survives"
+    },
+    "per_state_f1": {
+      "value": "48 rows on disk",
+      "provenance": "COMPUTED",
+      "source": "reports/COMPLETE_RESULTS.txt section 2.4",
+      "status": "survives"
+    },
+    "intervals_non_overlapping": {
+      "value": true,
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/week3_evaluation/summary.json",
+      "status": "survives",
+      "note": "validator_off lower bound 0.6073 exceeds pca_logreg upper bound 0.5552"
+    }
+  },
+  "CLAIM_3_markers_without_variance_screen": {
+    "statement": "All eight canonical Neftel markers reach the top 10 of their CORRECT state from a 200-gene panel drawn uniformly from the 1,566-gene model-eligible universe with NO variance screen, and each is demoted to the bottom decile for the WRONG states.",
+    "markers_in_top10": {
+      "value": "8/8",
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/marker_recovery_unscreened.json",
+      "status": "survives"
+    },
+    "correct_and_wrong_state_ranks": {
+      "value": {
+        "GFAP": {
+          "AC": 3,
+          "MES": 196,
+          "NPC": 191,
+          "OPC": 48
+        },
+        "HOPX": {
+          "AC": 2,
+          "MES": 176,
+          "NPC": 182,
+          "OPC": 187
+        },
+        "ANXA2": {
+          "AC": 53,
+          "MES": 3,
+          "NPC": 185,
+          "OPC": 195
+        },
+        "LGALS3": {
+          "AC": 16,
+          "MES": 2,
+          "NPC": 190,
+          "OPC": 188
+        },
+        "S100A10": {
+          "AC": 21,
+          "MES": 5,
+          "NPC": 183,
+          "OPC": 180
+        },
+        "STMN2": {
+          "AC": 196,
+          "MES": 194,
+          "NPC": 3,
+          "OPC": 175
+        },
+        "PDGFRA": {
+          "AC": 200,
+          "MES": 192,
+          "NPC": 13,
+          "OPC": 3
+        },
+        "LHFPL3": {
+          "AC": 198,
+          "MES": 200,
+          "NPC": 176,
+          "OPC": 1
+        }
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/marker_recovery_unscreened.json",
+      "status": "survives",
+      "key": "canonical_marker_ranks",
+      "note": "GFAP AC=3 MES=196; HOPX AC=2; LGALS3 MES=2; ANXA2 MES=3; S100A10 MES=5; STMN2 NPC=3 AC=196; PDGFRA OPC=3; LHFPL3 OPC=1 MES=200"
+    },
+    "top10_per_state": {
+      "value": {
+        "AC": [
+          "PON2",
+          "HOPX",
+          "GFAP",
+          "PMP22",
+          "METTL7B",
+          "ANXA5",
+          "DKK3",
+          "SCRG1",
+          "MRPS28",
+          "CD99"
+        ],
+        "MES": [
+          "ALDOA",
+          "LGALS3",
+          "ANXA2",
+          "TAGLN2",
+          "S100A10",
+          "BNIP3",
+          "GSN",
+          "RPS4Y1",
+          "SAT1",
+          "NOL3"
+        ],
+        "NPC": [
+          "B4GALNT1",
+          "STMN1",
+          "STMN2",
+          "ZNF441",
+          "ARL4D",
+          "GSTA4",
+          "AKAP7",
+          "CHGB",
+          "LBH",
+          "TMEM208"
+        ],
+        "OPC": [
+          "LHFPL3",
+          "SCRG1",
+          "PDGFRA",
+          "RAB33A",
+          "NDUFA12",
+          "RGCC",
+          "SNHG8",
+          "TADA1",
+          "ALG8",
+          "GSTA4"
+        ]
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/marker_recovery_unscreened.json",
+      "status": "survives",
+      "key": "top10_per_state"
+    },
+    "panel": {
+      "value": {
+        "panel_genes": 200,
+        "pool": 1566,
+        "variance_screen": false
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/marker_recovery_unscreened.json",
+      "status": "survives"
+    },
+    "resolves": "the circularity objection that GFAP/PDGFRA surfaced only because a variance screen had pre-selected them. They surface from an unscreened uniform draw."
+  },
+  "CLAIM_4_external_variant_validation": {
+    "clinvar": {
+      "value": {
+        "auroc": 0.9626324103174578,
+        "ci": [
+          0.9522703901410106,
+          0.9723716850798301
+        ],
+        "variants": 1106,
+        "pathogenic": 559,
+        "benign": 547
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-evidence/external_validator/results.json",
+      "status": "survives"
+    },
+    "dms": {
+      "value": {
+        "auroc": 0.8069325206521585,
+        "ci": [
+          0.7955345595431443,
+          0.817826207123163
+        ],
+        "variants": 7448
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-evidence/external_validator/results.json",
+      "status": "survives"
+    }
+  },
+  "CLAIM_5_bounded_null": {
+    "the_only_valid_percentile_180": {
+      "value": {
+        "panel_genes": 180,
+        "panel_macro_f1": 0.60109850108456,
+        "pool_size": 1554,
+        "null_mean": 0.5815078847132336,
+        "percentile": 72.0,
+        "empirical_p": 0.2871287128712871,
+        "beats_null": true
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/shuffled_control_180.json",
+      "status": "survives",
+      "note": "pool from the 2,503-gene universe, NOT the 91-gene panel. Direction positive, not significant. This is the only shuffled-control percentile with a valid sampling universe."
+    },
+    "R1_282_sensitivity_3g": {
+      "provenance": "COMPUTED",
+      "status": "superseded",
+      "source": "reports/cpu-run/audit/shuffled_control_v2_R1.json",
+      "value": {
+        "panel_nominal": 282,
+        "panel_effective_in_h5ad": 261,
+        "pool_size": 1316,
+        "pool_source": "data/pilot/internal_candidate_universe.jsonl",
+        "panel_macro_f1": 0.6465590701319547,
+        "null_mean": 0.6187237805576107,
+        "null_sd": 0.02213524512238844,
+        "n_draws": 15,
+        "percentile": 93.33333333333333,
+        "draws_at_or_above": 1,
+        "empirical_p": 0.125
+      },
+      "note": "reduced-draw pilot, superseded by the n=100 run in R1_282_n100. Kept because the two agree in direction, which is evidence the pilot was not misleading.",
+      "phrasing_guard": "do not write 'beats the null'; write direction + percentile + p",
+      "superseded_by": "R1_282_n100"
+    },
+    "R3_169_sensitivity_3g": {
+      "provenance": "SUPERSEDED",
+      "status": "superseded",
+      "superseded_by": "R3_169_n100",
+      "reason": "the reduced-draw pilot was never run; the full n=100 R3 null was"
+    },
+    "R2_437_sensitivity_3g": {
+      "provenance": "SUPERSEDED",
+      "status": "superseded",
+      "superseded_by": "R2_437_n100",
+      "reason": "the reduced-draw pilot was never run; the full n=100 R2 null was"
+    },
+    "R1_282_n100": {
+      "provenance": "COMPUTED",
+      "status": "survives",
+      "source": "reports/cpu-run/audit/null_n100_R1.json",
+      "value": {
+        "rule": "R1 most recurrent (shipped)",
+        "panel_effective": 261,
+        "pool_size": 1316,
+        "pool_source": "data/pilot/internal_candidate_universe.jsonl",
+        "panel_macro_f1": 0.6465590701319547,
+        "null_mean": 0.6193027202417842,
+        "null_sd": 0.026233494985269914,
+        "n_draws": 100,
+        "percentile": 86.0,
+        "empirical_p": 0.1485148514851485,
+        "significant_at_0_05": false
+      },
+      "phrasing_guard": "report direction, percentile and p; do not write 'beats the null' unless significant_at_0_05 is true"
+    },
+    "R3_169_n100": {
+      "provenance": "COMPUTED",
+      "status": "survives",
+      "source": "reports/cpu-run/audit/null_n100_R3.json",
+      "value": {
+        "rule": "R3 lowest pathogenicity (conservative)",
+        "panel_effective": 158,
+        "pool_size": 1414,
+        "pool_source": "data/pilot/internal_candidate_universe.jsonl",
+        "panel_macro_f1": 0.6469988724304842,
+        "null_mean": 0.5633513450630905,
+        "null_sd": 0.038849985469952976,
+        "n_draws": 100,
+        "percentile": 99.0,
+        "empirical_p": 0.019801980198019802,
+        "significant_at_0_05": true
+      },
+      "phrasing_guard": "report direction, percentile and p; do not write 'beats the null' unless significant_at_0_05 is true"
+    },
+    "R2_437_n100": {
+      "provenance": "COMPUTED",
+      "status": "survives",
+      "source": "reports/cpu-run/audit/null_n100_R2.json",
+      "value": {
+        "rule": "R2 highest pathogenicity (permissive)",
+        "panel_effective": 410,
+        "pool_size": 1171,
+        "pool_source": "data/pilot/internal_candidate_universe.jsonl",
+        "panel_macro_f1": 0.6588024737463047,
+        "null_mean": 0.6658619004142722,
+        "null_sd": 0.021661566718918338,
+        "n_draws": 100,
+        "percentile": 37.0,
+        "empirical_p": 0.6336633663366337,
+        "significant_at_0_05": false
+      },
+      "phrasing_guard": "report direction, percentile and p; do not write 'beats the null' unless significant_at_0_05 is true"
+    },
+    "R2_pool_ratio_caveat": {
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/null_n100_R2.json",
+      "value": {
+        "pool_to_panel_ratio": 2.856,
+        "clears_3x_guideline": false,
+        "consequence": "each of the 100 draws takes 35% of the pool, so the draws overlap one another heavily and the null sd is correspondingly the narrowest of the three rules. The percentile is less stable than R1's or R3's and must be reported with this ratio stated.",
+        "not_a_panel_overlap_issue": "draws are disjoint from the confirmed panel by construction - the pool is the eligible universe minus the panel - so there is no panel contamination"
+      }
+    }
+  },
+  "COVERAGE_CHAIN": {
+    "value": [
+      {
+        "row": 1,
+        "join": "broken patient join",
+        "confirmed": 32,
+        "denominator_all_candidates": 2503,
+        "percent": 1.28,
+        "testable_candidates": 49,
+        "percent_over_testable": 65.31,
+        "cause": "the patient filter matched 21 of 160 barcodes because the TCGA expression H5AD carried SYNTHESIZED contiguous barcodes; 2,016 candidates abstained with alteration_type defaulted to 'other' at build_stage34_inputs_from_combined_data.py:209",
+        "status": "superseded - linkage artifact"
+      },
+      {
+        "row": 2,
+        "join": "gene-level MAF rebuild",
+        "confirmed": 180,
+        "denominator_all_candidates": 2503,
+        "percent": 7.19,
+        "testable_candidates": 744,
+        "percent_over_testable": 24.19,
+        "cause": "patient identity ignored entirely to bypass the broken join; recovered 744 testable genes but lost the amplification/deletion distinction because the MAF carries no CNV",
+        "status": "superseded - partial correction"
+      },
+      {
+        "row": 3,
+        "join": "real cBioPortal patient-level join",
+        "confirmed": 282,
+        "denominator_all_candidates": 2503,
+        "percent": 11.27,
+        "testable_candidates": 1177,
+        "percent_over_testable": 23.96,
+        "cause": "gbm_tcga_pan_can_atlas_2018, 558 real patients across 20 tissue-source sites, CNV retained from data_cna.txt; integrity verified by four checks",
+        "status": "CURRENT"
+      },
+      {
+        "row": 4,
+        "join": "real join, model-eligible denominator",
+        "confirmed": 250,
+        "denominator_model_eligible": 1566,
+        "percent": 15.96,
+        "cause": "restricted to genes present in both the Neftel H5AD and the scGPT vocabulary - the population the classification claims actually draw from",
+        "status": "CURRENT"
+      }
+    ],
+    "provenance": "COMPUTED",
+    "source": "reports/cpu-run/audit/coverage_progression.json",
+    "status": "survives",
+    "key": "progression",
+    "note": "An undetected patient-linkage defect understated structural-evidence coverage by 8.8-fold: 1.28% of candidates appeared confirmable where the true figure is 11.27%, or 23.96% of candidates that carry a testable missense variant."
+  },
+  "ABSTENTION_FUNNEL": {
+    "value": {
+      "terminal_buckets": {
+        "abstain_amplification": 753,
+        "abstain_deletion": 221,
+        "abstain_no_variant_call": 264,
+        "abstain_non_coding": 44,
+        "abstain_other_coding": 30,
+        "abstain_silencing": 14,
+        "confirmed": 282,
+        "data_deficient_no_stability_evidence": 800,
+        "data_deficient_no_variant_effect_score": 95
+      },
+      "model_eligible_sub_funnel": {
+        "abstain_amplification": 357,
+        "abstain_deletion": 106,
+        "abstain_no_variant_call": 74,
+        "abstain_non_coding": 26,
+        "abstain_other_coding": 26,
+        "abstain_silencing": 12,
+        "confirmed": 250,
+        "data_deficient_no_stability_evidence": 657,
+        "data_deficient_no_variant_effect_score": 58
+      },
+      "biological_vs_linkage": {
+        "untestable_for_biological_reasons": 1062,
+        "untestable_because_no_call_exists": 264,
+        "note": "in the broken join 2,016 of 2,372 abstentions were linkage failures. With the real join this split is finally measurable."
+      },
+      "shallow_cnv_sensitivity": {
+        "genes_moving_out_of_no_variant_call": 181,
+        "abstain_no_variant_call_main": 264,
+        "abstain_no_variant_call_with_shallow": 83,
+        "note": "including GISTIC 1/-1 reclassifies these from 'no variant call' to a CNV abstention; it does not change the confirmed count, which requires a missense variant"
+      }
+    },
+    "provenance": "COMPUTED",
+    "source": "reports/cpu-run/audit/abstain_breakdown.json",
+    "status": "survives"
+  },
+  "BASE_RATE": {
+    "value": {
+      "observed": 0.2857,
+      "expected": 0.433,
+      "enrichment_ratio": 0.66,
+      "above_random_95ci": false,
+      "below_random_95ci": true,
+      "interpretation": "observed above the random 95% CI = enrichment for damaging variants; below = depletion; inside = indistinguishable from a random draw"
+    },
+    "provenance": "COMPUTED",
+    "source": "reports/cpu-run/audit/confirmation_base_rate_v2.json",
+    "status": "survives",
+    "key": "verdict",
+    "note": "observed 0.2857 over 2489 distinct variants vs expected 0.433; DEPLETED, below the 95% CI. Supersedes the 0.816 figure."
+  },
+  "POOL_RATIO": {
+    "value": {
+      "provenance": {
+        "generated_utc": "2026-09-10T03:56:54Z",
+        "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+        "sources": [
+          "reports/cpu-evidence/v2/week3_validator_outcomes.jsonl",
+          "reports/cpu-run/audit/variant_selection_sensitivity.json"
+        ],
+        "supersedes": "the 4.87x ratio in v2_confirmed.json, computed at 298 confirmed before the string-sort fix reduced the count to 282"
+      },
+      "eligible_universe": 1566,
+      "pipeline_R1": {
+        "confirmed": 282,
+        "model_eligible": 250,
+        "pool": 1316,
+        "pool_to_panel_ratio": 5.264
+      },
+      "per_rule": {
+        "R1_most_recurrent": {
+          "nominal_confirmed": 282,
+          "model_eligible_panel": 250,
+          "pool": 1316,
+          "pool_to_panel_ratio": 5.264,
+          "clears_3x": true
+        },
+        "R3_lowest_pathogenicity": {
+          "nominal_confirmed": 169,
+          "model_eligible_panel": 152,
+          "pool": 1414,
+          "pool_to_panel_ratio": 9.303,
+          "clears_3x": true
+        }
+      }
+    },
+    "provenance": "COMPUTED",
+    "source": "reports/cpu-run/audit/pool_ratio_v2.json",
+    "status": "survives"
+  },
+  "SUPPORTING": {
+    "plddt_never_binds": {
+      "value": {
+        "rows_below_floor": 18,
+        "confirmed_anyway": [
+          "CCNG1",
+          "GATM",
+          "ZBTB16"
+        ],
+        "record_level_flips": 0
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/plddt_binding.json",
+      "status": "survives"
+    },
+    "67_vs_32": {
+      "value": "both, for their own question. 67 is the pre-registration feasibility gate (>=15 required, >=20 preferred, recorded as satisfied); 32 is the result. They are not comparable and must not be reported as if they were.",
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/discrepancies.json",
+      "status": "survives"
+    },
+    "donor_vs_state_silhouette": {
+      "value": {
+        "donor_20d": 0.15089309215545654,
+        "state_20d": 0.07770141214132309
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/paper-pipeline/donor_batch_audit/donor_batch_audit.json",
+      "status": "survives"
+    },
+    "neftel_idh_all_na": {
+      "value": "IDH_status NA for all 6,576 Neftel cells",
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/barcode_blast_radius.json",
+      "status": "survives"
+    },
+    "neftel_is_real": {
+      "value": "passes all four synthesis checks; derived_state from an exact cell-ID join with a recorded sha256",
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/barcode_blast_radius.json",
+      "status": "survives"
+    },
+    "mito_inert": {
+      "value": {
+        "MT_genes_at_every_stage": 0
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/qc_filter_audit.json",
+      "status": "survives"
+    },
+    "cbioportal_real": {
+      "value": "REAL - all four checks pass",
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/cbioportal_integrity.json",
+      "status": "survives"
+    },
+    "mps": {
+      "value": {
+        "cpu": 55.66,
+        "mps": 114.24,
+        "speedup": 2.05,
+        "max_abs_diff": 9.5367431640625e-06
+      },
+      "provenance": "COMPUTED",
+      "source": "reports/cpu-run/audit/env_and_speed.json",
+      "status": "survives"
+    },
+    "matched_null_not_needed": {
+      "provenance": "COMPUTED",
+      "status": "survives",
+      "source": "reports/cpu-run/audit/null_balance_retires_matched_null.json",
+      "value": {
+        "max_abs_smd_observed": 0.0815552202764445,
+        "criterion": "|SMD| < 0.1 is negligible, per the artifacts' own definition",
+        "answer": "NO - it is already satisfied. Every uniform draw is balanced against the confirmed panel on both axes without any matching step: all |SMD| < 0.1, and the residual imbalance is no larger than the unmatched baseline. Nearest-neighbour matching in (mean, variance) space would move numbers that are already inside the negligible band."
+      }
+    }
+  },
+  "WITHDRAWN": {
+    "transfer_analysis": {
+      "status": "withdrawn",
+      "reason": "internal arm is a stratified split of 160 SYNTHETIC TCGA barcodes; IDH endpoint scored against synthetic labels; not fixable by rerunning",
+      "items": [
+        "0.0978 vs 0.1776 drops",
+        "+0.0797 advantage",
+        "all four arm internal/external macro-F1",
+        "external IDH AUROC 0.2061/0.2069/0.4847/0.4928",
+        "93 internal patients"
+      ],
+      "source": "reports/cpu-run/audit/barcode_blast_radius.json"
+    },
+    "all_holm_rows": {
+      "status": "withdrawn",
+      "reason": "they test the withdrawn drops",
+      "items": [
+        "p_holm 0.294 x2",
+        "p_holm 0.117",
+        "bootstrap CI [-0.0693, +0.2181]"
+      ],
+      "source": "reports/cpu-run/paper-pipeline/cross_cohort/significance.json"
+    },
+    "pilot_p_0952": {
+      "status": "withdrawn",
+      "value": 0.952,
+      "reason": "128-gene panel minus 2 confirmed = a 126-gene pool of variance-screened genes",
+      "source": "reports/cpu-run/audit/pool_provenance.json"
+    },
+    "every_32_size_percentile": {
+      "status": "withdrawn",
+      "items": [
+        "1st percentile for the original 32",
+        "top32 0.0",
+        "random32 0.0",
+        "all five dose-response strata",
+        "Spearman rho -0.20"
+      ],
+      "reason": "pool_size was 59 - the highest-variance genes of the training screen",
+      "source": "reports/cpu-run/audit/pool_provenance.json"
+    },
+    "tcga_cohort_row": {
+      "status": "withdrawn",
+      "items": [
+        "160 patients",
+        "IDH mut 20 / wt 140"
+      ],
+      "reason": "synthetic barcodes and synthetic annotations",
+      "source": "reports/cpu-run/audit/barcode_recovery.json"
+    },
+    "confirmed_count_298": {
+      "status": "withdrawn",
+      "value": 298,
+      "reason": "produced by a string-sort tie-break on Protein_position; correct value 282",
+      "source": "reports/cpu-run/audit/baseline_reconciliation.json"
+    },
+    "validator_difference_minus_0_1843": {
+      "status": "withdrawn",
+      "value": -0.1843,
+      "reason": "confounded by panel size (32 vs 91 genes) and its size-matched control used the invalid 59-gene pool. No valid version exists.",
+      "source": "reports/cpu-run/audit/pool_provenance.json"
+    }
+  },
+  "SUPERSEDED_CHAINS": {
+    "coverage": "1.28% (broken join) -> 7.19% (gene-level MAF) -> 11.27% (real join). Only 11.27% is current.",
+    "confirmed_count": "32 -> 180 -> 298 -> 282. Only 282 is current.",
+    "testable_candidates": "49 -> 744 -> 1,177. Only 1,177 is current.",
+    "base_rate_enrichment": "0.816 (1,293 variants, MAF rebuild) -> 0.660 (2,489 variants, real join).",
+    "rule_independent_fraction": "39/282 = 14% (arithmetic error) -> 169/282 = 59.9%.",
+    "pool_ratio": "4.87x (at 298) -> 5.26x (at 282).",
+    "model_eligible_confirmed": "267 (at 298) -> 250 (at 282)."
+  },
+  "FUTURE_WORK_not_attempted": [
+    "ThermoMPNN ddG",
+    "v2 panel redesign + classification rerun",
+    "seed propagation",
+    "scVI baseline (needs integer counts)",
+    "CellFM and Geneformer",
+    "corrected compute budget",
+    "R2 null"
+  ],
+  "CLAIM_6_transfer_restored_on_real_data": {
+    "statement": "The transfer analysis, previously computed against a synthetic cohort, was restored on verified cBioPortal data. The IDH signature transfers; the confirmed-gene advantage is not resolvable at this power.",
+    "primary_mutation_derived_label": {
+      "provenance": "COMPUTED",
+      "status": "survives",
+      "source": "reports/cpu-run/audit/transfer_real.json",
+      "value": {
+        "confirmed_R1": {
+          "status": "completed",
+          "n_genes_shared": 260,
+          "positive_class_column": 1,
+          "classes_": [
+            0,
+            1
+          ],
+          "internal_macro_f1": 0.7538184942076439,
+          "internal_auroc": 0.965906303654648,
+          "external_macro_f1": 0.35470941883767537,
+          "external_auroc": 0.8331493387016473,
+          "external_auroc_ci": {
+            "ci_2_5": 0.8040292476414223,
+            "ci_97_5": 0.8604533131233081,
+            "valid": 2000
+          },
+          "n_seeds": 3,
+          "macro_f1_drop": 0.39910907536996854
+        },
+        "unconfirmed": {
+          "status": "completed",
+          "n_genes_shared": 15912,
+          "positive_class_column": 1,
+          "classes_": [
+            0,
+            1
+          ],
+          "internal_macro_f1": 0.7602280987535327,
+          "internal_auroc": 0.9757174392935982,
+          "external_macro_f1": 0.33931460547812914,
+          "external_auroc": 0.9376626187847695,
+          "external_auroc_ci": {
+            "ci_2_5": 0.9226398341223978,
+            "ci_97_5": 0.9511768475852194,
+            "valid": 2000
+          },
+          "n_seeds": 3,
+          "macro_f1_drop": 0.42091349327540356
+        },
+        "all_genes": {
+          "status": "completed",
+          "n_genes_shared": 16172,
+          "positive_class_column": 1,
+          "classes_": [
+            0,
+            1
+          ],
+          "internal_macro_f1": 0.7705439937579007,
+          "internal_auroc": 0.9737552121658082,
+          "external_macro_f1": 0.3167767758113517,
+          "external_auroc": 0.91532783514081,
+          "external_auroc_ci": {
+            "ci_2_5": 0.8977400391411586,
+            "ci_97_5": 0.9319850618760014,
+            "valid": 2000
+          },
+          "n_seeds": 3,
+          "macro_f1_drop": 0.453767217946549
+        },
+        "shuffled_size_matched": {
+          "status": "completed",
+          "n_genes_shared": 282,
+          "positive_class_column": 1,
+          "classes_": [
+            0,
+            1
+          ],
+          "internal_macro_f1": 0.705201170271826,
+          "internal_auroc": 0.9484915378955113,
+          "external_macro_f1": 0.31049250535331907,
+          "external_auroc": 0.8549256445223716,
+          "external_auroc_ci": {
+            "ci_2_5": 0.8309802112441004,
+            "ci_97_5": 0.878906011967556,
+            "valid": 2000
+          },
+          "n_seeds": 3,
+          "macro_f1_drop": 0.394708664918507
+        }
+      },
+      "pre_declared_limitation": {
+        "endpoint": "IDH mutation status",
+        "declared_thin": true,
+        "internal_positives": 9,
+        "internal_n": 160,
+        "internal_positive_rate": 0.0563,
+        "external_positives": 531,
+        "external_n": 966,
+        "external_positive_rate": 0.5497,
+        "statement": "small positive class AND severe distribution shift; a feasibility demonstration, not a powered test. No multiple-comparison correction applied."
+      },
+      "polarity_check": {
+        "positive_class_is_IDH_mutant": true,
+        "predict_proba_column_selected_by_classes_index": true,
+        "arms_with_external_auroc_below_0_45": {},
+        "verdict": "PASS - no arm is materially below chance"
+      }
+    },
+    "sensitivity_clinical_label": {
+      "provenance": "COMPUTED",
+      "status": "survives",
+      "source": "reports/cpu-run/audit/transfer_real_clinical_label.json",
+      "value": {
+        "confirmed_R1": {
+          "status": "completed",
+          "n_genes_shared": 260,
+          "positive_class_column": 1,
+          "classes_": [
+            0,
+            1
+          ],
+          "internal_macro_f1": 0.9388558247758926,
+          "internal_auroc": 0.9940639269406392,
+          "external_macro_f1": 0.47425022914105847,
+          "external_auroc": 0.9442171569582439,
+          "external_auroc_ci": {
+            "ci_2_5": 0.9297391833608882,
+            "ci_97_5": 0.9568650174441312,
+            "valid": 2000
+          },
+          "n_seeds": 3,
+          "macro_f1_drop": 0.4646055956348341
+        },
+        "unconfirmed": {
+          "status": "completed",
+          "n_genes_shared": 15912,
+          "positive_class_column": 1,
+          "classes_": [
+            0,
+            1
+          ],
+          "internal_macro_f1": 0.9465753424657534,
+          "internal_auroc": 0.9979452054794521,
+          "external_macro_f1": 0.32093294273617584,
+          "external_auroc": 0.9601705738467866,
+          "external_auroc_ci": {
+            "ci_2_5": 0.9488114438356386,
+            "ci_97_5": 0.9708104709876894,
+            "valid": 2000
+          },
+          "n_seeds": 3,
+          "macro_f1_drop": 0.6256423997295775
+        },
+        "all_genes": {
+          "status": "completed",
+          "n_genes_shared": 16172,
+          "positive_class_column": 1,
+          "classes_": [
+            0,
+            1
+          ],
+          "internal_macro_f1": 0.9481547983313271,
+          "internal_auroc": 0.9974885844748859,
+          "external_macro_f1": 0.3146887283465676,
+          "external_auroc": 0.9484988202697147,
+          "external_auroc_ci": {
+            "ci_2_5": 0.9346858930417311,
+            "ci_97_5": 0.9616400741244809,
+            "valid": 2000
+          },
+          "n_seeds": 3,
+          "macro_f1_drop": 0.6334660699847595
+        },
+        "shuffled_size_matched": {
+          "status": "completed",
+          "n_genes_shared": 282,
+          "positive_class_column": 1,
+          "classes_": [
+            0,
+            1
+          ],
+          "internal_macro_f1": 0.9054266455440624,
+          "internal_auroc": 0.9933789954337899,
+          "external_macro_f1": 0.31049250535331907,
+          "external_auroc": 0.9404983007554603,
+          "external_auroc_ci": {
+            "ci_2_5": 0.9265904752121247,
+            "ci_97_5": 0.9535748815702203,
+            "valid": 2000
+          },
+          "n_seeds": 3,
+          "macro_f1_drop": 0.5949341401907433
+        }
+      }
+    },
+    "honest_reading": "directionally smaller drop for confirmed genes under both labels, but on the primary label the size-matched shuffled control drops by essentially the same amount, so the advantage is not separable from panel size; on the clinical label it is. The two labels differ on 2 of 151 samples. No significance claimed, no correction applied."
+  },
+  "P3_validator_ablation_rebuild": {
+    "provenance": "COMPUTED",
+    "status": "survives",
+    "runs_completed": 12,
+    "source": "reports/cpu-run/audit/v2_matrix"
+  }
+}

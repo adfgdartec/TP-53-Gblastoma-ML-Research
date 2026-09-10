@@ -1,0 +1,111 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-10T04:41:11Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "internal": "data/external/cbioportal_gbm/tcga_gbm_real.h5ad",
+    "external": "data/import_20260820/TP53 Dataset(preprocessed)/processed/cgga_bulk_clean.h5ad",
+    "idh_internal_column": "IDH_status_mutation_derived",
+    "idh_external_column": "IDH_mutation_status",
+    "preprocessing": "log1p then StandardScaler fitted on INTERNAL only; no retuning on CGGA",
+    "internal_metric": "stratified 5-fold CV, not in-sample"
+  },
+  "PRE_DECLARED_LIMITATION": {
+    "endpoint": "IDH mutation status",
+    "declared_thin": true,
+    "internal_positives": 9,
+    "internal_n": 160,
+    "internal_positive_rate": 0.0563,
+    "external_positives": 531,
+    "external_n": 966,
+    "external_positive_rate": 0.5497,
+    "statement": "small positive class AND severe distribution shift; a feasibility demonstration, not a powered test. No multiple-comparison correction applied."
+  },
+  "polarity_check": {
+    "positive_class_is_IDH_mutant": true,
+    "predict_proba_column_selected_by_classes_index": true,
+    "arms_with_external_auroc_below_0_45": {},
+    "verdict": "PASS - no arm is materially below chance"
+  },
+  "arms": {
+    "confirmed_R1": {
+      "status": "completed",
+      "n_genes_shared": 260,
+      "positive_class_column": 1,
+      "classes_": [
+        0,
+        1
+      ],
+      "internal_macro_f1": 0.7538184942076439,
+      "internal_auroc": 0.965906303654648,
+      "external_macro_f1": 0.35470941883767537,
+      "external_auroc": 0.8331493387016473,
+      "external_auroc_ci": {
+        "ci_2_5": 0.8040292476414223,
+        "ci_97_5": 0.8604533131233081,
+        "valid": 2000
+      },
+      "n_seeds": 3,
+      "macro_f1_drop": 0.39910907536996854
+    },
+    "unconfirmed": {
+      "status": "completed",
+      "n_genes_shared": 15912,
+      "positive_class_column": 1,
+      "classes_": [
+        0,
+        1
+      ],
+      "internal_macro_f1": 0.7602280987535327,
+      "internal_auroc": 0.9757174392935982,
+      "external_macro_f1": 0.33931460547812914,
+      "external_auroc": 0.9376626187847695,
+      "external_auroc_ci": {
+        "ci_2_5": 0.9226398341223978,
+        "ci_97_5": 0.9511768475852194,
+        "valid": 2000
+      },
+      "n_seeds": 3,
+      "macro_f1_drop": 0.42091349327540356
+    },
+    "all_genes": {
+      "status": "completed",
+      "n_genes_shared": 16172,
+      "positive_class_column": 1,
+      "classes_": [
+        0,
+        1
+      ],
+      "internal_macro_f1": 0.7705439937579007,
+      "internal_auroc": 0.9737552121658082,
+      "external_macro_f1": 0.3167767758113517,
+      "external_auroc": 0.91532783514081,
+      "external_auroc_ci": {
+        "ci_2_5": 0.8977400391411586,
+        "ci_97_5": 0.9319850618760014,
+        "valid": 2000
+      },
+      "n_seeds": 3,
+      "macro_f1_drop": 0.453767217946549
+    },
+    "shuffled_size_matched": {
+      "status": "completed",
+      "n_genes_shared": 282,
+      "positive_class_column": 1,
+      "classes_": [
+        0,
+        1
+      ],
+      "internal_macro_f1": 0.705201170271826,
+      "internal_auroc": 0.9484915378955113,
+      "external_macro_f1": 0.31049250535331907,
+      "external_auroc": 0.8549256445223716,
+      "external_auroc_ci": {
+        "ci_2_5": 0.8309802112441004,
+        "ci_97_5": 0.878906011967556,
+        "valid": 2000
+      },
+      "n_seeds": 3,
+      "macro_f1_drop": 0.394708664918507
+    }
+  }
+}

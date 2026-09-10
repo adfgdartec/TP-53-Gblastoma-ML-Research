@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "rows": 2503,
+  "bucket_counts": {
+    "destabilizing_driver": 0,
+    "functional_driver": 0,
+    "abstain": 2372,
+    "unconfirmed": 0,
+    "data_deficient": 131
+  },
+  "output": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/week3_validator_outcomes.jsonl"
+}

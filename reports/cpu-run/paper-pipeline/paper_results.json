@@ -1,0 +1,282 @@
+{
+  "artifacts": {
+    "cohort_characteristics": {
+      "exists": true,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cohort_characteristics/manifest.json",
+      "reported_status": "completed",
+      "sha256": "76ba8a46c85118bc397032513e67812ad126b21656843722610bb222c65fe0bf"
+    },
+    "cross_cohort": {
+      "exists": true,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/results.json",
+      "reported_status": "completed_with_blockers",
+      "sha256": "7b56567eea0352682bfbb407f6c6ec89aab845c5b747e7dfe248743296a0e162"
+    },
+    "external_validator": {
+      "exists": false,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/external_validator/results.json",
+      "sha256": null
+    },
+    "significance": {
+      "exists": true,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/significance.json",
+      "reported_status": "completed_with_blockers",
+      "sha256": "03aa05d4a4b53ee7fba19205738eb97decc2d8dfaef405a20864fd810358b275"
+    },
+    "validator": {
+      "exists": true,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/results.json",
+      "reported_status": "completed_with_blockers",
+      "sha256": "7efc9a5595316a8985d7aba7ff81d6e57f940dfe700dbb35970d48014325ca0d"
+    },
+    "validator_ablations": {
+      "exists": true,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/evidence_ablations.json",
+      "reported_status": "completed_with_blockers",
+      "sha256": "9fe4ae5a9dd7b686a6a4d6a7549f64daa45ffe5ce697753ae12e7781674f20b2"
+    },
+    "week3": {
+      "exists": false,
+      "path": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/week3_experiments/manifest.json",
+      "sha256": null
+    }
+  },
+  "blockers": [
+    "full_scgpt_ablation_matrix: Week 3 experiment manifest is absent",
+    "validator_confirmed_gene_set: Validator has no scientifically complete confirmed-gene set",
+    "protein_evidence_ablations: Validator evidence-ablation matrix is not scientifically complete",
+    "external_macro_f1: blocked: confirmed feature group is unavailable",
+    "variant_auroc: ClinVar and DMS validation report is absent",
+    "abstention_accuracy_and_calibration: Independent abstention validation report is absent",
+    "grn_edge_auroc: not_run",
+    "internal_to_external_performance_drop: blocked: no confirmed arm",
+    "confirmed_vs_unconfirmed_significance: [Errno 2] No such file or directory: '/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/runs.jsonl'"
+  ],
+  "limitations": [],
+  "next_actions": [
+    "Resolve each of the 9 blocked requirements and rebuild this manifest.",
+    "A null but estimable result is complete; report it rather than rerunning for significance."
+  ],
+  "paper_ready": false,
+  "required_cross_endpoint": "patient_level_IDH_mutation_status",
+  "requirements": {
+    "abstention_accuracy_and_calibration": {
+      "reason": "Independent abstention validation report is absent",
+      "source": "external_validator",
+      "status": "missing"
+    },
+    "cohort_characteristics": {
+      "reason": null,
+      "source": "cohort_characteristics",
+      "status": "completed",
+      "value": {
+        "CGGA combined bulk": {
+          "idh_missing_or_other": 52,
+          "idh_mutant": 531,
+          "idh_wildtype": 435,
+          "observation_unit": "bulk samples",
+          "observations": 1018,
+          "patients": 1018,
+          "state_counts": {}
+        },
+        "Neftel scRNA-seq": {
+          "idh_missing_or_other": 6576,
+          "idh_mutant": 0,
+          "idh_wildtype": 0,
+          "observation_unit": "cells",
+          "observations": 6576,
+          "patients": 27,
+          "state_counts": {
+            "AC": 1929,
+            "MES": 1614,
+            "NPC": 1986,
+            "OPC": 1047
+          }
+        },
+        "TCGA-GBM pilot bulk": {
+          "idh_missing_or_other": 0,
+          "idh_mutant": 20,
+          "idh_wildtype": 140,
+          "observation_unit": "bulk samples",
+          "observations": 160,
+          "patients": 160,
+          "state_counts": {}
+        }
+      }
+    },
+    "confirmed_vs_unconfirmed_significance": {
+      "reason": "[Errno 2] No such file or directory: '/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/runs.jsonl'",
+      "source": "significance",
+      "status": "non_estimable",
+      "value": {
+        "reason": "[Errno 2] No such file or directory: '/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/runs.jsonl'",
+        "status": "blocked"
+      }
+    },
+    "external_macro_f1": {
+      "reason": "blocked: confirmed feature group is unavailable",
+      "source": "cross_cohort",
+      "status": "non_estimable",
+      "value": "blocked: confirmed feature group is unavailable"
+    },
+    "full_scgpt_ablation_matrix": {
+      "reason": "Week 3 experiment manifest is absent",
+      "source": "week3",
+      "status": "missing"
+    },
+    "grn_edge_auroc": {
+      "reason": "not_run",
+      "source": "cross_cohort",
+      "status": "non_estimable",
+      "value": "not_run"
+    },
+    "internal_to_external_performance_drop": {
+      "reason": "blocked: no confirmed arm",
+      "source": "cross_cohort",
+      "status": "non_estimable",
+      "value": "blocked: no confirmed arm"
+    },
+    "protein_evidence_ablations": {
+      "blockers": [
+        {
+          "arm": "drop_ddg",
+          "reason": "No missense candidate has an observed ddg value, so removing that source cannot measure its contribution.",
+          "type": "non_estimable_missing_source_coverage"
+        }
+      ],
+      "missing_arms": [],
+      "reason": "Validator evidence-ablation matrix is not scientifically complete",
+      "source": "validator_ablations",
+      "status": "non_estimable",
+      "value": {
+        "drop_ddg": {
+          "bucket_counts": {
+            "abstain": 2372,
+            "data_deficient": 131,
+            "destabilizing_driver": 0,
+            "functional_driver": 0,
+            "unconfirmed": 0
+          },
+          "changed_from_full_count": 0,
+          "changed_from_full_fraction": 0.0,
+          "confirmed_count": 0,
+          "estimability": {
+            "non_estimable": true,
+            "reason": "No missense candidate has an observed ddg value, so removing that source cannot measure its contribution.",
+            "status": "non_estimable"
+          },
+          "removed_evidence": "ddg",
+          "source_coverage_before_removal": {
+            "eligible_missense_count": 131,
+            "missing_count": 131,
+            "observed_count": 0,
+            "observed_fraction": 0.0
+          },
+          "transition_counts": {
+            "abstain->abstain": 2372,
+            "data_deficient->data_deficient": 131
+          }
+        },
+        "drop_esm1b": {
+          "bucket_counts": {
+            "abstain": 2372,
+            "data_deficient": 131,
+            "destabilizing_driver": 0,
+            "functional_driver": 0,
+            "unconfirmed": 0
+          },
+          "changed_from_full_count": 0,
+          "changed_from_full_fraction": 0.0,
+          "confirmed_count": 0,
+          "estimability": {
+            "non_estimable": false,
+            "reason": "The source-removal transition is measurable, but the full-evidence arm confirms zero candidates; confirmed-set retention is descriptive only.",
+            "status": "descriptive_only"
+          },
+          "removed_evidence": "esm1b",
+          "source_coverage_before_removal": {
+            "eligible_missense_count": 131,
+            "missing_count": 49,
+            "observed_count": 82,
+            "observed_fraction": 0.6259541984732825
+          },
+          "transition_counts": {
+            "abstain->abstain": 2372,
+            "data_deficient->data_deficient": 131
+          }
+        },
+        "drop_plddt": {
+          "bucket_counts": {
+            "abstain": 2372,
+            "data_deficient": 131,
+            "destabilizing_driver": 0,
+            "functional_driver": 0,
+            "unconfirmed": 0
+          },
+          "changed_from_full_count": 0,
+          "changed_from_full_fraction": 0.0,
+          "confirmed_count": 0,
+          "estimability": {
+            "non_estimable": false,
+            "reason": "The source-removal transition is measurable, but the full-evidence arm confirms zero candidates; confirmed-set retention is descriptive only.",
+            "status": "descriptive_only"
+          },
+          "removed_evidence": "plddt",
+          "source_coverage_before_removal": {
+            "eligible_missense_count": 131,
+            "missing_count": 46,
+            "observed_count": 85,
+            "observed_fraction": 0.648854961832061
+          },
+          "transition_counts": {
+            "abstain->abstain": 2372,
+            "data_deficient->data_deficient": 131
+          }
+        },
+        "full_evidence": {
+          "bucket_counts": {
+            "abstain": 2372,
+            "data_deficient": 131,
+            "destabilizing_driver": 0,
+            "functional_driver": 0,
+            "unconfirmed": 0
+          },
+          "changed_from_full_count": 0,
+          "changed_from_full_fraction": 0.0,
+          "confirmed_count": 0,
+          "estimability": {
+            "non_estimable": false,
+            "reason": "Frozen full-evidence validator reference.",
+            "status": "reference_arm"
+          },
+          "removed_evidence": null,
+          "source_coverage_before_removal": null,
+          "transition_counts": {
+            "abstain->abstain": 2372,
+            "data_deficient->data_deficient": 131
+          }
+        }
+      }
+    },
+    "validator_confirmed_gene_set": {
+      "confirmed_gene_count": 0,
+      "reason": "Validator has no scientifically complete confirmed-gene set",
+      "source": "validator",
+      "status": "non_estimable",
+      "value": {
+        "abstain": 2372,
+        "data_deficient": 131,
+        "destabilizing_driver": 0,
+        "functional_driver": 0,
+        "unconfirmed": 0
+      }
+    },
+    "variant_auroc": {
+      "reason": "ClinVar and DMS validation report is absent",
+      "source": "external_validator",
+      "status": "missing"
+    }
+  },
+  "scientific_rule": "Missing, endpoint-mismatched, non-finite, or explicitly blocked values remain non-estimable and are never converted to zero.",
+  "status": "completed_with_blockers"
+}

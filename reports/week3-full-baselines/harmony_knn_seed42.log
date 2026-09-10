@@ -1,0 +1,5 @@
+2026-09-05 08:23:09,274 - harmonypy - INFO - Computing initial centroids with sklearn.KMeans...
+2026-09-05 08:23:09,629 - harmonypy - INFO - sklearn.KMeans initialization complete.
+2026-09-05 08:23:09,640 - harmonypy - INFO - Iteration 1 of 10
+2026-09-05 08:23:09,936 - harmonypy - INFO - Iteration 2 of 10
+2026-09-05 08:23:10,214 - harmonypy - INFO - Converged after 2 iterations

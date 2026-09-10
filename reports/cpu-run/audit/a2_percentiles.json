@@ -1,0 +1,30 @@
+{
+  "old32": {
+    "n_genes": 32,
+    "macro_f1_mean": 0.46137915494697074,
+    "percentile_vs_n100_null": 1.0,
+    "draws_at_or_above": 99,
+    "empirical_p_add_one": 0.9900990099009901
+  },
+  "top32": {
+    "n_genes": 32,
+    "macro_f1_mean": 0.4134086214689507,
+    "percentile_vs_n100_null": 0.0,
+    "draws_at_or_above": 100,
+    "empirical_p_add_one": 1.0
+  },
+  "random32": {
+    "n_genes": 32,
+    "macro_f1_mean": 0.35967668277572823,
+    "percentile_vs_n100_null": 0.0,
+    "draws_at_or_above": 100,
+    "empirical_p_add_one": 1.0
+  },
+  "null_reference": {
+    "n_draws": 100,
+    "mean": 0.5616231435284572,
+    "sd": 0.04024388208421152,
+    "min": 0.43823213628575214,
+    "max": 0.6277083718600351
+  }
+}

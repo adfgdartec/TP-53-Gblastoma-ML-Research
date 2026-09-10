@@ -1,0 +1,21 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: reports/cpu-run/audit/r0_ranking/manifest.json
+
+WHAT HAPPENED
+- The job finished and saved its result.
+
+WHY
+- The JSON file did not give a special reason.
+
+WHAT IS IMPORTANT
+- Runs that finished: 1
+- Runs that stopped: 0
+- Seeds: [17]
+- Backbones selected: ['scGPT']
+- Scope decision: Measured scGPT matrix estimate 5835270.325s exceeds budget 86400.000s
+
+WHAT IS CONCERNING
+- No blocking problem was recorded in this file.
+
+NEXT ACTIONS
+- Check the saved files, then continue to the next planned step.

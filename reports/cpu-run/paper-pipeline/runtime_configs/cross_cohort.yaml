@@ -1,0 +1,9 @@
+tcga_path: data/import_20260820/TP53 Dataset(preprocessed)/pilot/tcga_pilot_subsample.h5ad
+full_cohort_path: data/import_20260820/TP53 Dataset(preprocessed)/processed/analysis_ready_combined.h5ad
+verdicts_path: /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/cross_cohort_verdicts.csv
+grn_train_prior_path: data/import_20260820/TP53 Dataset(preprocessed)/prior/grn_pilot_train_prior.csv
+grn_holdout_path: data/import_20260820/TP53 Dataset(preprocessed)/prior/grn_pilot_adit_holdout_check.csv
+seeds:
+- 17
+- 42
+- 101

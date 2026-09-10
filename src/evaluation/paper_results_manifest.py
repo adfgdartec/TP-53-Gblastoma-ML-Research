@@ -326,6 +326,19 @@ def build_paper_results_manifest(
     artifacts: dict[str, Any] = {}
     for name, path in sources.items():
         loaded[name], artifacts[name] = _load(path)
+    week3 = loaded.get("week3")
+    week3_path = sources.get("week3")
+    if isinstance(week3, dict) and week3_path is not None:
+        # Manifests written before run_matrix accumulated across --ablation
+        # calls list only the last invocation's arms. The per-run records next
+        # to the manifest are the authoritative count of what actually ran.
+        # Imported here, not at module scope: experiments.week3 imports
+        # evaluation.reporting, so a top-level import would close a cycle.
+        from experiments.week3 import completed_run_records
+
+        records = completed_run_records(Path(week3_path).parent)
+        if len(records) > len(week3.get("runs") or []):
+            week3["runs"] = records
 
     cross = loaded.get("cross_cohort")
     significance = loaded.get("significance")

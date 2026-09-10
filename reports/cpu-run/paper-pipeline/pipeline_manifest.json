@@ -1,0 +1,300 @@
+{
+  "compute_device": "cuda",
+  "compute_session": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/gpu",
+  "finished_utc": "2026-09-06T03:38:45.683361+00:00",
+  "gpu_memory_gb": 40,
+  "paper_results": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/paper_results.json",
+  "protein_evidence_discovery": {
+    "blockers": [],
+    "selected": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/data/external/protein_evidence.production.csv"
+  },
+  "scientific_blockers": [],
+  "session": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline",
+  "stages": {
+    "cohort_characteristics": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/build_table_cohort.py",
+        "--output-txt",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cohort_characteristics/cohort_characteristics.txt",
+        "--output-tex",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cohort_characteristics/cohort_characteristics.tex",
+        "--output-json",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cohort_characteristics/manifest.json"
+      ],
+      "finished_utc": "2026-09-06T03:37:58.192389+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:37:45.974599+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/cohort_characteristics.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/cohort_characteristics.stdout.txt"
+    },
+    "cross_cohort": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/run_cross_cohort.py",
+        "--config",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/runtime_configs/cross_cohort.yaml",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort"
+      ],
+      "finished_utc": "2026-09-06T03:38:41.243009+00:00",
+      "returncode": 2,
+      "started_utc": "2026-09-06T03:38:30.480153+00:00",
+      "status": "completed_with_blockers",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/cross_cohort.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/cross_cohort.stdout.txt"
+    },
+    "cross_cohort_significance": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/run_cross_cohort_significance.py",
+        "--runs",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/runs.jsonl",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/significance.json"
+      ],
+      "finished_utc": "2026-09-06T03:38:45.252623+00:00",
+      "returncode": 2,
+      "started_utc": "2026-09-06T03:38:44.930426+00:00",
+      "status": "completed_with_blockers",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/cross_cohort_significance.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/cross_cohort_significance.stdout.txt"
+    },
+    "cross_cohort_verdicts": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/build_cross_cohort_verdicts.py",
+        "--stage34-report",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/results.json",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/cross_cohort_verdicts.csv"
+      ],
+      "finished_utc": "2026-09-06T03:38:30.477459+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:38:30.429599+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/cross_cohort_verdicts.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/cross_cohort_verdicts.stdout.txt"
+    },
+    "donor_batch_audit": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/run_full_donor_batch_audit.py",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/donor_batch_audit"
+      ],
+      "finished_utc": "2026-09-06T03:38:11.949981+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:37:58.194066+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/donor_batch_audit.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/donor_batch_audit.stdout.txt"
+    },
+    "external_validator": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/run_external_validator_metrics.py",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/external_validator",
+        "--search-root",
+        "data",
+        "--clinvar",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/data/external/clinvar/variant_summary.txt.gz",
+        "--dms",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/data/external/dms/urn_mavedb_00000068-c-1_scores.csv"
+      ],
+      "finished_utc": "2026-09-06T03:38:44.926602+00:00",
+      "returncode": 1,
+      "started_utc": "2026-09-06T03:38:41.245578+00:00",
+      "status": "failed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/external_validator.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/external_validator.stdout.txt"
+    },
+    "extract_tcga_sources": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/extract_tcga_sources.py",
+        "--archive-root",
+        "data",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/raw_tcga"
+      ],
+      "finished_utc": "2026-09-06T03:38:13.304343+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:38:11.951364+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/extract_tcga_sources.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/extract_tcga_sources.stdout.txt"
+    },
+    "mutation_join": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/build_tcga_pilot_mutation_join.py",
+        "--mutations",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/raw_tcga/data_mutations.txt",
+        "--cna",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/raw_tcga/data_cna.txt",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/patient_gene_mutation_join.csv"
+      ],
+      "finished_utc": "2026-09-06T03:38:24.184496+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:38:13.306469+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/mutation_join.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/mutation_join.stdout.txt"
+    },
+    "mutation_join_coverage": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/audit_mutation_join_coverage.py",
+        "--join",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/patient_gene_mutation_join.csv",
+        "--candidates",
+        "data/pilot/internal_candidate_universe.jsonl",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/mutation_join_coverage.json"
+      ],
+      "finished_utc": "2026-09-06T03:38:25.219463+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:38:24.188967+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/mutation_join_coverage.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/mutation_join_coverage.stdout.txt"
+    },
+    "paper_results_manifest": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/build_paper_results_manifest.py",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/paper_results.json",
+        "--week3",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/week3_experiments/manifest.json",
+        "--cross-cohort",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/results.json",
+        "--significance",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cross_cohort/significance.json",
+        "--validator",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/results.json",
+        "--validator-ablations",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/evidence_ablations.json",
+        "--external-validator",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/external_validator/results.json",
+        "--cohort-characteristics",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/cohort_characteristics/manifest.json"
+      ],
+      "finished_utc": "2026-09-06T03:38:45.681414+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:38:45.257680+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/paper_results_manifest.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/paper_results_manifest.stdout.txt"
+    },
+    "stage34_inputs": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/build_stage34_inputs_from_combined_data.py",
+        "--mutations",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/patient_gene_mutation_join.csv",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/records.jsonl",
+        "--protein-evidence",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/data/external/protein_evidence.production.csv"
+      ],
+      "finished_utc": "2026-09-06T03:38:27.718950+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:38:25.222330+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/stage34_inputs.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/stage34_inputs.stdout.txt"
+    },
+    "stage34_validator": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/run_stage34_validation.py",
+        "--records",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/records.jsonl",
+        "--candidates",
+        "data/pilot/internal_candidate_universe.jsonl",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/results.json"
+      ],
+      "finished_utc": "2026-09-06T03:38:27.858182+00:00",
+      "returncode": 2,
+      "started_utc": "2026-09-06T03:38:27.721796+00:00",
+      "status": "completed_with_blockers",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/stage34_validator.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/stage34_validator.stdout.txt"
+    },
+    "validator_coverage": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "run_coverage_audit.py",
+        "--stage34-report",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/results.json",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/coverage.json"
+      ],
+      "finished_utc": "2026-09-06T03:38:28.128654+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:38:28.086446+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/validator_coverage.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/validator_coverage.stdout.txt"
+    },
+    "validator_evidence_ablations": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/run_validator_evidence_ablations.py",
+        "--records",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/records.jsonl",
+        "--candidates",
+        "data/pilot/internal_candidate_universe.jsonl",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/evidence_ablations.json"
+      ],
+      "finished_utc": "2026-09-06T03:38:28.084169+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:38:27.910811+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/validator_evidence_ablations.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/validator_evidence_ablations.stdout.txt"
+    },
+    "week3_evaluation": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/evaluate_week3_matrix.py",
+        "--week3-dir",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/week3_experiments",
+        "--splits",
+        "splits/combined_full_cohort_neftel_patient_splits.json",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/week3_evaluation"
+      ],
+      "finished_utc": "2026-09-06T03:38:30.428408+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:38:28.130468+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/week3_evaluation.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/week3_evaluation.stdout.txt"
+    },
+    "week3_validator_outcomes": {
+      "command": [
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/bin/python",
+        "scripts/build_week3_validator_outcomes.py",
+        "--stage34-report",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/results.json",
+        "--output",
+        "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/week3_validator_outcomes.jsonl"
+      ],
+      "finished_utc": "2026-09-06T03:38:27.908954+00:00",
+      "returncode": 0,
+      "started_utc": "2026-09-06T03:38:27.860039+00:00",
+      "status": "completed",
+      "stderr_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/week3_validator_outcomes.stderr.txt",
+      "stdout_log": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/logs/week3_validator_outcomes.stdout.txt"
+    }
+  },
+  "status": "failed"
+}

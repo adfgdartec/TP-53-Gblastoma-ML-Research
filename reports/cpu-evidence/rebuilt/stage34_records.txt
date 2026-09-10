@@ -1,0 +1,17 @@
+PLAIN-ENGLISH EXPLANATION
+JSON file: reports/cpu-evidence/rebuilt/stage34_records.jsonl
+
+WHAT HAPPENED
+- The job finished and saved its result.
+
+WHY
+- Candidate-aligned Stage 3 records built from the raw TCGA-derived join. Protein scores are deliberately null when not supplied.
+
+WHAT IS IMPORTANT
+- The JSON file is the exact machine-readable record.
+
+WHAT IS CONCERNING
+- Candidate-aligned Stage 3 records built from the raw TCGA-derived join. Protein scores are deliberately null when not supplied.
+
+NEXT ACTIONS
+- Add AlphaFold pLDDT and independent protein-effect evidence, then rerun Stage 3/4.

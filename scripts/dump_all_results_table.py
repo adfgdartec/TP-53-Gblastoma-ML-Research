@@ -13,6 +13,8 @@ import json
 from pathlib import Path
 from typing import Any
 
+from experiments.week3 import completed_run_records
+
 Row = dict[str, Any]
 
 
@@ -70,20 +72,11 @@ def reproduction_table(root: Path, compare: Path) -> str:
     """Compare the same run ids across two independent output roots."""
 
     def completed(path: Path) -> dict[str, Any]:
-        # Read the per-run records, not just the manifest: invoking the runner
-        # with --ablation rewrites manifest.json with only that invocation's
-        # runs, so a manifest can under-report arms whose artifacts are present.
-        experiments = path / "week3_experiments"
-        runs: dict[str, Any] = {}
-        manifest = _load(experiments / "manifest.json") or {}
-        for run in manifest.get("runs", []):
-            if isinstance(run, dict) and run.get("status") == "completed":
-                runs[str(run["run_id"])] = run
-        for record_path in sorted(experiments.glob("*/run.json")):
-            record = _load(record_path)
-            if isinstance(record, dict) and record.get("status") == "completed":
-                runs.setdefault(str(record["run_id"]), record)
-        return runs
+        # Per-run records, not just the manifest: manifests written before the
+        # accumulate fix under-report arms whose artifacts are present.
+        return {
+            str(run["run_id"]): run for run in completed_run_records(path / "week3_experiments")
+        }
 
     left, right = completed(compare), completed(root)
     rows: list[list[Any]] = []
@@ -127,12 +120,37 @@ def build(root: Path, extra: dict[str, Path]) -> str:
     evaluation = _load(root / "week3_evaluation" / "summary.json") or {}
     summary = _load(root / "summary" / "summary.json") or {}
     control = _load(root / "size_matched_control" / "size_matched_control.json") or {}
-    ablations = _load(root / "validator_evidence_ablations.json") or {}
-    cross = _load(root / "cross_cohort_pilot" / "results.json") or {}
-    cross_runs = _rows(root / "cross_cohort_pilot" / "runs.jsonl")
-    significance = _load(root / "cross_cohort_pilot" / "significance.json") or {}
+
+    # The pilot tree and the full pipeline tree name these differently. Try the
+    # pilot layout first, then the pipeline's, so one root reads either way.
+    def _either(*candidates: Path) -> dict[str, Any]:
+        for candidate in candidates:
+            value = _load(candidate)
+            if isinstance(value, dict) and value:
+                return value
+        return {}
+
+    pipeline = root / "paper-pipeline"
+    ablations = _either(
+        root / "validator_evidence_ablations.json",
+        pipeline / "stage34" / "evidence_ablations.json",
+    )
+    cross = _either(
+        root / "cross_cohort_pilot" / "results.json",
+        pipeline / "cross_cohort" / "results.json",
+    )
+    cross_runs = _rows(root / "cross_cohort_pilot" / "runs.jsonl") or _rows(
+        pipeline / "cross_cohort" / "runs.jsonl"
+    )
+    significance = _either(
+        root / "cross_cohort_pilot" / "significance.json",
+        pipeline / "cross_cohort" / "significance.json",
+    )
     paper = _load(root / "paper_results.json") or {}
-    donor = _load(root / "donor_batch_audit" / "donor_batch_audit.json") or {}
+    donor = _either(
+        root / "donor_batch_audit" / "donor_batch_audit.json",
+        pipeline / "donor_batch_audit" / "donor_batch_audit.json",
+    )
     benchmark = _load(root / "cpu" / "scgpt_benchmark.json") or {}
     projection = _load(root / "cpu" / "runtime_projection.json") or {}
     gate = _load(extra["gate"]) or {}
@@ -147,7 +165,11 @@ def build(root: Path, extra: dict[str, Path]) -> str:
     out.append("")
 
     # --- provenance -----------------------------------------------------
-    runs = [row for row in manifest.get("runs", []) if isinstance(row, dict)]
+    # A manifest written before run_matrix accumulated across --ablation calls
+    # lists only the last invocation's arms, so read the per-run records too.
+    runs = completed_run_records(root / "week3_experiments") or [
+        row for row in manifest.get("runs", []) if isinstance(row, dict)
+    ]
     provenance = (runs[0].get("provenance", {}) if runs else {}) or {}
     out.append(
         table(
@@ -162,8 +184,8 @@ def build(root: Path, extra: dict[str, Path]) -> str:
                 ["vocabulary_sha256", provenance.get("vocabulary_sha256")],
                 ["backbones", (manifest.get("backbone_scope") or {}).get("backbones")],
                 ["backbone_reason", (manifest.get("backbone_scope") or {}).get("reason")],
-                ["completed_runs", manifest.get("completed_runs")],
-                ["blocked_runs", manifest.get("blocked_runs")],
+                ["completed_runs", sum(row.get("status") == "completed" for row in runs)],
+                ["blocked_runs", sum(row.get("status") != "completed" for row in runs)],
                 [
                     "benchmark_cells_per_second",
                     (benchmark.get("timing") or {}).get("cells_per_second"),

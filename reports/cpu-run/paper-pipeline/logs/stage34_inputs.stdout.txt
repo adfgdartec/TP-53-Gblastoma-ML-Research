@@ -1,0 +1,11 @@
+{
+  "candidate_count": 2503,
+  "candidates_sha256": "7cc2d50fdeb681637901844cbed23eb83f0f4d66ad853c5d2f6bbb8c87835866",
+  "mutation_join_sha256": "2c5eff612a9801324b4414896b51b905e210668cb415a6febf283030aabd53d0",
+  "output": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/paper-pipeline/stage34/records.jsonl",
+  "pooled_candidate_count": 0,
+  "primary_candidate_count": 2503,
+  "protein_evidence_rows": 86,
+  "protein_evidence_sha256": "0fd27a4f176fe79d4c9ceafd956421f56d9c305111fe7c38f245b801662ade5a",
+  "status": "completed"
+}

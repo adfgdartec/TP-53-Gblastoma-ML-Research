@@ -1,0 +1,20 @@
+{
+  "archive": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run/snapshots/snapshot_20260906T035019Z_matrix-complete.tar.gz",
+  "archive_bytes": 28202340,
+  "files_archived": 235,
+  "has_benchmark": true,
+  "has_panel_decision": true,
+  "has_paper_results": false,
+  "has_results_table": false,
+  "has_week3_evaluation": false,
+  "includes_large_binaries": false,
+  "label": "matrix-complete",
+  "run_root": "/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/reports/cpu-run",
+  "runs": [],
+  "runs_blocked": 0,
+  "runs_completed": 0,
+  "runs_ranking": 0,
+  "snapshot_utc": "20260906T035019Z",
+  "status": "completed",
+  "uncompressed_bytes": 220006327
+}
