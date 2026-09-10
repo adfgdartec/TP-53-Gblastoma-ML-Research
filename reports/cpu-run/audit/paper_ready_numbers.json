@@ -5,7 +5,7 @@
     "rule": "every entry is COMPUTED (read from a named artifact) or PENDING (with reason). Nothing is ASSERTED. Two conversational figures were found wrong today and both are recorded as corrections rather than carried forward.",
     "audit_dir": "reports/cpu-run/audit",
     "changes_log": "reports/cpu-run/audit/CHANGES.md",
-    "regenerated_utc": "2026-09-10T20:42:49Z"
+    "regenerated_utc": "2026-09-10T22:37:46Z"
   },
   "CLAIM_1_HEADLINE": {
     "statement": "On identical data and an identical frozen threshold, the validator-confirmed gene set varies 2.6-fold across six defensible rules for choosing which variant represents a gene. That implementation choice is almost never reported.",
@@ -1158,8 +1158,65 @@
   },
   "P3_validator_ablation_rebuild": {
     "provenance": "COMPUTED",
-    "status": "survives",
+    "status": "survives as a sensitivity, NOT as a validator effect",
+    "source": "reports/cpu-run/audit/v2_matrix_result.json",
     "runs_completed": 12,
-    "source": "reports/cpu-run/audit/v2_matrix"
+    "value": {
+      "all_on": {
+        "mask_genes": 64,
+        "macro_f1_mean": 0.5124920861522728,
+        "macro_f1_sd": 0.006334365517331261
+      },
+      "grn_off": {
+        "mask_genes": 64,
+        "macro_f1_mean": 0.5175813730166959,
+        "macro_f1_sd": 0.0022500031857820156
+      },
+      "mc_dropout_off": {
+        "mask_genes": 64,
+        "macro_f1_mean": 0.5007345693626368,
+        "macro_f1_sd": 0.0
+      },
+      "validator_off": {
+        "mask_genes": 100,
+        "macro_f1_mean": 0.6287221812149655,
+        "macro_f1_sd": 0.0031758763993255516
+      }
+    },
+    "validator_on_minus_off": {
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "differences": [
+        -0.11142168337672986,
+        -0.11008784254600623,
+        -0.1271807592653421
+      ],
+      "mean_difference": -0.11623009506269273,
+      "sd": 0.009506974687029322,
+      "mask_genes_a": 64,
+      "mask_genes_b": 100,
+      "size_matched": false
+    },
+    "panel_size_confound": {
+      "verdict": "NOT RESOLVED - the arms are still not size-matched",
+      "v2_sizes": {
+        "validator_on": 64,
+        "validator_off": 100
+      },
+      "v2_size_ratio": 1.562,
+      "original_sizes": {
+        "validator_on": 32,
+        "validator_off": 91
+      },
+      "original_size_ratio": 2.844,
+      "original_difference": -0.1843,
+      "v2_difference": -0.11623009506269273,
+      "reading": "the size gap narrowed from 2.844x to 1.562x and the apparent validator penalty shrank from -0.1843 to -0.1162. Two points are not a trend and no extrapolation to a matched panel is made here, but the direction is what a size artifact predicts and it is not what a genuine validator penalty of fixed magnitude would predict.",
+      "consequence": "the validator on-vs-off difference stays WITHDRAWN as a validator effect. Report the v2 matrix as a sensitivity showing the sign is reproducible under a different panel construction while the magnitude tracks the size gap. A size-matched arm was never run and remains future work."
+    },
+    "phrasing_guard": "do NOT report this as the validator's effect on classification. The arms are 64 vs 100 genes and therefore still confounded by panel size. Report it as a sensitivity: the sign reproduces under a different panel construction while the magnitude tracks the size gap."
   }
 }

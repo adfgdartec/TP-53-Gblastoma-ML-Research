@@ -26,6 +26,8 @@ while :; do
   sleep 300
 done
 
+say "extracting the v2 ablation matrix"
+$PY scripts/extract_v2_matrix_result.py >> "$LOG" 2>&1 || say "WARN v2 extract returned $?"
 say "regenerating paper numbers"
 $PY scripts/build_paper_numbers_final.py >> "$LOG" 2>&1 || say "WARN regeneration returned $?"
 say "regenerating ALL_RESULTS.txt"
@@ -40,6 +42,8 @@ say "writing PAPER_REWRITE_BRIEF.md"
 $PY scripts/write_paper_rewrite_brief.py >> "$LOG" 2>&1 || say "WARN rewrite brief returned $?"
 say "writing docs/PAPER_TEMPLATE_UNFINISHED_SECTIONS.md"
 $PY scripts/write_paper_section_templates.py >> "$LOG" 2>&1 || say "WARN section template returned $?"
+say "writing PAPER_HANDOFF_BUNDLE.txt"
+$PY scripts/build_paper_handoff_bundle.py >> "$LOG" 2>&1 || say "WARN handoff bundle returned $?"
 
 BR="audit/final-$(date -u +%Y%m%dT%H%M%SZ)"
 say "committing on $BR"

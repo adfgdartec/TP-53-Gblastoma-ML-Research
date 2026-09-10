@@ -1,6 +1,6 @@
 # Results changes — audit and correction of the Week 3/4 analysis
 
-Generated 2026-09-10 20:42 UTC · base commit `8436138aa472`
+Generated 2026-09-10 22:38 UTC · base commit `0d58326e1c03`
 
 Every number below is read from an artifact under `reports/cpu-run/audit/`. Anything
 not yet computed is marked pending rather than estimated. Full provenance:

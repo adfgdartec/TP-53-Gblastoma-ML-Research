@@ -182,22 +182,41 @@ def main() -> int:
                 "of 151 samples. No significance claimed, no correction applied."
             ),
         }
-    v2 = len(list((A / "v2_matrix").glob("*/run.json"))) if (A / "v2_matrix").is_dir() else 0
-    doc["P3_validator_ablation_rebuild"] = (
-        {
+    # P3's own artifact carries the arm means and the size-confound verdict.
+    v2r = L("v2_matrix_result.json")
+    if v2r:
+        conf = v2r["panel_size_confound"]
+        doc["P3_validator_ablation_rebuild"] = {
             "provenance": "COMPUTED",
-            "status": "survives",
-            "runs_completed": v2,
-            "source": str(A / "v2_matrix"),
+            "status": "survives as a sensitivity, NOT as a validator effect",
+            "source": str(A / "v2_matrix_result.json"),
+            "runs_completed": v2r["runs_completed"],
+            "value": {
+                arm: {
+                    "mask_genes": d["mask_genes"],
+                    "macro_f1_mean": d["macro_f1_mean"],
+                    "macro_f1_sd": d["macro_f1_sd"],
+                }
+                for arm, d in v2r["arms"].items()
+            },
+            "validator_on_minus_off": v2r["paired_differences"]["validator_on_minus_off"],
+            "panel_size_confound": conf,
+            "phrasing_guard": (
+                "do NOT report this as the validator's effect on classification. The arms are "
+                f"{conf['v2_sizes']['validator_on']} vs {conf['v2_sizes']['validator_off']} genes "
+                "and therefore still confounded by panel size. Report it as a sensitivity: the "
+                "sign reproduces under a different panel construction while the magnitude tracks "
+                "the size gap."
+            ),
         }
-        if v2 >= 12
-        else {
+    if not v2r:
+        v2 = len(list((A / "v2_matrix").glob("*/run.json"))) if (A / "v2_matrix").is_dir() else 0
+        doc["P3_validator_ablation_rebuild"] = {
             "provenance": "PENDING",
             "status": "pending",
-            "reason": f"{v2} of 12 runs complete; 100-gene panel (60 confirmed subsampled from 250 "
-            f"model-eligible + 40 variance filler), ~22h projected",
+            "reason": f"{v2} of 12 runs complete; run "
+            "scripts/extract_v2_matrix_result.py once all 12 are done",
         }
-    )
     doc["provenance"]["regenerated_utc"] = datetime.datetime.now(datetime.UTC).strftime(
         "%Y-%m-%dT%H:%M:%SZ"
     )

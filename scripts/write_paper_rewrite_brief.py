@@ -143,6 +143,53 @@ def main() -> int:
             )
         return rows
 
+    def p3_section() -> list[str]:
+        """The v2 ablation matrix, and why it is a sensitivity rather than a validator effect."""
+        v2 = load("v2_matrix_result.json")
+        if not v2:
+            return []
+        conf = v2["panel_size_confound"]
+        d = v2["paired_differences"]["validator_on_minus_off"]
+        out = [
+            "## Component ablations — a sensitivity, NOT a validator effect",
+            "",
+            f"A rebuilt {conf['v2_sizes']['validator_off']}-gene matrix, four arms x three seeds,",
+            f"{v2['runs_completed']} runs, all completed.",
+            "",
+            "| arm | mask genes | macro-F1 | sd |",
+            "|---|---|---|---|",
+        ]
+        for arm, a in v2["arms"].items():
+            out.append(
+                f"| {arm} | {a['mask_genes']} | {num(a['macro_f1_mean'])} | {num(a['macro_f1_sd'])} |"
+            )
+        out += [
+            "",
+            f"**The arms are not size-matched: {conf['v2_sizes']['validator_on']} vs "
+            f"{conf['v2_sizes']['validator_off']} genes.** This run was intended to remove the",
+            "panel-size confound that got the original validator difference withdrawn, and it did",
+            "not. Do not report it as the validator's effect on classification.",
+            "",
+            f"- size gap narrowed {num(conf['original_size_ratio'], 3)}x → "
+            f"{num(conf['v2_size_ratio'], 3)}x",
+            f"- apparent penalty shrank {num(conf['original_difference'])} → "
+            f"{num(conf['v2_difference'])}",
+            f"- paired per-seed differences {[round(x, 4) for x in d['differences']]}, "
+            f"sd {num(d['sd'])}",
+            "",
+            conf["reading"],
+            "",
+            f"**How to report it:** {conf['consequence']}",
+            "",
+            "Two incidental findings from the same matrix, both worth a sentence:",
+            "",
+            f"- `mc_dropout_off` has a seed sd of exactly {num(v2['incidental']['mc_dropout_off_sd'])}"
+            " — without dropout the path is fully deterministic, so the seed does not enter it.",
+            f"- {v2['incidental']['grn_effect']}.",
+            "",
+        ]
+        return out
+
     def gradient_paragraph() -> list[str]:
         """Describe what the three same-design nulls actually show, in rule order.
 
@@ -479,6 +526,7 @@ def main() -> int:
         "",
         "**How to write it:** " + (c6.get("honest_reading") or "not on disk"),
         "",
+        *p3_section(),
         "---",
         "",
         "## Results 7 — evidence coverage and the integrity audit",
