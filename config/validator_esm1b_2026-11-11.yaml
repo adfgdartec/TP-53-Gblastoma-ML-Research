@@ -1,0 +1,50 @@
+# Second validator score (ESM1b) for the 2026-11-11 mentor revision.
+# This file is NEW and independent: config/qc.yaml, config/validator.yaml and
+# config/validator_alphamissense.yaml (AlphaMissense, threshold 0.564) are untouched.
+schema_version: "1.0.0"
+score_name: "ESM1b variant log-likelihood ratio (LLR)"
+score_reference: "Brandes N, Goldman G, Wang CH, Ye CJ, Ntranos V. Genome-wide prediction of disease variant effects with a deep protein language model. Nat Genet 2023;55:1512-1522."
+source_file: "ALL_hum_isoforms_ESM1b_LLR.zip"
+local_path: "data/external/esm1b_2026-11-11/ALL_hum_isoforms_ESM1b_LLR.zip"
+member_pattern: "content/ALL_hum_isoforms_ESM1b_LLR/<UniProt accession>_LLR.csv"
+download_url: "https://huggingface.co/spaces/ntranoslab/esm_variants/resolve/main/ALL_hum_isoforms_ESM1b_LLR.zip"
+download_date_utc: "2026-11-11T05:57:08Z"
+sha256: "42b90ce74a007ce7147f8e4be4035fe7f11881215fecce0983441cc229207cd0"
+size_bytes: 1335361543
+sha256_cross_check: "Matches the x-linked-etag header (LFS SHA-256) returned by huggingface.co for this file."
+ancillary_files:
+  isoform_list.csv:
+    sha256: "f6e6a6b8b06191ca7947eb1a3e85a0f847a3bf15586177d57fdfc16d8ede0603"
+    size_bytes: 1333823
+    path: "data/external/esm1b_2026-11-11/isoform_list.csv"
+  README.md:
+    sha256: "0c981b205db25b6e112fb5826bc6120675f12324cec90e7de923558a0ed42181"
+    size_bytes: 248
+    path: "data/external/esm1b_2026-11-11/README.md"
+license:
+  data: "cc-by-nc-4.0"
+  data_source: "YAML front matter of README.md in the Hugging Face Space ntranoslab/esm_variants (license: cc-by-nc-4.0); Space metadata API cardData.license is also cc-by-nc-4.0. Non-commercial use only, attribution required."
+  data_url: "https://creativecommons.org/licenses/by-nc/4.0/"
+  code: "MIT License, Copyright (c) 2023 Nadav Brandes and Vasilis Ntranos (LICENSE of https://github.com/ntranoslab/esm-variants)"
+  code_url: "https://github.com/ntranoslab/esm-variants/blob/main/LICENSE"
+version:
+  huggingface_space: "ntranoslab/esm_variants"
+  huggingface_api_url: "https://huggingface.co/api/spaces/ntranoslab/esm_variants"
+  huggingface_commit_sha: "90e7e89167f7ba5ccce395855e3bc8dc258fa1f4"
+  huggingface_last_modified_utc: "2023-10-24T18:54:15.000Z"
+  note: "No separate version number is published; the Space commit SHA and date identify the file set."
+orientation:
+  raw_score: "LLR = log p(alt) - log p(ref); more negative is more damaging"
+  damaging_score: "-LLR"
+  rule_engine_comparison: "damaging_score >= threshold"
+threshold:
+  llr_damaging_at_or_below: -7.5
+  damaging_score_threshold: 7.5
+  source: "Brandes et al. 2023: LLR <= -7.5 is the published pathogenic call (also the original config/validator.yaml esm1b_cutoff -10.0 is NOT used here)."
+companion_threshold:
+  alphamissense_damaging_score_threshold: 0.564
+  note: "Read-only reference to the frozen AlphaMissense contract; not modified."
+change_log:
+  - date: "2026-11-11"
+    change: "initial configuration of ESM1b as a second validator score"
+    reason: "Mentor revision Part D: rerun the confirmation-rule analysis under an independent score. Threshold fixed from the source publication before any result was inspected; no value was tried and discarded."
