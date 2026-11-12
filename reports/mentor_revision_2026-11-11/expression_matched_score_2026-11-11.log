@@ -1,0 +1,336 @@
+pending=6207 (old cache 2401, new cache 0)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+2026-11-11T05:57:26Z scored 25/6207; 8.6s per panel aggregate; eta 14.84h
+2026-11-11T06:01:13Z scored 50/6207; 8.9s per panel aggregate; eta 15.16h
+2026-11-11T06:05:28Z scored 75/6207; 9.3s per panel aggregate; eta 15.86h
+2026-11-11T06:09:41Z scored 100/6207; 9.5s per panel aggregate; eta 16.13h
+2026-11-11T06:13:09Z scored 125/6207; 9.3s per panel aggregate; eta 15.67h
+2026-11-11T06:17:09Z scored 150/6207; 9.3s per panel aggregate; eta 15.69h
+2026-11-11T06:20:49Z scored 175/6207; 9.3s per panel aggregate; eta 15.50h
+2026-11-11T06:23:48Z scored 200/6207; 9.0s per panel aggregate; eta 15.00h
+2026-11-11T06:26:31Z scored 225/6207; 8.7s per panel aggregate; eta 14.48h
+2026-11-11T06:29:25Z scored 250/6207; 8.5s per panel aggregate; eta 14.13h
+2026-11-11T06:32:15Z scored 275/6207; 8.4s per panel aggregate; eta 13.81h
+2026-11-11T06:35:01Z scored 300/6207; 8.2s per panel aggregate; eta 13.52h
+2026-11-11T06:37:47Z scored 325/6207; 8.1s per panel aggregate; eta 13.26h
+2026-11-11T06:41:22Z scored 350/6207; 8.1s per panel aggregate; eta 13.23h
+2026-11-11T06:44:16Z scored 375/6207; 8.1s per panel aggregate; eta 13.04h
+2026-11-11T06:47:12Z scored 400/6207; 8.0s per panel aggregate; eta 12.87h
+2026-11-11T06:51:08Z scored 425/6207; 8.0s per panel aggregate; eta 12.93h
+2026-11-11T06:54:32Z scored 450/6207; 8.1s per panel aggregate; eta 12.88h
+2026-11-11T06:57:27Z scored 475/6207; 8.0s per panel aggregate; eta 12.74h
+2026-11-11T06:59:48Z scored 500/6207; 7.9s per panel aggregate; eta 12.49h
+2026-11-11T07:03:15Z scored 525/6207; 7.9s per panel aggregate; eta 12.47h
+2026-11-11T07:06:33Z scored 550/6207; 7.9s per panel aggregate; eta 12.42h
+2026-11-11T07:09:13Z scored 575/6207; 7.8s per panel aggregate; eta 12.26h
+2026-11-11T07:11:51Z scored 600/6207; 7.8s per panel aggregate; eta 12.11h
+2026-11-11T07:14:17Z scored 625/6207; 7.7s per panel aggregate; eta 11.93h
+2026-11-11T07:16:58Z scored 650/6207; 7.6s per panel aggregate; eta 11.81h
+2026-11-11T07:19:49Z scored 675/6207; 7.6s per panel aggregate; eta 11.71h
+2026-11-11T07:22:33Z scored 700/6207; 7.6s per panel aggregate; eta 11.60h
+2026-11-11T07:24:48Z scored 725/6207; 7.5s per panel aggregate; eta 11.43h
+2026-11-11T07:27:32Z scored 750/6207; 7.5s per panel aggregate; eta 11.33h
+2026-11-11T07:30:07Z scored 775/6207; 7.4s per panel aggregate; eta 11.21h
+2026-11-11T07:32:44Z scored 800/6207; 7.4s per panel aggregate; eta 11.11h
+2026-11-11T07:35:00Z scored 825/6207; 7.3s per panel aggregate; eta 10.97h
+2026-11-11T07:37:19Z scored 850/6207; 7.3s per panel aggregate; eta 10.84h
+2026-11-11T07:39:48Z scored 875/6207; 7.2s per panel aggregate; eta 10.73h
+2026-11-11T07:42:12Z scored 900/6207; 7.2s per panel aggregate; eta 10.62h
+2026-11-11T07:44:35Z scored 925/6207; 7.2s per panel aggregate; eta 10.51h
+2026-11-11T07:47:01Z scored 950/6207; 7.1s per panel aggregate; eta 10.41h
+2026-11-11T07:49:21Z scored 975/6207; 7.1s per panel aggregate; eta 10.31h
+2026-11-11T07:51:39Z scored 1000/6207; 7.1s per panel aggregate; eta 10.20h
+2026-11-11T07:54:24Z scored 1025/6207; 7.0s per panel aggregate; eta 10.14h
+2026-11-11T07:56:52Z scored 1050/6207; 7.0s per panel aggregate; eta 10.05h
+2026-11-11T07:59:28Z scored 1075/6207; 7.0s per panel aggregate; eta 9.97h
+2026-11-11T08:02:14Z scored 1100/6207; 7.0s per panel aggregate; eta 9.91h
+2026-11-11T08:04:33Z scored 1125/6207; 7.0s per panel aggregate; eta 9.82h
+2026-11-11T08:07:09Z scored 1150/6207; 6.9s per panel aggregate; eta 9.75h
+2026-11-11T08:09:43Z scored 1175/6207; 6.9s per panel aggregate; eta 9.68h
+2026-11-11T08:12:29Z scored 1200/6207; 6.9s per panel aggregate; eta 9.62h
+2026-11-11T08:14:42Z scored 1225/6207; 6.9s per panel aggregate; eta 9.53h
+2026-11-11T08:17:19Z scored 1250/6207; 6.9s per panel aggregate; eta 9.46h
+2026-11-11T08:19:57Z scored 1275/6207; 6.9s per panel aggregate; eta 9.40h
+2026-11-11T08:22:36Z scored 1300/6207; 6.9s per panel aggregate; eta 9.34h
+2026-11-11T08:25:22Z scored 1325/6207; 6.8s per panel aggregate; eta 9.29h
+2026-11-11T08:27:49Z scored 1350/6207; 6.8s per panel aggregate; eta 9.22h
+2026-11-11T08:30:25Z scored 1375/6207; 6.8s per panel aggregate; eta 9.15h
+2026-11-11T08:33:02Z scored 1400/6207; 6.8s per panel aggregate; eta 9.09h
+2026-11-11T08:35:38Z scored 1425/6207; 6.8s per panel aggregate; eta 9.03h
+2026-11-11T08:37:51Z scored 1450/6207; 6.8s per panel aggregate; eta 8.95h
+2026-11-11T08:40:12Z scored 1475/6207; 6.8s per panel aggregate; eta 8.88h
+2026-11-11T08:42:51Z scored 1500/6207; 6.7s per panel aggregate; eta 8.82h
+2026-11-11T08:45:31Z scored 1525/6207; 6.7s per panel aggregate; eta 8.77h
+2026-11-11T08:47:43Z scored 1550/6207; 6.7s per panel aggregate; eta 8.69h
+2026-11-11T08:50:00Z scored 1575/6207; 6.7s per panel aggregate; eta 8.62h
+2026-11-11T08:52:38Z scored 1600/6207; 6.7s per panel aggregate; eta 8.57h
+2026-11-11T08:55:23Z scored 1625/6207; 6.7s per panel aggregate; eta 8.52h
+2026-11-11T08:57:36Z scored 1650/6207; 6.7s per panel aggregate; eta 8.45h
+2026-11-11T09:00:14Z scored 1675/6207; 6.7s per panel aggregate; eta 8.39h
+2026-11-11T09:02:58Z scored 1700/6207; 6.7s per panel aggregate; eta 8.34h
+2026-11-11T09:05:41Z scored 1725/6207; 6.7s per panel aggregate; eta 8.30h
+2026-11-11T09:08:12Z scored 1750/6207; 6.7s per panel aggregate; eta 8.24h
+2026-11-11T09:10:40Z scored 1775/6207; 6.6s per panel aggregate; eta 8.18h
+2026-11-11T09:13:20Z scored 1800/6207; 6.6s per panel aggregate; eta 8.13h
+2026-11-11T09:16:04Z scored 1825/6207; 6.6s per panel aggregate; eta 8.08h
+2026-11-11T09:18:36Z scored 1850/6207; 6.6s per panel aggregate; eta 8.03h
+2026-11-11T09:21:04Z scored 1875/6207; 6.6s per panel aggregate; eta 7.97h
+2026-11-11T09:23:35Z scored 1900/6207; 6.6s per panel aggregate; eta 7.91h
+2026-11-11T09:26:11Z scored 1925/6207; 6.6s per panel aggregate; eta 7.86h
+2026-11-11T09:28:44Z scored 1950/6207; 6.6s per panel aggregate; eta 7.81h
+2026-11-11T09:31:04Z scored 1975/6207; 6.6s per panel aggregate; eta 7.75h
+2026-11-11T09:33:37Z scored 2000/6207; 6.6s per panel aggregate; eta 7.70h
+2026-11-11T09:36:10Z scored 2025/6207; 6.6s per panel aggregate; eta 7.64h
+2026-11-11T09:38:34Z scored 2050/6207; 6.6s per panel aggregate; eta 7.59h
+2026-11-11T09:41:08Z scored 2075/6207; 6.6s per panel aggregate; eta 7.53h
+2026-11-11T09:43:33Z scored 2100/6207; 6.6s per panel aggregate; eta 7.48h
+2026-11-11T09:46:00Z scored 2125/6207; 6.5s per panel aggregate; eta 7.42h
+2026-11-11T09:48:09Z scored 2150/6207; 6.5s per panel aggregate; eta 7.36h
+2026-11-11T09:50:41Z scored 2175/6207; 6.5s per panel aggregate; eta 7.31h
+2026-11-11T09:53:06Z scored 2200/6207; 6.5s per panel aggregate; eta 7.25h
+2026-11-11T09:55:34Z scored 2225/6207; 6.5s per panel aggregate; eta 7.20h
+2026-11-11T09:58:12Z scored 2250/6207; 6.5s per panel aggregate; eta 7.15h
+2026-11-11T10:00:41Z scored 2275/6207; 6.5s per panel aggregate; eta 7.10h
+2026-11-11T10:03:15Z scored 2300/6207; 6.5s per panel aggregate; eta 7.05h
+2026-11-11T10:05:51Z scored 2325/6207; 6.5s per panel aggregate; eta 7.01h
+2026-11-11T10:08:30Z scored 2350/6207; 6.5s per panel aggregate; eta 6.96h
+2026-11-11T10:10:59Z scored 2375/6207; 6.5s per panel aggregate; eta 6.91h
+2026-11-11T10:13:38Z scored 2400/6207; 6.5s per panel aggregate; eta 6.86h
+2026-11-11T10:16:08Z scored 2425/6207; 6.5s per panel aggregate; eta 6.81h
+2026-11-11T10:18:39Z scored 2450/6207; 6.5s per panel aggregate; eta 6.76h
+2026-11-11T10:21:01Z scored 2475/6207; 6.5s per panel aggregate; eta 6.71h
+2026-11-11T10:23:32Z scored 2500/6207; 6.5s per panel aggregate; eta 6.66h
+2026-11-11T10:26:14Z scored 2525/6207; 6.5s per panel aggregate; eta 6.61h
+2026-11-11T10:28:55Z scored 2550/6207; 6.5s per panel aggregate; eta 6.57h
+2026-11-11T10:31:29Z scored 2575/6207; 6.5s per panel aggregate; eta 6.52h
+2026-11-11T10:33:47Z scored 2600/6207; 6.5s per panel aggregate; eta 6.47h
+2026-11-11T10:36:14Z scored 2625/6207; 6.4s per panel aggregate; eta 6.42h
+2026-11-11T10:38:41Z scored 2650/6207; 6.4s per panel aggregate; eta 6.37h
+2026-11-11T10:41:03Z scored 2675/6207; 6.4s per panel aggregate; eta 6.31h
+2026-11-11T10:43:31Z scored 2700/6207; 6.4s per panel aggregate; eta 6.27h
+2026-11-11T10:46:05Z scored 2725/6207; 6.4s per panel aggregate; eta 6.22h
+2026-11-11T10:48:10Z scored 2750/6207; 6.4s per panel aggregate; eta 6.16h
+2026-11-11T10:50:29Z scored 2775/6207; 6.4s per panel aggregate; eta 6.11h
+2026-11-11T10:53:03Z scored 2800/6207; 6.4s per panel aggregate; eta 6.06h
+2026-11-11T10:55:45Z scored 2825/6207; 6.4s per panel aggregate; eta 6.02h
+2026-11-11T10:57:55Z scored 2850/6207; 6.4s per panel aggregate; eta 5.96h
+2026-11-11T11:00:34Z scored 2875/6207; 6.4s per panel aggregate; eta 5.92h
+2026-11-11T11:03:19Z scored 2900/6207; 6.4s per panel aggregate; eta 5.88h
+2026-11-11T11:05:59Z scored 2925/6207; 6.4s per panel aggregate; eta 5.83h
+2026-11-11T11:08:32Z scored 2950/6207; 6.4s per panel aggregate; eta 5.79h
+2026-11-11T11:10:55Z scored 2975/6207; 6.4s per panel aggregate; eta 5.74h
+2026-11-11T11:13:37Z scored 3000/6207; 6.4s per panel aggregate; eta 5.69h
+2026-11-11T11:16:16Z scored 3025/6207; 6.4s per panel aggregate; eta 5.65h
+2026-11-11T11:18:41Z scored 3050/6207; 6.4s per panel aggregate; eta 5.60h
+2026-11-11T11:21:09Z scored 3075/6207; 6.4s per panel aggregate; eta 5.55h
+2026-11-11T11:23:41Z scored 3100/6207; 6.4s per panel aggregate; eta 5.51h
+2026-11-11T11:26:12Z scored 3125/6207; 6.4s per panel aggregate; eta 5.46h
+2026-11-11T11:28:43Z scored 3150/6207; 6.4s per panel aggregate; eta 5.41h
+2026-11-11T11:30:58Z scored 3175/6207; 6.4s per panel aggregate; eta 5.36h
+2026-11-11T11:33:33Z scored 3200/6207; 6.4s per panel aggregate; eta 5.32h
+2026-11-11T11:36:02Z scored 3225/6207; 6.4s per panel aggregate; eta 5.27h
+2026-11-11T11:38:28Z scored 3250/6207; 6.4s per panel aggregate; eta 5.22h
+2026-11-11T11:40:56Z scored 3275/6207; 6.4s per panel aggregate; eta 5.18h
+2026-11-11T11:43:18Z scored 3300/6207; 6.3s per panel aggregate; eta 5.13h
+2026-11-11T11:45:45Z scored 3325/6207; 6.3s per panel aggregate; eta 5.08h
+2026-11-11T11:47:57Z scored 3350/6207; 6.3s per panel aggregate; eta 5.03h
+2026-11-11T11:50:32Z scored 3375/6207; 6.3s per panel aggregate; eta 4.98h
+2026-11-11T11:52:45Z scored 3400/6207; 6.3s per panel aggregate; eta 4.93h
+2026-11-11T11:55:17Z scored 3425/6207; 6.3s per panel aggregate; eta 4.89h
+2026-11-11T11:57:54Z scored 3450/6207; 6.3s per panel aggregate; eta 4.85h
+2026-11-11T12:00:29Z scored 3475/6207; 6.3s per panel aggregate; eta 4.80h
+2026-11-11T12:02:54Z scored 3500/6207; 6.3s per panel aggregate; eta 4.75h
+2026-11-11T12:05:35Z scored 3525/6207; 6.3s per panel aggregate; eta 4.71h
+2026-11-11T12:08:14Z scored 3550/6207; 6.3s per panel aggregate; eta 4.67h
+2026-11-11T12:10:51Z scored 3575/6207; 6.3s per panel aggregate; eta 4.62h
+2026-11-11T12:13:29Z scored 3600/6207; 6.3s per panel aggregate; eta 4.58h
+2026-11-11T12:15:42Z scored 3625/6207; 6.3s per panel aggregate; eta 4.53h
+2026-11-11T12:18:06Z scored 3650/6207; 6.3s per panel aggregate; eta 4.48h
+2026-11-11T12:20:29Z scored 3675/6207; 6.3s per panel aggregate; eta 4.44h
+2026-11-11T12:22:41Z scored 3700/6207; 6.3s per panel aggregate; eta 4.39h
+2026-11-11T12:24:54Z scored 3725/6207; 6.3s per panel aggregate; eta 4.34h
+2026-11-11T12:27:19Z scored 3750/6207; 6.3s per panel aggregate; eta 4.29h
+2026-11-11T12:29:39Z scored 3775/6207; 6.3s per panel aggregate; eta 4.25h
+2026-11-11T12:31:51Z scored 3800/6207; 6.3s per panel aggregate; eta 4.20h
+2026-11-11T12:33:59Z scored 3825/6207; 6.3s per panel aggregate; eta 4.15h
+2026-11-11T12:36:21Z scored 3850/6207; 6.3s per panel aggregate; eta 4.10h
+2026-11-11T12:38:28Z scored 3875/6207; 6.3s per panel aggregate; eta 4.06h
+2026-11-11T12:40:52Z scored 3900/6207; 6.3s per panel aggregate; eta 4.01h
+2026-11-11T12:43:05Z scored 3925/6207; 6.3s per panel aggregate; eta 3.96h
+2026-11-11T12:45:15Z scored 3950/6207; 6.2s per panel aggregate; eta 3.92h
+2026-11-11T12:47:34Z scored 3975/6207; 6.2s per panel aggregate; eta 3.87h
+2026-11-11T12:49:47Z scored 4000/6207; 6.2s per panel aggregate; eta 3.82h
+2026-11-11T12:52:12Z scored 4025/6207; 6.2s per panel aggregate; eta 3.78h
+2026-11-11T12:54:33Z scored 4050/6207; 6.2s per panel aggregate; eta 3.73h
+2026-11-11T12:56:52Z scored 4075/6207; 6.2s per panel aggregate; eta 3.69h
+2026-11-11T12:59:06Z scored 4100/6207; 6.2s per panel aggregate; eta 3.64h
+2026-11-11T13:01:28Z scored 4125/6207; 6.2s per panel aggregate; eta 3.59h
+2026-11-11T13:03:47Z scored 4150/6207; 6.2s per panel aggregate; eta 3.55h
+2026-11-11T13:06:18Z scored 4175/6207; 6.2s per panel aggregate; eta 3.51h
+2026-11-11T13:08:23Z scored 4200/6207; 6.2s per panel aggregate; eta 3.46h
+2026-11-11T13:10:49Z scored 4225/6207; 6.2s per panel aggregate; eta 3.41h
+2026-11-11T13:13:14Z scored 4250/6207; 6.2s per panel aggregate; eta 3.37h
+2026-11-11T13:15:22Z scored 4275/6207; 6.2s per panel aggregate; eta 3.32h
+2026-11-11T13:17:34Z scored 4300/6207; 6.2s per panel aggregate; eta 3.28h
+2026-11-11T13:19:55Z scored 4325/6207; 6.2s per panel aggregate; eta 3.23h
+2026-11-11T13:22:20Z scored 4350/6207; 6.2s per panel aggregate; eta 3.19h
+2026-11-11T13:24:34Z scored 4375/6207; 6.2s per panel aggregate; eta 3.14h
+2026-11-11T13:26:44Z scored 4400/6207; 6.2s per panel aggregate; eta 3.10h
+2026-11-11T13:29:02Z scored 4425/6207; 6.2s per panel aggregate; eta 3.05h
+2026-11-11T13:31:17Z scored 4450/6207; 6.2s per panel aggregate; eta 3.01h
+2026-11-11T13:33:30Z scored 4475/6207; 6.2s per panel aggregate; eta 2.96h
+2026-11-11T13:35:46Z scored 4500/6207; 6.2s per panel aggregate; eta 2.92h
+2026-11-11T13:38:05Z scored 4525/6207; 6.2s per panel aggregate; eta 2.87h
+2026-11-11T13:40:21Z scored 4550/6207; 6.1s per panel aggregate; eta 2.83h
+2026-11-11T13:43:09Z scored 4575/6207; 6.1s per panel aggregate; eta 2.79h
+2026-11-11T13:57:35Z scored 4600/6207; 6.1s per panel aggregate; eta 2.74h
+2026-11-11T14:05:07Z scored 4625/6207; 6.2s per panel aggregate; eta 2.70h
+2026-11-11T14:13:34Z scored 4650/6207; 6.2s per panel aggregate; eta 2.66h
+2026-11-11T14:17:57Z scored 4675/6207; 6.2s per panel aggregate; eta 2.62h
+2026-11-11T14:23:45Z scored 4700/6207; 6.2s per panel aggregate; eta 2.58h
+2026-11-11T14:53:40Z scored 4725/6207; 6.2s per panel aggregate; eta 2.54h
+2026-11-11T15:31:29Z scored 4750/6207; 6.2s per panel aggregate; eta 2.50h
+2026-11-11T16:15:42Z scored 4775/6207; 6.2s per panel aggregate; eta 2.46h
+2026-11-11T17:04:39Z scored 4800/6207; 6.2s per panel aggregate; eta 2.42h
+2026-11-11T17:32:32Z scored 4825/6207; 6.2s per panel aggregate; eta 2.38h
+2026-11-11T18:17:04Z scored 4850/6207; 6.2s per panel aggregate; eta 2.34h
+2026-11-11T18:51:30Z scored 4875/6207; 6.2s per panel aggregate; eta 2.29h
+2026-11-11T19:36:15Z scored 4900/6207; 6.2s per panel aggregate; eta 2.25h
+2026-11-11T20:10:59Z scored 4925/6207; 6.2s per panel aggregate; eta 2.21h
+2026-11-11T20:28:25Z scored 4950/6207; 6.2s per panel aggregate; eta 2.17h
+2026-11-11T21:15:30Z scored 4975/6207; 6.2s per panel aggregate; eta 2.13h
+2026-11-11T21:52:58Z scored 5000/6207; 6.2s per panel aggregate; eta 2.08h
+2026-11-11T22:04:58Z scored 5025/6207; 6.2s per panel aggregate; eta 2.04h
+2026-11-11T22:17:37Z scored 5050/6207; 6.2s per panel aggregate; eta 2.00h
+2026-11-11T22:20:08Z scored 5075/6207; 6.2s per panel aggregate; eta 1.95h
+2026-11-11T22:23:03Z scored 5100/6207; 6.2s per panel aggregate; eta 1.91h
+2026-11-11T22:30:16Z scored 5125/6207; 6.2s per panel aggregate; eta 1.87h
+2026-11-11T22:42:26Z scored 5150/6207; 6.2s per panel aggregate; eta 1.82h
+2026-11-11T23:03:16Z scored 5175/6207; 6.2s per panel aggregate; eta 1.78h
+/Users/aditrajaram/.pyenv/versions/3.11.9/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
