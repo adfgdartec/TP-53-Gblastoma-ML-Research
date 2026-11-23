@@ -1,0 +1,402 @@
+{
+  "gene_sets": {
+    "961_universe": "genes with >= 1 AM-scored variant in each of GBM, LUAD, SKCM (961); for ESM1b this equals the 961 paired both-scored universe",
+    "full_scored_list": "every frozen-list gene with >= 1 scored variant in that cohort under that score's variant basis"
+  },
+  "inputs_read": {
+    "alphamissense_files_sha256_manifest": "5c08202afb1e8844464946ebe44f0d0fa363080d51d98fbb14ee1a90e18dadcb",
+    "alphamissense_per_gene_files_opened": 1095,
+    "files_matching_model_or_expression_markers": [],
+    "files_outside_repository_by_kind": {
+      "matplotlib cache": 1,
+      "operating system file": 2
+    },
+    "files_outside_repository_non_font": [
+      "/System/Library/CoreServices/SystemVersion.plist",
+      "/private/tmp/second_validator_matplotlib_2026-11-11/fontlist-v390.json",
+      "/usr/share/zoneinfo/UTC"
+    ],
+    "frozen_list_note": "reports/cpu-run/audit/vrs_metric.json is opened to read the frozen 1,082-gene list from feature_rows[*].gene; the file also stores model fields (models, held_out_predictions), which are not used",
+    "markers_checked": [
+      ".h5ad",
+      "artifacts/models",
+      "checkpoint",
+      ".pt",
+      ".ckpt",
+      ".safetensors",
+      "vocab.json",
+      "size_controlled",
+      "expression_matched",
+      "gene_expression_covariates",
+      "predictions",
+      "embeddings",
+      "neftel",
+      "runtime_week3"
+    ],
+    "method": "sys.addaudithook 'open' events for this process; Python code files and site-packages excluded",
+    "model_or_expression_input_read": false,
+    "non_alphamissense_files": [
+      "config/validator_esm1b_2026-11-11.yaml",
+      "data/external/cbioportal/luad_tcga_pan_can_atlas_2018/data_mutations.txt",
+      "data/external/cbioportal/skcm_tcga_pan_can_atlas_2018/data_mutations.txt",
+      "data/external/cbioportal_gbm/patient_gene_mutation_join.csv",
+      "data/external/clinvar_validator_eval.csv",
+      "data/external/dms_validator_eval.csv",
+      "data/external/esm1b_2026-11-11/ALL_hum_isoforms_ESM1b_LLR.zip",
+      "reports/cpu-run/audit/vrs_metric.json"
+    ],
+    "non_alphamissense_files_sha256": {
+      "config/validator_esm1b_2026-11-11.yaml": "bc2ea6f85eb1bf09ea9c0ad310969b38bb0ef0018ab8df008696128e136ad228",
+      "data/external/cbioportal/luad_tcga_pan_can_atlas_2018/data_mutations.txt": "a08847f9536886be6de4399caabf87202afacf19ee79f0500284020d58827079",
+      "data/external/cbioportal/skcm_tcga_pan_can_atlas_2018/data_mutations.txt": "00deb86dbab6686ac7abaf7b30172bb599e2c4ccaf9a2d4d60fb49e5864912ee",
+      "data/external/cbioportal_gbm/patient_gene_mutation_join.csv": "c9cb5a3c132f1d305525bb73c02fe64abf37ab3bc7eae07a5559e6d60ad77cd5",
+      "data/external/clinvar_validator_eval.csv": "bfd5ae284113442488f5567b6d7ae30fbfb7c62359f09ba7b4337f3fb839b745",
+      "data/external/dms_validator_eval.csv": "248e5c4901f3b232887efed126b006ee46ebbbd1ef7cfa7c68fcde1921bf62a9",
+      "data/external/esm1b_2026-11-11/ALL_hum_isoforms_ESM1b_LLR.zip": "42b90ce74a007ce7147f8e4be4035fe7f11881215fecce0983441cc229207cd0",
+      "reports/cpu-run/audit/vrs_metric.json": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20"
+    }
+  },
+  "provenance": {
+    "generated_utc": "2026-11-23T21:35:35Z",
+    "git_sha": "f62e1ed51583f6fb6d287a34cfd3e9820615e4e4",
+    "loader": "scripts/rule_data_2026-11-23.py",
+    "script": "scripts/run_straddle_table_2026-11-23.py"
+  },
+  "spearman_fold_vs_straddle_fraction_of_multi_variant": {
+    "961_universe/AlphaMissense": {
+      "cohorts": [
+        "GBM",
+        "LUAD",
+        "SKCM"
+      ],
+      "fold_R2_over_R3": [
+        2.7943262411347516,
+        9.191780821917808,
+        32.791666666666664
+      ],
+      "n": 3,
+      "spearman_rho": 1.0,
+      "straddle_fraction_of_multi_variant": [
+        0.4493783303730018,
+        0.7319461444308446,
+        0.8213132400430571
+      ]
+    },
+    "961_universe/ESM1b": {
+      "cohorts": [
+        "GBM",
+        "LUAD",
+        "SKCM"
+      ],
+      "fold_R2_over_R3": [
+        2.259259259259259,
+        6.073770491803279,
+        14.482758620689655
+      ],
+      "n": 3,
+      "spearman_rho": 1.0,
+      "straddle_fraction_of_multi_variant": [
+        0.5435168738898757,
+        0.7576499388004896,
+        0.8417653390742734
+      ]
+    },
+    "full_scored_list/AlphaMissense": {
+      "cohorts": [
+        "GBM",
+        "LUAD",
+        "SKCM"
+      ],
+      "fold_R2_over_R3": [
+        2.5857988165680474,
+        8.717948717948717,
+        28.0
+      ],
+      "n": 3,
+      "spearman_rho": 1.0,
+      "straddle_fraction_of_multi_variant": [
+        0.4511784511784512,
+        0.7288135593220338,
+        0.8075772681954138
+      ]
+    },
+    "full_scored_list/ESM1b": {
+      "cohorts": [
+        "GBM",
+        "LUAD",
+        "SKCM"
+      ],
+      "fold_R2_over_R3": [
+        2.0719178082191783,
+        5.9523809523809526,
+        13.205882352941176
+      ],
+      "n": 3,
+      "spearman_rho": 1.0,
+      "straddle_fraction_of_multi_variant": [
+        0.5269360269360269,
+        0.7554479418886199,
+        0.827517447657029
+      ]
+    }
+  },
+  "spearman_note": "n = 3 cohorts; values only, no p values",
+  "table": [
+    {
+      "R1": 248,
+      "R1_rule_dependent": 107,
+      "R1_rule_dependent_share": 0.4314516129032258,
+      "R2": 394,
+      "R3_core": 141,
+      "cohort": "GBM",
+      "fold_R2_over_R3": 2.7943262411347516,
+      "gene_set": "961_universe",
+      "implied_equals_R2_over_R3_exactly": true,
+      "implied_max_spread_R3_plus_straddle_over_R3": 2.7943262411347516,
+      "median_within_gene_range_multi_variant": 0.34429999999999994,
+      "multi_variant_genes": 563,
+      "multi_variant_share": 0.5858480749219563,
+      "score": "AlphaMissense",
+      "scored_genes": 961,
+      "straddle_fraction_of_R2": 0.6421319796954315,
+      "straddle_fraction_of_multi_variant": 0.4493783303730018,
+      "straddle_fraction_of_scored": 0.26326742976066597,
+      "straddling_genes": 253
+    },
+    {
+      "R1": 376,
+      "R1_rule_dependent": 133,
+      "R1_rule_dependent_share": 0.3537234042553192,
+      "R2": 549,
+      "R3_core": 243,
+      "cohort": "GBM",
+      "fold_R2_over_R3": 2.259259259259259,
+      "gene_set": "961_universe",
+      "implied_equals_R2_over_R3_exactly": true,
+      "implied_max_spread_R3_plus_straddle_over_R3": 2.259259259259259,
+      "median_within_gene_range_multi_variant": 4.054,
+      "multi_variant_genes": 563,
+      "multi_variant_share": 0.5858480749219563,
+      "score": "ESM1b",
+      "scored_genes": 961,
+      "straddle_fraction_of_R2": 0.5573770491803278,
+      "straddle_fraction_of_multi_variant": 0.5435168738898757,
+      "straddle_fraction_of_scored": 0.3184183142559833,
+      "straddling_genes": 306
+    },
+    {
+      "R1": 282,
+      "R1_rule_dependent": 113,
+      "R1_rule_dependent_share": 0.40070921985815605,
+      "R2": 437,
+      "R3_core": 169,
+      "cohort": "GBM",
+      "fold_R2_over_R3": 2.5857988165680474,
+      "gene_set": "full_scored_list",
+      "implied_equals_R2_over_R3_exactly": true,
+      "implied_max_spread_R3_plus_straddle_over_R3": 2.5857988165680474,
+      "median_within_gene_range_multi_variant": 0.34229999999999994,
+      "multi_variant_genes": 594,
+      "multi_variant_share": 0.5489833641404805,
+      "score": "AlphaMissense",
+      "scored_genes": 1082,
+      "straddle_fraction_of_R2": 0.6132723112128147,
+      "straddle_fraction_of_multi_variant": 0.4511784511784512,
+      "straddle_fraction_of_scored": 0.2476894639556377,
+      "straddling_genes": 268
+    },
+    {
+      "R1": 427,
+      "R1_rule_dependent": 135,
+      "R1_rule_dependent_share": 0.3161592505854801,
+      "R2": 605,
+      "R3_core": 292,
+      "cohort": "GBM",
+      "fold_R2_over_R3": 2.0719178082191783,
+      "gene_set": "full_scored_list",
+      "implied_equals_R2_over_R3_exactly": true,
+      "implied_max_spread_R3_plus_straddle_over_R3": 2.0719178082191783,
+      "median_within_gene_range_multi_variant": 3.8019999999999996,
+      "multi_variant_genes": 594,
+      "multi_variant_share": 0.5489833641404805,
+      "score": "ESM1b",
+      "scored_genes": 1082,
+      "straddle_fraction_of_R2": 0.5173553719008265,
+      "straddle_fraction_of_multi_variant": 0.5269360269360269,
+      "straddle_fraction_of_scored": 0.28927911275415896,
+      "straddling_genes": 313
+    },
+    {
+      "R1": 260,
+      "R1_rule_dependent": 187,
+      "R1_rule_dependent_share": 0.7192307692307692,
+      "R2": 671,
+      "R3_core": 73,
+      "cohort": "LUAD",
+      "fold_R2_over_R3": 9.191780821917808,
+      "gene_set": "961_universe",
+      "implied_equals_R2_over_R3_exactly": true,
+      "implied_max_spread_R3_plus_straddle_over_R3": 9.191780821917808,
+      "median_within_gene_range_multi_variant": 0.7216,
+      "multi_variant_genes": 817,
+      "multi_variant_share": 0.850156087408949,
+      "score": "AlphaMissense",
+      "scored_genes": 961,
+      "straddle_fraction_of_R2": 0.8912071535022354,
+      "straddle_fraction_of_multi_variant": 0.7319461444308446,
+      "straddle_fraction_of_scored": 0.6222684703433923,
+      "straddling_genes": 598
+    },
+    {
+      "R1": 349,
+      "R1_rule_dependent": 227,
+      "R1_rule_dependent_share": 0.6504297994269341,
+      "R2": 741,
+      "R3_core": 122,
+      "cohort": "LUAD",
+      "fold_R2_over_R3": 6.073770491803279,
+      "gene_set": "961_universe",
+      "implied_equals_R2_over_R3_exactly": true,
+      "implied_max_spread_R3_plus_straddle_over_R3": 6.073770491803279,
+      "median_within_gene_range_multi_variant": 7.624,
+      "multi_variant_genes": 817,
+      "multi_variant_share": 0.850156087408949,
+      "score": "ESM1b",
+      "scored_genes": 961,
+      "straddle_fraction_of_R2": 0.835357624831309,
+      "straddle_fraction_of_multi_variant": 0.7576499388004896,
+      "straddle_fraction_of_scored": 0.644120707596254,
+      "straddling_genes": 619
+    },
+    {
+      "R1": 267,
+      "R1_rule_dependent": 189,
+      "R1_rule_dependent_share": 0.7078651685393258,
+      "R2": 680,
+      "R3_core": 78,
+      "cohort": "LUAD",
+      "fold_R2_over_R3": 8.717948717948717,
+      "gene_set": "full_scored_list",
+      "implied_equals_R2_over_R3_exactly": true,
+      "implied_max_spread_R3_plus_straddle_over_R3": 8.717948717948717,
+      "median_within_gene_range_multi_variant": 0.7204999999999999,
+      "multi_variant_genes": 826,
+      "multi_variant_share": 0.8411405295315683,
+      "score": "AlphaMissense",
+      "scored_genes": 982,
+      "straddle_fraction_of_R2": 0.8852941176470588,
+      "straddle_fraction_of_multi_variant": 0.7288135593220338,
+      "straddle_fraction_of_scored": 0.6130346232179226,
+      "straddling_genes": 602
+    },
+    {
+      "R1": 357,
+      "R1_rule_dependent": 231,
+      "R1_rule_dependent_share": 0.6470588235294118,
+      "R2": 750,
+      "R3_core": 126,
+      "cohort": "LUAD",
+      "fold_R2_over_R3": 5.9523809523809526,
+      "gene_set": "full_scored_list",
+      "implied_equals_R2_over_R3_exactly": true,
+      "implied_max_spread_R3_plus_straddle_over_R3": 5.9523809523809526,
+      "median_within_gene_range_multi_variant": 7.603000000000001,
+      "multi_variant_genes": 826,
+      "multi_variant_share": 0.8411405295315683,
+      "score": "ESM1b",
+      "scored_genes": 982,
+      "straddle_fraction_of_R2": 0.832,
+      "straddle_fraction_of_multi_variant": 0.7554479418886199,
+      "straddle_fraction_of_scored": 0.6354378818737271,
+      "straddling_genes": 624
+    },
+    {
+      "R1": 249,
+      "R1_rule_dependent": 225,
+      "R1_rule_dependent_share": 0.9036144578313253,
+      "R2": 787,
+      "R3_core": 24,
+      "cohort": "SKCM",
+      "fold_R2_over_R3": 32.791666666666664,
+      "gene_set": "961_universe",
+      "implied_equals_R2_over_R3_exactly": true,
+      "implied_max_spread_R3_plus_straddle_over_R3": 32.791666666666664,
+      "median_within_gene_range_multi_variant": 0.8182,
+      "multi_variant_genes": 929,
+      "multi_variant_share": 0.9667013527575442,
+      "score": "AlphaMissense",
+      "scored_genes": 961,
+      "straddle_fraction_of_R2": 0.9695044472681067,
+      "straddle_fraction_of_multi_variant": 0.8213132400430571,
+      "straddle_fraction_of_scored": 0.7939646201873048,
+      "straddling_genes": 763
+    },
+    {
+      "R1": 372,
+      "R1_rule_dependent": 314,
+      "R1_rule_dependent_share": 0.8440860215053764,
+      "R2": 840,
+      "R3_core": 58,
+      "cohort": "SKCM",
+      "fold_R2_over_R3": 14.482758620689655,
+      "gene_set": "961_universe",
+      "implied_equals_R2_over_R3_exactly": true,
+      "implied_max_spread_R3_plus_straddle_over_R3": 14.482758620689655,
+      "median_within_gene_range_multi_variant": 8.735999999999999,
+      "multi_variant_genes": 929,
+      "multi_variant_share": 0.9667013527575442,
+      "score": "ESM1b",
+      "scored_genes": 961,
+      "straddle_fraction_of_R2": 0.930952380952381,
+      "straddle_fraction_of_multi_variant": 0.8417653390742734,
+      "straddle_fraction_of_scored": 0.813735691987513,
+      "straddling_genes": 782
+    },
+    {
+      "R1": 273,
+      "R1_rule_dependent": 243,
+      "R1_rule_dependent_share": 0.8901098901098901,
+      "R2": 840,
+      "R3_core": 30,
+      "cohort": "SKCM",
+      "fold_R2_over_R3": 28.0,
+      "gene_set": "full_scored_list",
+      "implied_equals_R2_over_R3_exactly": true,
+      "implied_max_spread_R3_plus_straddle_over_R3": 28.0,
+      "median_within_gene_range_multi_variant": 0.8054,
+      "multi_variant_genes": 1003,
+      "multi_variant_share": 0.9561487130600572,
+      "score": "AlphaMissense",
+      "scored_genes": 1049,
+      "straddle_fraction_of_R2": 0.9642857142857143,
+      "straddle_fraction_of_multi_variant": 0.8075772681954138,
+      "straddle_fraction_of_scored": 0.7721639656816015,
+      "straddling_genes": 810
+    },
+    {
+      "R1": 404,
+      "R1_rule_dependent": 336,
+      "R1_rule_dependent_share": 0.8316831683168316,
+      "R2": 898,
+      "R3_core": 68,
+      "cohort": "SKCM",
+      "fold_R2_over_R3": 13.205882352941176,
+      "gene_set": "full_scored_list",
+      "implied_equals_R2_over_R3_exactly": true,
+      "implied_max_spread_R3_plus_straddle_over_R3": 13.205882352941176,
+      "median_within_gene_range_multi_variant": 8.567,
+      "multi_variant_genes": 1003,
+      "multi_variant_share": 0.9561487130600572,
+      "score": "ESM1b",
+      "scored_genes": 1049,
+      "straddle_fraction_of_R2": 0.9242761692650334,
+      "straddle_fraction_of_multi_variant": 0.827517447657029,
+      "straddle_fraction_of_scored": 0.7912297426120114,
+      "straddling_genes": 830
+    }
+  ],
+  "variant_basis": {
+    "AlphaMissense": "every AM-scored observed missense variant",
+    "ESM1b": "variants scored by both AM and ESM1b (11 November second-validator basis); values are -LLR, threshold 7.5"
+  }
+}
