@@ -1,0 +1,847 @@
+{
+  "A1": {
+    "GBM_961": {
+      "AND": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 205,
+          "R2_highest_pathogenicity": 332,
+          "R3_lowest_pathogenicity": 115,
+          "R4_lowest_integer_position": 201,
+          "R5_any_variant_passes": 332,
+          "R6_all_variants_pass": 115
+        },
+        "core_count": 115,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.5609756097560976,
+          "R2_highest_pathogenicity": 0.3463855421686747,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.572139303482587,
+          "R5_any_variant_passes": 0.3463855421686747,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 90,
+          "R2_highest_pathogenicity": 217,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 86,
+          "R5_any_variant_passes": 217,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 961
+      },
+      "AlphaMissense": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 248,
+          "R2_highest_pathogenicity": 394,
+          "R3_lowest_pathogenicity": 141,
+          "R4_lowest_integer_position": 244,
+          "R5_any_variant_passes": 394,
+          "R6_all_variants_pass": 141
+        },
+        "core_count": 141,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.5685483870967742,
+          "R2_highest_pathogenicity": 0.35786802030456855,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.5778688524590164,
+          "R5_any_variant_passes": 0.35786802030456855,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 107,
+          "R2_highest_pathogenicity": 253,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 103,
+          "R5_any_variant_passes": 253,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 961
+      },
+      "ESM1b": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 376,
+          "R2_highest_pathogenicity": 549,
+          "R3_lowest_pathogenicity": 243,
+          "R4_lowest_integer_position": 370,
+          "R5_any_variant_passes": 549,
+          "R6_all_variants_pass": 243
+        },
+        "core_count": 243,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.6462765957446809,
+          "R2_highest_pathogenicity": 0.4426229508196721,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.6567567567567567,
+          "R5_any_variant_passes": 0.4426229508196721,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 133,
+          "R2_highest_pathogenicity": 306,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 127,
+          "R5_any_variant_passes": 306,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 961
+      },
+      "OR": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 419,
+          "R2_highest_pathogenicity": 599,
+          "R3_lowest_pathogenicity": 273,
+          "R4_lowest_integer_position": 413,
+          "R5_any_variant_passes": 599,
+          "R6_all_variants_pass": 273
+        },
+        "core_count": 273,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.6515513126491647,
+          "R2_highest_pathogenicity": 0.4557595993322204,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.6610169491525424,
+          "R5_any_variant_passes": 0.4557595993322204,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 146,
+          "R2_highest_pathogenicity": 326,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 140,
+          "R5_any_variant_passes": 326,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 961
+      }
+    },
+    "GBM_frozen_1082": {
+      "AND": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 225,
+          "R2_highest_pathogenicity": 360,
+          "R3_lowest_pathogenicity": 129,
+          "R4_lowest_integer_position": 221,
+          "R5_any_variant_passes": 360,
+          "R6_all_variants_pass": 129
+        },
+        "core_count": 129,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.5733333333333334,
+          "R2_highest_pathogenicity": 0.35833333333333334,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.583710407239819,
+          "R5_any_variant_passes": 0.35833333333333334,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 96,
+          "R2_highest_pathogenicity": 231,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 92,
+          "R5_any_variant_passes": 231,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 1082
+      },
+      "AlphaMissense": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 282,
+          "R2_highest_pathogenicity": 437,
+          "R3_lowest_pathogenicity": 169,
+          "R4_lowest_integer_position": 278,
+          "R5_any_variant_passes": 437,
+          "R6_all_variants_pass": 169
+        },
+        "core_count": 169,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.599290780141844,
+          "R2_highest_pathogenicity": 0.38672768878718533,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.6079136690647482,
+          "R5_any_variant_passes": 0.38672768878718533,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 113,
+          "R2_highest_pathogenicity": 268,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 109,
+          "R5_any_variant_passes": 268,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 1082
+      },
+      "ESM1b": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 427,
+          "R2_highest_pathogenicity": 605,
+          "R3_lowest_pathogenicity": 292,
+          "R4_lowest_integer_position": 421,
+          "R5_any_variant_passes": 605,
+          "R6_all_variants_pass": 292
+        },
+        "core_count": 292,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.6838407494145199,
+          "R2_highest_pathogenicity": 0.4826446280991736,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.6935866983372921,
+          "R5_any_variant_passes": 0.4826446280991736,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 135,
+          "R2_highest_pathogenicity": 313,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 129,
+          "R5_any_variant_passes": 313,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 1082
+      },
+      "OR": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 484,
+          "R2_highest_pathogenicity": 670,
+          "R3_lowest_pathogenicity": 336,
+          "R4_lowest_integer_position": 478,
+          "R5_any_variant_passes": 670,
+          "R6_all_variants_pass": 336
+        },
+        "core_count": 336,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.6942148760330579,
+          "R2_highest_pathogenicity": 0.5014925373134328,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.702928870292887,
+          "R5_any_variant_passes": 0.5014925373134328,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 148,
+          "R2_highest_pathogenicity": 334,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 142,
+          "R5_any_variant_passes": 334,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 1082
+      }
+    },
+    "LUAD_961": {
+      "AND": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 205,
+          "R2_highest_pathogenicity": 587,
+          "R3_lowest_pathogenicity": 57,
+          "R4_lowest_integer_position": 204,
+          "R5_any_variant_passes": 587,
+          "R6_all_variants_pass": 57
+        },
+        "core_count": 57,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.2780487804878049,
+          "R2_highest_pathogenicity": 0.09710391822827939,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.27941176470588236,
+          "R5_any_variant_passes": 0.09710391822827939,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 148,
+          "R2_highest_pathogenicity": 530,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 147,
+          "R5_any_variant_passes": 530,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 961
+      },
+      "AlphaMissense": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 260,
+          "R2_highest_pathogenicity": 671,
+          "R3_lowest_pathogenicity": 73,
+          "R4_lowest_integer_position": 259,
+          "R5_any_variant_passes": 671,
+          "R6_all_variants_pass": 73
+        },
+        "core_count": 73,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.28076923076923077,
+          "R2_highest_pathogenicity": 0.10879284649776454,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.28185328185328185,
+          "R5_any_variant_passes": 0.10879284649776454,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 187,
+          "R2_highest_pathogenicity": 598,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 186,
+          "R5_any_variant_passes": 598,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 961
+      },
+      "ESM1b": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 349,
+          "R2_highest_pathogenicity": 741,
+          "R3_lowest_pathogenicity": 122,
+          "R4_lowest_integer_position": 348,
+          "R5_any_variant_passes": 741,
+          "R6_all_variants_pass": 122
+        },
+        "core_count": 122,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.3495702005730659,
+          "R2_highest_pathogenicity": 0.16464237516869096,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.3505747126436782,
+          "R5_any_variant_passes": 0.16464237516869096,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 227,
+          "R2_highest_pathogenicity": 619,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 226,
+          "R5_any_variant_passes": 619,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 961
+      },
+      "OR": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 404,
+          "R2_highest_pathogenicity": 804,
+          "R3_lowest_pathogenicity": 144,
+          "R4_lowest_integer_position": 403,
+          "R5_any_variant_passes": 804,
+          "R6_all_variants_pass": 144
+        },
+        "core_count": 144,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.3564356435643564,
+          "R2_highest_pathogenicity": 0.1791044776119403,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.3573200992555831,
+          "R5_any_variant_passes": 0.1791044776119403,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 260,
+          "R2_highest_pathogenicity": 660,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 259,
+          "R5_any_variant_passes": 660,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 961
+      }
+    },
+    "SKCM_961": {
+      "AND": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 199,
+          "R2_highest_pathogenicity": 705,
+          "R3_lowest_pathogenicity": 20,
+          "R4_lowest_integer_position": 158,
+          "R5_any_variant_passes": 705,
+          "R6_all_variants_pass": 20
+        },
+        "core_count": 20,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.10050251256281408,
+          "R2_highest_pathogenicity": 0.028368794326241134,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.12658227848101267,
+          "R5_any_variant_passes": 0.028368794326241134,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 179,
+          "R2_highest_pathogenicity": 685,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 138,
+          "R5_any_variant_passes": 685,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 961
+      },
+      "AlphaMissense": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 249,
+          "R2_highest_pathogenicity": 787,
+          "R3_lowest_pathogenicity": 24,
+          "R4_lowest_integer_position": 209,
+          "R5_any_variant_passes": 787,
+          "R6_all_variants_pass": 24
+        },
+        "core_count": 24,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.0963855421686747,
+          "R2_highest_pathogenicity": 0.030495552731893267,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.11483253588516747,
+          "R5_any_variant_passes": 0.030495552731893267,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 225,
+          "R2_highest_pathogenicity": 763,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 185,
+          "R5_any_variant_passes": 763,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 961
+      },
+      "ESM1b": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 372,
+          "R2_highest_pathogenicity": 840,
+          "R3_lowest_pathogenicity": 58,
+          "R4_lowest_integer_position": 320,
+          "R5_any_variant_passes": 840,
+          "R6_all_variants_pass": 58
+        },
+        "core_count": 58,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.15591397849462366,
+          "R2_highest_pathogenicity": 0.06904761904761905,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.18125,
+          "R5_any_variant_passes": 0.06904761904761905,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 314,
+          "R2_highest_pathogenicity": 782,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 262,
+          "R5_any_variant_passes": 782,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 961
+      },
+      "OR": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 422,
+          "R2_highest_pathogenicity": 891,
+          "R3_lowest_pathogenicity": 71,
+          "R4_lowest_integer_position": 371,
+          "R5_any_variant_passes": 891,
+          "R6_all_variants_pass": 71
+        },
+        "core_count": 71,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.16824644549763032,
+          "R2_highest_pathogenicity": 0.07968574635241302,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.19137466307277629,
+          "R5_any_variant_passes": 0.07968574635241302,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 351,
+          "R2_highest_pathogenicity": 820,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 300,
+          "R5_any_variant_passes": 820,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 961
+      }
+    }
+  },
+  "A2_model_eligible_GBM": {
+    "eligible_universe_size": 1566,
+    "scores": {
+      "AND": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 200,
+          "R2_highest_pathogenicity": 330,
+          "R3_lowest_pathogenicity": 117,
+          "R4_lowest_integer_position": 196,
+          "R5_any_variant_passes": 330,
+          "R6_all_variants_pass": 117
+        },
+        "core_count": 117,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.585,
+          "R2_highest_pathogenicity": 0.35454545454545455,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.5969387755102041,
+          "R5_any_variant_passes": 0.35454545454545455,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 83,
+          "R2_highest_pathogenicity": 213,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 79,
+          "R5_any_variant_passes": 213,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 907
+      },
+      "AlphaMissense": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 250,
+          "R2_highest_pathogenicity": 395,
+          "R3_lowest_pathogenicity": 152,
+          "R4_lowest_integer_position": 246,
+          "R5_any_variant_passes": 395,
+          "R6_all_variants_pass": 152
+        },
+        "core_count": 152,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.608,
+          "R2_highest_pathogenicity": 0.3848101265822785,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.6178861788617886,
+          "R5_any_variant_passes": 0.3848101265822785,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 98,
+          "R2_highest_pathogenicity": 243,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 94,
+          "R5_any_variant_passes": 243,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 907
+      },
+      "ESM1b": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 362,
+          "R2_highest_pathogenicity": 519,
+          "R3_lowest_pathogenicity": 256,
+          "R4_lowest_integer_position": 357,
+          "R5_any_variant_passes": 519,
+          "R6_all_variants_pass": 256
+        },
+        "core_count": 256,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.7071823204419889,
+          "R2_highest_pathogenicity": 0.4932562620423892,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.7170868347338936,
+          "R5_any_variant_passes": 0.4932562620423892,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 106,
+          "R2_highest_pathogenicity": 263,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 101,
+          "R5_any_variant_passes": 263,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 907
+      },
+      "OR": {
+        "confirmed_counts": {
+          "R1_most_recurrent": 412,
+          "R2_highest_pathogenicity": 574,
+          "R3_lowest_pathogenicity": 295,
+          "R4_lowest_integer_position": 407,
+          "R5_any_variant_passes": 574,
+          "R6_all_variants_pass": 295
+        },
+        "core_count": 295,
+        "core_equals_R3": true,
+        "core_share_of_rule_set": {
+          "R1_most_recurrent": 0.7160194174757282,
+          "R2_highest_pathogenicity": 0.5139372822299652,
+          "R3_lowest_pathogenicity": 1.0,
+          "R4_lowest_integer_position": 0.7248157248157249,
+          "R5_any_variant_passes": 0.5139372822299652,
+          "R6_all_variants_pass": 1.0
+        },
+        "genes_in_R3_not_core": [],
+        "genes_in_core_not_R3": [],
+        "rule_dependent_count": {
+          "R1_most_recurrent": 117,
+          "R2_highest_pathogenicity": 279,
+          "R3_lowest_pathogenicity": 0,
+          "R4_lowest_integer_position": 112,
+          "R5_any_variant_passes": 279,
+          "R6_all_variants_pass": 0
+        },
+        "scored_genes": 907
+      }
+    }
+  },
+  "A3_csv": {
+    "columns": [
+      "gene",
+      "cohort",
+      "score",
+      "in_R1",
+      "in_R2",
+      "in_R3",
+      "in_R4",
+      "in_R5",
+      "in_R6",
+      "in_core",
+      "n_variants",
+      "score_min",
+      "score_max",
+      "straddles"
+    ],
+    "file": "reports/mentor_revision_2026-11-23/rule_membership_2026-11-23.csv",
+    "rows": 19488,
+    "score_min_max_orientation": "values in the score's own damaging orientation (see score_orientation); ESM1b values are -LLR",
+    "straddles_definition": "min < threshold <= max over the gene's scored variants"
+  },
+  "AM_basis_comparison": {
+    "GBM_961": {
+      "AM_both_scored_basis_counts": {
+        "R1_most_recurrent": 248,
+        "R2_highest_pathogenicity": 394,
+        "R3_lowest_pathogenicity": 141,
+        "R4_lowest_integer_position": 244,
+        "R5_any_variant_passes": 394,
+        "R6_all_variants_pass": 141
+      },
+      "AM_full_basis_counts": {
+        "R1_most_recurrent": 248,
+        "R2_highest_pathogenicity": 394,
+        "R3_lowest_pathogenicity": 141,
+        "R4_lowest_integer_position": 244,
+        "R5_any_variant_passes": 394,
+        "R6_all_variants_pass": 141
+      },
+      "identical_sets_by_rule": {
+        "R1_most_recurrent": true,
+        "R2_highest_pathogenicity": true,
+        "R3_lowest_pathogenicity": true,
+        "R4_lowest_integer_position": true,
+        "R5_any_variant_passes": true,
+        "R6_all_variants_pass": true
+      },
+      "scored_genes_full_vs_both": [
+        961,
+        961
+      ]
+    },
+    "GBM_frozen_1082": {
+      "AM_both_scored_basis_counts": {
+        "R1_most_recurrent": 282,
+        "R2_highest_pathogenicity": 437,
+        "R3_lowest_pathogenicity": 169,
+        "R4_lowest_integer_position": 278,
+        "R5_any_variant_passes": 437,
+        "R6_all_variants_pass": 169
+      },
+      "AM_full_basis_counts": {
+        "R1_most_recurrent": 282,
+        "R2_highest_pathogenicity": 437,
+        "R3_lowest_pathogenicity": 169,
+        "R4_lowest_integer_position": 278,
+        "R5_any_variant_passes": 437,
+        "R6_all_variants_pass": 169
+      },
+      "identical_sets_by_rule": {
+        "R1_most_recurrent": true,
+        "R2_highest_pathogenicity": true,
+        "R3_lowest_pathogenicity": true,
+        "R4_lowest_integer_position": true,
+        "R5_any_variant_passes": true,
+        "R6_all_variants_pass": true
+      },
+      "scored_genes_full_vs_both": [
+        1082,
+        1082
+      ]
+    },
+    "LUAD_961": {
+      "AM_both_scored_basis_counts": {
+        "R1_most_recurrent": 260,
+        "R2_highest_pathogenicity": 671,
+        "R3_lowest_pathogenicity": 73,
+        "R4_lowest_integer_position": 259,
+        "R5_any_variant_passes": 671,
+        "R6_all_variants_pass": 73
+      },
+      "AM_full_basis_counts": {
+        "R1_most_recurrent": 260,
+        "R2_highest_pathogenicity": 671,
+        "R3_lowest_pathogenicity": 73,
+        "R4_lowest_integer_position": 259,
+        "R5_any_variant_passes": 671,
+        "R6_all_variants_pass": 73
+      },
+      "identical_sets_by_rule": {
+        "R1_most_recurrent": true,
+        "R2_highest_pathogenicity": true,
+        "R3_lowest_pathogenicity": true,
+        "R4_lowest_integer_position": true,
+        "R5_any_variant_passes": true,
+        "R6_all_variants_pass": true
+      },
+      "scored_genes_full_vs_both": [
+        961,
+        961
+      ]
+    },
+    "SKCM_961": {
+      "AM_both_scored_basis_counts": {
+        "R1_most_recurrent": 249,
+        "R2_highest_pathogenicity": 787,
+        "R3_lowest_pathogenicity": 24,
+        "R4_lowest_integer_position": 209,
+        "R5_any_variant_passes": 787,
+        "R6_all_variants_pass": 24
+      },
+      "AM_full_basis_counts": {
+        "R1_most_recurrent": 249,
+        "R2_highest_pathogenicity": 787,
+        "R3_lowest_pathogenicity": 24,
+        "R4_lowest_integer_position": 209,
+        "R5_any_variant_passes": 787,
+        "R6_all_variants_pass": 24
+      },
+      "identical_sets_by_rule": {
+        "R1_most_recurrent": true,
+        "R2_highest_pathogenicity": true,
+        "R3_lowest_pathogenicity": true,
+        "R4_lowest_integer_position": true,
+        "R5_any_variant_passes": true,
+        "R6_all_variants_pass": true
+      },
+      "scored_genes_full_vs_both": [
+        961,
+        961
+      ]
+    }
+  },
+  "checks": {
+    "GBM_frozen_AM_R1_R2_R3_R4_equals_282_437_169_278": true,
+    "GBM_model_eligible_AM_R1_R2_R3_R4_equals_250_395_152_246": true,
+    "GBM_model_eligible_AM_core_equals_152": true,
+    "core_equals_R3_everywhere": true,
+    "paired_universe_equals_common_961": true
+  },
+  "core_definition": "intersection of R1-R6",
+  "provenance": {
+    "generated_utc": "2026-11-23T21:31:46Z",
+    "git_sha": "d89371ab58fbb43878795666ea4d595f166ffea9",
+    "inputs": {
+      "alphamissense_dir": "data/external/alphamissense",
+      "esm1b_archive": "data/external/esm1b_2026-11-11/ALL_hum_isoforms_ESM1b_LLR.zip",
+      "esm1b_config": "config/validator_esm1b_2026-11-11.yaml",
+      "frozen_list": "reports/cpu-run/audit/vrs_metric.json (feature_rows[*].gene only)",
+      "label_gene_lists_for_accession_loading": [
+        "data/external/clinvar_validator_eval.csv",
+        "data/external/dms_validator_eval.csv"
+      ],
+      "mutation_tables": {
+        "GBM": "data/external/cbioportal_gbm/patient_gene_mutation_join.csv",
+        "LUAD": "data/external/cbioportal/luad_tcga_pan_can_atlas_2018/data_mutations.txt",
+        "SKCM": "data/external/cbioportal/skcm_tcga_pan_can_atlas_2018/data_mutations.txt"
+      }
+    },
+    "inputs_sha256": {
+      "artifacts/models/scGPT_pancancer/vocab.json": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4",
+      "config/validator_esm1b_2026-11-11.yaml": "bc2ea6f85eb1bf09ea9c0ad310969b38bb0ef0018ab8df008696128e136ad228",
+      "data/external/cbioportal/luad_tcga_pan_can_atlas_2018/data_mutations.txt": "a08847f9536886be6de4399caabf87202afacf19ee79f0500284020d58827079",
+      "data/external/cbioportal/skcm_tcga_pan_can_atlas_2018/data_mutations.txt": "00deb86dbab6686ac7abaf7b30172bb599e2c4ccaf9a2d4d60fb49e5864912ee",
+      "data/external/cbioportal_gbm/patient_gene_mutation_join.csv": "c9cb5a3c132f1d305525bb73c02fe64abf37ab3bc7eae07a5559e6d60ad77cd5",
+      "data/pilot/internal_candidate_universe.jsonl": "7cc2d50fdeb681637901844cbed23eb83f0f4d66ad853c5d2f6bbb8c87835866",
+      "reports/cpu-run/audit/vrs_metric.json": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20"
+    },
+    "loader": "scripts/rule_data_2026-11-23.py",
+    "model_eligible_universe": "scripts/run_size_controlled_classification.py:eligible_universe (1,566 genes; candidate universe & scGPT vocabulary & cohort var_names)",
+    "script": "scripts/run_rule_independent_core_2026-11-23.py"
+  },
+  "rule_dependent_definition": "rule set minus core",
+  "rules": [
+    "R1_most_recurrent",
+    "R2_highest_pathogenicity",
+    "R3_lowest_pathogenicity",
+    "R4_lowest_integer_position",
+    "R5_any_variant_passes",
+    "R6_all_variants_pass"
+  ],
+  "score_orientation": {
+    "AND": "binary: 1.0 if AM >= 0.564 and LLR <= -7.5, else 0.0; damaging when >= 0.5",
+    "AlphaMissense": "AlphaMissense pathogenicity; damaging when >= 0.564",
+    "ESM1b": "-LLR (negated ESM1b log-likelihood ratio); damaging when -LLR >= 7.5, i.e. LLR <= -7.5",
+    "OR": "binary: 1.0 if AM >= 0.564 or LLR <= -7.5, else 0.0; damaging when >= 0.5"
+  },
+  "thresholds": {
+    "AND": 0.5,
+    "AlphaMissense": 0.564,
+    "ESM1b": 7.5,
+    "OR": 0.5
+  },
+  "variant_basis": {
+    "AND": "variants scored by both",
+    "AlphaMissense": "every AM-scored observed missense variant",
+    "ESM1b": "variants scored by both AM and ESM1b",
+    "OR": "variants scored by both"
+  }
+}
