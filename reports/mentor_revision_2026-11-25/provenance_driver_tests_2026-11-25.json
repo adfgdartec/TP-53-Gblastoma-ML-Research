@@ -21,10 +21,10 @@
   "LUAD": 77,
   "SKCM": 96
  },
- "b3_status": "NOT RUN here (No module named 'sklearn'); rerun with .venv-scgpt/bin/python",
+ "b3_status": "DONE",
  "c2_relaxed_range": true,
  "n_positive_qualifying": 1,
  "n_negative_qualifying": 123,
- "git_sha": "92ea108569db91f1270a12da5e5213a31bafb4e4",
- "generated_utc": "2026-11-26T20:24:40Z"
+ "git_sha": "89cebfc217d66af004c0547d4df4a140db207155",
+ "generated_utc": "2026-11-26T20:33:19Z"
 }
