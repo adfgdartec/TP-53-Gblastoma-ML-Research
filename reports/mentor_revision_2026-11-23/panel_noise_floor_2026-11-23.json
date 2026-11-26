@@ -1,0 +1,999 @@
+{
+  "E1_within_rule_noise": {
+    "K_used": 20,
+    "gene_sets": {
+      "R1_most_recurrent": {
+        "max": 0.010792714085324784,
+        "n_pairs": 190,
+        "p95": 0.00787779978283955,
+        "p99": 0.00982922675418698,
+        "set_means": [
+          0.6835960854688794,
+          0.679176748700393,
+          0.6771945032861388,
+          0.6766376186217822,
+          0.6782610384867173,
+          0.6805339442247674,
+          0.6799652109807173,
+          0.6755915468622242,
+          0.6830107683633319,
+          0.679961054523416,
+          0.68096512415943,
+          0.6835101588227238,
+          0.6860889567190834,
+          0.6826732473844149,
+          0.6808014924168058,
+          0.6800229971443466,
+          0.686384260947549,
+          0.6808917715506589,
+          0.6837574721325888,
+          0.6799883615548614
+        ]
+      },
+      "R2_highest_pathogenicity": {
+        "max": 0.00848975336795077,
+        "n_pairs": 190,
+        "p95": 0.006397125989951024,
+        "p99": 0.007954005727205397,
+        "set_means": [
+          0.6690997969273291,
+          0.6676269134701468,
+          0.6682652778157234,
+          0.6711707122149102,
+          0.668093915922216,
+          0.6664336283325665,
+          0.6690515478375099,
+          0.663226306190212,
+          0.6665176937014559,
+          0.6654087889667061,
+          0.6655932559253094,
+          0.6707126348944499,
+          0.6626809588469594,
+          0.6697669995075677,
+          0.6698370714196136,
+          0.6693276123434704,
+          0.6681303445405602,
+          0.6680737616149149,
+          0.6679591631859898,
+          0.6663655725565815
+        ]
+      },
+      "R3_lowest_pathogenicity": {
+        "max": 0.007780185174210752,
+        "n_pairs": 190,
+        "p95": 0.005573465177746433,
+        "p99": 0.007055832723495336,
+        "set_means": [
+          0.672010998912614,
+          0.6746878831985349,
+          0.6726958254395763,
+          0.672906482425837,
+          0.673405289111698,
+          0.6760179206290496,
+          0.6745073275089366,
+          0.6724289553023638,
+          0.6743767873107864,
+          0.6705092349893792,
+          0.6780417584026697,
+          0.6702615732284589,
+          0.675166831212461,
+          0.6770788862726654,
+          0.673507209701132,
+          0.6725163729080514,
+          0.6725737680928474,
+          0.6772584891251257,
+          0.6759026155220041,
+          0.6744035013512095
+        ]
+      },
+      "R4_lowest_integer_position": {
+        "max": 0.009747937725711697,
+        "n_pairs": 190,
+        "p95": 0.006582364840940735,
+        "p99": 0.008236494654631636,
+        "set_means": [
+          0.6669115363550457,
+          0.6616852710428778,
+          0.6694960562102374,
+          0.6644402863726137,
+          0.6655624395932429,
+          0.6679237663198719,
+          0.66702269668093,
+          0.6632888531054368,
+          0.6648659353144617,
+          0.666745147978599,
+          0.6692945948960136,
+          0.6649664970359254,
+          0.6714332087685895,
+          0.6653485692679959,
+          0.6698835654446791,
+          0.6663391994293817,
+          0.666594313071574,
+          0.6660339842153311,
+          0.6646682648357509,
+          0.6702308404704094
+        ]
+      },
+      "pool": {
+        "max": 0.011689419584175909,
+        "n_pairs": 190,
+        "p95": 0.007079284274896263,
+        "p99": 0.01029739331515884,
+        "set_means": [
+          0.6371458771843248,
+          0.6368793310588263,
+          0.6371019165987332,
+          0.6347965465912051,
+          0.640312336598121,
+          0.6360822817190919,
+          0.638897937195503,
+          0.6449475194683647,
+          0.636698969791337,
+          0.6402623353418297,
+          0.6334654517003028,
+          0.639192164332084,
+          0.6332580998841888,
+          0.6388276208286274,
+          0.6401327092936063,
+          0.6381259262063574,
+          0.6388731697632493,
+          0.6364293565614171,
+          0.6402697630994928,
+          0.6378477417344979
+        ]
+      }
+    },
+    "pooled_same_set_null": {
+      "max": 0.011689419584175909,
+      "n_pairs": 950,
+      "p95": 0.006873678265603378,
+      "p99": 0.008880137747945433
+    },
+    "status": "DONE"
+  },
+  "E2_observed_gaps": {
+    "R2_vs_R5": {
+      "abs_gap": 0.009460266557737684,
+      "observed_gap": -0.009460266557737684,
+      "own_gene_set": "R2_highest_pathogenicity",
+      "percentile_in_own_gene_set_null": 100.0,
+      "percentile_in_pooled_same_set_null": 99.26315789473684,
+      "same_gene_set": true
+    },
+    "null": "pooled same-set |difference in set means| from E1 (R1-R4 and pool)",
+    "pairs": {
+      "R1_most_recurrent__vs__R2_highest_pathogenicity": {
+        "abs_gap": 0.014973866917959988,
+        "observed_gap": 0.014973866917959988,
+        "percentile_in_pooled_same_set_null": 100.0,
+        "same_gene_set": false
+      },
+      "R1_most_recurrent__vs__R3_lowest_pathogenicity": {
+        "abs_gap": 0.003839554402513601,
+        "observed_gap": 0.003839554402513601,
+        "percentile_in_pooled_same_set_null": 72.94736842105263,
+        "same_gene_set": false
+      },
+      "R1_most_recurrent__vs__R4_lowest_integer_position": {
+        "abs_gap": 0.01263749854646401,
+        "observed_gap": 0.01263749854646401,
+        "percentile_in_pooled_same_set_null": 100.0,
+        "same_gene_set": false
+      },
+      "R1_most_recurrent__vs__R5_any_variant_passes": {
+        "abs_gap": 0.005513600360222304,
+        "observed_gap": 0.005513600360222304,
+        "percentile_in_pooled_same_set_null": 88.31578947368422,
+        "same_gene_set": false
+      },
+      "R1_most_recurrent__vs__R6_all_variants_pass": {
+        "abs_gap": 0.005354513227254776,
+        "observed_gap": 0.005354513227254776,
+        "percentile_in_pooled_same_set_null": 86.31578947368422,
+        "same_gene_set": false
+      },
+      "R2_highest_pathogenicity__vs__R3_lowest_pathogenicity": {
+        "abs_gap": 0.011134312515446387,
+        "observed_gap": -0.011134312515446387,
+        "percentile_in_pooled_same_set_null": 99.78947368421053,
+        "same_gene_set": false
+      },
+      "R2_highest_pathogenicity__vs__R4_lowest_integer_position": {
+        "abs_gap": 0.002336368371495978,
+        "observed_gap": -0.002336368371495978,
+        "percentile_in_pooled_same_set_null": 47.26315789473684,
+        "same_gene_set": false
+      },
+      "R2_highest_pathogenicity__vs__R5_any_variant_passes": {
+        "abs_gap": 0.009460266557737684,
+        "observed_gap": -0.009460266557737684,
+        "own_gene_set": "R2_highest_pathogenicity",
+        "percentile_in_own_gene_set_null": 100.0,
+        "percentile_in_pooled_same_set_null": 99.26315789473684,
+        "same_gene_set": true
+      },
+      "R2_highest_pathogenicity__vs__R6_all_variants_pass": {
+        "abs_gap": 0.009619353690705212,
+        "observed_gap": -0.009619353690705212,
+        "percentile_in_pooled_same_set_null": 99.26315789473684,
+        "same_gene_set": false
+      },
+      "R3_lowest_pathogenicity__vs__R4_lowest_integer_position": {
+        "abs_gap": 0.00879794414395041,
+        "observed_gap": 0.00879794414395041,
+        "percentile_in_pooled_same_set_null": 98.8421052631579,
+        "same_gene_set": false
+      },
+      "R3_lowest_pathogenicity__vs__R5_any_variant_passes": {
+        "abs_gap": 0.001674045957708703,
+        "observed_gap": 0.001674045957708703,
+        "percentile_in_pooled_same_set_null": 34.8421052631579,
+        "same_gene_set": false
+      },
+      "R3_lowest_pathogenicity__vs__R6_all_variants_pass": {
+        "abs_gap": 0.001514958824741175,
+        "observed_gap": 0.001514958824741175,
+        "own_gene_set": "R3_lowest_pathogenicity",
+        "percentile_in_own_gene_set_null": 34.21052631578947,
+        "percentile_in_pooled_same_set_null": 31.57894736842105,
+        "same_gene_set": true
+      },
+      "R4_lowest_integer_position__vs__R5_any_variant_passes": {
+        "abs_gap": 0.007123898186241706,
+        "observed_gap": -0.007123898186241706,
+        "percentile_in_pooled_same_set_null": 96.3157894736842,
+        "same_gene_set": false
+      },
+      "R4_lowest_integer_position__vs__R6_all_variants_pass": {
+        "abs_gap": 0.007282985319209234,
+        "observed_gap": -0.007282985319209234,
+        "percentile_in_pooled_same_set_null": 96.52631578947368,
+        "same_gene_set": false
+      },
+      "R5_any_variant_passes__vs__R6_all_variants_pass": {
+        "abs_gap": 0.00015908713296752808,
+        "observed_gap": -0.00015908713296752808,
+        "percentile_in_pooled_same_set_null": 4.315789473684211,
+        "same_gene_set": false
+      }
+    },
+    "source": "reports/cpu-run/audit/size_controlled_classification.json"
+  },
+  "E3_common_random_numbers": {
+    "bootstrap": {
+      "resamples": 10000,
+      "seed": 1729,
+      "statistic": "mean paired difference, percentile interval"
+    },
+    "draws": 200,
+    "friedman_four_distinct_gene_sets_R1_R4": {
+      "blocks": 200,
+      "p_value": 8.916858302571337e-08,
+      "statistic": 35.641320660330315
+    },
+    "friedman_six_rules": {
+      "blocks": 200,
+      "p_value": 4.251907659475165e-06,
+      "statistic": 32.73298984694639
+    },
+    "identical_panels": {
+      "R2_highest_pathogenicity__vs__R5_any_variant_passes": true,
+      "R3_lowest_pathogenicity__vs__R6_all_variants_pass": true
+    },
+    "paired_differences": {
+      "R1_most_recurrent__minus__R2_highest_pathogenicity": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          0.004858664988107411,
+          0.0160860413594421
+        ],
+        "mean": 0.010438632208059994
+      },
+      "R1_most_recurrent__minus__R3_lowest_pathogenicity": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          0.002158987324632797,
+          0.014711400540685792
+        ],
+        "mean": 0.00841916617647654
+      },
+      "R1_most_recurrent__minus__R4_lowest_integer_position": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          0.010752150493465852,
+          0.016046974739320076
+        ],
+        "mean": 0.013430260218124329
+      },
+      "R1_most_recurrent__minus__R5_any_variant_passes": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          0.004858664988107411,
+          0.0160860413594421
+        ],
+        "mean": 0.010438632208059994
+      },
+      "R1_most_recurrent__minus__R6_all_variants_pass": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          0.002158987324632797,
+          0.014711400540685792
+        ],
+        "mean": 0.00841916617647654
+      },
+      "R1_most_recurrent__minus__common_null": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          0.032332096363805615,
+          0.04863644446014128
+        ],
+        "mean": 0.04039284577304283
+      },
+      "R2_highest_pathogenicity__minus__R3_lowest_pathogenicity": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          -0.008749645697042103,
+          0.004702555705942376
+        ],
+        "mean": -0.0020194660315834517
+      },
+      "R2_highest_pathogenicity__minus__R4_lowest_integer_position": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          -0.003114804317122885,
+          0.009013245875578516
+        ],
+        "mean": 0.0029916280100643327
+      },
+      "R2_highest_pathogenicity__minus__R5_any_variant_passes": {
+        "all_zero": true,
+        "ci95_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "R2_highest_pathogenicity__minus__R6_all_variants_pass": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          -0.008749645697042103,
+          0.004702555705942376
+        ],
+        "mean": -0.0020194660315834517
+      },
+      "R2_highest_pathogenicity__minus__common_null": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          0.021887050454182086,
+          0.03794904783358658
+        ],
+        "mean": 0.029954213564982835
+      },
+      "R3_lowest_pathogenicity__minus__R4_lowest_integer_position": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          -0.0011897256584295036,
+          0.011123970659666823
+        ],
+        "mean": 0.005011094041647785
+      },
+      "R3_lowest_pathogenicity__minus__R5_any_variant_passes": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          -0.004702555705942381,
+          0.008749645697042101
+        ],
+        "mean": 0.0020194660315834517
+      },
+      "R3_lowest_pathogenicity__minus__R6_all_variants_pass": {
+        "all_zero": true,
+        "ci95_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "R3_lowest_pathogenicity__minus__common_null": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          0.02468599603353805,
+          0.03934090663354538
+        ],
+        "mean": 0.031973679596566294
+      },
+      "R4_lowest_integer_position__minus__R5_any_variant_passes": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          -0.009013245875578517,
+          0.0031148043171228845
+        ],
+        "mean": -0.0029916280100643327
+      },
+      "R4_lowest_integer_position__minus__R6_all_variants_pass": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          -0.01112397065966683,
+          0.001189725658429502
+        ],
+        "mean": -0.005011094041647785
+      },
+      "R4_lowest_integer_position__minus__common_null": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          0.018750244590992553,
+          0.03543197456248867
+        ],
+        "mean": 0.0269625855549185
+      },
+      "R5_any_variant_passes__minus__R6_all_variants_pass": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          -0.008749645697042103,
+          0.004702555705942376
+        ],
+        "mean": -0.0020194660315834517
+      },
+      "R5_any_variant_passes__minus__common_null": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          0.021887050454182086,
+          0.03794904783358658
+        ],
+        "mean": 0.029954213564982835
+      },
+      "R6_all_variants_pass__minus__common_null": {
+        "all_zero": false,
+        "ci95_bootstrap": [
+          0.02468599603353805,
+          0.03934090663354538
+        ],
+        "mean": 0.031973679596566294
+      }
+    },
+    "rule_means": {
+      "R1_most_recurrent": 0.6792491050018025,
+      "R2_highest_pathogenicity": 0.6688104727937426,
+      "R3_lowest_pathogenicity": 0.670829938825326,
+      "R4_lowest_integer_position": 0.6658188447836783,
+      "R5_any_variant_passes": 0.6688104727937426,
+      "R6_all_variants_pass": 0.670829938825326,
+      "common_null": 0.6388562592287597
+    },
+    "status": "DONE",
+    "unique_panels": 999
+  },
+  "E4_matched_noise_floor": {
+    "K_used": 20,
+    "comparison_with_2026_11_11": {
+      "R1_most_recurrent": {
+        "exceeds_matched_gap_noise_p95": true,
+        "exceeds_p95": true,
+        "matched_gap_2026_11_11": 0.012214012872753477,
+        "matched_gap_noise_p95": 0.00838278579657607,
+        "matched_same_rule_noise_p95": 0.007744785752217618,
+        "noise_from_gene_set": "R1_most_recurrent"
+      },
+      "R2_highest_pathogenicity": {
+        "exceeds_matched_gap_noise_p95": false,
+        "exceeds_p95": false,
+        "matched_gap_2026_11_11": 0.005707619234446959,
+        "matched_gap_noise_p95": 0.01032884498196271,
+        "matched_same_rule_noise_p95": 0.0070711618042137376,
+        "noise_from_gene_set": "R2_highest_pathogenicity"
+      },
+      "R3_lowest_pathogenicity": {
+        "exceeds_matched_gap_noise_p95": true,
+        "exceeds_p95": true,
+        "matched_gap_2026_11_11": 0.014606331350451751,
+        "matched_gap_noise_p95": 0.006828407773477184,
+        "matched_same_rule_noise_p95": 0.005081145438825984,
+        "noise_from_gene_set": "R3_lowest_pathogenicity"
+      },
+      "R4_lowest_integer_position": {
+        "exceeds_matched_gap_noise_p95": false,
+        "exceeds_p95": false,
+        "matched_gap_2026_11_11": -0.002571891759369116,
+        "matched_gap_noise_p95": 0.007640959249775663,
+        "matched_same_rule_noise_p95": 0.006087156379190642,
+        "noise_from_gene_set": "R4_lowest_integer_position"
+      },
+      "R5_any_variant_passes": {
+        "exceeds_matched_gap_noise_p95": true,
+        "exceeds_p95": true,
+        "matched_gap_2026_11_11": 0.017413835583540482,
+        "matched_gap_noise_p95": 0.01032884498196271,
+        "matched_same_rule_noise_p95": 0.0070711618042137376,
+        "noise_from_gene_set": "R2_highest_pathogenicity"
+      },
+      "R6_all_variants_pass": {
+        "exceeds_matched_gap_noise_p95": true,
+        "exceeds_p95": true,
+        "matched_gap_2026_11_11": 0.013577500852003044,
+        "matched_gap_noise_p95": 0.006828407773477184,
+        "matched_same_rule_noise_p95": 0.005081145438825984,
+        "noise_from_gene_set": "R3_lowest_pathogenicity"
+      }
+    },
+    "design": "primary (Mahalanobis on log mean and log variance), caliper 0.25 SD",
+    "rules": {
+      "R1_most_recurrent": {
+        "distinct_matched_panels_per_set": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "gene_pairs_outside_caliper_per_set": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gene_pairs_per_set": 24000,
+        "matched_gap_noise": {
+          "max": 0.013449068235104722,
+          "n_pairs": 190,
+          "p95": 0.00838278579657607,
+          "p99": 0.010857626385030052
+        },
+        "matched_gap_per_set": [
+          0.020597362700291,
+          0.014025536373426961,
+          0.011538842738551214,
+          0.017412054170923064,
+          0.012742838566163428,
+          0.014449793685953116,
+          0.014637815873746907,
+          0.015324980904673269,
+          0.016600387219743218,
+          0.014430039481902912,
+          0.015879640467423184,
+          0.014110918789069782,
+          0.02228472951211169,
+          0.016407479711854855,
+          0.012872787507091421,
+          0.013906827007868827,
+          0.019346290635336993,
+          0.008835661277006968,
+          0.016281339730599864,
+          0.012210581482715033
+        ],
+        "matched_same_rule_noise": {
+          "max": 0.01283054582279286,
+          "n_pairs": 190,
+          "p95": 0.007744785752217618,
+          "p99": 0.010351421143458564
+        },
+        "matched_set_means": [
+          0.6629987227685884,
+          0.6651512123269661,
+          0.6656556605475876,
+          0.6592255644508591,
+          0.6655181999205538,
+          0.6660841505388143,
+          0.6653273951069704,
+          0.660266565957551,
+          0.6664103811435886,
+          0.6655310150415131,
+          0.6650854836920068,
+          0.669399240033654,
+          0.6638042272069717,
+          0.6662657676725601,
+          0.6679287049097143,
+          0.6661161701364777,
+          0.667037970312212,
+          0.672056110273652,
+          0.6674761324019889,
+          0.6677777800721464
+        ]
+      },
+      "R2_highest_pathogenicity": {
+        "distinct_matched_panels_per_set": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "gene_pairs_outside_caliper_per_set": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gene_pairs_per_set": 24000,
+        "matched_gap_noise": {
+          "max": 0.012636146002449111,
+          "n_pairs": 190,
+          "p95": 0.01032884498196271,
+          "p99": 0.011693379660683874
+        },
+        "matched_gap_per_set": [
+          0.014311281743741633,
+          0.012926518605093418,
+          0.01967384719386478,
+          0.018373587291461657,
+          0.014805255461474154,
+          0.012648881862022843,
+          0.015950442978714285,
+          0.00726966460939793,
+          0.008592502999284157,
+          0.014861452078013593,
+          0.00920641275928269,
+          0.013890078030260877,
+          0.007037701191415668,
+          0.01758688236498085,
+          0.018643228805339862,
+          0.013297920558418608,
+          0.017292135000307463,
+          0.017376059358598206,
+          0.01194415094317347,
+          0.009413199317732213
+        ],
+        "matched_same_rule_noise": {
+          "max": 0.009333760080313058,
+          "n_pairs": 190,
+          "p95": 0.0070711618042137376,
+          "p99": 0.008245406043542982
+        },
+        "matched_set_means": [
+          0.6547885151835875,
+          0.6547003948650534,
+          0.6485914306218586,
+          0.6527971249234485,
+          0.6532886604607419,
+          0.6537847464705436,
+          0.6531011048587956,
+          0.655956641580814,
+          0.6579251907021717,
+          0.6505473368886925,
+          0.6563868431660267,
+          0.656822556864189,
+          0.6556432576555438,
+          0.6521801171425868,
+          0.6511938426142737,
+          0.6560296917850518,
+          0.6508382095402527,
+          0.6506977022563167,
+          0.6560150122428163,
+          0.6569523732388493
+        ]
+      },
+      "R3_lowest_pathogenicity": {
+        "distinct_matched_panels_per_set": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "gene_pairs_outside_caliper_per_set": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gene_pairs_per_set": 24000,
+        "matched_gap_noise": {
+          "max": 0.010014870601736114,
+          "n_pairs": 190,
+          "p95": 0.006828407773477184,
+          "p99": 0.0087059178776713
+        },
+        "matched_gap_per_set": [
+          0.007703241982080278,
+          0.013064909384850165,
+          0.008755708459512457,
+          0.014080893489542445,
+          0.011015123412816963,
+          0.013472745723322799,
+          0.015607555006101337,
+          0.012162687066627598,
+          0.011957521400351667,
+          0.01096505438643558,
+          0.017718112583816392,
+          0.010610503449542175,
+          0.014004414760914297,
+          0.015053905106928611,
+          0.009085320099009087,
+          0.012738177765015068,
+          0.009043895253481704,
+          0.01483971246494098,
+          0.010918352199697945,
+          0.010588303735742266
+        ],
+        "matched_same_rule_noise": {
+          "max": 0.006158674386011698,
+          "n_pairs": 190,
+          "p95": 0.005081145438825984,
+          "p99": 0.005650001582729064
+        },
+        "matched_set_means": [
+          0.6643077569305337,
+          0.6616229738136847,
+          0.6639401169800638,
+          0.6588255889362945,
+          0.662390165698881,
+          0.6625451749057268,
+          0.6588997725028353,
+          0.6602662682357362,
+          0.6624192659104348,
+          0.6595441806029436,
+          0.6603236458188533,
+          0.6596510697789167,
+          0.6611624164515467,
+          0.6620249811657368,
+          0.6644218896021229,
+          0.6597781951430364,
+          0.6635298728393657,
+          0.6624187766601847,
+          0.6649842633223062,
+          0.6638151976154673
+        ]
+      },
+      "R4_lowest_integer_position": {
+        "distinct_matched_panels_per_set": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "gene_pairs_outside_caliper_per_set": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gene_pairs_per_set": 24000,
+        "matched_gap_noise": {
+          "max": 0.01055315744826113,
+          "n_pairs": 190,
+          "p95": 0.007640959249775663,
+          "p99": 0.009157912483710222
+        },
+        "matched_gap_per_set": [
+          -0.002469367018045898,
+          -0.008857057450132544,
+          0.0016960999981285863,
+          -0.007787139445776581,
+          -0.0037171784608129865,
+          -0.002725341384358315,
+          -0.0041964298899792585,
+          -0.0032305113971902166,
+          -0.006566582406376309,
+          -0.00011189510237163969,
+          -0.0040689243876000925,
+          -0.0031509352901532006,
+          -0.004417391859593223,
+          -0.0023055545442741687,
+          3.2787362171493584e-05,
+          -0.0033527898649158283,
+          -0.005902955248322406,
+          -0.004938835364363903,
+          -0.006953211958447669,
+          0.0002606460834412294
+        ],
+        "matched_same_rule_noise": {
+          "max": 0.009331236125555642,
+          "n_pairs": 190,
+          "p95": 0.006087156379190642,
+          "p99": 0.008284155696355553
+        },
+        "matched_set_means": [
+          0.6693809033730916,
+          0.6705423284930103,
+          0.6677999562121089,
+          0.6722274258183902,
+          0.6692796180540559,
+          0.6706491077042303,
+          0.6712191265709092,
+          0.666519364502627,
+          0.671432517720838,
+          0.6668570430809706,
+          0.6733635192836137,
+          0.6681174323260786,
+          0.6758506006281827,
+          0.6676541238122701,
+          0.6698507780825076,
+          0.6696919892942975,
+          0.6724972683198964,
+          0.670972819579695,
+          0.6716214767941986,
+          0.6699701943869681
+        ]
+      }
+    },
+    "status": "DONE"
+  },
+  "K_min_allowed": 20,
+  "K_planned": 20,
+  "K_reason": "K = 20 chosen before scoring because K = 50 was estimated at about 167 hours of CPU scoring on this machine (6 workers is the memory ceiling); the task allows K >= 20",
+  "K_used": 20,
+  "determinism_check": [
+    {
+      "identical": true,
+      "panel_hash": "1f07751bf3e90f31b00273d8851d1d2b5e735590bd28b26e42ab955b563ca80c",
+      "rescored_macro_f1": 0.6594004950385818,
+      "stored_macro_f1": 0.6594004950385818
+    },
+    {
+      "identical": true,
+      "panel_hash": "10e910866515ef84c74291cb5fa187d80d50b56c35bc022bbfc8666b7c9a7eca",
+      "rescored_macro_f1": 0.6969096891694619,
+      "stored_macro_f1": 0.6969096891694619
+    },
+    {
+      "identical": true,
+      "panel_hash": "1b047ca5aff5e49559ddb64ce0bbf6979ced12cb9339b65a2a1037273d6eb74c",
+      "rescored_macro_f1": 0.6470174448278592,
+      "stored_macro_f1": 0.6470174448278592
+    }
+  ],
+  "provenance": {
+    "checkpoint": "reports/mentor_revision_2026-11-23/panel_noise_floor_checkpoint_2026-11-23.jsonl",
+    "generated_utc": "2026-11-26T20:32:15Z",
+    "git_sha": "295878779a89e9e19d95a031a7ef0a5d6d980187",
+    "plan": "reports/mentor_revision_2026-11-23/panel_noise_floor_plan_2026-11-23.json",
+    "plan_provenance": {
+      "caliper_sd": 0.25,
+      "draw_seeds": "E1: random.Random(260918 + k), k = 1..20; E4 matching: numpy default_rng(260918 + k); E3: numpy default_rng(260918)",
+      "generated_utc": "2026-11-23T21:27:50Z",
+      "git_sha": "5fdf97c84b437a7914ccfe07df322cdde5cb41f5",
+      "inputs_sha256": {
+        "reports/cpu-run/audit/size_controlled_classification.json": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c",
+        "reports/cpu-run/audit/variant_selection_sensitivity.json": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a",
+        "reports/mentor_revision_2026-11-11/expression_matched_classification_2026-11-11.json": "485a7293bb034efc00af9ccbc697afcde35b16258a35d47fbf0325f1abc19ffe",
+        "reports/mentor_revision_2026-11-11/gene_expression_covariates_2026-11-11.json": "6e551d09d7153334125ba4963da3a40ffee6ba64d47808baf271e4558f3f4455"
+      },
+      "matching": "scripts/run_expression_matched_classification_2026-11-11.py:match_panel, primary design (log mean, log variance), pooled covariance over the 1,566-gene universe",
+      "script": "scripts/run_panel_noise_floor_2026-11-23.py"
+    },
+    "plan_sha256": "4919db27a7668f0d1a062381c61463fe44c5053d62f66efac099f1fb014e369c",
+    "read_only_caches": [
+      "reports/cpu-run/audit/size_controlled_classification_checkpoint.jsonl",
+      "reports/mentor_revision_2026-11-11/expression_matched_checkpoint_2026-11-11.jsonl"
+    ],
+    "scorer": "scripts/run_size_controlled_classification.py:score_task -> _COHORT.macro_f1(genes, 1729)",
+    "script": "scripts/run_panel_noise_floor_2026-11-23.py"
+  },
+  "status": "DONE",
+  "unique_panels_scored": {
+    "E1": 20000,
+    "E3": 999,
+    "E4": 16000,
+    "all_parts": 36999,
+    "new_in_this_task": 37002
+  },
+  "wall_time": {
+    "scoring_sessions_completed": 1,
+    "source": "reports/mentor_revision_2026-11-23/panel_noise_floor_score_2026-11-23.log",
+    "wall_hours_total": 70.06527777777778,
+    "wall_seconds_total": 252235.0
+  }
+}

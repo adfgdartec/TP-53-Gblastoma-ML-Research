@@ -1,0 +1,827 @@
+2026-11-23T21:28:16Z score start: pending=37002 cached=8608 workers=6
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+2026-11-23T21:35:48Z scored 50/37002; 9.04s per panel aggregate; eta 92.8h
+2026-11-23T21:42:18Z scored 100/37002; 8.42s per panel aggregate; eta 86.3h
+2026-11-23T21:48:33Z scored 150/37002; 8.11s per panel aggregate; eta 83.1h
+2026-11-23T21:54:46Z scored 200/37002; 7.95s per panel aggregate; eta 81.3h
+2026-11-23T22:00:32Z scored 250/37002; 7.75s per panel aggregate; eta 79.1h
+2026-11-23T22:06:26Z scored 300/37002; 7.64s per panel aggregate; eta 77.8h
+2026-11-23T22:12:23Z scored 350/37002; 7.56s per panel aggregate; eta 77.0h
+2026-11-23T22:22:11Z scored 400/37002; 8.09s per panel aggregate; eta 82.2h
+2026-11-23T22:33:07Z scored 450/37002; 8.65s per panel aggregate; eta 87.8h
+2026-11-23T22:39:31Z scored 500/37002; 8.55s per panel aggregate; eta 86.7h
+2026-11-23T22:46:01Z scored 550/37002; 8.48s per panel aggregate; eta 85.9h
+2026-11-23T22:52:19Z scored 600/37002; 8.41s per panel aggregate; eta 85.0h
+2026-11-23T22:58:14Z scored 650/37002; 8.30s per panel aggregate; eta 83.9h
+2026-11-23T23:04:00Z scored 700/37002; 8.21s per panel aggregate; eta 82.8h
+2026-11-23T23:10:05Z scored 750/37002; 8.14s per panel aggregate; eta 82.0h
+2026-11-23T23:15:48Z scored 800/37002; 8.06s per panel aggregate; eta 81.1h
+2026-11-23T23:21:30Z scored 850/37002; 7.99s per panel aggregate; eta 80.3h
+2026-11-23T23:27:03Z scored 900/37002; 7.92s per panel aggregate; eta 79.4h
+2026-11-23T23:32:37Z scored 950/37002; 7.85s per panel aggregate; eta 78.6h
+2026-11-23T23:38:29Z scored 1000/37002; 7.81s per panel aggregate; eta 78.1h
+2026-11-23T23:44:49Z scored 1050/37002; 7.80s per panel aggregate; eta 77.9h
+2026-11-23T23:51:38Z scored 1100/37002; 7.82s per panel aggregate; eta 78.0h
+2026-11-23T23:58:46Z scored 1150/37002; 7.85s per panel aggregate; eta 78.2h
+2026-11-24T00:06:34Z scored 1200/37002; 7.92s per panel aggregate; eta 78.7h
+2026-11-24T00:14:04Z scored 1250/37002; 7.96s per panel aggregate; eta 79.0h
+2026-11-24T00:21:59Z scored 1300/37002; 8.02s per panel aggregate; eta 79.5h
+2026-11-24T00:29:33Z scored 1350/37002; 8.06s per panel aggregate; eta 79.8h
+2026-11-24T00:36:45Z scored 1400/37002; 8.08s per panel aggregate; eta 79.9h
+2026-11-24T00:46:23Z scored 1450/37002; 8.06s per panel aggregate; eta 79.6h
+2026-11-24T00:52:53Z scored 1500/37002; 8.05s per panel aggregate; eta 79.4h
+2026-11-24T00:59:47Z scored 1550/37002; 8.06s per panel aggregate; eta 79.3h
+2026-11-24T01:06:24Z scored 1600/37002; 8.05s per panel aggregate; eta 79.2h
+2026-11-24T01:12:47Z scored 1650/37002; 8.04s per panel aggregate; eta 79.0h
+2026-11-24T01:19:06Z scored 1700/37002; 8.03s per panel aggregate; eta 78.7h
+2026-11-24T01:25:02Z scored 1750/37002; 8.00s per panel aggregate; eta 78.4h
+2026-11-24T01:31:11Z scored 1800/37002; 7.98s per panel aggregate; eta 78.1h
+2026-11-24T01:37:17Z scored 1850/37002; 7.97s per panel aggregate; eta 77.8h
+2026-11-24T01:43:08Z scored 1900/37002; 7.94s per panel aggregate; eta 77.4h
+2026-11-24T01:48:59Z scored 1950/37002; 7.92s per panel aggregate; eta 77.1h
+2026-11-24T01:54:39Z scored 2000/37002; 7.89s per panel aggregate; eta 76.7h
+2026-11-24T02:00:41Z scored 2050/37002; 7.87s per panel aggregate; eta 76.5h
+2026-11-24T02:06:39Z scored 2100/37002; 7.86s per panel aggregate; eta 76.2h
+2026-11-24T02:12:41Z scored 2150/37002; 7.84s per panel aggregate; eta 75.9h
+2026-11-24T02:18:30Z scored 2200/37002; 7.82s per panel aggregate; eta 75.6h
+2026-11-24T02:24:25Z scored 2250/37002; 7.81s per panel aggregate; eta 75.4h
+2026-11-24T02:30:00Z scored 2300/37002; 7.78s per panel aggregate; eta 75.0h
+2026-11-24T02:35:36Z scored 2350/37002; 7.76s per panel aggregate; eta 74.7h
+2026-11-24T02:40:58Z scored 2400/37002; 7.73s per panel aggregate; eta 74.3h
+2026-11-24T02:46:45Z scored 2450/37002; 7.72s per panel aggregate; eta 74.1h
+2026-11-24T02:52:52Z scored 2500/37002; 7.71s per panel aggregate; eta 73.9h
+2026-11-24T02:58:50Z scored 2550/37002; 7.70s per panel aggregate; eta 73.7h
+2026-11-24T03:05:00Z scored 2600/37002; 7.69s per panel aggregate; eta 73.5h
+2026-11-24T03:10:46Z scored 2650/37002; 7.68s per panel aggregate; eta 73.3h
+2026-11-24T03:16:30Z scored 2700/37002; 7.66s per panel aggregate; eta 73.0h
+2026-11-24T03:22:25Z scored 2750/37002; 7.65s per panel aggregate; eta 72.8h
+2026-11-24T03:28:12Z scored 2800/37002; 7.64s per panel aggregate; eta 72.6h
+2026-11-24T03:34:34Z scored 2850/37002; 7.64s per panel aggregate; eta 72.5h
+2026-11-24T03:41:24Z scored 2900/37002; 7.65s per panel aggregate; eta 72.5h
+2026-11-24T03:48:01Z scored 2950/37002; 7.66s per panel aggregate; eta 72.4h
+2026-11-24T03:54:45Z scored 3000/37002; 7.66s per panel aggregate; eta 72.4h
+2026-11-24T04:01:22Z scored 3050/37002; 7.67s per panel aggregate; eta 72.3h
+2026-11-24T04:07:47Z scored 3100/37002; 7.67s per panel aggregate; eta 72.2h
+2026-11-24T04:15:02Z scored 3150/37002; 7.68s per panel aggregate; eta 72.3h
+2026-11-24T04:22:34Z scored 3200/37002; 7.71s per panel aggregate; eta 72.3h
+2026-11-24T04:31:00Z scored 3250/37002; 7.74s per panel aggregate; eta 72.6h
+2026-11-24T04:38:19Z scored 3300/37002; 7.76s per panel aggregate; eta 72.6h
+2026-11-24T04:46:51Z scored 3350/37002; 7.79s per panel aggregate; eta 72.9h
+2026-11-24T05:01:49Z scored 3400/37002; 7.94s per panel aggregate; eta 74.2h
+2026-11-24T05:10:27Z scored 3450/37002; 7.98s per panel aggregate; eta 74.4h
+2026-11-24T05:17:33Z scored 3500/37002; 7.99s per panel aggregate; eta 74.3h
+2026-11-24T05:24:26Z scored 3550/37002; 7.99s per panel aggregate; eta 74.3h
+2026-11-24T05:31:55Z scored 3600/37002; 8.00s per panel aggregate; eta 74.3h
+2026-11-24T05:38:04Z scored 3650/37002; 8.00s per panel aggregate; eta 74.1h
+2026-11-24T05:44:32Z scored 3700/37002; 7.99s per panel aggregate; eta 73.9h
+2026-11-24T05:50:47Z scored 3750/37002; 7.99s per panel aggregate; eta 73.8h
+2026-11-24T05:57:12Z scored 3800/37002; 7.98s per panel aggregate; eta 73.6h
+2026-11-24T06:03:18Z scored 3850/37002; 7.97s per panel aggregate; eta 73.4h
+2026-11-24T06:09:48Z scored 3900/37002; 7.97s per panel aggregate; eta 73.3h
+2026-11-24T06:15:45Z scored 3950/37002; 7.96s per panel aggregate; eta 73.1h
+2026-11-24T06:21:38Z scored 4000/37002; 7.95s per panel aggregate; eta 72.9h
+2026-11-24T06:27:27Z scored 4050/37002; 7.94s per panel aggregate; eta 72.7h
+2026-11-24T06:33:16Z scored 4100/37002; 7.93s per panel aggregate; eta 72.4h
+2026-11-24T06:38:54Z scored 4150/37002; 7.91s per panel aggregate; eta 72.2h
+2026-11-24T06:44:39Z scored 4200/37002; 7.90s per panel aggregate; eta 72.0h
+2026-11-24T06:51:21Z scored 4250/37002; 7.90s per panel aggregate; eta 71.9h
+2026-11-24T06:57:54Z scored 4300/37002; 7.90s per panel aggregate; eta 71.8h
+2026-11-24T07:04:18Z scored 4350/37002; 7.90s per panel aggregate; eta 71.6h
+2026-11-24T07:10:40Z scored 4400/37002; 7.90s per panel aggregate; eta 71.5h
+2026-11-24T07:16:53Z scored 4450/37002; 7.89s per panel aggregate; eta 71.4h
+2026-11-24T07:23:23Z scored 4500/37002; 7.89s per panel aggregate; eta 71.2h
+2026-11-24T07:29:03Z scored 4550/37002; 7.88s per panel aggregate; eta 71.0h
+2026-11-24T07:35:18Z scored 4600/37002; 7.87s per panel aggregate; eta 70.9h
+2026-11-24T07:42:40Z scored 4650/37002; 7.88s per panel aggregate; eta 70.9h
+2026-11-24T07:49:41Z scored 4700/37002; 7.89s per panel aggregate; eta 70.8h
+2026-11-24T07:56:26Z scored 4750/37002; 7.89s per panel aggregate; eta 70.7h
+2026-11-24T08:03:09Z scored 4800/37002; 7.89s per panel aggregate; eta 70.6h
+2026-11-24T08:09:50Z scored 4850/37002; 7.90s per panel aggregate; eta 70.5h
+2026-11-24T08:16:29Z scored 4900/37002; 7.90s per panel aggregate; eta 70.4h
+2026-11-24T08:22:55Z scored 4950/37002; 7.89s per panel aggregate; eta 70.3h
+2026-11-24T08:29:28Z scored 5000/37002; 7.89s per panel aggregate; eta 70.2h
+2026-11-24T08:36:14Z scored 5050/37002; 7.90s per panel aggregate; eta 70.1h
+2026-11-24T08:42:53Z scored 5100/37002; 7.90s per panel aggregate; eta 70.0h
+2026-11-24T08:50:08Z scored 5150/37002; 7.90s per panel aggregate; eta 69.9h
+2026-11-24T08:57:26Z scored 5200/37002; 7.91s per panel aggregate; eta 69.9h
+2026-11-24T09:04:23Z scored 5250/37002; 7.92s per panel aggregate; eta 69.8h
+2026-11-24T09:11:15Z scored 5300/37002; 7.92s per panel aggregate; eta 69.7h
+2026-11-24T09:17:56Z scored 5350/37002; 7.92s per panel aggregate; eta 69.6h
+2026-11-24T09:24:45Z scored 5400/37002; 7.92s per panel aggregate; eta 69.6h
+2026-11-24T09:31:13Z scored 5450/37002; 7.92s per panel aggregate; eta 69.4h
+2026-11-24T09:37:15Z scored 5500/37002; 7.92s per panel aggregate; eta 69.3h
+2026-11-24T09:42:59Z scored 5550/37002; 7.91s per panel aggregate; eta 69.1h
+2026-11-24T09:48:23Z scored 5600/37002; 7.89s per panel aggregate; eta 68.9h
+2026-11-24T09:54:11Z scored 5650/37002; 7.89s per panel aggregate; eta 68.7h
+2026-11-24T09:59:58Z scored 5700/37002; 7.88s per panel aggregate; eta 68.5h
+2026-11-24T10:05:24Z scored 5750/37002; 7.87s per panel aggregate; eta 68.3h
+2026-11-24T10:11:24Z scored 5800/37002; 7.86s per panel aggregate; eta 68.1h
+2026-11-24T10:17:13Z scored 5850/37002; 7.85s per panel aggregate; eta 67.9h
+2026-11-24T10:22:51Z scored 5900/37002; 7.84s per panel aggregate; eta 67.8h
+2026-11-24T10:28:33Z scored 5950/37002; 7.83s per panel aggregate; eta 67.6h
+2026-11-24T10:34:31Z scored 6000/37002; 7.83s per panel aggregate; eta 67.4h
+2026-11-24T10:40:44Z scored 6050/37002; 7.83s per panel aggregate; eta 67.3h
+2026-11-24T10:46:52Z scored 6100/37002; 7.82s per panel aggregate; eta 67.1h
+2026-11-24T10:53:04Z scored 6150/37002; 7.82s per panel aggregate; eta 67.0h
+2026-11-24T10:59:23Z scored 6200/37002; 7.82s per panel aggregate; eta 66.9h
+2026-11-24T11:05:10Z scored 6250/37002; 7.81s per panel aggregate; eta 66.7h
+2026-11-24T11:10:20Z scored 6300/37002; 7.80s per panel aggregate; eta 66.5h
+2026-11-24T11:15:13Z scored 6350/37002; 7.78s per panel aggregate; eta 66.3h
+2026-11-24T11:20:07Z scored 6400/37002; 7.77s per panel aggregate; eta 66.0h
+2026-11-24T11:25:09Z scored 6450/37002; 7.75s per panel aggregate; eta 65.8h
+2026-11-24T11:30:16Z scored 6500/37002; 7.74s per panel aggregate; eta 65.6h
+2026-11-24T11:35:29Z scored 6550/37002; 7.73s per panel aggregate; eta 65.4h
+2026-11-24T11:40:42Z scored 6600/37002; 7.72s per panel aggregate; eta 65.2h
+2026-11-24T11:45:25Z scored 6650/37002; 7.70s per panel aggregate; eta 64.9h
+2026-11-24T11:50:12Z scored 6700/37002; 7.69s per panel aggregate; eta 64.7h
+2026-11-24T11:55:06Z scored 6750/37002; 7.68s per panel aggregate; eta 64.5h
+2026-11-24T11:59:58Z scored 6800/37002; 7.66s per panel aggregate; eta 64.3h
+2026-11-24T12:04:59Z scored 6850/37002; 7.65s per panel aggregate; eta 64.1h
+2026-11-24T12:10:34Z scored 6900/37002; 7.64s per panel aggregate; eta 63.9h
+2026-11-24T12:16:03Z scored 6950/37002; 7.64s per panel aggregate; eta 63.7h
+2026-11-24T12:21:35Z scored 7000/37002; 7.63s per panel aggregate; eta 63.6h
+2026-11-24T12:26:47Z scored 7050/37002; 7.62s per panel aggregate; eta 63.4h
+2026-11-24T12:32:15Z scored 7100/37002; 7.61s per panel aggregate; eta 63.2h
+2026-11-24T12:37:34Z scored 7150/37002; 7.60s per panel aggregate; eta 63.0h
+2026-11-24T12:42:51Z scored 7200/37002; 7.59s per panel aggregate; eta 62.9h
+2026-11-24T12:47:55Z scored 7250/37002; 7.58s per panel aggregate; eta 62.7h
+2026-11-24T12:52:52Z scored 7300/37002; 7.57s per panel aggregate; eta 62.5h
+2026-11-24T12:58:11Z scored 7350/37002; 7.56s per panel aggregate; eta 62.3h
+2026-11-24T13:03:16Z scored 7400/37002; 7.55s per panel aggregate; eta 62.1h
+2026-11-24T13:08:20Z scored 7450/37002; 7.54s per panel aggregate; eta 61.9h
+2026-11-24T13:13:11Z scored 7500/37002; 7.53s per panel aggregate; eta 61.7h
+2026-11-24T13:18:04Z scored 7550/37002; 7.52s per panel aggregate; eta 61.5h
+2026-11-24T13:22:53Z scored 7600/37002; 7.51s per panel aggregate; eta 61.3h
+2026-11-24T13:27:28Z scored 7650/37002; 7.50s per panel aggregate; eta 61.1h
+2026-11-24T13:32:04Z scored 7700/37002; 7.48s per panel aggregate; eta 60.9h
+2026-11-24T13:36:40Z scored 7750/37002; 7.47s per panel aggregate; eta 60.7h
+2026-11-24T13:41:23Z scored 7800/37002; 7.46s per panel aggregate; eta 60.5h
+2026-11-24T13:46:20Z scored 7850/37002; 7.45s per panel aggregate; eta 60.3h
+2026-11-24T13:51:30Z scored 7900/37002; 7.44s per panel aggregate; eta 60.2h
+2026-11-24T13:56:28Z scored 7950/37002; 7.43s per panel aggregate; eta 60.0h
+2026-11-24T14:01:31Z scored 8000/37002; 7.42s per panel aggregate; eta 59.8h
+2026-11-24T14:06:15Z scored 8050/37002; 7.41s per panel aggregate; eta 59.6h
+2026-11-24T14:11:19Z scored 8100/37002; 7.40s per panel aggregate; eta 59.4h
+2026-11-24T14:16:25Z scored 8150/37002; 7.40s per panel aggregate; eta 59.3h
+2026-11-24T14:21:34Z scored 8200/37002; 7.39s per panel aggregate; eta 59.1h
+2026-11-24T14:27:09Z scored 8250/37002; 7.39s per panel aggregate; eta 59.0h
+2026-11-24T14:32:40Z scored 8300/37002; 7.38s per panel aggregate; eta 58.8h
+2026-11-24T14:38:19Z scored 8350/37002; 7.38s per panel aggregate; eta 58.7h
+2026-11-24T14:43:53Z scored 8400/37002; 7.37s per panel aggregate; eta 58.6h
+2026-11-24T14:49:11Z scored 8450/37002; 7.37s per panel aggregate; eta 58.4h
+2026-11-24T14:54:13Z scored 8500/37002; 7.36s per panel aggregate; eta 58.3h
+2026-11-24T14:59:29Z scored 8550/37002; 7.35s per panel aggregate; eta 58.1h
+2026-11-24T15:04:35Z scored 8600/37002; 7.35s per panel aggregate; eta 58.0h
+2026-11-24T15:09:59Z scored 8650/37002; 7.34s per panel aggregate; eta 57.8h
+2026-11-24T15:15:13Z scored 8700/37002; 7.34s per panel aggregate; eta 57.7h
+2026-11-24T15:20:25Z scored 8750/37002; 7.33s per panel aggregate; eta 57.5h
+2026-11-24T15:25:33Z scored 8800/37002; 7.32s per panel aggregate; eta 57.4h
+2026-11-24T15:30:45Z scored 8850/37002; 7.32s per panel aggregate; eta 57.2h
+2026-11-24T15:35:46Z scored 8900/37002; 7.31s per panel aggregate; eta 57.1h
+2026-11-24T15:40:48Z scored 8950/37002; 7.30s per panel aggregate; eta 56.9h
+2026-11-24T15:45:54Z scored 9000/37002; 7.30s per panel aggregate; eta 56.7h
+2026-11-24T15:50:44Z scored 9050/37002; 7.29s per panel aggregate; eta 56.6h
+2026-11-24T15:55:28Z scored 9100/37002; 7.28s per panel aggregate; eta 56.4h
+2026-11-24T16:00:10Z scored 9150/37002; 7.27s per panel aggregate; eta 56.2h
+2026-11-24T16:05:13Z scored 9200/37002; 7.26s per panel aggregate; eta 56.1h
+2026-11-24T16:10:08Z scored 9250/37002; 7.26s per panel aggregate; eta 55.9h
+2026-11-24T16:15:13Z scored 9300/37002; 7.25s per panel aggregate; eta 55.8h
+2026-11-24T16:20:34Z scored 9350/37002; 7.24s per panel aggregate; eta 55.6h
+2026-11-24T16:25:50Z scored 9400/37002; 7.24s per panel aggregate; eta 55.5h
+2026-11-24T16:30:52Z scored 9450/37002; 7.23s per panel aggregate; eta 55.4h
+2026-11-24T16:35:43Z scored 9500/37002; 7.23s per panel aggregate; eta 55.2h
+2026-11-24T16:40:45Z scored 9550/37002; 7.22s per panel aggregate; eta 55.1h
+2026-11-24T16:46:27Z scored 9600/37002; 7.22s per panel aggregate; eta 54.9h
+2026-11-24T16:52:46Z scored 9650/37002; 7.22s per panel aggregate; eta 54.9h
+2026-11-24T16:58:02Z scored 9700/37002; 7.21s per panel aggregate; eta 54.7h
+2026-11-24T17:03:06Z scored 9750/37002; 7.21s per panel aggregate; eta 54.6h
+2026-11-24T17:08:15Z scored 9800/37002; 7.20s per panel aggregate; eta 54.4h
+2026-11-24T17:13:23Z scored 9850/37002; 7.20s per panel aggregate; eta 54.3h
+2026-11-24T17:18:19Z scored 9900/37002; 7.19s per panel aggregate; eta 54.1h
+2026-11-24T17:23:09Z scored 9950/37002; 7.18s per panel aggregate; eta 54.0h
+2026-11-24T17:28:13Z scored 10000/37002; 7.18s per panel aggregate; eta 53.8h
+2026-11-24T17:33:54Z scored 10050/37002; 7.18s per panel aggregate; eta 53.7h
+2026-11-24T17:40:31Z scored 10100/37002; 7.18s per panel aggregate; eta 53.7h
+2026-11-24T17:47:00Z scored 10150/37002; 7.18s per panel aggregate; eta 53.6h
+2026-11-24T17:53:10Z scored 10200/37002; 7.19s per panel aggregate; eta 53.5h
+2026-11-24T17:59:33Z scored 10250/37002; 7.19s per panel aggregate; eta 53.4h
+2026-11-24T18:05:22Z scored 10300/37002; 7.19s per panel aggregate; eta 53.3h
+2026-11-24T18:12:07Z scored 10350/37002; 7.19s per panel aggregate; eta 53.2h
+2026-11-24T18:17:58Z scored 10400/37002; 7.19s per panel aggregate; eta 53.1h
+2026-11-24T18:23:35Z scored 10450/37002; 7.19s per panel aggregate; eta 53.0h
+2026-11-24T18:29:15Z scored 10500/37002; 7.19s per panel aggregate; eta 52.9h
+2026-11-24T18:36:06Z scored 10550/37002; 7.19s per panel aggregate; eta 52.8h
+2026-11-24T18:43:25Z scored 10600/37002; 7.20s per panel aggregate; eta 52.8h
+2026-11-24T18:50:13Z scored 10650/37002; 7.20s per panel aggregate; eta 52.7h
+2026-11-24T18:56:32Z scored 10700/37002; 7.21s per panel aggregate; eta 52.6h
+2026-11-24T19:02:20Z scored 10750/37002; 7.20s per panel aggregate; eta 52.5h
+2026-11-24T19:07:55Z scored 10800/37002; 7.20s per panel aggregate; eta 52.4h
+2026-11-24T19:13:19Z scored 10850/37002; 7.20s per panel aggregate; eta 52.3h
+2026-11-24T19:18:44Z scored 10900/37002; 7.20s per panel aggregate; eta 52.2h
+2026-11-24T19:24:04Z scored 10950/37002; 7.19s per panel aggregate; eta 52.0h
+2026-11-24T19:29:14Z scored 11000/37002; 7.19s per panel aggregate; eta 51.9h
+2026-11-24T19:34:36Z scored 11050/37002; 7.18s per panel aggregate; eta 51.8h
+2026-11-24T19:39:50Z scored 11100/37002; 7.18s per panel aggregate; eta 51.7h
+2026-11-24T19:45:20Z scored 11150/37002; 7.18s per panel aggregate; eta 51.5h
+2026-11-24T19:50:49Z scored 11200/37002; 7.17s per panel aggregate; eta 51.4h
+2026-11-24T19:56:08Z scored 11250/37002; 7.17s per panel aggregate; eta 51.3h
+2026-11-24T20:01:32Z scored 11300/37002; 7.17s per panel aggregate; eta 51.2h
+2026-11-24T20:06:58Z scored 11350/37002; 7.16s per panel aggregate; eta 51.1h
+2026-11-24T20:12:07Z scored 11400/37002; 7.16s per panel aggregate; eta 50.9h
+2026-11-24T20:17:25Z scored 11450/37002; 7.16s per panel aggregate; eta 50.8h
+2026-11-24T20:22:50Z scored 11500/37002; 7.15s per panel aggregate; eta 50.7h
+2026-11-24T20:28:29Z scored 11550/37002; 7.15s per panel aggregate; eta 50.6h
+2026-11-24T20:33:42Z scored 11600/37002; 7.15s per panel aggregate; eta 50.4h
+2026-11-24T20:38:57Z scored 11650/37002; 7.14s per panel aggregate; eta 50.3h
+2026-11-24T20:44:18Z scored 11700/37002; 7.14s per panel aggregate; eta 50.2h
+2026-11-24T20:49:51Z scored 11750/37002; 7.14s per panel aggregate; eta 50.1h
+2026-11-24T20:55:13Z scored 11800/37002; 7.14s per panel aggregate; eta 50.0h
+2026-11-24T21:00:50Z scored 11850/37002; 7.14s per panel aggregate; eta 49.9h
+2026-11-24T21:06:25Z scored 11900/37002; 7.13s per panel aggregate; eta 49.7h
+2026-11-24T21:12:10Z scored 11950/37002; 7.13s per panel aggregate; eta 49.6h
+2026-11-24T21:18:20Z scored 12000/37002; 7.13s per panel aggregate; eta 49.5h
+2026-11-24T21:24:17Z scored 12050/37002; 7.13s per panel aggregate; eta 49.4h
+2026-11-24T21:29:51Z scored 12100/37002; 7.13s per panel aggregate; eta 49.3h
+2026-11-24T21:36:03Z scored 12150/37002; 7.13s per panel aggregate; eta 49.2h
+2026-11-24T21:42:07Z scored 12200/37002; 7.13s per panel aggregate; eta 49.1h
+2026-11-24T21:49:02Z scored 12250/37002; 7.14s per panel aggregate; eta 49.1h
+2026-11-24T21:55:14Z scored 12300/37002; 7.14s per panel aggregate; eta 49.0h
+2026-11-24T22:01:32Z scored 12350/37002; 7.14s per panel aggregate; eta 48.9h
+2026-11-24T22:08:00Z scored 12400/37002; 7.14s per panel aggregate; eta 48.8h
+2026-11-24T22:14:08Z scored 12450/37002; 7.14s per panel aggregate; eta 48.7h
+2026-11-24T22:20:05Z scored 12500/37002; 7.14s per panel aggregate; eta 48.6h
+2026-11-24T22:26:11Z scored 12550/37002; 7.15s per panel aggregate; eta 48.5h
+2026-11-24T22:31:37Z scored 12600/37002; 7.14s per panel aggregate; eta 48.4h
+2026-11-24T22:36:43Z scored 12650/37002; 7.14s per panel aggregate; eta 48.3h
+2026-11-24T22:41:53Z scored 12700/37002; 7.13s per panel aggregate; eta 48.2h
+2026-11-24T22:47:14Z scored 12750/37002; 7.13s per panel aggregate; eta 48.0h
+2026-11-24T22:52:58Z scored 12800/37002; 7.13s per panel aggregate; eta 47.9h
+2026-11-24T22:58:47Z scored 12850/37002; 7.13s per panel aggregate; eta 47.8h
+2026-11-24T23:03:59Z scored 12900/37002; 7.13s per panel aggregate; eta 47.7h
+2026-11-24T23:09:14Z scored 12950/37002; 7.12s per panel aggregate; eta 47.6h
+2026-11-24T23:14:40Z scored 13000/37002; 7.12s per panel aggregate; eta 47.5h
+2026-11-24T23:19:37Z scored 13050/37002; 7.12s per panel aggregate; eta 47.4h
+2026-11-24T23:24:50Z scored 13100/37002; 7.11s per panel aggregate; eta 47.2h
+2026-11-24T23:30:03Z scored 13150/37002; 7.11s per panel aggregate; eta 47.1h
+2026-11-24T23:34:55Z scored 13200/37002; 7.11s per panel aggregate; eta 47.0h
+2026-11-24T23:40:14Z scored 13250/37002; 7.10s per panel aggregate; eta 46.9h
+2026-11-24T23:45:27Z scored 13300/37002; 7.10s per panel aggregate; eta 46.7h
+2026-11-24T23:51:33Z scored 13350/37002; 7.10s per panel aggregate; eta 46.7h
+2026-11-24T23:58:35Z scored 13400/37002; 7.11s per panel aggregate; eta 46.6h
+2026-11-25T00:20:10Z scored 13450/37002; 7.18s per panel aggregate; eta 46.9h
+2026-11-25T00:27:53Z scored 13500/37002; 7.18s per panel aggregate; eta 46.9h
+2026-11-25T00:33:46Z scored 13550/37002; 7.18s per panel aggregate; eta 46.8h
+2026-11-25T00:39:17Z scored 13600/37002; 7.18s per panel aggregate; eta 46.7h
+2026-11-25T00:45:11Z scored 13650/37002; 7.18s per panel aggregate; eta 46.6h
+2026-11-25T00:51:40Z scored 13700/37002; 7.18s per panel aggregate; eta 46.5h
+2026-11-25T00:57:51Z scored 13750/37002; 7.18s per panel aggregate; eta 46.4h
+2026-11-25T01:03:46Z scored 13800/37002; 7.18s per panel aggregate; eta 46.3h
+2026-11-25T01:09:25Z scored 13850/37002; 7.18s per panel aggregate; eta 46.2h
+2026-11-25T01:14:52Z scored 13900/37002; 7.18s per panel aggregate; eta 46.1h
+2026-11-25T01:20:07Z scored 13950/37002; 7.18s per panel aggregate; eta 46.0h
+2026-11-25T01:25:35Z scored 14000/37002; 7.17s per panel aggregate; eta 45.8h
+2026-11-25T01:31:24Z scored 14050/37002; 7.17s per panel aggregate; eta 45.7h
+2026-11-25T01:37:08Z scored 14100/37002; 7.17s per panel aggregate; eta 45.6h
+2026-11-25T01:43:06Z scored 14150/37002; 7.17s per panel aggregate; eta 45.5h
+2026-11-25T01:48:56Z scored 14200/37002; 7.17s per panel aggregate; eta 45.4h
+2026-11-25T01:54:50Z scored 14250/37002; 7.17s per panel aggregate; eta 45.3h
+2026-11-25T02:00:43Z scored 14300/37002; 7.17s per panel aggregate; eta 45.2h
+2026-11-25T02:06:03Z scored 14350/37002; 7.17s per panel aggregate; eta 45.1h
+2026-11-25T02:11:34Z scored 14400/37002; 7.17s per panel aggregate; eta 45.0h
+2026-11-25T02:17:16Z scored 14450/37002; 7.17s per panel aggregate; eta 44.9h
+2026-11-25T02:22:38Z scored 14500/37002; 7.16s per panel aggregate; eta 44.8h
+2026-11-25T02:27:53Z scored 14550/37002; 7.16s per panel aggregate; eta 44.7h
+2026-11-25T02:33:12Z scored 14600/37002; 7.16s per panel aggregate; eta 44.5h
+2026-11-25T02:38:06Z scored 14650/37002; 7.15s per panel aggregate; eta 44.4h
+2026-11-25T02:43:27Z scored 14700/37002; 7.15s per panel aggregate; eta 44.3h
+2026-11-25T02:48:38Z scored 14750/37002; 7.15s per panel aggregate; eta 44.2h
+2026-11-25T02:54:16Z scored 14800/37002; 7.15s per panel aggregate; eta 44.1h
+2026-11-25T02:59:38Z scored 14850/37002; 7.14s per panel aggregate; eta 44.0h
+2026-11-25T03:05:03Z scored 14900/37002; 7.14s per panel aggregate; eta 43.8h
+2026-11-25T03:10:21Z scored 14950/37002; 7.14s per panel aggregate; eta 43.7h
+2026-11-25T03:15:42Z scored 15000/37002; 7.14s per panel aggregate; eta 43.6h
+2026-11-25T03:21:00Z scored 15050/37002; 7.13s per panel aggregate; eta 43.5h
+2026-11-25T03:26:26Z scored 15100/37002; 7.13s per panel aggregate; eta 43.4h
+2026-11-25T03:31:37Z scored 15150/37002; 7.13s per panel aggregate; eta 43.3h
+2026-11-25T03:37:09Z scored 15200/37002; 7.13s per panel aggregate; eta 43.2h
+2026-11-25T03:42:32Z scored 15250/37002; 7.12s per panel aggregate; eta 43.0h
+2026-11-25T03:48:01Z scored 15300/37002; 7.12s per panel aggregate; eta 42.9h
+2026-11-25T03:53:09Z scored 15350/37002; 7.12s per panel aggregate; eta 42.8h
+2026-11-25T03:58:20Z scored 15400/37002; 7.12s per panel aggregate; eta 42.7h
+2026-11-25T04:04:31Z scored 15450/37002; 7.12s per panel aggregate; eta 42.6h
+2026-11-25T04:10:43Z scored 15500/37002; 7.12s per panel aggregate; eta 42.5h
+2026-11-25T04:16:37Z scored 15550/37002; 7.12s per panel aggregate; eta 42.4h
+2026-11-25T04:22:38Z scored 15600/37002; 7.12s per panel aggregate; eta 42.3h
+2026-11-25T04:27:59Z scored 15650/37002; 7.12s per panel aggregate; eta 42.2h
+2026-11-25T04:33:15Z scored 15700/37002; 7.11s per panel aggregate; eta 42.1h
+2026-11-25T04:38:54Z scored 15750/37002; 7.11s per panel aggregate; eta 42.0h
+2026-11-25T04:44:51Z scored 15800/37002; 7.11s per panel aggregate; eta 41.9h
+2026-11-25T04:50:55Z scored 15850/37002; 7.11s per panel aggregate; eta 41.8h
+2026-11-25T04:57:23Z scored 15900/37002; 7.12s per panel aggregate; eta 41.7h
+2026-11-25T05:03:32Z scored 15950/37002; 7.12s per panel aggregate; eta 41.6h
+2026-11-25T05:09:48Z scored 16000/37002; 7.12s per panel aggregate; eta 41.5h
+2026-11-25T05:16:35Z scored 16050/37002; 7.12s per panel aggregate; eta 41.4h
+2026-11-25T05:22:53Z scored 16100/37002; 7.12s per panel aggregate; eta 41.4h
+2026-11-25T05:30:18Z scored 16150/37002; 7.13s per panel aggregate; eta 41.3h
+2026-11-25T05:37:56Z scored 16200/37002; 7.13s per panel aggregate; eta 41.2h
+2026-11-25T05:45:11Z scored 16250/37002; 7.14s per panel aggregate; eta 41.2h
+2026-11-25T05:51:29Z scored 16300/37002; 7.14s per panel aggregate; eta 41.1h
+2026-11-25T05:57:46Z scored 16350/37002; 7.14s per panel aggregate; eta 41.0h
+2026-11-25T06:04:21Z scored 16400/37002; 7.14s per panel aggregate; eta 40.9h
+2026-11-25T06:09:41Z scored 16450/37002; 7.14s per panel aggregate; eta 40.8h
+2026-11-25T06:15:10Z scored 16500/37002; 7.14s per panel aggregate; eta 40.7h
+2026-11-25T06:20:34Z scored 16550/37002; 7.14s per panel aggregate; eta 40.6h
+2026-11-25T06:27:38Z scored 16600/37002; 7.14s per panel aggregate; eta 40.5h
+2026-11-25T06:34:00Z scored 16650/37002; 7.14s per panel aggregate; eta 40.4h
+2026-11-25T06:39:41Z scored 16700/37002; 7.14s per panel aggregate; eta 40.3h
+2026-11-25T06:45:36Z scored 16750/37002; 7.14s per panel aggregate; eta 40.2h
+2026-11-25T06:51:44Z scored 16800/37002; 7.14s per panel aggregate; eta 40.1h
+2026-11-25T06:57:14Z scored 16850/37002; 7.14s per panel aggregate; eta 40.0h
+2026-11-25T07:03:23Z scored 16900/37002; 7.14s per panel aggregate; eta 39.9h
+2026-11-25T07:09:28Z scored 16950/37002; 7.14s per panel aggregate; eta 39.8h
+2026-11-25T07:15:01Z scored 17000/37002; 7.14s per panel aggregate; eta 39.7h
+2026-11-25T07:20:34Z scored 17050/37002; 7.14s per panel aggregate; eta 39.6h
+2026-11-25T07:25:46Z scored 17100/37002; 7.14s per panel aggregate; eta 39.5h
+2026-11-25T07:30:59Z scored 17150/37002; 7.13s per panel aggregate; eta 39.3h
+2026-11-25T07:36:25Z scored 17200/37002; 7.13s per panel aggregate; eta 39.2h
+2026-11-25T07:42:23Z scored 17250/37002; 7.13s per panel aggregate; eta 39.1h
+2026-11-25T07:48:08Z scored 17300/37002; 7.13s per panel aggregate; eta 39.0h
+2026-11-25T07:53:41Z scored 17350/37002; 7.13s per panel aggregate; eta 38.9h
+2026-11-25T07:59:20Z scored 17400/37002; 7.13s per panel aggregate; eta 38.8h
+2026-11-25T08:05:02Z scored 17450/37002; 7.13s per panel aggregate; eta 38.7h
+2026-11-25T08:10:22Z scored 17500/37002; 7.13s per panel aggregate; eta 38.6h
+2026-11-25T08:15:34Z scored 17550/37002; 7.12s per panel aggregate; eta 38.5h
+2026-11-25T08:20:56Z scored 17600/37002; 7.12s per panel aggregate; eta 38.4h
+2026-11-25T08:26:33Z scored 17650/37002; 7.12s per panel aggregate; eta 38.3h
+2026-11-25T08:32:04Z scored 17700/37002; 7.12s per panel aggregate; eta 38.2h
+2026-11-25T08:37:54Z scored 17750/37002; 7.12s per panel aggregate; eta 38.1h
+2026-11-25T08:43:36Z scored 17800/37002; 7.12s per panel aggregate; eta 38.0h
+2026-11-25T08:49:11Z scored 17850/37002; 7.12s per panel aggregate; eta 37.9h
+2026-11-25T08:55:00Z scored 17900/37002; 7.12s per panel aggregate; eta 37.8h
+2026-11-25T09:00:34Z scored 17950/37002; 7.12s per panel aggregate; eta 37.7h
+2026-11-25T09:06:00Z scored 18000/37002; 7.11s per panel aggregate; eta 37.6h
+2026-11-25T09:11:42Z scored 18050/37002; 7.11s per panel aggregate; eta 37.4h
+2026-11-25T09:16:41Z scored 18100/37002; 7.11s per panel aggregate; eta 37.3h
+2026-11-25T09:21:34Z scored 18150/37002; 7.11s per panel aggregate; eta 37.2h
+2026-11-25T09:27:12Z scored 18200/37002; 7.11s per panel aggregate; eta 37.1h
+2026-11-25T09:32:07Z scored 18250/37002; 7.10s per panel aggregate; eta 37.0h
+2026-11-25T09:37:39Z scored 18300/37002; 7.10s per panel aggregate; eta 36.9h
+2026-11-25T09:42:41Z scored 18350/37002; 7.10s per panel aggregate; eta 36.8h
+2026-11-25T09:47:40Z scored 18400/37002; 7.10s per panel aggregate; eta 36.7h
+2026-11-25T09:52:48Z scored 18450/37002; 7.09s per panel aggregate; eta 36.6h
+2026-11-25T09:57:37Z scored 18500/37002; 7.09s per panel aggregate; eta 36.4h
+2026-11-25T10:02:52Z scored 18550/37002; 7.09s per panel aggregate; eta 36.3h
+2026-11-25T10:08:11Z scored 18600/37002; 7.09s per panel aggregate; eta 36.2h
+2026-11-25T10:13:57Z scored 18650/37002; 7.09s per panel aggregate; eta 36.1h
+2026-11-25T10:19:48Z scored 18700/37002; 7.08s per panel aggregate; eta 36.0h
+2026-11-25T10:25:50Z scored 18750/37002; 7.09s per panel aggregate; eta 35.9h
+2026-11-25T10:31:25Z scored 18800/37002; 7.08s per panel aggregate; eta 35.8h
+2026-11-25T10:36:47Z scored 18850/37002; 7.08s per panel aggregate; eta 35.7h
+2026-11-25T10:42:34Z scored 18900/37002; 7.08s per panel aggregate; eta 35.6h
+2026-11-25T10:48:04Z scored 18950/37002; 7.08s per panel aggregate; eta 35.5h
+2026-11-25T10:53:32Z scored 19000/37002; 7.08s per panel aggregate; eta 35.4h
+2026-11-25T10:59:21Z scored 19050/37002; 7.08s per panel aggregate; eta 35.3h
+2026-11-25T11:04:46Z scored 19100/37002; 7.08s per panel aggregate; eta 35.2h
+2026-11-25T11:10:18Z scored 19150/37002; 7.08s per panel aggregate; eta 35.1h
+2026-11-25T11:15:33Z scored 19200/37002; 7.07s per panel aggregate; eta 35.0h
+2026-11-25T11:21:09Z scored 19250/37002; 7.07s per panel aggregate; eta 34.9h
+2026-11-25T11:26:33Z scored 19300/37002; 7.07s per panel aggregate; eta 34.8h
+2026-11-25T11:32:02Z scored 19350/37002; 7.07s per panel aggregate; eta 34.7h
+2026-11-25T11:37:32Z scored 19400/37002; 7.07s per panel aggregate; eta 34.6h
+2026-11-25T11:43:30Z scored 19450/37002; 7.07s per panel aggregate; eta 34.5h
+2026-11-25T11:49:06Z scored 19500/37002; 7.07s per panel aggregate; eta 34.4h
+2026-11-25T11:54:16Z scored 19550/37002; 7.07s per panel aggregate; eta 34.3h
+2026-11-25T11:59:48Z scored 19600/37002; 7.07s per panel aggregate; eta 34.2h
+2026-11-25T12:04:50Z scored 19650/37002; 7.06s per panel aggregate; eta 34.0h
+2026-11-25T12:09:46Z scored 19700/37002; 7.06s per panel aggregate; eta 33.9h
+2026-11-25T12:15:05Z scored 19750/37002; 7.06s per panel aggregate; eta 33.8h
+2026-11-25T12:20:14Z scored 19800/37002; 7.06s per panel aggregate; eta 33.7h
+2026-11-25T12:24:54Z scored 19850/37002; 7.05s per panel aggregate; eta 33.6h
+2026-11-25T12:29:52Z scored 19900/37002; 7.05s per panel aggregate; eta 33.5h
+2026-11-25T12:34:54Z scored 19950/37002; 7.05s per panel aggregate; eta 33.4h
+2026-11-25T12:39:42Z scored 20000/37002; 7.04s per panel aggregate; eta 33.3h
+2026-11-25T12:44:30Z scored 20050/37002; 7.04s per panel aggregate; eta 33.2h
+2026-11-25T12:49:35Z scored 20100/37002; 7.04s per panel aggregate; eta 33.0h
+2026-11-25T12:54:32Z scored 20150/37002; 7.04s per panel aggregate; eta 32.9h
+2026-11-25T12:59:31Z scored 20200/37002; 7.03s per panel aggregate; eta 32.8h
+2026-11-25T13:04:19Z scored 20250/37002; 7.03s per panel aggregate; eta 32.7h
+2026-11-25T13:08:57Z scored 20300/37002; 7.03s per panel aggregate; eta 32.6h
+2026-11-25T13:13:37Z scored 20350/37002; 7.02s per panel aggregate; eta 32.5h
+2026-11-25T13:18:25Z scored 20400/37002; 7.02s per panel aggregate; eta 32.4h
+2026-11-25T13:23:39Z scored 20450/37002; 7.02s per panel aggregate; eta 32.3h
+2026-11-25T13:28:44Z scored 20500/37002; 7.02s per panel aggregate; eta 32.2h
+2026-11-25T13:33:50Z scored 20550/37002; 7.01s per panel aggregate; eta 32.1h
+2026-11-25T13:39:08Z scored 20600/37002; 7.01s per panel aggregate; eta 31.9h
+2026-11-25T13:44:02Z scored 20650/37002; 7.01s per panel aggregate; eta 31.8h
+2026-11-25T13:48:50Z scored 20700/37002; 7.01s per panel aggregate; eta 31.7h
+2026-11-25T13:53:54Z scored 20750/37002; 7.00s per panel aggregate; eta 31.6h
+2026-11-25T13:59:00Z scored 20800/37002; 7.00s per panel aggregate; eta 31.5h
+2026-11-25T14:04:21Z scored 20850/37002; 7.00s per panel aggregate; eta 31.4h
+2026-11-25T14:09:36Z scored 20900/37002; 7.00s per panel aggregate; eta 31.3h
+2026-11-25T14:15:15Z scored 20950/37002; 7.00s per panel aggregate; eta 31.2h
+2026-11-25T14:20:32Z scored 21000/37002; 7.00s per panel aggregate; eta 31.1h
+2026-11-25T14:25:34Z scored 21050/37002; 6.99s per panel aggregate; eta 31.0h
+2026-11-25T14:30:32Z scored 21100/37002; 6.99s per panel aggregate; eta 30.9h
+2026-11-25T14:35:31Z scored 21150/37002; 6.99s per panel aggregate; eta 30.8h
+2026-11-25T14:40:32Z scored 21200/37002; 6.99s per panel aggregate; eta 30.7h
+2026-11-25T14:48:19Z scored 21250/37002; 6.99s per panel aggregate; eta 30.6h
+2026-11-25T14:56:23Z scored 21300/37002; 7.00s per panel aggregate; eta 30.5h
+2026-11-25T15:01:43Z scored 21350/37002; 7.00s per panel aggregate; eta 30.4h
+2026-11-25T15:07:42Z scored 21400/37002; 7.00s per panel aggregate; eta 30.3h
+2026-11-25T15:13:17Z scored 21450/37002; 7.00s per panel aggregate; eta 30.2h
+2026-11-25T15:18:45Z scored 21500/37002; 7.00s per panel aggregate; eta 30.1h
+2026-11-25T15:24:17Z scored 21550/37002; 7.00s per panel aggregate; eta 30.0h
+2026-11-25T15:29:46Z scored 21600/37002; 6.99s per panel aggregate; eta 29.9h
+2026-11-25T15:35:09Z scored 21650/37002; 6.99s per panel aggregate; eta 29.8h
+2026-11-25T15:40:20Z scored 21700/37002; 6.99s per panel aggregate; eta 29.7h
+2026-11-25T15:45:31Z scored 21750/37002; 6.99s per panel aggregate; eta 29.6h
+2026-11-25T15:50:43Z scored 21800/37002; 6.99s per panel aggregate; eta 29.5h
+2026-11-25T15:56:02Z scored 21850/37002; 6.99s per panel aggregate; eta 29.4h
+2026-11-25T16:01:18Z scored 21900/37002; 6.99s per panel aggregate; eta 29.3h
+2026-11-25T16:06:55Z scored 21950/37002; 6.98s per panel aggregate; eta 29.2h
+2026-11-25T16:12:16Z scored 22000/37002; 6.98s per panel aggregate; eta 29.1h
+2026-11-25T16:17:24Z scored 22050/37002; 6.98s per panel aggregate; eta 29.0h
+2026-11-25T16:22:24Z scored 22100/37002; 6.98s per panel aggregate; eta 28.9h
+2026-11-25T16:27:31Z scored 22150/37002; 6.98s per panel aggregate; eta 28.8h
+2026-11-25T16:32:28Z scored 22200/37002; 6.98s per panel aggregate; eta 28.7h
+2026-11-25T16:38:41Z scored 22250/37002; 6.98s per panel aggregate; eta 28.6h
+2026-11-25T16:45:23Z scored 22300/37002; 6.98s per panel aggregate; eta 28.5h
+2026-11-25T16:51:18Z scored 22350/37002; 6.98s per panel aggregate; eta 28.4h
+2026-11-25T16:57:51Z scored 22400/37002; 6.98s per panel aggregate; eta 28.3h
+2026-11-25T17:04:16Z scored 22450/37002; 6.98s per panel aggregate; eta 28.2h
+2026-11-25T17:10:40Z scored 22500/37002; 6.98s per panel aggregate; eta 28.1h
+2026-11-25T17:16:28Z scored 22550/37002; 6.98s per panel aggregate; eta 28.0h
+2026-11-25T17:22:22Z scored 22600/37002; 6.98s per panel aggregate; eta 27.9h
+2026-11-25T17:29:08Z scored 22650/37002; 6.99s per panel aggregate; eta 27.9h
+2026-11-25T17:36:01Z scored 22700/37002; 6.99s per panel aggregate; eta 27.8h
+2026-11-25T17:42:49Z scored 22750/37002; 6.99s per panel aggregate; eta 27.7h
+2026-11-25T17:49:15Z scored 22800/37002; 6.99s per panel aggregate; eta 27.6h
+2026-11-25T17:55:07Z scored 22850/37002; 6.99s per panel aggregate; eta 27.5h
+2026-11-25T18:01:06Z scored 22900/37002; 6.99s per panel aggregate; eta 27.4h
+2026-11-25T18:08:08Z scored 22950/37002; 7.00s per panel aggregate; eta 27.3h
+2026-11-25T18:14:41Z scored 23000/37002; 7.00s per panel aggregate; eta 27.2h
+2026-11-25T18:20:46Z scored 23050/37002; 7.00s per panel aggregate; eta 27.1h
+2026-11-25T18:26:26Z scored 23100/37002; 7.00s per panel aggregate; eta 27.0h
+2026-11-25T18:32:29Z scored 23150/37002; 7.00s per panel aggregate; eta 26.9h
+2026-11-25T18:37:56Z scored 23200/37002; 7.00s per panel aggregate; eta 26.8h
+2026-11-25T18:43:13Z scored 23250/37002; 7.00s per panel aggregate; eta 26.7h
+2026-11-25T18:48:50Z scored 23300/37002; 7.00s per panel aggregate; eta 26.6h
+2026-11-25T18:54:22Z scored 23350/37002; 7.00s per panel aggregate; eta 26.5h
+2026-11-25T18:59:33Z scored 23400/37002; 6.99s per panel aggregate; eta 26.4h
+2026-11-25T19:04:39Z scored 23450/37002; 6.99s per panel aggregate; eta 26.3h
+2026-11-25T19:09:34Z scored 23500/37002; 6.99s per panel aggregate; eta 26.2h
+2026-11-25T19:14:23Z scored 23550/37002; 6.99s per panel aggregate; eta 26.1h
+2026-11-25T19:19:25Z scored 23600/37002; 6.99s per panel aggregate; eta 26.0h
+2026-11-25T19:24:18Z scored 23650/37002; 6.98s per panel aggregate; eta 25.9h
+2026-11-25T19:29:22Z scored 23700/37002; 6.98s per panel aggregate; eta 25.8h
+2026-11-25T19:34:18Z scored 23750/37002; 6.98s per panel aggregate; eta 25.7h
+2026-11-25T19:39:10Z scored 23800/37002; 6.98s per panel aggregate; eta 25.6h
+2026-11-25T19:44:20Z scored 23850/37002; 6.98s per panel aggregate; eta 25.5h
+2026-11-25T19:49:13Z scored 23900/37002; 6.97s per panel aggregate; eta 25.4h
+2026-11-25T19:53:50Z scored 23950/37002; 6.97s per panel aggregate; eta 25.3h
+2026-11-25T19:58:49Z scored 24000/37002; 6.97s per panel aggregate; eta 25.2h
+2026-11-25T20:03:54Z scored 24050/37002; 6.97s per panel aggregate; eta 25.1h
+2026-11-25T20:08:59Z scored 24100/37002; 6.96s per panel aggregate; eta 25.0h
+2026-11-25T20:14:55Z scored 24150/37002; 6.96s per panel aggregate; eta 24.9h
+2026-11-25T20:20:49Z scored 24200/37002; 6.96s per panel aggregate; eta 24.8h
+2026-11-25T20:26:17Z scored 24250/37002; 6.96s per panel aggregate; eta 24.7h
+2026-11-25T20:31:55Z scored 24300/37002; 6.96s per panel aggregate; eta 24.6h
+2026-11-25T20:37:33Z scored 24350/37002; 6.96s per panel aggregate; eta 24.5h
+2026-11-25T20:42:51Z scored 24400/37002; 6.96s per panel aggregate; eta 24.4h
+2026-11-25T20:48:39Z scored 24450/37002; 6.96s per panel aggregate; eta 24.3h
+2026-11-25T20:55:12Z scored 24500/37002; 6.96s per panel aggregate; eta 24.2h
+2026-11-25T21:01:30Z scored 24550/37002; 6.97s per panel aggregate; eta 24.1h
+2026-11-25T21:07:09Z scored 24600/37002; 6.96s per panel aggregate; eta 24.0h
+2026-11-25T21:12:15Z scored 24650/37002; 6.96s per panel aggregate; eta 23.9h
+2026-11-25T21:17:13Z scored 24700/37002; 6.96s per panel aggregate; eta 23.8h
+2026-11-25T21:22:13Z scored 24750/37002; 6.96s per panel aggregate; eta 23.7h
+2026-11-25T21:26:59Z scored 24800/37002; 6.96s per panel aggregate; eta 23.6h
+2026-11-25T21:32:13Z scored 24850/37002; 6.96s per panel aggregate; eta 23.5h
+2026-11-25T21:37:22Z scored 24900/37002; 6.95s per panel aggregate; eta 23.4h
+2026-11-25T21:42:38Z scored 24950/37002; 6.95s per panel aggregate; eta 23.3h
+2026-11-25T21:48:00Z scored 25000/37002; 6.95s per panel aggregate; eta 23.2h
+2026-11-25T21:53:04Z scored 25050/37002; 6.95s per panel aggregate; eta 23.1h
+2026-11-25T21:58:03Z scored 25100/37002; 6.95s per panel aggregate; eta 23.0h
+2026-11-25T22:03:20Z scored 25150/37002; 6.95s per panel aggregate; eta 22.9h
+2026-11-25T22:08:25Z scored 25200/37002; 6.94s per panel aggregate; eta 22.8h
+2026-11-25T22:13:12Z scored 25250/37002; 6.94s per panel aggregate; eta 22.7h
+2026-11-25T22:18:01Z scored 25300/37002; 6.94s per panel aggregate; eta 22.6h
+2026-11-25T22:22:52Z scored 25350/37002; 6.94s per panel aggregate; eta 22.5h
+2026-11-25T22:27:37Z scored 25400/37002; 6.94s per panel aggregate; eta 22.4h
+2026-11-25T22:32:30Z scored 25450/37002; 6.93s per panel aggregate; eta 22.2h
+2026-11-25T22:37:49Z scored 25500/37002; 6.93s per panel aggregate; eta 22.1h
+2026-11-25T22:42:44Z scored 25550/37002; 6.93s per panel aggregate; eta 22.0h
+2026-11-25T22:47:29Z scored 25600/37002; 6.93s per panel aggregate; eta 21.9h
+2026-11-25T22:52:20Z scored 25650/37002; 6.93s per panel aggregate; eta 21.8h
+2026-11-25T22:57:04Z scored 25700/37002; 6.92s per panel aggregate; eta 21.7h
+2026-11-25T23:01:49Z scored 25750/37002; 6.92s per panel aggregate; eta 21.6h
+2026-11-25T23:06:22Z scored 25800/37002; 6.92s per panel aggregate; eta 21.5h
+2026-11-25T23:11:33Z scored 25850/37002; 6.92s per panel aggregate; eta 21.4h
+2026-11-25T23:16:32Z scored 25900/37002; 6.91s per panel aggregate; eta 21.3h
+2026-11-25T23:21:40Z scored 25950/37002; 6.91s per panel aggregate; eta 21.2h
+2026-11-25T23:26:49Z scored 26000/37002; 6.91s per panel aggregate; eta 21.1h
+2026-11-25T23:31:42Z scored 26050/37002; 6.91s per panel aggregate; eta 21.0h
+2026-11-25T23:36:35Z scored 26100/37002; 6.91s per panel aggregate; eta 20.9h
+2026-11-25T23:41:33Z scored 26150/37002; 6.91s per panel aggregate; eta 20.8h
+2026-11-25T23:46:31Z scored 26200/37002; 6.90s per panel aggregate; eta 20.7h
+2026-11-25T23:53:03Z scored 26250/37002; 6.91s per panel aggregate; eta 20.6h
+2026-11-25T23:58:23Z scored 26300/37002; 6.91s per panel aggregate; eta 20.5h
+2026-11-26T00:03:45Z scored 26350/37002; 6.90s per panel aggregate; eta 20.4h
+2026-11-26T00:09:06Z scored 26400/37002; 6.90s per panel aggregate; eta 20.3h
+2026-11-26T00:14:07Z scored 26450/37002; 6.90s per panel aggregate; eta 20.2h
+2026-11-26T00:18:55Z scored 26500/37002; 6.90s per panel aggregate; eta 20.1h
+2026-11-26T00:24:13Z scored 26550/37002; 6.90s per panel aggregate; eta 20.0h
+2026-11-26T00:29:43Z scored 26600/37002; 6.90s per panel aggregate; eta 19.9h
+2026-11-26T00:35:13Z scored 26650/37002; 6.90s per panel aggregate; eta 19.8h
+2026-11-26T00:40:54Z scored 26700/37002; 6.90s per panel aggregate; eta 19.7h
+2026-11-26T00:46:21Z scored 26750/37002; 6.90s per panel aggregate; eta 19.6h
+2026-11-26T00:51:45Z scored 26800/37002; 6.90s per panel aggregate; eta 19.5h
+2026-11-26T00:57:28Z scored 26850/37002; 6.90s per panel aggregate; eta 19.4h
+2026-11-26T01:33:54Z scored 26900/37002; 6.90s per panel aggregate; eta 19.4h
+2026-11-26T01:39:23Z scored 26950/37002; 6.90s per panel aggregate; eta 19.3h
+2026-11-26T01:44:45Z scored 27000/37002; 6.90s per panel aggregate; eta 19.2h
+2026-11-26T01:49:51Z scored 27050/37002; 6.90s per panel aggregate; eta 19.1h
+2026-11-26T01:54:54Z scored 27100/37002; 6.90s per panel aggregate; eta 19.0h
+2026-11-26T02:00:03Z scored 27150/37002; 6.90s per panel aggregate; eta 18.9h
+2026-11-26T02:05:19Z scored 27200/37002; 6.89s per panel aggregate; eta 18.8h
+2026-11-26T02:10:34Z scored 27250/37002; 6.89s per panel aggregate; eta 18.7h
+2026-11-26T02:15:59Z scored 27300/37002; 6.89s per panel aggregate; eta 18.6h
+2026-11-26T02:21:04Z scored 27350/37002; 6.89s per panel aggregate; eta 18.5h
+2026-11-26T02:26:13Z scored 27400/37002; 6.89s per panel aggregate; eta 18.4h
+2026-11-26T02:30:53Z scored 27450/37002; 6.89s per panel aggregate; eta 18.3h
+2026-11-26T02:35:31Z scored 27500/37002; 6.89s per panel aggregate; eta 18.2h
+2026-11-26T02:40:07Z scored 27550/37002; 6.88s per panel aggregate; eta 18.1h
+2026-11-26T02:44:49Z scored 27600/37002; 6.88s per panel aggregate; eta 18.0h
+2026-11-26T02:50:12Z scored 27650/37002; 6.88s per panel aggregate; eta 17.9h
+2026-11-26T02:55:52Z scored 27700/37002; 6.88s per panel aggregate; eta 17.8h
+2026-11-26T03:01:05Z scored 27750/37002; 6.88s per panel aggregate; eta 17.7h
+2026-11-26T03:06:48Z scored 27800/37002; 6.88s per panel aggregate; eta 17.6h
+2026-11-26T03:16:03Z scored 27850/37002; 6.89s per panel aggregate; eta 17.5h
+2026-11-26T03:25:40Z scored 27900/37002; 6.89s per panel aggregate; eta 17.4h
+2026-11-26T03:51:09Z scored 27950/37002; 6.90s per panel aggregate; eta 17.4h
+2026-11-26T03:57:07Z scored 28000/37002; 6.90s per panel aggregate; eta 17.3h
+2026-11-26T04:04:25Z scored 28050/37002; 6.90s per panel aggregate; eta 17.2h
+2026-11-26T04:14:44Z scored 28100/37002; 6.91s per panel aggregate; eta 17.1h
+2026-11-26T04:23:39Z scored 28150/37002; 6.92s per panel aggregate; eta 17.0h
+2026-11-26T04:31:40Z scored 28200/37002; 6.93s per panel aggregate; eta 16.9h
+2026-11-26T04:39:57Z scored 28250/37002; 6.93s per panel aggregate; eta 16.8h
+2026-11-26T04:47:02Z scored 28300/37002; 6.93s per panel aggregate; eta 16.8h
+2026-11-26T04:54:16Z scored 28350/37002; 6.94s per panel aggregate; eta 16.7h
+2026-11-26T05:01:39Z scored 28400/37002; 6.94s per panel aggregate; eta 16.6h
+2026-11-26T05:08:46Z scored 28450/37002; 6.94s per panel aggregate; eta 16.5h
+2026-11-26T05:16:07Z scored 28500/37002; 6.95s per panel aggregate; eta 16.4h
+2026-11-26T05:24:25Z scored 28550/37002; 6.95s per panel aggregate; eta 16.3h
+2026-11-26T05:32:20Z scored 28600/37002; 6.96s per panel aggregate; eta 16.2h
+2026-11-26T05:40:58Z scored 28650/37002; 6.96s per panel aggregate; eta 16.2h
+2026-11-26T05:48:35Z scored 28700/37002; 6.97s per panel aggregate; eta 16.1h
+2026-11-26T05:56:28Z scored 28750/37002; 6.97s per panel aggregate; eta 16.0h
+2026-11-26T06:03:23Z scored 28800/37002; 6.97s per panel aggregate; eta 15.9h
+2026-11-26T06:08:41Z scored 28850/37002; 6.97s per panel aggregate; eta 15.8h
+2026-11-26T06:13:45Z scored 28900/37002; 6.97s per panel aggregate; eta 15.7h
+2026-11-26T06:18:55Z scored 28950/37002; 6.97s per panel aggregate; eta 15.6h
+2026-11-26T06:23:51Z scored 29000/37002; 6.97s per panel aggregate; eta 15.5h
+2026-11-26T06:28:55Z scored 29050/37002; 6.97s per panel aggregate; eta 15.4h
+2026-11-26T06:33:55Z scored 29100/37002; 6.96s per panel aggregate; eta 15.3h
+2026-11-26T06:38:53Z scored 29150/37002; 6.96s per panel aggregate; eta 15.2h
+2026-11-26T06:43:58Z scored 29200/37002; 6.96s per panel aggregate; eta 15.1h
+2026-11-26T06:49:02Z scored 29250/37002; 6.96s per panel aggregate; eta 15.0h
+2026-11-26T06:53:48Z scored 29300/37002; 6.96s per panel aggregate; eta 14.9h
+2026-11-26T06:58:32Z scored 29350/37002; 6.95s per panel aggregate; eta 14.8h
+2026-11-26T07:03:15Z scored 29400/37002; 6.95s per panel aggregate; eta 14.7h
+2026-11-26T07:08:15Z scored 29450/37002; 6.95s per panel aggregate; eta 14.6h
+2026-11-26T07:13:27Z scored 29500/37002; 6.95s per panel aggregate; eta 14.5h
+2026-11-26T07:18:35Z scored 29550/37002; 6.95s per panel aggregate; eta 14.4h
+2026-11-26T07:23:34Z scored 29600/37002; 6.95s per panel aggregate; eta 14.3h
+2026-11-26T07:28:33Z scored 29650/37002; 6.94s per panel aggregate; eta 14.2h
+2026-11-26T07:33:24Z scored 29700/37002; 6.94s per panel aggregate; eta 14.1h
+2026-11-26T07:38:20Z scored 29750/37002; 6.94s per panel aggregate; eta 14.0h
+2026-11-26T07:43:25Z scored 29800/37002; 6.94s per panel aggregate; eta 13.9h
+2026-11-26T07:49:04Z scored 29850/37002; 6.94s per panel aggregate; eta 13.8h
+2026-11-26T07:54:16Z scored 29900/37002; 6.94s per panel aggregate; eta 13.7h
+2026-11-26T07:59:49Z scored 29950/37002; 6.94s per panel aggregate; eta 13.6h
+2026-11-26T08:05:11Z scored 30000/37002; 6.94s per panel aggregate; eta 13.5h
+2026-11-26T08:10:01Z scored 30050/37002; 6.94s per panel aggregate; eta 13.4h
+2026-11-26T08:15:01Z scored 30100/37002; 6.93s per panel aggregate; eta 13.3h
+2026-11-26T08:20:03Z scored 30150/37002; 6.93s per panel aggregate; eta 13.2h
+2026-11-26T08:25:00Z scored 30200/37002; 6.93s per panel aggregate; eta 13.1h
+2026-11-26T08:30:15Z scored 30250/37002; 6.93s per panel aggregate; eta 13.0h
+2026-11-26T08:35:29Z scored 30300/37002; 6.93s per panel aggregate; eta 12.9h
+2026-11-26T08:40:41Z scored 30350/37002; 6.93s per panel aggregate; eta 12.8h
+2026-11-26T08:46:03Z scored 30400/37002; 6.93s per panel aggregate; eta 12.7h
+2026-11-26T08:51:16Z scored 30450/37002; 6.93s per panel aggregate; eta 12.6h
+2026-11-26T08:56:19Z scored 30500/37002; 6.92s per panel aggregate; eta 12.5h
+2026-11-26T09:01:26Z scored 30550/37002; 6.92s per panel aggregate; eta 12.4h
+2026-11-26T09:06:44Z scored 30600/37002; 6.92s per panel aggregate; eta 12.3h
+2026-11-26T09:11:35Z scored 30650/37002; 6.92s per panel aggregate; eta 12.2h
+2026-11-26T09:16:28Z scored 30700/37002; 6.92s per panel aggregate; eta 12.1h
+2026-11-26T09:21:28Z scored 30750/37002; 6.92s per panel aggregate; eta 12.0h
+2026-11-26T09:26:11Z scored 30800/37002; 6.91s per panel aggregate; eta 11.9h
+2026-11-26T09:31:06Z scored 30850/37002; 6.91s per panel aggregate; eta 11.8h
+2026-11-26T09:36:00Z scored 30900/37002; 6.91s per panel aggregate; eta 11.7h
+2026-11-26T09:41:04Z scored 30950/37002; 6.91s per panel aggregate; eta 11.6h
+2026-11-26T09:46:07Z scored 31000/37002; 6.91s per panel aggregate; eta 11.5h
+2026-11-26T09:50:53Z scored 31050/37002; 6.91s per panel aggregate; eta 11.4h
+2026-11-26T09:55:53Z scored 31100/37002; 6.91s per panel aggregate; eta 11.3h
+2026-11-26T10:01:09Z scored 31150/37002; 6.90s per panel aggregate; eta 11.2h
+2026-11-26T10:06:11Z scored 31200/37002; 6.90s per panel aggregate; eta 11.1h
+2026-11-26T10:11:29Z scored 31250/37002; 6.90s per panel aggregate; eta 11.0h
+2026-11-26T10:17:07Z scored 31300/37002; 6.90s per panel aggregate; eta 10.9h
+2026-11-26T10:22:29Z scored 31350/37002; 6.90s per panel aggregate; eta 10.8h
+2026-11-26T10:27:47Z scored 31400/37002; 6.90s per panel aggregate; eta 10.7h
+2026-11-26T10:33:18Z scored 31450/37002; 6.90s per panel aggregate; eta 10.6h
+2026-11-26T10:38:29Z scored 31500/37002; 6.90s per panel aggregate; eta 10.5h
+2026-11-26T10:43:37Z scored 31550/37002; 6.90s per panel aggregate; eta 10.4h
+2026-11-26T10:49:08Z scored 31600/37002; 6.90s per panel aggregate; eta 10.3h
+2026-11-26T10:54:41Z scored 31650/37002; 6.90s per panel aggregate; eta 10.3h
+2026-11-26T11:00:19Z scored 31700/37002; 6.90s per panel aggregate; eta 10.2h
+2026-11-26T11:05:54Z scored 31750/37002; 6.90s per panel aggregate; eta 10.1h
+2026-11-26T11:11:27Z scored 31800/37002; 6.90s per panel aggregate; eta 10.0h
+2026-11-26T11:16:50Z scored 31850/37002; 6.90s per panel aggregate; eta 9.9h
+2026-11-26T11:21:53Z scored 31900/37002; 6.89s per panel aggregate; eta 9.8h
+2026-11-26T11:26:55Z scored 31950/37002; 6.89s per panel aggregate; eta 9.7h
+2026-11-26T11:32:18Z scored 32000/37002; 6.89s per panel aggregate; eta 9.6h
+2026-11-26T11:38:07Z scored 32050/37002; 6.89s per panel aggregate; eta 9.5h
+2026-11-26T11:43:32Z scored 32100/37002; 6.89s per panel aggregate; eta 9.4h
+2026-11-26T11:49:05Z scored 32150/37002; 6.89s per panel aggregate; eta 9.3h
+2026-11-26T11:54:36Z scored 32200/37002; 6.89s per panel aggregate; eta 9.2h
+2026-11-26T11:59:59Z scored 32250/37002; 6.89s per panel aggregate; eta 9.1h
+2026-11-26T12:05:35Z scored 32300/37002; 6.89s per panel aggregate; eta 9.0h
+2026-11-26T12:11:03Z scored 32350/37002; 6.89s per panel aggregate; eta 8.9h
+2026-11-26T12:16:40Z scored 32400/37002; 6.89s per panel aggregate; eta 8.8h
+2026-11-26T12:21:56Z scored 32450/37002; 6.89s per panel aggregate; eta 8.7h
+2026-11-26T12:26:54Z scored 32500/37002; 6.89s per panel aggregate; eta 8.6h
+2026-11-26T12:32:22Z scored 32550/37002; 6.89s per panel aggregate; eta 8.5h
+2026-11-26T12:37:37Z scored 32600/37002; 6.89s per panel aggregate; eta 8.4h
+2026-11-26T12:42:42Z scored 32650/37002; 6.88s per panel aggregate; eta 8.3h
+2026-11-26T12:47:58Z scored 32700/37002; 6.88s per panel aggregate; eta 8.2h
+2026-11-26T12:53:15Z scored 32750/37002; 6.88s per panel aggregate; eta 8.1h
+2026-11-26T12:58:34Z scored 32800/37002; 6.88s per panel aggregate; eta 8.0h
+2026-11-26T13:03:38Z scored 32850/37002; 6.88s per panel aggregate; eta 7.9h
+2026-11-26T13:08:24Z scored 32900/37002; 6.88s per panel aggregate; eta 7.8h
+2026-11-26T13:13:17Z scored 32950/37002; 6.88s per panel aggregate; eta 7.7h
+2026-11-26T13:18:11Z scored 33000/37002; 6.88s per panel aggregate; eta 7.6h
+2026-11-26T13:23:19Z scored 33050/37002; 6.87s per panel aggregate; eta 7.5h
+2026-11-26T13:28:21Z scored 33100/37002; 6.87s per panel aggregate; eta 7.4h
+2026-11-26T13:33:35Z scored 33150/37002; 6.87s per panel aggregate; eta 7.4h
+2026-11-26T13:38:40Z scored 33200/37002; 6.87s per panel aggregate; eta 7.3h
+2026-11-26T13:43:31Z scored 33250/37002; 6.87s per panel aggregate; eta 7.2h
+2026-11-26T13:48:29Z scored 33300/37002; 6.87s per panel aggregate; eta 7.1h
+2026-11-26T13:53:23Z scored 33350/37002; 6.87s per panel aggregate; eta 7.0h
+2026-11-26T13:58:15Z scored 33400/37002; 6.87s per panel aggregate; eta 6.9h
+2026-11-26T14:03:33Z scored 33450/37002; 6.86s per panel aggregate; eta 6.8h
+2026-11-26T14:08:47Z scored 33500/37002; 6.86s per panel aggregate; eta 6.7h
+2026-11-26T14:14:00Z scored 33550/37002; 6.86s per panel aggregate; eta 6.6h
+2026-11-26T14:19:21Z scored 33600/37002; 6.86s per panel aggregate; eta 6.5h
+2026-11-26T14:24:17Z scored 33650/37002; 6.86s per panel aggregate; eta 6.4h
+2026-11-26T14:29:11Z scored 33700/37002; 6.86s per panel aggregate; eta 6.3h
+2026-11-26T14:34:10Z scored 33750/37002; 6.86s per panel aggregate; eta 6.2h
+2026-11-26T14:38:55Z scored 33800/37002; 6.86s per panel aggregate; eta 6.1h
+2026-11-26T14:44:00Z scored 33850/37002; 6.85s per panel aggregate; eta 6.0h
+2026-11-26T14:49:33Z scored 33900/37002; 6.85s per panel aggregate; eta 5.9h
+2026-11-26T14:54:40Z scored 33950/37002; 6.85s per panel aggregate; eta 5.8h
+2026-11-26T14:59:45Z scored 34000/37002; 6.85s per panel aggregate; eta 5.7h
+2026-11-26T15:05:13Z scored 34050/37002; 6.85s per panel aggregate; eta 5.6h
+2026-11-26T15:10:15Z scored 34100/37002; 6.85s per panel aggregate; eta 5.5h
+2026-11-26T15:15:13Z scored 34150/37002; 6.85s per panel aggregate; eta 5.4h
+2026-11-26T15:20:31Z scored 34200/37002; 6.85s per panel aggregate; eta 5.3h
+2026-11-26T15:25:22Z scored 34250/37002; 6.85s per panel aggregate; eta 5.2h
+2026-11-26T15:30:14Z scored 34300/37002; 6.85s per panel aggregate; eta 5.1h
+2026-11-26T15:34:59Z scored 34350/37002; 6.84s per panel aggregate; eta 5.0h
+2026-11-26T15:39:50Z scored 34400/37002; 6.84s per panel aggregate; eta 4.9h
+2026-11-26T15:44:50Z scored 34450/37002; 6.84s per panel aggregate; eta 4.8h
+2026-11-26T15:49:45Z scored 34500/37002; 6.84s per panel aggregate; eta 4.8h
+2026-11-26T15:54:44Z scored 34550/37002; 6.84s per panel aggregate; eta 4.7h
+2026-11-26T15:59:45Z scored 34600/37002; 6.84s per panel aggregate; eta 4.6h
+2026-11-26T16:04:23Z scored 34650/37002; 6.84s per panel aggregate; eta 4.5h
+2026-11-26T16:09:07Z scored 34700/37002; 6.83s per panel aggregate; eta 4.4h
+2026-11-26T16:13:53Z scored 34750/37002; 6.83s per panel aggregate; eta 4.3h
+2026-11-26T16:18:22Z scored 34800/37002; 6.83s per panel aggregate; eta 4.2h
+2026-11-26T16:23:22Z scored 34850/37002; 6.83s per panel aggregate; eta 4.1h
+2026-11-26T16:28:41Z scored 34900/37002; 6.83s per panel aggregate; eta 4.0h
+2026-11-26T16:33:42Z scored 34950/37002; 6.83s per panel aggregate; eta 3.9h
+2026-11-26T16:38:38Z scored 35000/37002; 6.83s per panel aggregate; eta 3.8h
+2026-11-26T16:43:52Z scored 35050/37002; 6.83s per panel aggregate; eta 3.7h
+2026-11-26T16:48:43Z scored 35100/37002; 6.82s per panel aggregate; eta 3.6h
+2026-11-26T16:54:16Z scored 35150/37002; 6.82s per panel aggregate; eta 3.5h
+2026-11-26T16:59:57Z scored 35200/37002; 6.82s per panel aggregate; eta 3.4h
+2026-11-26T17:05:24Z scored 35250/37002; 6.82s per panel aggregate; eta 3.3h
+2026-11-26T17:10:35Z scored 35300/37002; 6.82s per panel aggregate; eta 3.2h
+2026-11-26T17:15:51Z scored 35350/37002; 6.82s per panel aggregate; eta 3.1h
+2026-11-26T17:21:12Z scored 35400/37002; 6.82s per panel aggregate; eta 3.0h
+2026-11-26T17:26:07Z scored 35450/37002; 6.82s per panel aggregate; eta 2.9h
+2026-11-26T17:31:00Z scored 35500/37002; 6.82s per panel aggregate; eta 2.8h
+2026-11-26T17:35:57Z scored 35550/37002; 6.82s per panel aggregate; eta 2.7h
+2026-11-26T17:41:37Z scored 35600/37002; 6.82s per panel aggregate; eta 2.7h
+2026-11-26T17:47:20Z scored 35650/37002; 6.82s per panel aggregate; eta 2.6h
+2026-11-26T17:52:36Z scored 35700/37002; 6.82s per panel aggregate; eta 2.5h
+2026-11-26T17:57:49Z scored 35750/37002; 6.82s per panel aggregate; eta 2.4h
+2026-11-26T18:03:13Z scored 35800/37002; 6.82s per panel aggregate; eta 2.3h
+2026-11-26T18:08:33Z scored 35850/37002; 6.81s per panel aggregate; eta 2.2h
+2026-11-26T18:13:34Z scored 35900/37002; 6.81s per panel aggregate; eta 2.1h
+2026-11-26T18:18:32Z scored 35950/37002; 6.81s per panel aggregate; eta 2.0h
+2026-11-26T18:24:35Z scored 36000/37002; 6.81s per panel aggregate; eta 1.9h
+2026-11-26T18:30:34Z scored 36050/37002; 6.81s per panel aggregate; eta 1.8h
+2026-11-26T18:36:46Z scored 36100/37002; 6.81s per panel aggregate; eta 1.7h
+2026-11-26T18:42:56Z scored 36150/37002; 6.82s per panel aggregate; eta 1.6h
+2026-11-26T18:48:52Z scored 36200/37002; 6.82s per panel aggregate; eta 1.5h
+2026-11-26T18:54:16Z scored 36250/37002; 6.82s per panel aggregate; eta 1.4h
+2026-11-26T18:59:41Z scored 36300/37002; 6.81s per panel aggregate; eta 1.3h
+2026-11-26T19:05:16Z scored 36350/37002; 6.81s per panel aggregate; eta 1.2h
+2026-11-26T19:10:49Z scored 36400/37002; 6.81s per panel aggregate; eta 1.1h
+2026-11-26T19:16:16Z scored 36450/37002; 6.81s per panel aggregate; eta 1.0h
+2026-11-26T19:21:40Z scored 36500/37002; 6.81s per panel aggregate; eta 1.0h
+2026-11-26T19:27:06Z scored 36550/37002; 6.81s per panel aggregate; eta 0.9h
+2026-11-26T19:32:39Z scored 36600/37002; 6.81s per panel aggregate; eta 0.8h
+2026-11-26T19:39:13Z scored 36650/37002; 6.81s per panel aggregate; eta 0.7h
+2026-11-26T19:44:53Z scored 36700/37002; 6.81s per panel aggregate; eta 0.6h
+2026-11-26T19:51:37Z scored 36750/37002; 6.82s per panel aggregate; eta 0.5h
+2026-11-26T19:58:32Z scored 36800/37002; 6.82s per panel aggregate; eta 0.4h
+2026-11-26T20:04:31Z scored 36850/37002; 6.82s per panel aggregate; eta 0.3h
+2026-11-26T20:09:43Z scored 36900/37002; 6.82s per panel aggregate; eta 0.2h
+2026-11-26T20:14:59Z scored 36950/37002; 6.82s per panel aggregate; eta 0.1h
+2026-11-26T20:20:31Z scored 37000/37002; 6.82s per panel aggregate; eta 0.0h
+2026-11-26T20:20:33Z scored 37002/37002; 6.82s per panel aggregate; eta 0.0h
+2026-11-26T20:20:34Z score end: wall_seconds_this_session=252235
