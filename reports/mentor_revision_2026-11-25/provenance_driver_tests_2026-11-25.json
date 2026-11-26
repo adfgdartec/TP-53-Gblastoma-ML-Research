@@ -1,0 +1,30 @@
+{
+ "script": "scripts/run_driver_tests_2026-11-25.py",
+ "criteria": [
+  "e3f1c45a",
+  "d89371ab",
+  "92ea1085"
+ ],
+ "inputs": {
+  "reports/mentor_revision_2026-11-23/rule_membership_2026-11-23.csv": "28671956fe7c43b2aff4c568e6910ccbfee0d8f508e3de351b78e4b161975ca0",
+  "data/external/bailey2018/NIHMS948705-supplement-8.xlsx": "806a39951ab8c7caa6965ab7029b99498c9630e7508fe054b299168f16618790",
+  "data/external/intogen/Unfiltered_drivers.tsv": "c29b29108961bbd84237edb5c2d6eb41a5e305eedb9c32f9bd6cfd69eba767e9"
+ },
+ "bailey_counts": {
+  "PANCAN": 200,
+  "LUAD": 20,
+  "SKCM": 24,
+  "GBM": 17
+ },
+ "intogen_counts": {
+  "GBM": 48,
+  "LUAD": 77,
+  "SKCM": 96
+ },
+ "b3_status": "NOT RUN here (No module named 'sklearn'); rerun with .venv-scgpt/bin/python",
+ "c2_relaxed_range": true,
+ "n_positive_qualifying": 1,
+ "n_negative_qualifying": 123,
+ "git_sha": "92ea108569db91f1270a12da5e5213a31bafb4e4",
+ "generated_utc": "2026-11-26T20:24:40Z"
+}

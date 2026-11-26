@@ -1,0 +1,6 @@
+group,gene,n_variants,score_min,score_max,R1,R2,R3,R4,expected,passes_all_rules
+positive,IDH1,3,0.9873,0.9977,1,1,1,1,1,True
+negative,INTS12,6,0.0444,0.0933,0,0,0,0,0,True
+negative,CSF2RB,5,0.0776,0.1639,0,0,0,0,0,True
+negative,DENND1C,5,0.07,0.1442,0,0,0,0,0,True
+negative,OR4D5,5,0.0927,0.1817,0,0,0,0,0,True
