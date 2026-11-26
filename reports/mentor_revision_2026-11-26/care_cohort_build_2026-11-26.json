@@ -1,0 +1,16 @@
+{
+ "script": "scripts/build_care_cohort_2026-11-26.py",
+ "cells": 6576,
+ "genes": 27669,
+ "states": {
+  "AC": 2477,
+  "OPC": 2153,
+  "MES": 1336,
+  "NPC": 610
+ },
+ "patients": 59,
+ "h5ad": "data/external/care/care_subsample_2026-11-26.h5ad",
+ "h5ad_sha256": "1835e5300abe70ecec0a1159b0688e9685969bec07fcae4638420c3867699a9c",
+ "git_sha": "e555142ec6ddab716228bd0e89b5a2665ea8cb3b",
+ "generated_utc": "2026-11-26T20:41:54Z"
+}
