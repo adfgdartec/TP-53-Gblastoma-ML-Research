@@ -4,9 +4,17 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+# Python and other local environments (any name) are never committed.
 .venv/
-.venv-scgpt/
+.venv-*/
 venv/
+venv-*/
+env/
+.conda/
+.tox/
+.nox/
+node_modules/
+.ipynb_checkpoints/
 .env
 baseline_results/
 gbm-results/
