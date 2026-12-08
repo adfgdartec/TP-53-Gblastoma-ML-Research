@@ -83,8 +83,11 @@ def run(frac: pd.DataFrame, expo: pd.DataFrame, label: str) -> list[dict]:
 
 
 def main() -> int:
-    target = OUT / f"care_matched_linkage{SUFFIX}.json"
-    csv_target = OUT / f"care_matched_linkage{SUFFIX}.csv"
+    # Corrected run: the first run (care_matched_linkage_2026-12-07.*) counted a patient whose missense
+    # change had no AlphaMissense score as "not damaging" in the secondary exposure. Here such a
+    # patient-gene pair is undefined (NaN) and excluded. The primary exposure is unchanged.
+    target = OUT / f"care_matched_linkage_corrected{SUFFIX}.json"
+    csv_target = OUT / f"care_matched_linkage_corrected{SUFFIX}.csv"
     for p in (target, csv_target):
         if p.exists():
             raise FileExistsError(p)
@@ -102,21 +105,33 @@ def main() -> int:
 
     # secondary: AlphaMissense-scored missense, patient level
     from scripts import run_pi_revision_analyses as engine
-    am, _, acc = engine.load_am_by_gene(set(GENES))
+    am, _, acc = engine.load_am_by_gene(set(pm.gene_symbol.astype(str)))
     pm = pm.copy()
+    pm["patient"] = pm["patient"].astype(str)
+    pm["gene_symbol"] = pm["gene_symbol"].astype(str)
     pm["variant"] = pm["protein_change"].astype(str).str.replace("p.", "", regex=False)
     pm["am"] = [am.get(g, {}).get(v) if c == "Missense_Mutation" else None for g, v, c in zip(pm.gene_symbol, pm.variant, pm.variant_classification)]
     missense = pm[pm.variant_classification == "Missense_Mutation"]
     unscored = missense[missense.am.isna()][["gene_symbol", "protein_change"]].values.tolist()
-    pm["damaging"] = (pm["am"].fillna(-1) >= 0.564).astype(int)
+    pm["damaging"] = (pm["am"].fillna(-1) >= 0.564).astype(float)
+    pm.loc[(pm.variant_classification == "Missense_Mutation") & pm["am"].isna(), "damaging"] = np.nan
+    # max() skips NaN; a pair with any unscored missense is set undefined below
     pat_damaging = pm.groupby(["patient", "gene_symbol"])["damaging"].max().unstack(fill_value=0)
+    undefined = pm[pm["damaging"].isna()].groupby(["patient", "gene_symbol"]).size()
+    for (pt, g), _n in undefined.items():
+        pat_damaging.loc[pt, g] = np.nan
     t1_patient = {i: i[:-2] for i in both}  # P12T1 -> P12
     secondary = pd.DataFrame({g: [pat_damaging[g].get(t1_patient[i], np.nan) if g in pat_damaging.columns else np.nan for i in both]
                               for g in GENES}, index=both)
-    secondary_available = secondary.notna().all(axis=1)
+    secondary_available = pd.Series(True, index=both)
 
     rows = run(frac, primary, "primary: CARE driver_snv_status at T1")
-    rows += run(frac[secondary_available], secondary[secondary_available], "secondary: AlphaMissense >= 0.564 missense, patient level")
+    for g in GENES:
+        ok = secondary[g].notna()
+        rows += [r for r in run(frac[ok], secondary.loc[ok, [g]], "secondary: AlphaMissense >= 0.564 missense, patient level") if r["gene"] == g]
+    sec = [r for r in rows if r["exposure"].startswith("secondary") and r["status"] == "TESTED"]
+    for r, q in zip(sec, bh([r["p"] for r in sec])):
+        r["fdr"] = q
     pd.DataFrame(rows).to_csv(csv_target, index=False, mode="x")
     linked = sorted({(r["exposure"], r["gene"]) for r in rows if r.get("fdr") is not None and r["fdr"] < 0.10})
     payload = {
@@ -135,8 +150,9 @@ def main() -> int:
             "genome_wide_calls": "NOT_COMPUTED: CARE WXS calls are on Synapse syn26464346 and need a Synapse login",
         },
         "exposure_counts_primary": {g: {"mutated": int((primary[g] == 1).sum()), "unmutated": int((primary[g] == 0).sum())} for g in primary.columns},
-        "exposure_counts_secondary": {g: {"mutated": int((secondary.loc[secondary_available, g] == 1).sum()),
-                                          "unmutated": int((secondary.loc[secondary_available, g] == 0).sum())} for g in GENES},
+        "exposure_counts_secondary": {g: {"mutated": int((secondary[g] == 1).sum()), "unmutated": int((secondary[g] == 0).sum()),
+                                          "undefined_unscored_missense": int(secondary[g].isna().sum())} for g in GENES},
+        "correction_note": "Supersedes care_matched_linkage_2026-12-07.json for the secondary exposure: unscored missense now makes the patient-gene pair undefined instead of non-damaging; AlphaMissense tables loaded for every gene in the patient-level file.",
         "rows": rows,
         "state_linked_fdr_0.10": [list(x) for x in linked],
         "tier_comparison": "NOT_COMPUTED: no core gene is in the CARE driver panel; only R2-only genes (EGFR, TP53) can be tested",

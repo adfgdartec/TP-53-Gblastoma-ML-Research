@@ -1,0 +1,799 @@
+{
+  "correction_note": "Supersedes care_matched_linkage_2026-12-07.json for the secondary exposure: unscored missense now makes the patient-gene pair undefined instead of non-damaging; AlphaMissense tables loaded for every gene in the patient-level file.",
+  "criteria": "reports/mentor_revision_2026-12-07/care_linkage_criteria_2026-12-07.md",
+  "exposure_counts_primary": {
+    "EGFR": {
+      "mutated": 11,
+      "unmutated": 36
+    },
+    "NF1": {
+      "mutated": 7,
+      "unmutated": 40
+    },
+    "TP53": {
+      "mutated": 11,
+      "unmutated": 36
+    }
+  },
+  "exposure_counts_secondary": {
+    "EGFR": {
+      "mutated": 0,
+      "undefined_unscored_missense": 17,
+      "unmutated": 30
+    },
+    "NF1": {
+      "mutated": 0,
+      "undefined_unscored_missense": 3,
+      "unmutated": 44
+    },
+    "TP53": {
+      "mutated": 11,
+      "undefined_unscored_missense": 1,
+      "unmutated": 35
+    }
+  },
+  "generated_utc": "2026-12-08T00:19:47.187697+00:00",
+  "git_sha": "eefecbc9bbc129df05f3a0d45f31300056889e65",
+  "inputs_sha256": {
+    "data/external/care/annotations/GBM-CARE-WT-main/data/care_wt_synapse_dna_snrna_id_linker.txt": "457c98c580cf1833ef20873dcb58aa48152885cc30114a999973efa657cd7338",
+    "data/external/care/annotations/GBM-CARE-WT-main/data/driver_snv_status_care_20250220.RDS": "1fd69fa090fdfca7f123c9fafb4743df9548a9c083e3467f54d694749e0c1a8f",
+    "data/external/care/annotations/GBM-CARE-WT-main/data/genetic_patient_gene_mutation.RDS": "eef508b9f59ceec3232fc1bbebb1454a73a7931d4012c78db5cdbcf5b2a1b3e7",
+    "data/external/care/annotations/GBM-CARE-WT-main/data/malignant_meta_data_2025_01_08.RDS": "b9b8863b67a3a170fe04a6e347b89b7dba60f4b49faaa06ac73b94a7425ec592"
+  },
+  "inventory": {
+    "T1_aliquots": 47,
+    "T1_samples_with_both": 47,
+    "aliquots_in_driver_status": 95,
+    "driver_panel_genes": [
+      "TERT",
+      "EGFR",
+      "PTEN",
+      "NF1",
+      "TP53",
+      "PIK3R1",
+      "RB1",
+      "STAG2",
+      "PIK3CA"
+    ],
+    "genome_wide_calls": "NOT_COMPUTED: CARE WXS calls are on Synapse syn26464346 and need a Synapse login",
+    "malignant_cells": 246408,
+    "missense_rows": 58,
+    "missense_without_AlphaMissense_score": [
+      [
+        "EGFR",
+        "p.G553V"
+      ],
+      [
+        "EGFR",
+        "p.G553V"
+      ],
+      [
+        "EGFR",
+        "p.V396I"
+      ],
+      [
+        "EGFR",
+        "p.A244V"
+      ],
+      [
+        "EGFR",
+        "p.A244T"
+      ],
+      [
+        "EGFR",
+        "p.S600C"
+      ],
+      [
+        "EGFR",
+        "p.R177C"
+      ],
+      [
+        "EGFR",
+        "p.A244V"
+      ],
+      [
+        "EGFR",
+        "p.V247L"
+      ],
+      [
+        "EGFR",
+        "p.G553V"
+      ],
+      [
+        "EGFR",
+        "p.G553V"
+      ],
+      [
+        "EGFR",
+        "p.R632C"
+      ],
+      [
+        "EGFR",
+        "p.I833M"
+      ],
+      [
+        "EGFR",
+        "p.T218P"
+      ],
+      [
+        "EGFR",
+        "p.E272D"
+      ],
+      [
+        "EGFR",
+        "p.A244V"
+      ],
+      [
+        "NF1",
+        "p.343_344FL>LI"
+      ],
+      [
+        "NF1",
+        "p.H623Y"
+      ],
+      [
+        "PIK3R1",
+        "p.L210P"
+      ],
+      [
+        "PIK3R1",
+        "p.D197N"
+      ],
+      [
+        "PIK3R1",
+        "p.G13R"
+      ],
+      [
+        "PIK3R1",
+        "p.S202I"
+      ]
+    ],
+    "patient_level_mutation_patients": 46,
+    "protein_change_present": true,
+    "samples_with_malignant_cells": 120,
+    "secondary_samples_with_patient_level_calls": 47,
+    "states": [
+      "AC",
+      "Cilia",
+      "GPC",
+      "Hypoxia",
+      "MES",
+      "NPC",
+      "Neuron",
+      "OPC",
+      "Stress",
+      "Unresolved"
+    ]
+  },
+  "not_in_panel": {
+    "CDK4": "NOT_COMPUTED: not in CARE driver panel",
+    "PDGFRA": "NOT_COMPUTED: not in CARE driver panel"
+  },
+  "rows": [
+    {
+      "U": 240.0,
+      "diff_medians": 0.10890375659495244,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.7426871819796926,
+      "gene": "EGFR",
+      "median_mut": 0.29056237879767294,
+      "median_unmut": 0.1816586222027205,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.29707487279187705,
+      "state": "AC",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 221.0,
+      "diff_medians": -0.0007476393104975105,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.8415053091259421,
+      "gene": "EGFR",
+      "median_mut": 0.003555268261150614,
+      "median_unmut": 0.004302907571648125,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.5714572459183316,
+      "state": "Cilia",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 205.0,
+      "diff_medians": 0.004292151126346511,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 1.0,
+      "gene": "EGFR",
+      "median_mut": 0.04427549194991055,
+      "median_unmut": 0.03998334082356404,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.8699541834361773,
+      "state": "GPC",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 220.5,
+      "diff_medians": 0.02790718074582401,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.8415053091259421,
+      "gene": "EGFR",
+      "median_mut": 0.053742802303262956,
+      "median_unmut": 0.025835621557438945,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.580036819026748,
+      "state": "Hypoxia",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 183.0,
+      "diff_medians": 0.00961265438272528,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.8944787139392557,
+      "gene": "EGFR",
+      "median_mut": 0.051712992889463474,
+      "median_unmut": 0.042100338506738194,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.7155829711514046,
+      "state": "MES",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 181.0,
+      "diff_medians": 0.0006440271230312797,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.8847067037519867,
+      "gene": "EGFR",
+      "median_mut": 0.009391771019677997,
+      "median_unmut": 0.008747743896646717,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.6782751395431899,
+      "state": "NPC",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 125.0,
+      "diff_medians": -0.0224219971377681,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.4566189641276525,
+      "gene": "EGFR",
+      "median_mut": 0.023885918003565064,
+      "median_unmut": 0.046307915141333165,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.06851098782820635,
+      "state": "Neuron",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 156.0,
+      "diff_medians": -0.1359586494265016,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.7426871819796926,
+      "gene": "EGFR",
+      "median_mut": 0.09229762164521056,
+      "median_unmut": 0.22825627107171215,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.29707487279187705,
+      "state": "OPC",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 196.0,
+      "diff_medians": -0.011809769684183256,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 1.0,
+      "gene": "EGFR",
+      "median_mut": 0.019230769230769232,
+      "median_unmut": 0.031040538914952488,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.9699348430804835,
+      "state": "Stress",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 186.0,
+      "diff_medians": -0.01875300858383286,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.9271373925159476,
+      "gene": "EGFR",
+      "median_mut": 0.06544925662572722,
+      "median_unmut": 0.08420226520956008,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.7726144937632896,
+      "state": "Unresolved",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 170.0,
+      "diff_medians": -0.05979034929772192,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.8159808004438235,
+      "gene": "TP53",
+      "median_mut": 0.1477916194790487,
+      "median_unmut": 0.20758196877677063,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.4895884802662941,
+      "state": "AC",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 234.0,
+      "diff_medians": 0.007097430296768473,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.7438483137355644,
+      "gene": "TP53",
+      "median_mut": 0.010630220197418374,
+      "median_unmut": 0.003532789900649901,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.37192415686778224,
+      "state": "Cilia",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 125.5,
+      "diff_medians": -0.040029122037256386,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.4566189641276525,
+      "gene": "TP53",
+      "median_mut": 0.006952965235173824,
+      "median_unmut": 0.04698208727243021,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.06975826645412125,
+      "state": "GPC",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 196.5,
+      "diff_medians": 0.0018474031142248146,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 1.0,
+      "gene": "TP53",
+      "median_mut": 0.027180067950169876,
+      "median_unmut": 0.02533266483594506,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.9799341968137362,
+      "state": "Hypoxia",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 229.0,
+      "diff_medians": 0.02593128742154671,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.8159808004438235,
+      "gene": "TP53",
+      "median_mut": 0.06150341685649203,
+      "median_unmut": 0.03557212943494532,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.443420509244167,
+      "state": "MES",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 268.0,
+      "diff_medians": 0.027140327332902812,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.4566189641276525,
+      "gene": "TP53",
+      "median_mut": 0.03190184049079755,
+      "median_unmut": 0.004761513157894737,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.08059160514738266,
+      "state": "NPC",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 345.0,
+      "diff_medians": 0.08522769137519472,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.006970969881438755,
+      "gene": "TP53",
+      "median_mut": 0.11563517915309446,
+      "median_unmut": 0.03040748777789974,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.00023236566271462518,
+      "state": "Neuron",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 176.0,
+      "diff_medians": -0.06138717305559613,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.8415053091259421,
+      "gene": "TP53",
+      "median_mut": 0.13572204125950055,
+      "median_unmut": 0.19710921431509668,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.5890537163881595,
+      "state": "OPC",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 259.5,
+      "diff_medians": 0.019042935977441167,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.5371848823997842,
+      "gene": "TP53",
+      "median_mut": 0.046511627906976744,
+      "median_unmut": 0.027468691929535577,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.12534313922661633,
+      "state": "Stress",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 284.0,
+      "diff_medians": 0.053273145670186685,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.4566189641276525,
+      "gene": "TP53",
+      "median_mut": 0.11070215175537938,
+      "median_unmut": 0.0574290060851927,
+      "n_mut": 11,
+      "n_unmut": 36,
+      "p": 0.03168751469137383,
+      "state": "Unresolved",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 124.0,
+      "diff_medians": -0.03341238835719021,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.8847067037519867,
+      "gene": "NF1",
+      "median_mut": 0.17416958041958042,
+      "median_unmut": 0.20758196877677063,
+      "n_mut": 7,
+      "n_unmut": 40,
+      "p": 0.6501683478716258,
+      "state": "AC",
+      "status": "TESTED",
+      "tier": "anchor (MES); not in frozen list"
+    },
+    {
+      "U": 171.0,
+      "diff_medians": -0.0001012268993792172,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.7438483137355644,
+      "gene": "NF1",
+      "median_mut": 0.004201680672268907,
+      "median_unmut": 0.004302907571648125,
+      "n_mut": 7,
+      "n_unmut": 40,
+      "p": 0.36161853614167583,
+      "state": "Cilia",
+      "status": "TESTED",
+      "tier": "anchor (MES); not in frozen list"
+    },
+    {
+      "U": 107.0,
+      "diff_medians": 0.0027412965511460705,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.7438483137355644,
+      "gene": "NF1",
+      "median_mut": 0.04341736694677871,
+      "median_unmut": 0.04067607039563264,
+      "n_mut": 7,
+      "n_unmut": 40,
+      "p": 0.33030980049877356,
+      "state": "GPC",
+      "status": "TESTED",
+      "tier": "anchor (MES); not in frozen list"
+    },
+    {
+      "U": 177.0,
+      "diff_medians": 0.0524438625020633,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.7426871819796926,
+      "gene": "NF1",
+      "median_mut": 0.07727272727272727,
+      "median_unmut": 0.024828864770663966,
+      "n_mut": 7,
+      "n_unmut": 40,
+      "p": 0.2749424328234671,
+      "state": "Hypoxia",
+      "status": "TESTED",
+      "tier": "anchor (MES); not in frozen list"
+    },
+    {
+      "U": 197.0,
+      "diff_medians": 0.19853996889827508,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.4566189641276525,
+      "gene": "NF1",
+      "median_mut": 0.23809523809523808,
+      "median_unmut": 0.039555269196963005,
+      "n_mut": 7,
+      "n_unmut": 40,
+      "p": 0.0913237928255305,
+      "state": "MES",
+      "status": "TESTED",
+      "tier": "anchor (MES); not in frozen list"
+    },
+    {
+      "U": 97.0,
+      "diff_medians": -0.006734488097966642,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.7426871819796926,
+      "gene": "NF1",
+      "median_mut": 0.0030864197530864196,
+      "median_unmut": 0.009820907851053062,
+      "n_mut": 7,
+      "n_unmut": 40,
+      "p": 0.2038477565436474,
+      "state": "NPC",
+      "status": "TESTED",
+      "tier": "anchor (MES); not in frozen list"
+    },
+    {
+      "U": 144.0,
+      "diff_medians": 0.02760819777717126,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 1.0,
+      "gene": "NF1",
+      "median_mut": 0.0696969696969697,
+      "median_unmut": 0.04208877191979844,
+      "n_mut": 7,
+      "n_unmut": 40,
+      "p": 0.9185490395132735,
+      "state": "Neuron",
+      "status": "TESTED",
+      "tier": "anchor (MES); not in frozen list"
+    },
+    {
+      "U": 103.0,
+      "diff_medians": -0.1656770669762809,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.7426871819796926,
+      "gene": "NF1",
+      "median_mut": 0.036414565826330535,
+      "median_unmut": 0.20209163280261144,
+      "n_mut": 7,
+      "n_unmut": 40,
+      "p": 0.28216427151784057,
+      "state": "OPC",
+      "status": "TESTED",
+      "tier": "anchor (MES); not in frozen list"
+    },
+    {
+      "U": 140.0,
+      "diff_medians": 0.0033991104472168056,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 1.0,
+      "gene": "NF1",
+      "median_mut": 0.03299825174825175,
+      "median_unmut": 0.029599141301034946,
+      "n_mut": 7,
+      "n_unmut": 40,
+      "p": 1.0,
+      "state": "Stress",
+      "status": "TESTED",
+      "tier": "anchor (MES); not in frozen list"
+    },
+    {
+      "U": 164.0,
+      "diff_medians": 0.032967785628701445,
+      "exposure": "primary: CARE driver_snv_status at T1",
+      "fdr": 0.8159808004438235,
+      "gene": "NF1",
+      "median_mut": 0.09088117899907891,
+      "median_unmut": 0.057913393370377465,
+      "n_mut": 7,
+      "n_unmut": 40,
+      "p": 0.48254377790585024,
+      "state": "Unresolved",
+      "status": "TESTED",
+      "tier": "anchor (MES); not in frozen list"
+    },
+    {
+      "exposure": "secondary: AlphaMissense >= 0.564 missense, patient level",
+      "gene": "EGFR",
+      "n_mut": 0,
+      "n_unmut": 30,
+      "status": "NOT_TESTED: fewer than 3 samples in a group"
+    },
+    {
+      "U": 151.0,
+      "diff_medians": -0.07520286573839802,
+      "exposure": "secondary: AlphaMissense >= 0.564 missense, patient level",
+      "fdr": 0.5569650119981725,
+      "gene": "TP53",
+      "median_mut": 0.1355098389982111,
+      "median_unmut": 0.2107127047366091,
+      "n_mut": 11,
+      "n_unmut": 35,
+      "p": 0.29104456942826207,
+      "state": "AC",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 212.5,
+      "diff_medians": 0.007074951936267761,
+      "exposure": "secondary: AlphaMissense >= 0.564 missense, patient level",
+      "fdr": 0.768962629506509,
+      "gene": "TP53",
+      "median_mut": 0.010630220197418374,
+      "median_unmut": 0.003555268261150614,
+      "n_mut": 11,
+      "n_unmut": 35,
+      "p": 0.6151701036052072,
+      "state": "Cilia",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 126.5,
+      "diff_medians": -0.039694265085525884,
+      "exposure": "secondary: AlphaMissense >= 0.564 missense, patient level",
+      "fdr": 0.45404699613568,
+      "gene": "TP53",
+      "median_mut": 0.006952965235173824,
+      "median_unmut": 0.04664723032069971,
+      "n_mut": 11,
+      "n_unmut": 35,
+      "p": 0.090809399227136,
+      "state": "GPC",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 167.0,
+      "diff_medians": -0.006306765261332465,
+      "exposure": "secondary: AlphaMissense >= 0.564 missense, patient level",
+      "fdr": 0.7420672574622083,
+      "gene": "TP53",
+      "median_mut": 0.0249728555917481,
+      "median_unmut": 0.031279620853080566,
+      "n_mut": 11,
+      "n_unmut": 35,
+      "p": 0.5194470802235458,
+      "state": "Hypoxia",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 192.0,
+      "diff_medians": 0.01160427807486631,
+      "exposure": "secondary: AlphaMissense >= 0.564 missense, patient level",
+      "fdr": 1.0,
+      "gene": "TP53",
+      "median_mut": 0.05454545454545454,
+      "median_unmut": 0.04294117647058823,
+      "n_mut": 11,
+      "n_unmut": 35,
+      "p": 1.0,
+      "state": "MES",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 246.0,
+      "diff_medians": 0.01318181818181818,
+      "exposure": "secondary: AlphaMissense >= 0.564 missense, patient level",
+      "fdr": 0.5569650119981725,
+      "gene": "TP53",
+      "median_mut": 0.01818181818181818,
+      "median_unmut": 0.005,
+      "n_mut": 11,
+      "n_unmut": 35,
+      "p": 0.17203325313663242,
+      "state": "NPC",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 312.0,
+      "diff_medians": 0.08414701228586621,
+      "exposure": "secondary: AlphaMissense >= 0.564 missense, patient level",
+      "fdr": 0.02180410408987607,
+      "gene": "TP53",
+      "median_mut": 0.11563517915309446,
+      "median_unmut": 0.03148816686722824,
+      "n_mut": 11,
+      "n_unmut": 35,
+      "p": 0.002180410408987607,
+      "state": "Neuron",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 184.0,
+      "diff_medians": -0.0723199167824575,
+      "exposure": "secondary: AlphaMissense >= 0.564 missense, patient level",
+      "fdr": 0.9297536419016933,
+      "gene": "TP53",
+      "median_mut": 0.13572204125950055,
+      "median_unmut": 0.20804195804195805,
+      "n_mut": 11,
+      "n_unmut": 35,
+      "p": 0.8367782777115239,
+      "state": "OPC",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 230.5,
+      "diff_medians": 0.0179015805990245,
+      "exposure": "secondary: AlphaMissense >= 0.564 missense, patient level",
+      "fdr": 0.5569650119981725,
+      "gene": "TP53",
+      "median_mut": 0.046511627906976744,
+      "median_unmut": 0.028610047307952243,
+      "n_mut": 11,
+      "n_unmut": 35,
+      "p": 0.3341790071989035,
+      "state": "Stress",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "U": 236.0,
+      "diff_medians": 0.03567433887989076,
+      "exposure": "secondary: AlphaMissense >= 0.564 missense, patient level",
+      "fdr": 0.5569650119981725,
+      "gene": "TP53",
+      "median_mut": 0.10112359550561797,
+      "median_unmut": 0.06544925662572722,
+      "n_mut": 11,
+      "n_unmut": 35,
+      "p": 0.26813352451909844,
+      "state": "Unresolved",
+      "status": "TESTED",
+      "tier": "R2-only"
+    },
+    {
+      "exposure": "secondary: AlphaMissense >= 0.564 missense, patient level",
+      "gene": "NF1",
+      "n_mut": 0,
+      "n_unmut": 44,
+      "status": "NOT_TESTED: fewer than 3 samples in a group"
+    }
+  ],
+  "state_linked_fdr_0.10": [
+    [
+      "primary: CARE driver_snv_status at T1",
+      "TP53"
+    ],
+    [
+      "secondary: AlphaMissense >= 0.564 missense, patient level",
+      "TP53"
+    ]
+  ],
+  "tier_comparison": "NOT_COMPUTED: no core gene is in the CARE driver panel; only R2-only genes (EGFR, TP53) can be tested"
+}
