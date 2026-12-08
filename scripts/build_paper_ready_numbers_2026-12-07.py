@@ -14,13 +14,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "reports/mentor_revision_2026-12-07"
-TARGET = OUT / "paper_ready_numbers_2026-12-07.json"
+import sys
+TAG = sys.argv[1] if len(sys.argv) > 1 else "2026-12-07"
+TARGET = OUT / f"paper_ready_numbers_{TAG}.json"
 PREVIOUS = ROOT / "reports/mentor_revision_2026-11-11/paper_ready_numbers_2026-11-11.json"
 NEW = {
     "0": ["reproduction_gate_2026-12-07.json", "reproduction_gate_drivers_2026-12-07.json"],
     "A": ["biological_consequences_2026-12-07.json"],
     "B": ["care_matched_linkage_corrected_2026-12-07.json"],
-    "C": ["depmap_dependency_2026-12-07.json"],
+    "C": ["depmap_dependency_2026-12-07.json"] + ([f"depmap_dependency_rerun_{x}_2026-12-07.json" for x in ("prespecified", "gbm_idhwt", "diffuse_glioma")] if len(sys.argv) > 1 else []),
     "D": ["rule_scoreboard_2026-12-07.json"],
 }
 VOLATILE = {"generated_utc", "git_sha"}
@@ -53,6 +55,8 @@ def main() -> int:
             for pointer, value in leaves(data):
                 if pointer.split("/")[-1] in VOLATILE:
                     continue
+                if isinstance(value, float) and value != value:
+                    continue  # NaN (prespecified 2-line ESM1b Wilcoxon) is not registered
                 if isinstance(value, bool):
                     kind = "boolean"
                 elif isinstance(value, (int, float)):

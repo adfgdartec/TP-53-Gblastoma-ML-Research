@@ -15,7 +15,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "reports/mentor_revision_2026-12-07"
-TARGET = OUT / "verification_results_2026-12-07.json"
+import sys
+TAG = sys.argv[1] if len(sys.argv) > 1 else "2026-12-07"
+TARGET = OUT / f"verification_results_{TAG}.json"
 
 
 def resolve(value, pointer):
@@ -28,7 +30,7 @@ def resolve(value, pointer):
 def main() -> int:
     if TARGET.exists():
         raise FileExistsError(TARGET)
-    paper = json.loads((OUT / "paper_ready_numbers_2026-12-07.json").read_text())
+    paper = json.loads((OUT / f"paper_ready_numbers_{TAG}.json").read_text())
     checks = []
 
     def check(name, passed, detail=None):
