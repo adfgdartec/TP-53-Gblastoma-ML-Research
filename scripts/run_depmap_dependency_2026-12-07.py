@@ -80,6 +80,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--release", default=None)
     ap.add_argument("--tag", default="")
+    ap.add_argument("--lines", default="prespecified", choices=("prespecified", "gbm_idhwt", "diffuse_glioma"),
+                    help="cell-line set; see depmap_criteria_amendment_2026-12-08.md")
     a = ap.parse_args()
     target = OUT / f"depmap_dependency{a.tag}{SUFFIX}.json"
     csv_target = OUT / f"depmap_dependency{a.tag}{SUFFIX}.csv"
@@ -104,9 +106,17 @@ def main() -> int:
         return 0
 
     model = pd.read_csv(MODEL)
-    lines = model[(model["OncotreeLineage"] == "CNS/Brain") & (model["OncotreePrimaryDisease"].isin(["Glioblastoma", "Diffuse Glioma"]))]
-    eff = pd.read_csv(EFFECT, index_col=0)
-    eff = eff.loc[eff.index.isin(lines["ModelID"])]
+    brain = model[model["OncotreeLineage"] == "CNS/Brain"]
+    if a.lines == "prespecified":
+        lines = brain[brain["OncotreePrimaryDisease"].isin(["Glioblastoma", "Diffuse Glioma"])]
+    elif a.lines == "gbm_idhwt":
+        lines = brain[brain["OncotreeSubtype"] == "Glioblastoma, IDH-Wildtype"]
+    else:
+        lines = brain[brain["OncotreePrimaryDisease"].isin(["Adult-Type Diffuse Glioma", "Diffuse Glioma", "Pediatric-Type Diffuse High-Grade Glioma"])]
+    row_ids = pd.read_csv(EFFECT, usecols=[0]).iloc[:, 0]
+    keep = set(lines["ModelID"])
+    skip = [i + 1 for i, x in enumerate(row_ids) if x not in keep]  # +1: header line
+    eff = pd.read_csv(EFFECT, index_col=0, skiprows=skip)
     eff.columns = [c.split(" (")[0].upper() for c in eff.columns]
     gene_mean = eff.mean(axis=0)
     gene_frac = (eff < CUT).mean(axis=0)
@@ -153,7 +163,7 @@ def main() -> int:
         out[score] = {"universe_with_depmap": len(universe), "missing_from_depmap": missing, "sets": res,
                       "core_vs_R2only_wilcoxon": {"U": float(w.statistic), "p": float(w.pvalue), "n_core": len(core), "n_R2only": len(r2o)}}
     payload = {**base, "status": "DONE", "release": a.release, "inputs_sha256": {str(p.relative_to(ROOT)): sha256(p) for p in (EFFECT, MODEL, MEMBERSHIP)},
-               "n_lines": int(eff.shape[0]), "line_ids": sorted(eff.index.tolist()), "results": out}
+               "line_set": a.lines, "amendment": "reports/mentor_revision_2026-12-07/depmap_criteria_amendment_2026-12-08.md", "n_lines": int(eff.shape[0]), "line_names": sorted(lines.loc[lines.ModelID.isin(eff.index), "CellLineName"].astype(str).tolist()), "line_ids": sorted(eff.index.tolist()), "results": out}
     with target.open("x") as s:
         json.dump(payload, s, indent=2, sort_keys=True)
         s.write("\n")
