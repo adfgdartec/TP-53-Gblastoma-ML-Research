@@ -1,0 +1,7 @@
+{
+  "generated_utc": "2026-12-08T00:20:44.187858+00:00",
+  "git_sha": "baac3ff9cb7476ae7f15c134571d52f95ca35727",
+  "criteria": "reports/mentor_revision_2026-12-07/depmap_criteria_2026-12-07.md",
+  "status": "NOT_COMPUTED",
+  "reason": "DepMap files not on disk (data/external/depmap/CRISPRGeneEffect.csv, Model.csv). Download attempts on 2026-12-07 failed: depmap.org, api.figshare.com, ndownloader.figshare.com and plus.figshare.com are refused by the network allowlist of both the cloud container (proxy CONNECT 403) and the desktop Linux workspace (no connection, curl code 000). Place both files from https://depmap.org/portal/data_page/ in data/external/depmap/ and rerun this script with --release <name> --tag _rerun."
+}
