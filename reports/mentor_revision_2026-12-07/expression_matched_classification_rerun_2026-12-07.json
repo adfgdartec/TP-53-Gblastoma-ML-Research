@@ -1,0 +1,1824 @@
+{
+  "B1_covariates_file": "reports/mentor_revision_2026-11-11/gene_expression_covariates_2026-11-11.json",
+  "B1_definition": {
+    "cells": "training-patient cells of splits/patient_splits.json fold 0 (the split used by the 120-gene scorer); every cell in this cohort carries a malignant state label (AC/MES/NPC/OPC)",
+    "detection_rate": "fraction of training cells with expression > 0",
+    "log_mean": "natural log of mean",
+    "log_variance": "natural log of variance",
+    "matrix": "AnnData .X of the cohort file read by scripts/run_shuffled_control_fast.py:Cohort (the matrix the probe sees; values are log-transformed normalised expression)",
+    "mean": "arithmetic mean over training cells",
+    "same_as_32_gene_check": "mean and variance definitions are identical to scripts/run_matched_null.py:gene_statistics; that check used the training patients of splits/combined_full_cohort_neftel_patient_splits.json, which are reported separately under combined_split_training_stats",
+    "variance": "population variance (ddof=0) over training cells, as scripts/run_matched_null.py:gene_statistics"
+  },
+  "B1_definition_check_against_32_gene_artifact": {
+    "artifact": "reports/cpu-run/audit/validator_on_32_expression_variance_null.json",
+    "pool_size": 1534,
+    "recomputed_panel_mean_expression": 0.5600229821437599,
+    "recomputed_panel_mean_variance": 0.38033881285506455,
+    "recomputed_pool_mean_expression": 0.26692958669790445,
+    "recomputed_pool_mean_variance": 0.19275945833478866,
+    "stored_panel_mean_expression": 0.5600229821437599,
+    "stored_panel_mean_variance": 0.3803388128550645,
+    "stored_pool_mean_expression": 0.26692958669790445,
+    "stored_pool_mean_variance": 0.1927594583347886
+  },
+  "B2_support": {
+    "pool": {
+      "detection_rate": {
+        "max": 0.9996002398560864,
+        "mean": 0.23097601729312542,
+        "median": 0.19008594843094143,
+        "min": 0.0001998800719568259,
+        "n": 1171,
+        "q1": 0.05046971816909854,
+        "q3": 0.34509294423345993
+      },
+      "log_mean": {
+        "max": 0.49908328861871,
+        "mean": -2.147920146110302,
+        "median": -1.5625534299447448,
+        "min": -8.512786799227872,
+        "n": 1171,
+        "q1": -2.8795902946833483,
+        "q3": -0.9301353803549506
+      },
+      "log_variance": {
+        "max": -0.6807256896070938,
+        "mean": -2.267256953327784,
+        "median": -1.6039376309985078,
+        "min": -8.51256131265657,
+        "n": 1171,
+        "q1": -2.766861161410555,
+        "q3": -1.1555947516986276
+      },
+      "mean": {
+        "max": 1.647210561694567,
+        "mean": 0.2723559671475852,
+        "median": 0.20960018792545412,
+        "min": 0.00020088322292188918,
+        "n": 1171,
+        "q1": 0.05615987173435977,
+        "q3": 0.3945004086904987
+      },
+      "variance": {
+        "max": 0.5062494790458796,
+        "mean": 0.1981437515268033,
+        "median": 0.20110308715102576,
+        "min": 0.0002009285244983145,
+        "n": 1171,
+        "q1": 0.06285900930292268,
+        "q3": 0.31487025841619387
+      }
+    },
+    "pool_mean_expression_p95": 0.7978163605195714,
+    "pool_mean_expression_p99": 1.252573083289473,
+    "pool_size": 1171,
+    "rules": {
+      "R1_most_recurrent": {
+        "detection_rate": {
+          "max": 0.9362382570457726,
+          "mean": 0.24032300619628222,
+          "median": 0.17969218468918646,
+          "min": 0.0005996402158704777,
+          "n": 250,
+          "q1": 0.07520487707375574,
+          "q3": 0.3517889266440136
+        },
+        "genes_above_pool_p95_mean_expression": 16,
+        "genes_above_pool_p99_mean_expression": 3,
+        "log_mean": {
+          "max": 0.2933371157279664,
+          "mean": -1.9843442620163183,
+          "median": -1.607485761044785,
+          "min": -7.66329799038007,
+          "n": 250,
+          "q1": -2.4954082945802383,
+          "q3": -0.919011160596917
+        },
+        "log_variance": {
+          "max": -0.7403473488062582,
+          "mean": -2.1151752186954362,
+          "median": -1.626214372047202,
+          "min": -7.544602893342421,
+          "n": 250,
+          "q1": -2.4233402451690402,
+          "q3": -1.1537245561386553
+        },
+        "mean": {
+          "max": 1.3408947509559954,
+          "mean": 0.2813761168197435,
+          "median": 0.2003912144339043,
+          "min": 0.0004697556038176976,
+          "n": 250,
+          "q1": 0.08246288042370994,
+          "q3": 0.39891833716485764
+        },
+        "n": 250,
+        "smd_vs_pool": {
+          "detection_rate": 0.04443644457227256,
+          "log_mean": 0.09848096710740856,
+          "log_variance": 0.1021607672189914,
+          "mean": 0.03279144696775793,
+          "variance": 0.003763267300122261
+        },
+        "variance": {
+          "max": 0.4769482193508784,
+          "mean": 0.19865635175981808,
+          "median": 0.19667361687513238,
+          "min": 0.0005289572758572986,
+          "n": 250,
+          "q1": 0.08862536616990459,
+          "q3": 0.31546124744665116
+        }
+      },
+      "R2_highest_pathogenicity": {
+        "detection_rate": {
+          "max": 0.9362382570457726,
+          "mean": 0.22617113276337994,
+          "median": 0.1780931441135319,
+          "min": 0.0005996402158704777,
+          "n": 395,
+          "q1": 0.050069958025184894,
+          "q3": 0.34539276434139515
+        },
+        "genes_above_pool_p95_mean_expression": 19,
+        "genes_above_pool_p99_mean_expression": 4,
+        "log_mean": {
+          "max": 0.2933371157279664,
+          "mean": -2.1356270758394924,
+          "median": -1.6207166006727696,
+          "min": -7.66329799038007,
+          "n": 395,
+          "q1": -2.927676886378095,
+          "q3": -0.9407296911293077
+        },
+        "log_variance": {
+          "max": -0.7403473488062582,
+          "mean": -2.248716763417111,
+          "median": -1.634667565550152,
+          "min": -7.544602893342421,
+          "n": 395,
+          "q1": -2.8340650654905533,
+          "q3": -1.1619038875831547
+        },
+        "mean": {
+          "max": 1.3408947509559954,
+          "mean": 0.2623336292162416,
+          "median": 0.19775693554270204,
+          "min": 0.0004697556038176976,
+          "n": 395,
+          "q1": 0.05352249978539035,
+          "q3": 0.39034336271656006
+        },
+        "n": 395,
+        "smd_vs_pool": {
+          "detection_rate": -0.023395629612312695,
+          "log_mean": 0.00718332513219588,
+          "log_variance": 0.011954224665296997,
+          "mean": -0.037598632996008546,
+          "variance": -0.04689183173627545
+        },
+        "variance": {
+          "max": 0.4769482193508784,
+          "mean": 0.19169168970895276,
+          "median": 0.19501719095702863,
+          "min": 0.0005289572758572986,
+          "n": 395,
+          "q1": 0.058773449737518815,
+          "q3": 0.31289039315590994
+        }
+      },
+      "R3_lowest_pathogenicity": {
+        "detection_rate": {
+          "max": 0.9354387367579452,
+          "mean": 0.2468834488780416,
+          "median": 0.19318408954627225,
+          "min": 0.0007995202878273036,
+          "n": 152,
+          "q1": 0.0771537077753348,
+          "q3": 0.36033379972016794
+        },
+        "genes_above_pool_p95_mean_expression": 9,
+        "genes_above_pool_p99_mean_expression": 2,
+        "log_mean": {
+          "max": 0.2899283024610258,
+          "mean": -1.8989961120695786,
+          "median": -1.5393843466366017,
+          "min": -7.202760783603696,
+          "n": 152,
+          "q1": -2.458033270299029,
+          "q3": -0.8968260050775338
+        },
+        "log_variance": {
+          "max": -0.7783552649874689,
+          "mean": -2.035953136730696,
+          "median": -1.5773505340467635,
+          "min": -7.071554438301286,
+          "n": 152,
+          "q1": -2.3651914248566626,
+          "q3": -1.1412939916997242
+        },
+        "mean": {
+          "max": 1.3363316728984587,
+          "mean": 0.29056680538634494,
+          "median": 0.21451381137458764,
+          "min": 0.0007445274891125616,
+          "n": 152,
+          "q1": 0.08562010529710444,
+          "q3": 0.4078656757320385
+        },
+        "n": 152,
+        "smd_vs_pool": {
+          "detection_rate": 0.07612554018152494,
+          "log_mean": 0.15254446402003494,
+          "log_variance": 0.1581481432831427,
+          "mean": 0.06652401894002932,
+          "variance": 0.06318205791450672
+        },
+        "variance": {
+          "max": 0.459160588091298,
+          "mean": 0.20673544476854383,
+          "median": 0.2065222493548764,
+          "min": 0.0008489125009247386,
+          "n": 152,
+          "q1": 0.09394739401752523,
+          "q3": 0.3194076555126203
+        }
+      },
+      "R4_lowest_integer_position": {
+        "detection_rate": {
+          "max": 0.9362382570457726,
+          "mean": 0.2390500658954221,
+          "median": 0.17969218468918646,
+          "min": 0.0005996402158704777,
+          "n": 246,
+          "q1": 0.0763541874875075,
+          "q3": 0.34974015590645613
+        },
+        "genes_above_pool_p95_mean_expression": 15,
+        "genes_above_pool_p99_mean_expression": 3,
+        "log_mean": {
+          "max": 0.2933371157279664,
+          "mean": -1.98156654677107,
+          "median": -1.607485761044785,
+          "min": -7.66329799038007,
+          "n": 246,
+          "q1": -2.482531994250456,
+          "q3": -0.9279346088908755
+        },
+        "log_variance": {
+          "max": -0.7403473488062582,
+          "mean": -2.110962718770767,
+          "median": -1.626214372047202,
+          "min": -7.544602893342421,
+          "n": 246,
+          "q1": -2.413647898039943,
+          "q3": -1.159488874790859
+        },
+        "mean": {
+          "max": 1.3408947509559954,
+          "mean": 0.2795479772563847,
+          "median": 0.2003912144339043,
+          "min": 0.0004697556038176976,
+          "n": 246,
+          "q1": 0.08354435806396246,
+          "q3": 0.3953694881905521
+        },
+        "n": 246,
+        "smd_vs_pool": {
+          "detection_rate": 0.03858140018159937,
+          "log_mean": 0.10031539655849821,
+          "log_variance": 0.10506213161027964,
+          "mean": 0.02626357921266131,
+          "variance": 0.001074037458176035
+        },
+        "variance": {
+          "max": 0.4769482193508784,
+          "mean": 0.1982892878351666,
+          "median": 0.19667361687513238,
+          "min": 0.0005289572758572986,
+          "n": 246,
+          "q1": 0.08949217355942457,
+          "q3": 0.31364647466622114
+        }
+      },
+      "R5_any_variant_passes": {
+        "detection_rate": {
+          "max": 0.9362382570457726,
+          "mean": 0.22617113276337994,
+          "median": 0.1780931441135319,
+          "min": 0.0005996402158704777,
+          "n": 395,
+          "q1": 0.050069958025184894,
+          "q3": 0.34539276434139515
+        },
+        "genes_above_pool_p95_mean_expression": 19,
+        "genes_above_pool_p99_mean_expression": 4,
+        "log_mean": {
+          "max": 0.2933371157279664,
+          "mean": -2.1356270758394924,
+          "median": -1.6207166006727696,
+          "min": -7.66329799038007,
+          "n": 395,
+          "q1": -2.927676886378095,
+          "q3": -0.9407296911293077
+        },
+        "log_variance": {
+          "max": -0.7403473488062582,
+          "mean": -2.248716763417111,
+          "median": -1.634667565550152,
+          "min": -7.544602893342421,
+          "n": 395,
+          "q1": -2.8340650654905533,
+          "q3": -1.1619038875831547
+        },
+        "mean": {
+          "max": 1.3408947509559954,
+          "mean": 0.2623336292162416,
+          "median": 0.19775693554270204,
+          "min": 0.0004697556038176976,
+          "n": 395,
+          "q1": 0.05352249978539035,
+          "q3": 0.39034336271656006
+        },
+        "n": 395,
+        "smd_vs_pool": {
+          "detection_rate": -0.023395629612312695,
+          "log_mean": 0.00718332513219588,
+          "log_variance": 0.011954224665296997,
+          "mean": -0.037598632996008546,
+          "variance": -0.04689183173627545
+        },
+        "variance": {
+          "max": 0.4769482193508784,
+          "mean": 0.19169168970895276,
+          "median": 0.19501719095702863,
+          "min": 0.0005289572758572986,
+          "n": 395,
+          "q1": 0.058773449737518815,
+          "q3": 0.31289039315590994
+        }
+      },
+      "R6_all_variants_pass": {
+        "detection_rate": {
+          "max": 0.9354387367579452,
+          "mean": 0.2468834488780416,
+          "median": 0.19318408954627225,
+          "min": 0.0007995202878273036,
+          "n": 152,
+          "q1": 0.0771537077753348,
+          "q3": 0.36033379972016794
+        },
+        "genes_above_pool_p95_mean_expression": 9,
+        "genes_above_pool_p99_mean_expression": 2,
+        "log_mean": {
+          "max": 0.2899283024610258,
+          "mean": -1.8989961120695786,
+          "median": -1.5393843466366017,
+          "min": -7.202760783603696,
+          "n": 152,
+          "q1": -2.458033270299029,
+          "q3": -0.8968260050775338
+        },
+        "log_variance": {
+          "max": -0.7783552649874689,
+          "mean": -2.035953136730696,
+          "median": -1.5773505340467635,
+          "min": -7.071554438301286,
+          "n": 152,
+          "q1": -2.3651914248566626,
+          "q3": -1.1412939916997242
+        },
+        "mean": {
+          "max": 1.3363316728984587,
+          "mean": 0.29056680538634494,
+          "median": 0.21451381137458764,
+          "min": 0.0007445274891125616,
+          "n": 152,
+          "q1": 0.08562010529710444,
+          "q3": 0.4078656757320385
+        },
+        "n": 152,
+        "smd_vs_pool": {
+          "detection_rate": 0.07612554018152494,
+          "log_mean": 0.15254446402003494,
+          "log_variance": 0.1581481432831427,
+          "mean": 0.06652401894002932,
+          "variance": 0.06318205791450672
+        },
+        "variance": {
+          "max": 0.459160588091298,
+          "mean": 0.20673544476854383,
+          "median": 0.2065222493548764,
+          "min": 0.0008489125009247386,
+          "n": 152,
+          "q1": 0.09394739401752523,
+          "q3": 0.3194076555126203
+        }
+      }
+    },
+    "smd_definition": "(mean_set - mean_pool) / sqrt((var_set + var_pool) / 2), sample variances"
+  },
+  "B5_scoring": {
+    "determinism_check": [
+      {
+        "identical": true,
+        "panel_hash": "1f07751bf3e90f31b00273d8851d1d2b5e735590bd28b26e42ab955b563ca80c",
+        "rescored_macro_f1": 0.6594004950385818,
+        "stored_macro_f1": 0.6594004950385818
+      },
+      {
+        "identical": true,
+        "panel_hash": "10e910866515ef84c74291cb5fa187d80d50b56c35bc022bbfc8666b7c9a7eca",
+        "rescored_macro_f1": 0.6969096891694619,
+        "stored_macro_f1": 0.6969096891694619
+      },
+      {
+        "identical": true,
+        "panel_hash": "1b047ca5aff5e49559ddb64ce0bbf6979ced12cb9339b65a2a1037273d6eb74c",
+        "rescored_macro_f1": 0.6470174448278592,
+        "stored_macro_f1": 0.6470174448278592
+      }
+    ],
+    "new_unique_panels_scored_this_task": 6204,
+    "unique_panels_referenced": 6204
+  },
+  "B6_designs": {
+    "i": {
+      "covariates": [
+        "log_mean"
+      ],
+      "description": "matching on log mean expression only (distance = absolute difference / pooled SD); paired to the stored rule draws",
+      "holm_family": "six rules within this design",
+      "rules": {
+        "R1_most_recurrent": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.01084435809927546,
+              "log_mean": 0.00027550519332925766,
+              "log_variance": 0.0038625550915130733
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.08634748973368941,
+              "log_mean": 0.10703239134343466,
+              "log_variance": 0.11004673628942804
+            },
+            "caliper_covariates": [
+              "log_mean"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.02940964118557105,
+            "median_match_distance": 0.0009098577149418896,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.04625,
+              "log_mean": 0.0,
+              "log_variance": 0.016958333333333332
+            }
+          },
+          "gap_retained_fraction": 1.3331779023144494,
+          "matched_gap": 0.05088730664247243,
+          "matched_null_mean_f1": 0.6274966254805378,
+          "paired_diff_ci95_bootstrap": [
+            0.04289878120979506,
+            0.05896528502917446
+          ],
+          "paired_diff_mean": 0.0508873066424724,
+          "paired_diff_median": 0.051653610337950906,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 95.5,
+          "rule_mean_f1": 0.6783839321230102,
+          "unmatched_gap": 0.03816992957513776,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 2.9052058430556015e-21,
+          "wilcoxon_p_raw": 4.842009738426002e-22,
+          "wilcoxon_statistic": 2140.0
+        },
+        "R2_highest_pathogenicity": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.012057743410628636,
+              "log_mean": 0.00029843748162673315,
+              "log_variance": 0.004632815899357729
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.09565128386256137,
+              "log_mean": 0.08352201867889096,
+              "log_variance": 0.08183180143113225
+            },
+            "caliper_covariates": [
+              "log_mean"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.038784623685502596,
+            "median_match_distance": 0.001010331226424921,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.04625,
+              "log_mean": 0.0,
+              "log_variance": 0.013916666666666667
+            }
+          },
+          "gap_retained_fraction": 0.9394743991422057,
+          "matched_gap": 0.021792107027317043,
+          "matched_null_mean_f1": 0.6416179581777331,
+          "paired_diff_ci95_bootstrap": [
+            0.013391158852970125,
+            0.030265975952524487
+          ],
+          "paired_diff_mean": 0.021792107027317063,
+          "paired_diff_median": 0.021032457529701676,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 68.5,
+          "rule_mean_f1": 0.6634100652050502,
+          "unmatched_gap": 0.023196062657177774,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 2.6792098533232013e-06,
+          "wilcoxon_p_raw": 2.6792098533232013e-06,
+          "wilcoxon_statistic": 6203.0
+        },
+        "R3_lowest_pathogenicity": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.006268024495855622,
+              "log_mean": 0.000348761383215112,
+              "log_variance": 0.003339036866688575
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.0910636612601464,
+              "log_mean": 0.13862393655686317,
+              "log_variance": 0.14453488643644266
+            },
+            "caliper_covariates": [
+              "log_mean"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.01812326716123861,
+            "median_match_distance": 0.0008242542687082859,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.051666666666666666,
+              "log_mean": 0.0,
+              "log_variance": 0.022166666666666668
+            }
+          },
+          "gap_retained_fraction": 1.1069661976715488,
+          "matched_gap": 0.038002564869477506,
+          "matched_null_mean_f1": 0.6365418128510191,
+          "paired_diff_ci95_bootstrap": [
+            0.03176599296187812,
+            0.043952378793038364
+          ],
+          "paired_diff_mean": 0.038002564869477576,
+          "paired_diff_median": 0.04334764963129867,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 94.0,
+          "rule_mean_f1": 0.6745443777204966,
+          "unmatched_gap": 0.03433037517262416,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 4.798418199300997e-20,
+          "wilcoxon_p_raw": 9.596836398601995e-21,
+          "wilcoxon_statistic": 2395.0
+        },
+        "R4_lowest_integer_position": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.010255590269960408,
+              "log_mean": 0.00023633731543872604,
+              "log_variance": 0.00410227827155348
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.08567706885787876,
+              "log_mean": 0.10748709132253101,
+              "log_variance": 0.11297119493001079
+            },
+            "caliper_covariates": [
+              "log_mean"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.02940964118557105,
+            "median_match_distance": 0.0009098577149418896,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.047125,
+              "log_mean": 0.0,
+              "log_variance": 0.018708333333333334
+            }
+          },
+          "gap_retained_fraction": 1.2437196206025118,
+          "matched_gap": 0.03175518543204192,
+          "matched_null_mean_f1": 0.6339912481445042,
+          "paired_diff_ci95_bootstrap": [
+            0.023603298269120814,
+            0.0399574635546034
+          ],
+          "paired_diff_mean": 0.0317551854320419,
+          "paired_diff_median": 0.03567912127108125,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 84.0,
+          "rule_mean_f1": 0.6657464335765462,
+          "unmatched_gap": 0.025532431028673752,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 7.767202036749749e-11,
+          "wilcoxon_p_raw": 2.58906734558325e-11,
+          "wilcoxon_statistic": 4585.0
+        },
+        "R5_any_variant_passes": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.011760587824174804,
+              "log_mean": 0.00031992085629973686,
+              "log_variance": 0.004860083847588037
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.09349771510801089,
+              "log_mean": 0.07948216979310463,
+              "log_variance": 0.07812825893940084
+            },
+            "caliper_covariates": [
+              "log_mean"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.038784623685502596,
+            "median_match_distance": 0.0009887117448267814,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.04820833333333333,
+              "log_mean": 0.0,
+              "log_variance": 0.013708333333333333
+            }
+          },
+          "gap_retained_fraction": 0.9101757878084084,
+          "matched_gap": 0.02972300017011642,
+          "matched_null_mean_f1": 0.6431473315926715,
+          "paired_diff_ci95_bootstrap": [
+            0.021569638344476144,
+            0.03797434015080988
+          ],
+          "paired_diff_mean": 0.02972300017011629,
+          "paired_diff_median": 0.03138984255884436,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 79.0,
+          "rule_mean_f1": 0.6728703317627879,
+          "unmatched_gap": 0.03265632921491546,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 7.767202036749749e-11,
+          "wilcoxon_p_raw": 3.2120668578654436e-11,
+          "wilcoxon_statistic": 4611.0
+        },
+        "R6_all_variants_pass": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.005839932706002454,
+              "log_mean": 0.00035302278662581633,
+              "log_variance": 0.0034034465233629507
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.09394098028361025,
+              "log_mean": 0.14665053117248905,
+              "log_variance": 0.1526684275705536
+            },
+            "caliper_covariates": [
+              "log_mean"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.01812326716123861,
+            "median_match_distance": 0.0008242542687082859,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.052083333333333336,
+              "log_mean": 0.0,
+              "log_variance": 0.021541666666666667
+            }
+          },
+          "gap_retained_fraction": 1.1880099715343235,
+          "matched_gap": 0.038985041841335444,
+          "matched_null_mean_f1": 0.63404437705442,
+          "paired_diff_ci95_bootstrap": [
+            0.03248624876116089,
+            0.04537700861103998
+          ],
+          "paired_diff_mean": 0.0389850418413354,
+          "paired_diff_median": 0.04318445386411274,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 95.0,
+          "rule_mean_f1": 0.6730294188957554,
+          "unmatched_gap": 0.032815416347882986,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 9.54660556951738e-19,
+          "wilcoxon_p_raw": 2.386651392379345e-19,
+          "wilcoxon_statistic": 2679.0
+        }
+      },
+      "status": "DONE"
+    },
+    "ii": {
+      "covariates": [
+        "log_mean",
+        "log_variance",
+        "detection_rate"
+      ],
+      "description": "Mahalanobis on (log mean, log variance, detection rate), pooled covariance over the 1,566-gene universe; paired to the stored rule draws",
+      "holm_family": "six rules within this design",
+      "rules": {
+        "R1_most_recurrent": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.0029142206975986983,
+              "log_mean": 0.00876326217635175,
+              "log_variance": 0.00949184098046001
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.08634748973368941,
+              "log_mean": 0.10703239134343466,
+              "log_variance": 0.11004673628942804
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance",
+              "detection_rate"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 95,
+            "max_match_distance": 1.1873362073754894,
+            "median_match_distance": 0.04295616239871673,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.003958333333333334,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.0,
+              "log_mean": 0.0,
+              "log_variance": 0.003958333333333334
+            }
+          },
+          "gap_retained_fraction": 0.8831622188102267,
+          "matched_gap": 0.03371023969540876,
+          "matched_null_mean_f1": 0.6446736924276014,
+          "paired_diff_ci95_bootstrap": [
+            0.026924946665177932,
+            0.04050672611566711
+          ],
+          "paired_diff_mean": 0.033710239695408664,
+          "paired_diff_median": 0.031588362685321614,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 88.5,
+          "rule_mean_f1": 0.6783839321230102,
+          "unmatched_gap": 0.03816992957513776,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 3.3784945009928013e-15,
+          "wilcoxon_p_raw": 5.630824168321335e-16,
+          "wilcoxon_statistic": 3414.0
+        },
+        "R2_highest_pathogenicity": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.0027855503864707832,
+              "log_mean": 0.007780643046954399,
+              "log_variance": 0.008817238505580667
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.09565128386256137,
+              "log_mean": 0.08352201867889096,
+              "log_variance": 0.08183180143113225
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance",
+              "detection_rate"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 66,
+            "max_match_distance": 1.1873362073754894,
+            "median_match_distance": 0.04502089315309683,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.00275,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 4.1666666666666665e-05,
+              "log_mean": 0.0,
+              "log_variance": 0.0027083333333333334
+            }
+          },
+          "gap_retained_fraction": 0.4436226449325259,
+          "matched_gap": 0.0102902986679978,
+          "matched_null_mean_f1": 0.6531197665370524,
+          "paired_diff_ci95_bootstrap": [
+            0.002600660836164963,
+            0.01808652592049067
+          ],
+          "paired_diff_mean": 0.01029029866799777,
+          "paired_diff_median": 0.012843291616132846,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 60.0,
+          "rule_mean_f1": 0.6634100652050502,
+          "unmatched_gap": 0.023196062657177774,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 0.008044183972285502,
+          "wilcoxon_p_raw": 0.008044183972285502,
+          "wilcoxon_statistic": 7878.0
+        },
+        "R3_lowest_pathogenicity": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.0017805057770036358,
+              "log_mean": 0.006697539341180574,
+              "log_variance": 0.007430257785699783
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.0910636612601464,
+              "log_mean": 0.13862393655686317,
+              "log_variance": 0.14453488643644266
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance",
+              "detection_rate"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.9597822051047239,
+            "median_match_distance": 0.041920953554928496,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.0,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": 0.5483515974021301,
+          "matched_gap": 0.01882511606532289,
+          "matched_null_mean_f1": 0.6557192616551737,
+          "paired_diff_ci95_bootstrap": [
+            0.013455267574979037,
+            0.024092243235324967
+          ],
+          "paired_diff_mean": 0.018825116065322976,
+          "paired_diff_median": 0.024237678112588867,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 74.0,
+          "rule_mean_f1": 0.6745443777204966,
+          "unmatched_gap": 0.03433037517262416,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 1.3886997721212066e-09,
+          "wilcoxon_p_raw": 2.777399544242413e-10,
+          "wilcoxon_statistic": 4878.0
+        },
+        "R4_lowest_integer_position": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.0029453767163309043,
+              "log_mean": 0.008685273988655325,
+              "log_variance": 0.009480062868775027
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.08567706885787876,
+              "log_mean": 0.10748709132253101,
+              "log_variance": 0.11297119493001079
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance",
+              "detection_rate"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 113,
+            "max_match_distance": 1.1873362073754894,
+            "median_match_distance": 0.0419791874533983,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0047083333333333335,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.0,
+              "log_mean": 0.0,
+              "log_variance": 0.0047083333333333335
+            }
+          },
+          "gap_retained_fraction": 0.9929356480292052,
+          "matched_gap": 0.02535206094921716,
+          "matched_null_mean_f1": 0.640394372627329,
+          "paired_diff_ci95_bootstrap": [
+            0.01794293199146348,
+            0.03256907185084244
+          ],
+          "paired_diff_mean": 0.02535206094921708,
+          "paired_diff_median": 0.02917624242706912,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 81.5,
+          "rule_mean_f1": 0.6657464335765462,
+          "unmatched_gap": 0.025532431028673752,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 4.317956548687264e-09,
+          "wilcoxon_p_raw": 1.079489137171816e-09,
+          "wilcoxon_statistic": 5053.0
+        },
+        "R5_any_variant_passes": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.0026945505343554926,
+              "log_mean": 0.008133038344930595,
+              "log_variance": 0.009168523445834298
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.09349771510801089,
+              "log_mean": 0.07948216979310463,
+              "log_variance": 0.07812825893940084
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance",
+              "detection_rate"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 56,
+            "max_match_distance": 1.1873362073754894,
+            "median_match_distance": 0.04515108549429585,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0023333333333333335,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.0,
+              "log_mean": 0.0,
+              "log_variance": 0.0023333333333333335
+            }
+          },
+          "gap_retained_fraction": 0.5141664224145561,
+          "matched_gap": 0.01679078796162503,
+          "matched_null_mean_f1": 0.6560795438011628,
+          "paired_diff_ci95_bootstrap": [
+            0.009528884504916181,
+            0.02408594513926651
+          ],
+          "paired_diff_mean": 0.01679078796162482,
+          "paired_diff_median": 0.013574067194597694,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 67.5,
+          "rule_mean_f1": 0.6728703317627879,
+          "unmatched_gap": 0.03265632921491546,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 2.5619665056237054e-05,
+          "wilcoxon_p_raw": 1.2809832528118527e-05,
+          "wilcoxon_statistic": 6474.0
+        },
+        "R6_all_variants_pass": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.001651349917531862,
+              "log_mean": 0.00656403894976187,
+              "log_variance": 0.007231617027181835
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.09394098028361025,
+              "log_mean": 0.14665053117248905,
+              "log_variance": 0.1526684275705536
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance",
+              "detection_rate"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.9597822051047239,
+            "median_match_distance": 0.041920953554928496,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.0,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": 0.5421922628834441,
+          "matched_gap": 0.017792264847121042,
+          "matched_null_mean_f1": 0.6552371540486344,
+          "paired_diff_ci95_bootstrap": [
+            0.012107144534749563,
+            0.023448665733580162
+          ],
+          "paired_diff_mean": 0.017792264847121077,
+          "paired_diff_median": 0.022907891908521716,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 75.5,
+          "rule_mean_f1": 0.6730294188957554,
+          "unmatched_gap": 0.032815416347882986,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 4.014645433579857e-08,
+          "wilcoxon_p_raw": 1.3382151445266189e-08,
+          "wilcoxon_statistic": 5394.0
+        }
+      },
+      "status": "DONE"
+    },
+    "iii": {
+      "covariates": [
+        "log_mean",
+        "log_variance"
+      ],
+      "description": "common support: rule genes and pool restricted to the pool's 2.5th-97.5th percentile of mean expression; rule panels redrawn with seed 260918; each paired to a primary-design (Mahalanobis log mean, log variance) matched null from the restricted pool",
+      "holm_family": "six rules within this design",
+      "panel_size": 120,
+      "panel_size_rule": "120 if every restricted rule set has at least 121 genes, else the smallest restricted size minus 1",
+      "restricted_pool_size": 1111,
+      "restricted_rule_sizes": {
+        "R1_most_recurrent": 234,
+        "R2_highest_pathogenicity": 372,
+        "R3_lowest_pathogenicity": 143,
+        "R4_lowest_integer_position": 230,
+        "R5_any_variant_passes": 372,
+        "R6_all_variants_pass": 143
+      },
+      "rules": {
+        "R1_most_recurrent": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.00928469589401271,
+              "log_mean": 0.0017011093722037998,
+              "log_variance": 0.001826363768580392
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.07762339986504678,
+              "log_mean": 0.09074560505269347,
+              "log_variance": 0.09419085066619834
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.2328621136794237,
+            "median_match_distance": 0.019315536722191343,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.0095,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": -0.6003700231023327,
+          "matched_gap": -0.007588675971385461,
+          "matched_null_mean_f1": 0.6482945629339418,
+          "paired_diff_ci95_bootstrap": [
+            -0.014262669489300817,
+            -0.0010303344116303918
+          ],
+          "paired_diff_mean": -0.007588675971385481,
+          "paired_diff_median": -0.004724510785764913,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 40.0,
+          "rule_mean_f1": 0.6407058869625564,
+          "unmatched_gap": 0.012639998133437746,
+          "unmatched_null_mean_f1": 0.6280658888291186,
+          "wilcoxon_p_holm": 0.047940455369494255,
+          "wilcoxon_p_raw": 0.047940455369494255,
+          "wilcoxon_statistic": 8429.0
+        },
+        "R2_highest_pathogenicity": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.008410101939601037,
+              "log_mean": 0.001760383325795302,
+              "log_variance": 0.0018868738935847679
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.08074810576971689,
+              "log_mean": 0.08098605935888895,
+              "log_variance": 0.08214454739130683
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.2328621136794237,
+            "median_match_distance": 0.020353720513163278,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.005375,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": 1.0934413678043187,
+          "matched_gap": 0.017947458863056598,
+          "matched_null_mean_f1": 0.6265321668078425,
+          "paired_diff_ci95_bootstrap": [
+            0.01040694753695361,
+            0.025431682313058566
+          ],
+          "paired_diff_mean": 0.017947458863056747,
+          "paired_diff_median": 0.01837381456731474,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 67.0,
+          "rule_mean_f1": 0.6444796256708991,
+          "unmatched_gap": 0.01641373684178049,
+          "unmatched_null_mean_f1": 0.6280658888291186,
+          "wilcoxon_p_holm": 4.295437829381904e-05,
+          "wilcoxon_p_raw": 1.4318126097939681e-05,
+          "wilcoxon_statistic": 6494.0
+        },
+        "R3_lowest_pathogenicity": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.005677719096784959,
+              "log_mean": 0.002328668576067582,
+              "log_variance": 0.0028895216614485053
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.06496349558328444,
+              "log_mean": 0.09851603624205367,
+              "log_variance": 0.1050693707509134
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.17108991215932098,
+            "median_match_distance": 0.018571305784334167,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.009833333333333333,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": null,
+          "gap_retained_fraction_status": "NOT_COMPUTED: unmatched gap is not positive, so a retained share of it is undefined",
+          "matched_gap": -0.036509221120959556,
+          "matched_null_mean_f1": 0.638365864245552,
+          "paired_diff_ci95_bootstrap": [
+            -0.0408616880354633,
+            -0.03192320562843593
+          ],
+          "paired_diff_mean": -0.036509221120959626,
+          "paired_diff_median": -0.038364007919778786,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 9.5,
+          "rule_mean_f1": 0.6018566431245924,
+          "unmatched_gap": -0.026209245704526207,
+          "unmatched_null_mean_f1": 0.6280658888291186,
+          "wilcoxon_p_holm": 8.513463140895798e-26,
+          "wilcoxon_p_raw": 1.4189105234826329e-26,
+          "wilcoxon_statistic": 1306.0
+        },
+        "R4_lowest_integer_position": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.0083825470710859,
+              "log_mean": 0.0019807379798018206,
+              "log_variance": 0.0021389044321353085
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.07317521056204895,
+              "log_mean": 0.08949417567443,
+              "log_variance": 0.09496975962201222
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.2328621136794237,
+            "median_match_distance": 0.019315536722191343,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.009458333333333332,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": null,
+          "gap_retained_fraction_status": "NOT_COMPUTED: unmatched gap is not positive, so a retained share of it is undefined",
+          "matched_gap": -0.029070939416696473,
+          "matched_null_mean_f1": 0.6527898718265532,
+          "paired_diff_ci95_bootstrap": [
+            -0.03564352450386559,
+            -0.02240021254052202
+          ],
+          "paired_diff_mean": -0.029070939416696414,
+          "paired_diff_median": -0.03378345194117588,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 20.0,
+          "rule_mean_f1": 0.6237189324098568,
+          "unmatched_gap": -0.00434695641926186,
+          "unmatched_null_mean_f1": 0.6280658888291186,
+          "wilcoxon_p_holm": 4.777147897529649e-13,
+          "wilcoxon_p_raw": 1.1942869743824122e-13,
+          "wilcoxon_statistic": 3971.0
+        },
+        "R5_any_variant_passes": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.008760789230967498,
+              "log_mean": 0.0019052940917272982,
+              "log_variance": 0.0019811636913805524
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.08922590124092702,
+              "log_mean": 0.08425632917136845,
+              "log_variance": 0.0838343327754681
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.2328621136794237,
+            "median_match_distance": 0.020353720513163278,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.005958333333333334,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": 1.0608273439060236,
+          "matched_gap": 0.01592161774780454,
+          "matched_null_mean_f1": 0.6271529507116678,
+          "paired_diff_ci95_bootstrap": [
+            0.00863576978194734,
+            0.02331074027905303
+          ],
+          "paired_diff_mean": 0.015921617747804574,
+          "paired_diff_median": 0.01242651561664948,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 63.0,
+          "rule_mean_f1": 0.6430745684594723,
+          "unmatched_gap": 0.015008679630353683,
+          "unmatched_null_mean_f1": 0.6280658888291186,
+          "wilcoxon_p_holm": 0.00036474252683462783,
+          "wilcoxon_p_raw": 0.00018237126341731391,
+          "wilcoxon_statistic": 6983.0
+        },
+        "R6_all_variants_pass": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.005712112104476387,
+              "log_mean": 0.002491892791773473,
+              "log_variance": 0.0030784368210901836
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.06827732256789537,
+              "log_mean": 0.1004126313634675,
+              "log_variance": 0.10727324054817595
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.17108991215932098,
+            "median_match_distance": 0.018571305784334167,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.010166666666666666,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": null,
+          "gap_retained_fraction_status": "NOT_COMPUTED: unmatched gap is not positive, so a retained share of it is undefined",
+          "matched_gap": -0.03400017075657458,
+          "matched_null_mean_f1": 0.6383962546745411,
+          "paired_diff_ci95_bootstrap": [
+            -0.03822992256488032,
+            -0.02964858741169032
+          ],
+          "paired_diff_mean": -0.03400017075657453,
+          "paired_diff_median": -0.036403378884792004,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 12.5,
+          "rule_mean_f1": 0.6043960839179665,
+          "unmatched_gap": -0.023669804911152115,
+          "unmatched_null_mean_f1": 0.6280658888291186,
+          "wilcoxon_p_holm": 1.9163208074552923e-25,
+          "wilcoxon_p_raw": 3.8326416149105847e-26,
+          "wilcoxon_statistic": 1382.0
+        }
+      },
+      "status": "DONE",
+      "support_bounds_mean_expression": {
+        "p2_5": 0.0015280757395042322,
+        "p97_5": 0.9751000562792362
+      }
+    },
+    "primary": {
+      "covariates": [
+        "log_mean",
+        "log_variance"
+      ],
+      "description": "Mahalanobis on (log mean, log variance), pooled covariance over the 1,566-gene universe; paired to the stored rule draws",
+      "holm_family": "six rules within this design",
+      "rules": {
+        "R1_most_recurrent": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.007907357091876475,
+              "log_mean": 0.0018479117740211753,
+              "log_variance": 0.0019520871816868471
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.08634748973368941,
+              "log_mean": 0.10703239134343466,
+              "log_variance": 0.11004673628942804
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.6562000096750269,
+            "median_match_distance": 0.02042526278150664,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.008875,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": 0.31999044820635864,
+          "matched_gap": 0.012214012872753477,
+          "matched_null_mean_f1": 0.6661699192502567,
+          "paired_diff_ci95_bootstrap": [
+            0.005148486929421686,
+            0.019494769900784095
+          ],
+          "paired_diff_mean": 0.012214012872753472,
+          "paired_diff_median": 0.012060271510941856,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 65.0,
+          "rule_mean_f1": 0.6783839321230102,
+          "unmatched_gap": 0.03816992957513776,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 0.005270737099418948,
+          "wilcoxon_p_raw": 0.0017569123664729826,
+          "wilcoxon_statistic": 7486.0
+        },
+        "R2_highest_pathogenicity": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.00785463463420365,
+              "log_mean": 0.002089863140132095,
+              "log_variance": 0.0019874589847267347
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.09565128386256137,
+              "log_mean": 0.08352201867889096,
+              "log_variance": 0.08183180143113225
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.6562000096750269,
+            "median_match_distance": 0.021390868914241173,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.005208333333333333,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": 0.2460598300151943,
+          "matched_gap": 0.005707619234446959,
+          "matched_null_mean_f1": 0.6577024459706032,
+          "paired_diff_ci95_bootstrap": [
+            -0.002209011134083336,
+            0.013734170767153919
+          ],
+          "paired_diff_mean": 0.00570761923444701,
+          "paired_diff_median": 0.00790139131886447,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 56.00000000000001,
+          "rule_mean_f1": 0.6634100652050502,
+          "unmatched_gap": 0.023196062657177774,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 0.24071411576557716,
+          "wilcoxon_p_raw": 0.12035705788278858,
+          "wilcoxon_statistic": 8777.0
+        },
+        "R3_lowest_pathogenicity": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.00476901537121574,
+              "log_mean": 0.001523391971903972,
+              "log_variance": 0.0021611798966075274
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.0910636612601464,
+              "log_mean": 0.13862393655686317,
+              "log_variance": 0.14453488643644266
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.34890406092879594,
+            "median_match_distance": 0.019384646802689493,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.009166666666666667,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": 0.4254637846806632,
+          "matched_gap": 0.014606331350451751,
+          "matched_null_mean_f1": 0.6599380463700448,
+          "paired_diff_ci95_bootstrap": [
+            0.008797589175101433,
+            0.020306033079201594
+          ],
+          "paired_diff_mean": 0.014606331350451753,
+          "paired_diff_median": 0.014107092134583,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 64.0,
+          "rule_mean_f1": 0.6745443777204966,
+          "unmatched_gap": 0.03433037517262416,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 2.520062701217515e-07,
+          "wilcoxon_p_raw": 4.200104502029192e-08,
+          "wilcoxon_statistic": 5557.0
+        },
+        "R4_lowest_integer_position": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.007186398725940425,
+              "log_mean": 0.0021222513977627176,
+              "log_variance": 0.0022465480202324755
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.08567706885787876,
+              "log_mean": 0.10748709132253101,
+              "log_variance": 0.11297119493001079
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.6562000096750269,
+            "median_match_distance": 0.02042526278150664,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.008333333333333333,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": -0.10073039094792022,
+          "matched_gap": -0.002571891759369116,
+          "matched_null_mean_f1": 0.6683183253359153,
+          "paired_diff_ci95_bootstrap": [
+            -0.010073424355816573,
+            0.004821965363108842
+          ],
+          "paired_diff_mean": -0.002571891759369185,
+          "paired_diff_median": 0.0007910589821140679,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 44.5,
+          "rule_mean_f1": 0.6657464335765462,
+          "unmatched_gap": 0.025532431028673752,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 0.7134167156668817,
+          "wilcoxon_p_raw": 0.7134167156668817,
+          "wilcoxon_statistic": 9749.0
+        },
+        "R5_any_variant_passes": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.007526242104293598,
+              "log_mean": 0.0020215422667654906,
+              "log_variance": 0.0020407663933599573
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.09349771510801089,
+              "log_mean": 0.07948216979310463,
+              "log_variance": 0.07812825893940084
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.6562000096750269,
+            "median_match_distance": 0.02195247973412406,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.005333333333333333,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": 0.5332453463749037,
+          "matched_gap": 0.017413835583540482,
+          "matched_null_mean_f1": 0.6554564961792474,
+          "paired_diff_ci95_bootstrap": [
+            0.010070874832549488,
+            0.024727116214667354
+          ],
+          "paired_diff_mean": 0.017413835583540437,
+          "paired_diff_median": 0.018146253267897094,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 63.5,
+          "rule_mean_f1": 0.6728703317627879,
+          "unmatched_gap": 0.03265632921491546,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 3.3202201398839065e-05,
+          "wilcoxon_p_raw": 8.300550349709766e-06,
+          "wilcoxon_statistic": 6397.0
+        },
+        "R6_all_variants_pass": {
+          "balance": {
+            "after_mean_abs_panel_smd": {
+              "detection_rate": 0.004584183301645877,
+              "log_mean": 0.0016073177009088425,
+              "log_variance": 0.0022427210556058706
+            },
+            "before_mean_abs_panel_smd": {
+              "detection_rate": 0.09394098028361025,
+              "log_mean": 0.14665053117248905,
+              "log_variance": 0.1526684275705536
+            },
+            "caliper_covariates": [
+              "log_mean",
+              "log_variance"
+            ],
+            "definition": "per paired panel: |mean covariate in rule panel - mean in null panel| / SD of that covariate over the 1,566-gene universe; averaged over the 200 pairs. 'before' pairs rule draw k with unmatched null draw k",
+            "gene_pairs": 24000,
+            "gene_pairs_outside_caliper": 0,
+            "max_match_distance": 0.34890406092879594,
+            "median_match_distance": 0.019359294751024665,
+            "pairs_with_ties": 0,
+            "share_gene_pairs_outside_caliper": 0.0,
+            "share_outside_caliper_by_covariate": {
+              "detection_rate": 0.008833333333333334,
+              "log_mean": 0.0,
+              "log_variance": 0.0
+            }
+          },
+          "gap_retained_fraction": 0.4137537280668684,
+          "matched_gap": 0.013577500852003044,
+          "matched_null_mean_f1": 0.6594519180437524,
+          "paired_diff_ci95_bootstrap": [
+            0.008469742349494162,
+            0.018597087720750898
+          ],
+          "paired_diff_mean": 0.01357750085200303,
+          "paired_diff_median": 0.014930512673747842,
+          "pairs_scored": 200,
+          "pairs_total": 200,
+          "percentile_rule_mean_in_matched_null": 63.0,
+          "rule_mean_f1": 0.6730294188957554,
+          "unmatched_gap": 0.032815416347882986,
+          "unmatched_null_mean_f1": 0.6402140025478724,
+          "wilcoxon_p_holm": 3.7766302051103864e-06,
+          "wilcoxon_p_raw": 7.553260410220773e-07,
+          "wilcoxon_statistic": 5996.0
+        }
+      },
+      "status": "DONE"
+    }
+  },
+  "B6_gene32": {
+    "gene32_pool1171": {
+      "empirical_p_add_one_null_at_or_above": "NOT_COMPUTED: fewer than 20 distinct matched panels (see matched_unique_panels); greedy nearest-neighbour matching returns nearly the same panel on every draw, so there is no null distribution to rank against",
+      "framework": "120-gene scorer: splits/patient_splits.json fold 0, probe seed 1729 (differs from the original 32-gene check, which averaged seeds 17/42/101 on splits/combined_full_cohort_neftel_patient_splits.json)",
+      "matched_mean_expression_avg": 0.5551837224746419,
+      "matched_null_mean": 0.5501884583294863,
+      "matched_null_sd": 0.0003609628442185008,
+      "matched_panels_scored": 200,
+      "matched_unique_panel_scores": [
+        0.5498319817920063,
+        0.550552136413178
+      ],
+      "matched_unique_panels": 2,
+      "panel_macro_f1_seed_1729_patient_splits": 0.6352839688499332,
+      "panel_mean_expression": 0.5537151855934108,
+      "panel_percentile_in_matched_null": "NOT_COMPUTED: fewer than 20 distinct matched panels (see matched_unique_panels); greedy nearest-neighbour matching returns nearly the same panel on every draw, so there is no null distribution to rank against",
+      "pool_size": 1160,
+      "share_gene_pairs_outside_caliper": 0.0,
+      "status": "DONE"
+    },
+    "gene32_pool1534": {
+      "empirical_p_add_one_null_at_or_above": "NOT_COMPUTED: fewer than 20 distinct matched panels (see matched_unique_panels); greedy nearest-neighbour matching returns nearly the same panel on every draw, so there is no null distribution to rank against",
+      "framework": "120-gene scorer: splits/patient_splits.json fold 0, probe seed 1729 (differs from the original 32-gene check, which averaged seeds 17/42/101 on splits/combined_full_cohort_neftel_patient_splits.json)",
+      "matched_mean_expression_avg": 0.5542054312688799,
+      "matched_null_mean": 0.573383762720707,
+      "matched_null_sd": 1.1130090340862554e-16,
+      "matched_panels_scored": 200,
+      "matched_unique_panel_scores": [
+        0.5733837627207071
+      ],
+      "matched_unique_panels": 1,
+      "panel_macro_f1_seed_1729_patient_splits": 0.6352839688499332,
+      "panel_mean_expression": 0.5537151855934108,
+      "panel_percentile_in_matched_null": "NOT_COMPUTED: fewer than 20 distinct matched panels (see matched_unique_panels); greedy nearest-neighbour matching returns nearly the same panel on every draw, so there is no null distribution to rank against",
+      "pool_size": 1534,
+      "share_gene_pairs_outside_caliper": 0.0,
+      "status": "DONE"
+    }
+  },
+  "B7_pooled_regression": {
+    "covariance": "HC3",
+    "estimator": "OLS (statsmodels)",
+    "excluded": "32-gene panels (different panel size)",
+    "n_confirmed_panels": 2400,
+    "n_panels": 7600,
+    "panel_size": 120,
+    "panels_in_both_groups": 0,
+    "with_expression_terms": {
+      "confirmed_ci95": [
+        0.0055570680677047984,
+        0.009344732332551458
+      ],
+      "confirmed_coefficient": 0.007450900200128128,
+      "confirmed_p": 1.2475486096328082e-14,
+      "p_values": [
+        1.4616494722585445e-33,
+        1.2475486096328082e-14,
+        0.007189241743951608,
+        0.00025851810439799644,
+        1.910258999474986e-05
+      ],
+      "params": [
+        0.4257788653635183,
+        0.007450900200128128,
+        0.16179707124424836,
+        -0.19992524444024795,
+        0.5243251067749211
+      ],
+      "r_squared": 0.10785931206282995,
+      "terms": [
+        "const",
+        "confirmed",
+        "panel_mean_log_mean",
+        "panel_mean_log_variance",
+        "panel_mean_detection_rate"
+      ]
+    },
+    "without_expression_terms": {
+      "confirmed_ci95": [
+        0.0011018025112138827,
+        0.005146155809664643
+      ],
+      "confirmed_coefficient": 0.003123979160439263,
+      "confirmed_p": 0.0024628456223374584,
+      "p_values": [
+        0.0,
+        0.0024628456223374584
+      ],
+      "params": [
+        0.6457273791586479,
+        0.003123979160439263
+      ],
+      "r_squared": 0.0014051055131254486,
+      "terms": [
+        "const",
+        "confirmed"
+      ]
+    }
+  },
+  "part0_reference_means": {
+    "R1_most_recurrent": 0.6783839321230102,
+    "R2_highest_pathogenicity": 0.6634100652050502,
+    "R3_lowest_pathogenicity": 0.6745443777204966,
+    "R4_lowest_integer_position": 0.6657464335765462,
+    "R5_any_variant_passes": 0.6728703317627879,
+    "R6_all_variants_pass": 0.6730294188957554,
+    "common_null": 0.6402140025478724
+  },
+  "provenance": {
+    "bootstrap": {
+      "resamples": 10000,
+      "seed": 1729,
+      "statistic": "mean paired difference, percentile interval"
+    },
+    "caliper_sd": 0.25,
+    "checkpoint": "reports/mentor_revision_2026-11-11/expression_matched_checkpoint_2026-11-11.jsonl",
+    "eligible_universe_size": 1566,
+    "generated_utc": "2026-11-11T05:53:23Z",
+    "git_sha": "2d5ce84bc5e88f20959a7a8a96be24d13d0eca84",
+    "inputs": [
+      "reports/cpu-run/audit/size_controlled_classification.json",
+      "reports/cpu-run/audit/variant_selection_sensitivity.json",
+      "reports/mentor_revision_2026-11-11/gene_expression_covariates_2026-11-11.json",
+      "reports/cpu-run/audit/validator_on_panel_32.json"
+    ],
+    "inputs_sha256": {
+      "reports/cpu-run/audit/size_controlled_classification.json": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c",
+      "reports/cpu-run/audit/validator_on_panel_32.json": "f359289e9a371a33f2f2851517865a16216453fc924d8fd99c86d5cc3cf24671",
+      "reports/cpu-run/audit/variant_selection_sensitivity.json": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a",
+      "reports/mentor_revision_2026-11-11/gene_expression_covariates_2026-11-11.json": "6e551d09d7153334125ba4963da3a40ffee6ba64d47808baf271e4558f3f4455"
+    },
+    "match_seed": 260918,
+    "matching": "greedy nearest neighbour without replacement within a panel; targets visited in a random permutation from numpy default_rng(260918), one generator per design consumed in rule then draw order; exact ties broken uniformly at random with the same generator",
+    "pool_first_20": [
+      "A2M",
+      "ABCC6P2",
+      "ABHD14A",
+      "ABHD3",
+      "ABI3",
+      "ABRACL",
+      "ABT1",
+      "ACAA2",
+      "ACOT7",
+      "ACSBG1",
+      "ACYP1",
+      "ADA",
+      "ADAM29",
+      "ADARB2-AS1",
+      "ADM",
+      "ADPRM",
+      "ADRB1",
+      "AGPAT2",
+      "AGT",
+      "AGTRAP"
+    ],
+    "pool_size": 1171,
+    "read_only_cache": "reports/cpu-run/audit/size_controlled_classification_checkpoint.jsonl",
+    "report_generated_utc": "2026-12-08T00:13:55Z",
+    "report_git_sha": "56ac979bd218b819bad2de126375ebcdb0805206",
+    "scorer": "scripts/run_size_controlled_classification.py:score_task -> _COHORT.macro_f1(genes, PROBE_SEED=1729)",
+    "wilcoxon": "scipy.stats.wilcoxon two-sided, zero_method='wilcox'"
+  }
+}
