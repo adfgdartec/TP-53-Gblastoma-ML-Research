@@ -1,0 +1,65 @@
+gene,linked_state,cohort,score,in_list,n_variants,score_min,score_max,in_R1,in_R2,in_R3,in_R4,in_core,in_R2only,reason_absent,in_neftel_matrix,in_scgpt_vocab
+EGFR,AC,GBM_frozen_1082,AlphaMissense,True,51.0,0.0612,0.9993,1.0,1.0,0.0,0.0,0.0,1.0,,,
+EGFR,AC,GBM_frozen_1082,ESM1b,True,51.0,1.329,15.608,1.0,1.0,0.0,1.0,0.0,1.0,,,
+EGFR,AC,GBM_frozen_1082,AND,True,51.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,,,
+EGFR,AC,GBM_frozen_1082,OR,True,51.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,,,
+EGFR,AC,GBM_961,AlphaMissense,True,51.0,0.0612,0.9993,1.0,1.0,0.0,0.0,0.0,1.0,,,
+EGFR,AC,GBM_961,ESM1b,True,51.0,1.329,15.608,1.0,1.0,0.0,1.0,0.0,1.0,,,
+EGFR,AC,GBM_961,AND,True,51.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,,,
+EGFR,AC,GBM_961,OR,True,51.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,,,
+EGFR,AC,LUAD_961,AlphaMissense,True,25.0,0.0898,0.9996,1.0,1.0,0.0,1.0,0.0,1.0,,,
+EGFR,AC,LUAD_961,ESM1b,True,25.0,3.857,16.344,1.0,1.0,0.0,1.0,0.0,1.0,,,
+EGFR,AC,LUAD_961,AND,True,25.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,,,
+EGFR,AC,LUAD_961,OR,True,25.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,,,
+EGFR,AC,SKCM_961,AlphaMissense,True,39.0,0.0467,0.9974,0.0,1.0,0.0,1.0,0.0,1.0,,,
+EGFR,AC,SKCM_961,ESM1b,True,39.0,-1.517,12.702,0.0,1.0,0.0,1.0,0.0,1.0,,,
+EGFR,AC,SKCM_961,AND,True,39.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,,,
+EGFR,AC,SKCM_961,OR,True,39.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,,,
+PDGFRA,OPC,GBM_frozen_1082,AlphaMissense,True,17.0,0.0866,0.9999,1.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,GBM_frozen_1082,ESM1b,True,17.0,2.703,15.07,1.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,GBM_frozen_1082,AND,True,17.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,GBM_frozen_1082,OR,True,17.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,GBM_961,AlphaMissense,True,17.0,0.0866,0.9999,1.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,GBM_961,ESM1b,True,17.0,2.703,15.07,1.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,GBM_961,AND,True,17.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,GBM_961,OR,True,17.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,LUAD_961,AlphaMissense,True,40.0,0.0575,0.9998,0.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,LUAD_961,ESM1b,True,40.0,0.811,15.949,0.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,LUAD_961,AND,True,40.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,LUAD_961,OR,True,40.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,SKCM_961,AlphaMissense,True,40.0,0.0509,0.9994,0.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,SKCM_961,ESM1b,True,40.0,2.646,16.147,0.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,SKCM_961,AND,True,40.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,,,
+PDGFRA,OPC,SKCM_961,OR,True,40.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,,,
+CDK4,NPC,GBM_frozen_1082,AlphaMissense,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,GBM_frozen_1082,ESM1b,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,GBM_frozen_1082,AND,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,GBM_frozen_1082,OR,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,GBM_961,AlphaMissense,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,GBM_961,ESM1b,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,GBM_961,AND,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,GBM_961,OR,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,LUAD_961,AlphaMissense,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,LUAD_961,ESM1b,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,LUAD_961,AND,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,LUAD_961,OR,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,SKCM_961,AlphaMissense,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,SKCM_961,ESM1b,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,SKCM_961,AND,False,,,,,,,,,,not in candidate universe,True,True
+CDK4,NPC,SKCM_961,OR,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,GBM_frozen_1082,AlphaMissense,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,GBM_frozen_1082,ESM1b,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,GBM_frozen_1082,AND,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,GBM_frozen_1082,OR,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,GBM_961,AlphaMissense,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,GBM_961,ESM1b,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,GBM_961,AND,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,GBM_961,OR,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,LUAD_961,AlphaMissense,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,LUAD_961,ESM1b,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,LUAD_961,AND,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,LUAD_961,OR,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,SKCM_961,AlphaMissense,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,SKCM_961,ESM1b,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,SKCM_961,AND,False,,,,,,,,,,not in candidate universe,True,True
+NF1,MES,SKCM_961,OR,False,,,,,,,,,,not in candidate universe,True,True
