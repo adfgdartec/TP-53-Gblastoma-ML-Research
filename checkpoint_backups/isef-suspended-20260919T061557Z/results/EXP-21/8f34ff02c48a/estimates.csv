@@ -1,0 +1,3 @@
+estimator,estimand,point,truth,error,sign_error,policy_version
+WM_B2_recon_E1,E1,-0.06238877773284912,-0.028200000000000003,-0.03418877773284912,False,soft
+WM_B2_recon_E2,E2,-0.08544868230819702,-0.049339999999999995,-0.036108682308197027,False,soft

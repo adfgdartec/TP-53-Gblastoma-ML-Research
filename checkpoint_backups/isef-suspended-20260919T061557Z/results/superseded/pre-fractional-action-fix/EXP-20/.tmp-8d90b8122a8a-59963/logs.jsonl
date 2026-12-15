@@ -1,0 +1,3 @@
+{"ts": "2026-09-19T03:45:24Z", "level": "INFO", "event": "trial_start", "trial_id": "8d90b8122a8a", "experiment": "EXP-20", "variant": "B2_recon", "seed": 0, "n": 1900, "gamma": 0.0, "seeds": {"data": 3412206714, "model": 2357519882, "eval": 3577004854}}
+{"ts": "2026-09-19T03:45:24Z", "level": "INFO", "event": "cohort_built", "trial_id": "8d90b8122a8a", "experiment": "EXP-20", "n_stays": 1900, "variant": "B2_recon", "train_fraction": 1.0}
+{"ts": "2026-09-19T03:46:13Z", "level": "FLAG", "event": "wm_behavior_check_within_2pp", "trial_id": "8d90b8122a8a", "experiment": "EXP-20", "variant": "B2_recon"}

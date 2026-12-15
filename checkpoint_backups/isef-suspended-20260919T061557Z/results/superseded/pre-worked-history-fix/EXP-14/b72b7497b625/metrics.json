@@ -1,0 +1,21 @@
+{
+  "variant": "anchor",
+  "train_fraction": 1.0,
+  "E1_rd": 0.011564373970031738,
+  "E2_rd": 0.014444440603256226,
+  "E1_err": 0.039834373970031756,
+  "E2_err": 0.06390944060325626,
+  "matched_accuracy": 0.7778947368421053,
+  "action_probe_auroc": 0.8059768617231303,
+  "trustworthy": true,
+  "epochs_run": 73,
+  "val_loss_first": 8.65467357635498,
+  "val_loss_best": 3.1838417053222656,
+  "val_loss_decreased": true,
+  "observed_risk": 0.31207430340557274,
+  "imagined_risk_behavior": 0.3051210641860962,
+  "behavior_check_abs_gap": 0.006953239219476548,
+  "behavior_check_within_2pp": true,
+  "n_train_stays": 1615,
+  "n_val_stays": 285
+}

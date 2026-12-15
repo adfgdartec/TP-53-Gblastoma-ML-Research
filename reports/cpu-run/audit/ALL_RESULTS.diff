@@ -1,0 +1,66 @@
+--- ALL_RESULTS.previous.txt
++++ ALL_RESULTS.txt
+@@ -1,13 +1,13 @@
+ ALL MEASURED RESULTS - ARTIFACT INVENTORY
+ =========================================
+-generated_utc: 2026-09-20T13:44:56Z
++generated_utc: 2026-09-20T15:30:01Z
+ Every entry below is read from an artifact on disk; table rows include their source path.
+ 
+ ARTIFACT reports/cpu-run/audit/a2_panels.json | bytes=5749 | sha256=b89b2071889b9f0e1a46fc906d47349b05a97d8f0109c2eec73e41b569b2823b
+ ARTIFACT reports/cpu-run/audit/a2_percentiles.json | bytes=719 | sha256=2094f82928436159ae0bfbc089e0a5e09cb3abfa6aba2994d11ff2eccc1e5932
+ ARTIFACT reports/cpu-run/audit/abstain_breakdown.json | bytes=1987 | sha256=1b6d54e936ca09c09f95306fd8de7820cf7ab6e398c4276a523ed87c3343bffe
+ ARTIFACT reports/cpu-run/audit/accession_unresolved.json | bytes=524 | sha256=890480381a5b5b7574806d3ef9cd0d9fc780e30a376c387b2939e66da43610bb
+-ARTIFACT reports/cpu-run/audit/all_results_numeric_diff.json | bytes=55212 | sha256=078a0fa3f3fa0f0e1c587e058113dc04fe21ae8feea52446564b5e0d8bd194e5
++ARTIFACT reports/cpu-run/audit/all_results_numeric_diff.json | bytes=55237 | sha256=6ffb7ae82dbb2650505b402947310b782882a04465a5611f27202051fe07d088
+ ARTIFACT reports/cpu-run/audit/alphamissense_contrast_fetch.json | bytes=336590 | sha256=934ec388878460ce7b9b12c08610d53e329a7df337bf91d371c745cd8c5f52de
+ ARTIFACT reports/cpu-run/audit/backbone_comparison.json | bytes=612599 | sha256=67bc119ca8be3d5a815c0638a59011330dec68db05cbd8ac985030606dd2c89a
+ ARTIFACT reports/cpu-run/audit/barcode_blast_radius.json | bytes=8725 | sha256=9e6d157bc3db8a458c06e17cdd482c38fc80bb4efeb2e22dab3a47da89ae87bc
+@@ -16,14 +16,14 @@
+ ARTIFACT reports/cpu-run/audit/cbioportal_integrity.json | bytes=3783 | sha256=eff579dc13ddd265be39bc72b4b6fa6c9a8fc98d292e5287997a09a2508f60a0
+ ARTIFACT reports/cpu-run/audit/confirmation_base_rate.json | bytes=1312 | sha256=47811ab1fb5fd5fd8143b11a06770bd77b02c0f76d83be9906e95d03bbe61b10
+ ARTIFACT reports/cpu-run/audit/confirmation_base_rate_v2.json | bytes=1235 | sha256=fdc003ff5d69425e513ba434ba420791692ae8b25e24bfe57bf377a04f9642e9
+-ARTIFACT reports/cpu-run/audit/consolidated_tables.json | bytes=12994 | sha256=efd14ba2121b02d5abd29ce17dfdf2e583d1e80cf38bee9b5c2d0f2df8dbb596
++ARTIFACT reports/cpu-run/audit/consolidated_tables.json | bytes=12994 | sha256=3c022e11dc1a0b6fc0639e71d4080744ef06398145eed6687d10c52d02f31b9b
+ ARTIFACT reports/cpu-run/audit/coverage_funnel.json | bytes=2120 | sha256=97c9bec5147e2e3a5bde1818b529fdc7a8773ecdff92377598826df550733734
+ ARTIFACT reports/cpu-run/audit/coverage_progression.json | bytes=2822 | sha256=8c32c7169517ccf46742113af2b4c8623cf7bc195ee8264a127463afad56d16d
+-ARTIFACT reports/cpu-run/audit/cross_disease_integrity.json | bytes=9281 | sha256=cfdeff1357468344405c2024599c12f242eca20e5767ca036f3b5adcbde2c129
++ARTIFACT reports/cpu-run/audit/cross_disease_integrity.json | bytes=9281 | sha256=cbddca00bf14ce7f6e25db7471cb6c41e1c6ed852112bd15975e8d545c459b28
+ ARTIFACT reports/cpu-run/audit/cross_disease_multiverse.json | bytes=2040628 | sha256=0fd24b2631573ca31f82f329d53993ae63184348e3b7123dd818faa4bbb77c62
+ ARTIFACT reports/cpu-run/audit/discrepancies.json | bytes=2162 | sha256=06640c64d0729639ba958fef48597454c1a4a8033719f5fe811fc6a861f92c1b
+ ARTIFACT reports/cpu-run/audit/env_and_speed.json | bytes=3584 | sha256=2437ffd27a85eaa9da171fa2e927ea56f613449d7e069d5b5a913005bb280d2c
+-ARTIFACT reports/cpu-run/audit/gate0_environment_and_coverage.json | bytes=194743 | sha256=5932042ed8c2e7c4c25a526bc1268ea25342404c66587136a0570677a147e5a4
++ARTIFACT reports/cpu-run/audit/gate0_environment_and_coverage.json | bytes=194743 | sha256=38dbb74e74609c6f88c5a9305669bce04eb82ec466ec37089790974670c30c37
+ ARTIFACT reports/cpu-run/audit/idh_inversion_report.json | bytes=1420 | sha256=1dc4be773ad3c8d0a8888b8a0100718c1d95036f891b6a2d2df33344733b534d
+ ARTIFACT reports/cpu-run/audit/join_integrity.json | bytes=4300 | sha256=2a705315bf06b4a13a2a7bb3546bbc100900e200c9a1f9ba38b5513b3b12a0d4
+ ARTIFACT reports/cpu-run/audit/join_v2.json | bytes=1627 | sha256=be01936d53f25a270b696ac22016bee92de863269c1f0da2388bc8059fc4f861
+@@ -36,9 +36,9 @@
+ ARTIFACT reports/cpu-run/audit/panel_R2.json | bytes=4023 | sha256=73ba05ee115a8932542d02a9202d07c2b56d0b2d326aedc4471374b2a773a617
+ ARTIFACT reports/cpu-run/audit/panel_R3.json | bytes=1565 | sha256=2860a7fa3a4d25301d7bb03b78122bc806b0c147dd42848d82c024994f7b43f4
+ ARTIFACT reports/cpu-run/audit/panel_vs_confirmed_overlap.json | bytes=833 | sha256=305f4cf8c57bd9b3a4570c64a2cf79704182db96b5f8900e78c6848fafe0846a
+-ARTIFACT reports/cpu-run/audit/paper_ready_numbers.json | bytes=46932 | sha256=685f02eb2c7f6758d62c4de70c0b27b7f2989fd178297df53bdfc9af6c2384fc
++ARTIFACT reports/cpu-run/audit/paper_ready_numbers.json | bytes=46932 | sha256=dbc09b769e65c65f04eb25c0caf2380485eee658271ad96d237b9937cef919c7
+ ARTIFACT reports/cpu-run/audit/pathogenicity_dose_response.json | bytes=5092 | sha256=b7b99531f8c2f3198e266f3c3fc687cce0fcbfc4da3d797f328c55ec7934eedc
+-ARTIFACT reports/cpu-run/audit/pi_revision_completion_audit.json | bytes=2471 | sha256=ae256ce0ca0e3b23ff2fff03df534f14708d6fc153b68ce1f7466149be3560c8
++ARTIFACT reports/cpu-run/audit/pi_revision_completion_audit.json | bytes=2406 | sha256=55b88d93794f388fbd7c95e0d8233b96c2915ff9c5600be19f73170ab77488e2
+ ARTIFACT reports/cpu-run/audit/plddt_binding.json | bytes=1658 | sha256=7fd022855afd5264241aa27e594691c8600cb662f53f7a25f3dcf09cc33f3c45
+ ARTIFACT reports/cpu-run/audit/pool_provenance.json | bytes=6730 | sha256=db6fcd7288463f7c4e4e580511c780c482275438d210fbe48fc71b9d14f08e0d
+ ARTIFACT reports/cpu-run/audit/pool_ratio_v2.json | bytes=960 | sha256=ff206100d5cea19d180c3aa6ecdb495c2c7818d8335394b07294b2ccd9347862
+@@ -51,7 +51,7 @@
+ ARTIFACT reports/cpu-run/audit/shuffled_control_v2_R1.json | bytes=77343 | sha256=8a2d0da6c29ef5863a421f888774a765bf6739476eb072086e3859712fc73c9e
+ ARTIFACT reports/cpu-run/audit/size_controlled_classification.json | bytes=3572950 | sha256=eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c
+ ARTIFACT reports/cpu-run/audit/size_controlled_profile.json | bytes=690 | sha256=624f4b913994acc136b6c2f279c6772dc7efb727ad9571afd270e0b73a1dd1ca
+-ARTIFACT reports/cpu-run/audit/threshold_rule_sweep.json | bytes=554032 | sha256=421c584c0620b53c30f2cd7b4ff644723af0dfe2fcb007cfabcdde1effee35b2
++ARTIFACT reports/cpu-run/audit/threshold_rule_sweep.json | bytes=552763 | sha256=2dc4a45c9e897dcb14926782ac2a3e8066e6a7032927713be29d161c3c60e714
+ ARTIFACT reports/cpu-run/audit/transfer_real.json | bytes=3471 | sha256=665ce4ab960d296386065fd7c2bf34fe9b00b58f44b0df27ec6885205a155163
+ ARTIFACT reports/cpu-run/audit/transfer_real_clinical_label.json | bytes=3469 | sha256=f25463964979ba73bbf4dd4cfae5f76f861a4671e4cb77bb69e56f151a09f8d9
+ ARTIFACT reports/cpu-run/audit/v2_confirmed.json | bytes=7694 | sha256=ad0a50b23a2eb7260d90ede9fc5e193342f35692cc58a96ca334763a60efd3de
+@@ -82,7 +82,7 @@
+ ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-validator_off/run.json | bytes=130956 | sha256=1ac36c4fd09cfa0360e61fde466b78b9828879fa39bc322f65a72d91e8a190cb
+ ARTIFACT reports/cpu-run/audit/v2_matrix_result.json | bytes=6033 | sha256=9c84d9846e172688ffcccd82c693f718404db9cfc14e28fc2ade6639d3400177
+ ARTIFACT reports/cpu-run/audit/variant_selection_sensitivity.json | bytes=33019 | sha256=77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a
+-ARTIFACT reports/cpu-run/audit/vrs_metric.json | bytes=534675 | sha256=f371d64835f00ac17f849a7bb1c016267e81571846c74fa0dbe9391c434ff427
++ARTIFACT reports/cpu-run/audit/vrs_metric.json | bytes=534675 | sha256=f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20
+ ARTIFACT reports/cpu-run/audit/within_gene_spread.json | bytes=1401 | sha256=077d9efb10b081b351ee60bee6ce05fddd593035647133d7024c6889ed032d8e
+ ARTIFACT reports/cpu-run/audit/within_gene_spread_addendum.json | bytes=1444 | sha256=37e4bbef04c3264874db58505ac1aeccf2bd28a04803c8ab9ae4fb9cc85f7bc4
+ ARTIFACT reports/cpu-run/baselines/eval/harmony_knn_seed101/evaluation_manifest.json | bytes=776 | sha256=a87aec827d48f0d46797973464e9c16707e919098e8256e3bc0e9aebfd09a41c

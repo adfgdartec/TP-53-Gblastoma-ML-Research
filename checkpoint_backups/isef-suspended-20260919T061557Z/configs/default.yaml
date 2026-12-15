@@ -1,0 +1,82 @@
+# MindTheGap default configuration. Every analysis reads from here; nothing is hard-coded
+# in scripts. Freeze this file (git tag) before touching the locked test years.
+
+seed: 20260915
+
+paths:
+  mimic_root: /data/physionet/mimiciv/3.1        # contains hosp/ and icu/
+  note_root: /data/physionet/mimic-iv-note/2.2   # contains note/
+  parquet_root: /data/work/parquet               # output of scripts/p0_convert_to_parquet.py
+  work_dir: /data/work/mindthegap
+  itemid_map: configs/itemids.yaml
+
+cohort:
+  min_age: 18
+  t0_definition: first_cam_icu_positive          # primary; sensitivity: icd_delirium_admission
+  first_eligible_stay_only: true
+  exclude_dementia: true                         # matches He et al. 2025; sensitivity: false
+  exclude_comfort_care_before_t0: true
+  block_hours: 24
+  horizon_blocks: 5                              # decision blocks after T0 (days 0-4)
+  grace_blocks: 1                                # "early" = workup within the first 24 h
+  outcome_days: 30
+  primary_outcome: death_or_hospice_30d          # secondary: death_28d (He et al.), death_inhosp, death_1y
+  workup_tier: 1                                 # 1 = EEG / LP / neurology consult / MRI brain
+
+feasibility_gate:          # pre-registered; failing any triggers the pivot in PROTOCOL section 6
+  min_early: 150
+  min_never: 150
+  min_events: 200
+
+split:
+  # MIMIC-IV dates are shifted per patient. Temporal splits MUST use anchor_year_group.
+  train_year_groups: ["2008 - 2010", "2011 - 2013", "2014 - 2016"]
+  test_year_groups: ["2017 - 2019", "2020 - 2022"]
+  group_by: subject_id
+
+partA:
+  model: xgboost
+  faithful_replication: {split: random_70_30, smote: true, model: catboost}
+  corrected: {split: temporal, smote: false, model: xgboost}
+
+partB:
+  n_folds: 5
+  ps_trim: [0.01, 0.99]
+  smd_threshold: 0.1
+  weight_truncation_quantile: 1.0   # no truncation in the primary analysis; 0.99 is a sensitivity analysis
+
+partC:
+  eps: 0.05                 # softening of evaluation policies
+  is_clip: 20               # per-step importance ratio cap (matches arXiv 2608.16482)
+  behavior_prob_floor: 0.01
+  K: 4                      # latent etiology classes; select by BIC over K in 2..6 as sensitivity
+  min_ess_fraction: 0.05
+  elicited_sensitivity: 0.80  # workup result model when results lack timestamps; elicit from the clinical QS
+  elicited_confusion: null    # optional K x K matrix from the clinical QS (rows = true etiology)    # below this, WIS is reported but flagged unreliable
+  rssm:
+    latent_etiology: true   # ablation: false
+    K: 4
+    deter_dim: 64
+    stoch_dim: 16
+    hidden: 128
+    kl_free_nats: 1.0
+    kl_balance: 0.8
+    epochs: 200
+    batch_size: 64
+    lr: 3.0e-4
+    imagine_samples: 256   # MC sd of the E2 contrast: 0.088 pp at 64, 0.033 pp at 256,
+                           # against a between-seed MCSE of 0.212 pp. See THREATS_TO_VALIDITY A2.
+
+compare:
+  delta: 0.05               # equivalence margin on the risk-difference scale (see power analysis)
+  n_boot: 500
+  alpha: 0.05
+  refit_belief_in_bootstrap: true
+
+sim_benchmark:
+  seeds: 20
+  ns: [1000, 1900, 5000]
+  gammas: [0.0, 0.5, 1.0, 2.0]
+  include_randomized: true
+  eps: 0.05
+  n_truth: 200000

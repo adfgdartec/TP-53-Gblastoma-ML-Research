@@ -1,0 +1,1891 @@
+commit 2d5ce84bc5e88f20959a7a8a96be24d13d0eca84
+Part 0: reproduction gate for the 10 November 2026 mentor review
+
+
+diff --git a/reports/mentor_revision_2026-11-11/reproduction_gate_2026-11-11.json b/reports/mentor_revision_2026-11-11/reproduction_gate_2026-11-11.json
+new file mode 100644
+index 00000000..38b5c91f
+--- /dev/null
++++ b/reports/mentor_revision_2026-11-11/reproduction_gate_2026-11-11.json
+@@ -0,0 +1,473 @@
++{
++  "checks": [
++    {
++      "expected": 1082,
++      "name": "frozen_GBM_genes",
++      "observed": 1082,
++      "passed": true
++    },
++    {
++      "expected": [
++        282,
++        437,
++        169,
++        278
++      ],
++      "name": "frozen_GBM_counts_R1_R2_R3_R4_at_0.564",
++      "observed": [
++        282,
++        437,
++        169,
++        278
++      ],
++      "passed": true
++    },
++    {
++      "expected": 113,
++      "name": "GBM_rule_dependent_R1_at_0.564",
++      "observed": 113,
++      "passed": true
++    },
++    {
++      "expected": "40.1",
++      "name": "GBM_rule_dependent_R1_percent_at_0.564",
++      "observed": "40.1",
++      "passed": true
++    },
++    {
++      "expected": 961,
++      "name": "common_universe_genes",
++      "observed": 961,
++      "passed": true
++    },
++    {
++      "expected": "2.79",
++      "name": "GBM_common_fold_R2_over_R3_at_0.564",
++      "observed": "2.79",
++      "passed": true
++    },
++    {
++      "expected": "9.19",
++      "name": "LUAD_common_fold_R2_over_R3_at_0.564",
++      "observed": "9.19",
++      "passed": true
++    },
++    {
++      "expected": "32.79",
++      "name": "SKCM_common_fold_R2_over_R3_at_0.564",
++      "observed": "32.79",
++      "passed": true
++    },
++    {
++      "expected": 1566,
++      "name": "eligible_universe_size",
++      "observed": 1566,
++      "passed": true
++    },
++    {
++      "expected": [
++        250,
++        395,
++        152,
++        246
++      ],
++      "name": "model_eligible_R1_R2_R3_R4_fresh_engine",
++      "observed": [
++        250,
++        395,
++        152,
++        246
++      ],
++      "passed": true
++    },
++    {
++      "expected": [
++        250,
++        395,
++        152,
++        246
++      ],
++      "name": "model_eligible_R1_R2_R3_R4_stored_sets",
++      "observed": [
++        250,
++        395,
++        152,
++        246
++      ],
++      "passed": true
++    },
++    {
++      "expected": true,
++      "name": "model_eligible_sets_fresh_equal_stored",
++      "observed": true,
++      "passed": true
++    },
++    {
++      "expected": 1171,
++      "name": "baseline_pool_size",
++      "observed": 1171,
++      "passed": true
++    },
++    {
++      "expected": [
++        "A2M",
++        "ABCC6P2",
++        "ABHD14A",
++        "ABHD3",
++        "ABI3",
++        "ABRACL",
++        "ABT1",
++        "ACAA2",
++        "ACOT7",
++        "ACSBG1",
++        "ACYP1",
++        "ADA",
++        "ADAM29",
++        "ADARB2-AS1",
++        "ADM",
++        "ADPRM",
++        "ADRB1",
++        "AGPAT2",
++        "AGT",
++        "AGTRAP"
++      ],
++      "name": "baseline_pool_equals_stored_first_20",
++      "observed": [
++        "A2M",
++        "ABCC6P2",
++        "ABHD14A",
++        "ABHD3",
++        "ABI3",
++        "ABRACL",
++        "ABT1",
++        "ACAA2",
++        "ACOT7",
++        "ACSBG1",
++        "ACYP1",
++        "ADA",
++        "ADAM29",
++        "ADARB2-AS1",
++        "ADM",
++        "ADPRM",
++        "ADRB1",
++        "AGPAT2",
++        "AGT",
++        "AGTRAP"
++      ],
++      "passed": true
++    },
++    {
++      "expected": true,
++      "name": "stored_draws_regenerate_from_seed_260918",
++      "observed": true,
++      "passed": true
++    },
++    {
++      "expected": 0.016014664365613218,
++      "name": "size_controlled_kruskal_p_recomputed_equals_stored",
++      "observed": 0.016014664365613218,
++      "passed": true
++    },
++    {
++      "expected": {
++        "R1_most_recurrent__vs__R2_highest_pathogenicity": 0.0437042242047343,
++        "R1_most_recurrent__vs__R3_lowest_pathogenicity": 1.0,
++        "R1_most_recurrent__vs__R4_lowest_integer_position": 0.14202023482370482,
++        "R1_most_recurrent__vs__R5_any_variant_passes": 1.0,
++        "R1_most_recurrent__vs__R6_all_variants_pass": 1.0,
++        "R1_most_recurrent__vs__common_null": 2.836218404025037e-14,
++        "R2_highest_pathogenicity__vs__R3_lowest_pathogenicity": 0.11897919738200055,
++        "R2_highest_pathogenicity__vs__R4_lowest_integer_position": 1.0,
++        "R2_highest_pathogenicity__vs__R5_any_variant_passes": 0.47417486645582935,
++        "R2_highest_pathogenicity__vs__R6_all_variants_pass": 0.33369351316802653,
++        "R2_highest_pathogenicity__vs__common_null": 1.585531313097186e-05,
++        "R3_lowest_pathogenicity__vs__R4_lowest_integer_position": 0.6023182446062291,
++        "R3_lowest_pathogenicity__vs__R5_any_variant_passes": 1.0,
++        "R3_lowest_pathogenicity__vs__R6_all_variants_pass": 1.0,
++        "R3_lowest_pathogenicity__vs__common_null": 3.7527100033170325e-15,
++        "R4_lowest_integer_position__vs__R5_any_variant_passes": 1.0,
++        "R4_lowest_integer_position__vs__R6_all_variants_pass": 1.0,
++        "R4_lowest_integer_position__vs__common_null": 5.743300180392359e-06,
++        "R5_any_variant_passes__vs__R6_all_variants_pass": 1.0,
++        "R5_any_variant_passes__vs__common_null": 2.7616652486643622e-11,
++        "R6_all_variants_pass__vs__common_null": 3.618325942235743e-13
++      },
++      "name": "size_controlled_holm_recomputed_equals_stored",
++      "observed": {
++        "R1_most_recurrent__vs__R2_highest_pathogenicity": 0.0437042242047343,
++        "R1_most_recurrent__vs__R3_lowest_pathogenicity": 1.0,
++        "R1_most_recurrent__vs__R4_lowest_integer_position": 0.14202023482370482,
++        "R1_most_recurrent__vs__R5_any_variant_passes": 1.0,
++        "R1_most_recurrent__vs__R6_all_variants_pass": 1.0,
++        "R1_most_recurrent__vs__common_null": 2.836218404025037e-14,
++        "R2_highest_pathogenicity__vs__R3_lowest_pathogenicity": 0.11897919738200055,
++        "R2_highest_pathogenicity__vs__R4_lowest_integer_position": 1.0,
++        "R2_highest_pathogenicity__vs__R5_any_variant_passes": 0.47417486645582935,
++        "R2_highest_pathogenicity__vs__R6_all_variants_pass": 0.33369351316802653,
++        "R2_highest_pathogenicity__vs__common_null": 1.585531313097186e-05,
++        "R3_lowest_pathogenicity__vs__R4_lowest_integer_position": 0.6023182446062291,
++        "R3_lowest_pathogenicity__vs__R5_any_variant_passes": 1.0,
++        "R3_lowest_pathogenicity__vs__R6_all_variants_pass": 1.0,
++        "R3_lowest_pathogenicity__vs__common_null": 3.7527100033170325e-15,
++        "R4_lowest_integer_position__vs__R5_any_variant_passes": 1.0,
++        "R4_lowest_integer_position__vs__R6_all_variants_pass": 1.0,
++        "R4_lowest_integer_position__vs__common_null": 5.743300180392359e-06,
++        "R5_any_variant_passes__vs__R6_all_variants_pass": 1.0,
++        "R5_any_variant_passes__vs__common_null": 2.7616652486643622e-11,
++        "R6_all_variants_pass__vs__common_null": 3.618325942235743e-13
++      },
++      "passed": true
++    },
++    {
++      "expected": {
++        "R1_most_recurrent": 0.678383932123,
++        "R2_highest_pathogenicity": 0.663410065205,
++        "R3_lowest_pathogenicity": 0.67454437772,
++        "R4_lowest_integer_position": 0.665746433577,
++        "R5_any_variant_passes": 0.672870331763,
++        "R6_all_variants_pass": 0.673029418896,
++        "common_null": 0.640214002548
++      },
++      "name": "size_controlled_means_recomputed_equal_stored",
++      "observed": {
++        "R1_most_recurrent": 0.678383932123,
++        "R2_highest_pathogenicity": 0.663410065205,
++        "R3_lowest_pathogenicity": 0.67454437772,
++        "R4_lowest_integer_position": 0.665746433577,
++        "R5_any_variant_passes": 0.672870331763,
++        "R6_all_variants_pass": 0.673029418896,
++        "common_null": 0.640214002548
++      },
++      "passed": true
++    },
++    {
++      "expected": {
++        "config/qc.yaml": "eac60bcbc53d34f6f13804f75a60dfc8cfbc70b8b9936e840361ab5ba0c5fc0a",
++        "config/validator_alphamissense.yaml": "741939b3ca3b615fc907ac9f4e095ac978e5a9dfec7d5d00c6b30fe78d2c7e29",
++        "reports/cpu-run/audit/size_controlled_classification.json": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c",
++        "reports/cpu-run/audit/variant_selection_sensitivity.json": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a",
++        "reports/cpu-run/audit/vrs_metric.json": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20",
++        "splits/combined_full_cohort_neftel_patient_splits.json": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
++        "splits/patient_splits.json": "808916c2fe86a936071ffa69cc138de7f60283646b198cd2ddaaab2a67a0b591"
++      },
++      "name": "protected_inputs_unchanged",
++      "observed": {
++        "config/qc.yaml": "eac60bcbc53d34f6f13804f75a60dfc8cfbc70b8b9936e840361ab5ba0c5fc0a",
++        "config/validator_alphamissense.yaml": "741939b3ca3b615fc907ac9f4e095ac978e5a9dfec7d5d00c6b30fe78d2c7e29",
++        "reports/cpu-run/audit/size_controlled_classification.json": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c",
++        "reports/cpu-run/audit/variant_selection_sensitivity.json": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a",
++        "reports/cpu-run/audit/vrs_metric.json": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20",
++        "splits/combined_full_cohort_neftel_patient_splits.json": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
++        "splits/patient_splits.json": "808916c2fe86a936071ffa69cc138de7f60283646b198cd2ddaaab2a67a0b591"
++      },
++      "passed": true
++    }
++  ],
++  "configured_threshold": 0.5643,
++  "fail_count": 0,
++  "generated_utc": "2026-11-11T05:50:13.755182+00:00",
++  "git_sha": "045e445a8aad17f61bab9e958eacb6eb9842039c",
++  "label": "start",
++  "model_eligible": {
++    "baseline_pool_first_20": [
++      "A2M",
++      "ABCC6P2",
++      "ABHD14A",
++      "ABHD3",
++      "ABI3",
++      "ABRACL",
++      "ABT1",
++      "ACAA2",
++      "ACOT7",
++      "ACSBG1",
++      "ACYP1",
++      "ADA",
++      "ADAM29",
++      "ADARB2-AS1",
++      "ADM",
++      "ADPRM",
++      "ADRB1",
++      "AGPAT2",
++      "AGT",
++      "AGTRAP"
++    ],
++    "baseline_pool_size": 1171,
++    "counts_by_rule_fresh_engine_0.564": {
++      "R1_most_recurrent": 250,
++      "R2_highest_pathogenicity": 395,
++      "R3_lowest_pathogenicity": 152,
++      "R4_lowest_integer_position": 246,
++      "R5_any_variant_passes": 395,
++      "R6_all_variants_pass": 152
++    },
++    "counts_by_rule_stored_sets": {
++      "R1_most_recurrent": 250,
++      "R2_highest_pathogenicity": 395,
++      "R3_lowest_pathogenicity": 152,
++      "R4_lowest_integer_position": 246,
++      "R5_any_variant_passes": 395,
++      "R6_all_variants_pass": 152
++    },
++    "eligible_universe_size": 1566,
++    "stored_sets_source": "reports/cpu-run/audit/variant_selection_sensitivity.json:confirmed_sets"
++  },
++  "pass_count": 19,
++  "pipeline": "scripts.run_reviewer_revision.main (existing code; output writer redirected only)",
++  "pipeline_output": [
++    "reports/mentor_revision_2026-11-11/reviewer_revision_2026-09-30_2026-11-11.json"
++  ],
++  "protected_input_sha256": {
++    "config/qc.yaml": "eac60bcbc53d34f6f13804f75a60dfc8cfbc70b8b9936e840361ab5ba0c5fc0a",
++    "config/validator_alphamissense.yaml": "741939b3ca3b615fc907ac9f4e095ac978e5a9dfec7d5d00c6b30fe78d2c7e29",
++    "reports/cpu-run/audit/size_controlled_classification.json": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c",
++    "reports/cpu-run/audit/variant_selection_sensitivity.json": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a",
++    "reports/cpu-run/audit/vrs_metric.json": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20",
++    "splits/combined_full_cohort_neftel_patient_splits.json": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
++    "splits/patient_splits.json": "808916c2fe86a936071ffa69cc138de7f60283646b198cd2ddaaab2a67a0b591"
++  },
++  "requested_threshold": 0.564,
++  "results": {
++    "0.564": {
++      "GBM_common": {
++        "counts_R1_R2_R3_R4": [
++          248,
++          394,
++          141,
++          244
++        ],
++        "fold_spread_R2_over_R3": 2.7943262411347516,
++        "rule_dependent_R1": 107,
++        "rule_dependent_R1_share": 0.4314516129032258,
++        "scored_genes": 961
++      },
++      "GBM_frozen": {
++        "counts_R1_R2_R3_R4": [
++          282,
++          437,
++          169,
++          278
++        ],
++        "fold_spread_R2_over_R3": 2.5857988165680474,
++        "rule_dependent_R1": 113,
++        "rule_dependent_R1_share": 0.40070921985815605,
++        "scored_genes": 1082
++      },
++      "LUAD_common": {
++        "counts_R1_R2_R3_R4": [
++          260,
++          671,
++          73,
++          259
++        ],
++        "fold_spread_R2_over_R3": 9.191780821917808,
++        "rule_dependent_R1": 187,
++        "rule_dependent_R1_share": 0.7192307692307692,
++        "scored_genes": 961
++      },
++      "SKCM_common": {
++        "counts_R1_R2_R3_R4": [
++          249,
++          787,
++          24,
++          209
++        ],
++        "fold_spread_R2_over_R3": 32.791666666666664,
++        "rule_dependent_R1": 225,
++        "rule_dependent_R1_share": 0.9036144578313253,
++        "scored_genes": 961
++      }
++    },
++    "0.5643": {
++      "GBM_common": {
++        "counts_R1_R2_R3_R4": [
++          248,
++          394,
++          141,
++          244
++        ],
++        "fold_spread_R2_over_R3": 2.7943262411347516,
++        "rule_dependent_R1": 107,
++        "rule_dependent_R1_share": 0.4314516129032258,
++        "scored_genes": 961
++      },
++      "GBM_frozen": {
++        "counts_R1_R2_R3_R4": [
++          282,
++          437,
++          169,
++          278
++        ],
++        "fold_spread_R2_over_R3": 2.5857988165680474,
++        "rule_dependent_R1": 113,
++        "rule_dependent_R1_share": 0.40070921985815605,
++        "scored_genes": 1082
++      },
++      "LUAD_common": {
++        "counts_R1_R2_R3_R4": [
++          260,
++          671,
++          73,
++          259
++        ],
++        "fold_spread_R2_over_R3": 9.191780821917808,
++        "rule_dependent_R1": 187,
++        "rule_dependent_R1_share": 0.7192307692307692,
++        "scored_genes": 961
++      },
++      "SKCM_common": {
++        "counts_R1_R2_R3_R4": [
++          249,
++          787,
++          24,
++          209
++        ],
++        "fold_spread_R2_over_R3": 32.791666666666664,
++        "rule_dependent_R1": 225,
++        "rule_dependent_R1_share": 0.9036144578313253,
++        "scored_genes": 961
++      }
++    }
++  },
++  "scope": "Rule pipeline from source tables plus stored 120-gene scores; no encoder rerun in this gate.",
++  "size_controlled_120": {
++    "holm_p_stored": {
++      "R1_most_recurrent__vs__R2_highest_pathogenicity": 0.0437042242047343,
++      "R1_most_recurrent__vs__R3_lowest_pathogenicity": 1.0,
++      "R1_most_recurrent__vs__R4_lowest_integer_position": 0.14202023482370482,
++      "R1_most_recurrent__vs__R5_any_variant_passes": 1.0,
++      "R1_most_recurrent__vs__R6_all_variants_pass": 1.0,
++      "R1_most_recurrent__vs__common_null": 2.836218404025037e-14,
++      "R2_highest_pathogenicity__vs__R3_lowest_pathogenicity": 0.11897919738200055,
++      "R2_highest_pathogenicity__vs__R4_lowest_integer_position": 1.0,
++      "R2_highest_pathogenicity__vs__R5_any_variant_passes": 0.47417486645582935,
++      "R2_highest_pathogenicity__vs__R6_all_variants_pass": 0.33369351316802653,
++      "R2_highest_pathogenicity__vs__common_null": 1.585531313097186e-05,
++      "R3_lowest_pathogenicity__vs__R4_lowest_integer_position": 0.6023182446062291,
++      "R3_lowest_pathogenicity__vs__R5_any_variant_passes": 1.0,
++      "R3_lowest_pathogenicity__vs__R6_all_variants_pass": 1.0,
++      "R3_lowest_pathogenicity__vs__common_null": 3.7527100033170325e-15,
++      "R4_lowest_integer_position__vs__R5_any_variant_passes": 1.0,
++      "R4_lowest_integer_position__vs__R6_all_variants_pass": 1.0,
++      "R4_lowest_integer_position__vs__common_null": 5.743300180392359e-06,
++      "R5_any_variant_passes__vs__R6_all_variants_pass": 1.0,
++      "R5_any_variant_passes__vs__common_null": 2.7616652486643622e-11,
++      "R6_all_variants_pass__vs__common_null": 3.618325942235743e-13
++    },
++    "kruskal_wallis_p_recomputed": 0.016014664365613218,
++    "kruskal_wallis_p_stored": 0.016014664365613218,
++    "kruskal_wallis_statistic_stored": 13.936988842630853,
++    "mean_macro_f1": {
++      "R1_most_recurrent": 0.6783839321230102,
++      "R2_highest_pathogenicity": 0.6634100652050502,
++      "R3_lowest_pathogenicity": 0.6745443777204966,
++      "R4_lowest_integer_position": 0.6657464335765462,
++      "R5_any_variant_passes": 0.6728703317627879,
++      "R6_all_variants_pass": 0.6730294188957554,
++      "common_null": 0.6402140025478724
++    },
++    "source": "reports/cpu-run/audit/size_controlled_classification.json",
++    "source_sha256": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c",
++    "unique_panels_scored_stored": 1400
++  },
++  "status": "PASS"
++}
+diff --git a/reports/mentor_revision_2026-11-11/reviewer_revision_2026-09-30_2026-11-11.json b/reports/mentor_revision_2026-11-11/reviewer_revision_2026-09-30_2026-11-11.json
+new file mode 100644
+index 00000000..afb1a245
+--- /dev/null
++++ b/reports/mentor_revision_2026-11-11/reviewer_revision_2026-09-30_2026-11-11.json
+@@ -0,0 +1,1167 @@
++{
++  "algebraic_identities": {
++    "R5_any_variant_passes": "R2_highest_pathogenicity",
++    "R6_all_variants_pass": "R3_lowest_pathogenicity"
++  },
++  "candidate_restricted_cohorts": {
++    "GBM": {
++      "candidate_count": 1082,
++      "candidate_scoring_coverage": 1.0,
++      "fold_spread": 2.5857988165680474,
++      "multi_variant_count": 594,
++      "r2_equals_r5": true,
++      "r3_equals_r6": true,
++      "rule_confirmed_counts": {
++        "R1_most_recurrent": 282,
++        "R2_highest_pathogenicity": 437,
++        "R3_lowest_pathogenicity": 169,
++        "R4_lowest_integer_position": 278
++      },
++      "rule_dependent_count": 268,
++      "scored_candidate_count": 1082,
++      "source": "data/external/cbioportal_gbm/patient_gene_mutation_join.csv",
++      "source_sha256": "c9cb5a3c132f1d305525bb73c02fe64abf37ab3bc7eae07a5559e6d60ad77cd5",
++      "unscored_candidate_count": 0
++    },
++    "LUAD": {
++      "candidate_count": 1082,
++      "candidate_scoring_coverage": 0.9075785582255084,
++      "fold_spread": 8.717948717948717,
++      "multi_variant_count": 826,
++      "r2_equals_r5": true,
++      "r3_equals_r6": true,
++      "rule_confirmed_counts": {
++        "R1_most_recurrent": 267,
++        "R2_highest_pathogenicity": 680,
++        "R3_lowest_pathogenicity": 78,
++        "R4_lowest_integer_position": 266
++      },
++      "rule_dependent_count": 602,
++      "scored_candidate_count": 982,
++      "source": "data/external/cbioportal/luad_tcga_pan_can_atlas_2018/data_mutations.txt",
++      "source_sha256": "a08847f9536886be6de4399caabf87202afacf19ee79f0500284020d58827079",
++      "unscored_candidate_count": 100
++    },
++    "SKCM": {
++      "candidate_count": 1082,
++      "candidate_scoring_coverage": 0.9695009242144177,
++      "fold_spread": 28.0,
++      "multi_variant_count": 1003,
++      "r2_equals_r5": true,
++      "r3_equals_r6": true,
++      "rule_confirmed_counts": {
++        "R1_most_recurrent": 273,
++        "R2_highest_pathogenicity": 840,
++        "R3_lowest_pathogenicity": 30,
++        "R4_lowest_integer_position": 234
++      },
++      "rule_dependent_count": 810,
++      "scored_candidate_count": 1049,
++      "source": "data/external/cbioportal/skcm_tcga_pan_can_atlas_2018/data_mutations.txt",
++      "source_sha256": "00deb86dbab6686ac7abaf7b30172bb599e2c4ccaf9a2d4d60fb49e5864912ee",
++      "unscored_candidate_count": 33
++    }
++  },
++  "common_candidate_universe": {
++    "gene_count": 1082,
++    "policy": "Apply the identical frozen GBM 1,082-symbol list to each disease; analyze only candidates with a scored missense variant in that disease and report coverage.",
++    "source": "reports/cpu-run/audit/vrs_metric.json",
++    "source_sha256": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20"
++  },
++  "common_scored_candidate_intersection": {
++    "cohorts": {
++      "GBM": {
++        "fold_spread": 2.7943262411347516,
++        "rule_confirmed_counts": {
++          "R1_most_recurrent": 248,
++          "R2_highest_pathogenicity": 394,
++          "R3_lowest_pathogenicity": 141,
++          "R4_lowest_integer_position": 244
++        },
++        "rule_dependent_count": 253,
++        "scored_gene_count": 961
++      },
++      "LUAD": {
++        "fold_spread": 9.191780821917808,
++        "rule_confirmed_counts": {
++          "R1_most_recurrent": 260,
++          "R2_highest_pathogenicity": 671,
++          "R3_lowest_pathogenicity": 73,
++          "R4_lowest_integer_position": 259
++        },
++        "rule_dependent_count": 598,
++        "scored_gene_count": 961
++      },
++      "SKCM": {
++        "fold_spread": 32.791666666666664,
++        "rule_confirmed_counts": {
++          "R1_most_recurrent": 249,
++          "R2_highest_pathogenicity": 787,
++          "R3_lowest_pathogenicity": 24,
++          "R4_lowest_integer_position": 209
++        },
++        "rule_dependent_count": 763,
++        "scored_gene_count": 961
++      }
++    },
++    "gene_count": 961,
++    "gene_symbols": [
++      "A2M",
++      "ABCC3",
++      "ABHD3",
++      "ABT1",
++      "ACAT2",
++      "ACER1",
++      "ACP5",
++      "ACSBG1",
++      "ACTA2",
++      "ACTL6A",
++      "ACTL6B",
++      "ACTR6",
++      "ADAM29",
++      "ADAMTS1",
++      "ADCK3",
++      "ADM",
++      "ADPRM",
++      "ADSL",
++      "AGA",
++      "AGPAT2",
++      "AGPAT9",
++      "AKAP14",
++      "AKAP7",
++      "AKTIP",
++      "ALDH1A1",
++      "ALDOA",
++      "ALDOC",
++      "ALG5",
++      "ALG8",
++      "ALKBH3",
++      "AMN1",
++      "ANGPTL4",
++      "ANXA2",
++      "ANXA5",
++      "APBB1IP",
++      "APCS",
++      "APOA4",
++      "APOBEC3B",
++      "APOD",
++      "APOE",
++      "AQP1",
++      "AQP4",
++      "AREG",
++      "ARHGAP25",
++      "ARHGDIB",
++      "ARL4D",
++      "ARMCX1",
++      "ARMCX2",
++      "ARRDC3",
++      "ART3",
++      "ASGR2",
++      "ASNS",
++      "ATP1A2",
++      "ATP6V1G2",
++      "AURKB",
++      "AVPR1B",
++      "AZGP1",
++      "B4GALNT1",
++      "BANK1",
++      "BATF2",
++      "BCAN",
++      "BCHE",
++      "BEST3",
++      "BEX2",
++      "BHLHE40",
++      "BLID",
++      "BLK",
++      "BLNK",
++      "BLVRA",
++      "BMI1",
++      "BOD1L2",
++      "BPGM",
++      "BPIFA1",
++      "BRIX1",
++      "BRS3",
++      "BTBD17",
++      "C10ORF10",
++      "C14ORF37",
++      "C1GALT1C1",
++      "C1ORF110",
++      "C1ORF200",
++      "C1ORF54",
++      "C1ORF85",
++      "C1QB",
++      "C1S",
++      "C20ORF196",
++      "C2ORF42",
++      "C3",
++      "C3ORF30",
++      "C6ORF15",
++      "C6ORF211",
++      "C7ORF25",
++      "C9ORF156",
++      "C9ORF72",
++      "CA10",
++      "CA12",
++      "CA3",
++      "CA8",
++      "CABP1",
++      "CABYR",
++      "CACNG5",
++      "CALB1",
++      "CALB2",
++      "CALHM2",
++      "CAMK4",
++      "CAPN6",
++      "CAPZA3",
++      "CARD16",
++      "CASP1",
++      "CASP4",
++      "CASP7",
++      "CASQ2",
++      "CCDC22",
++      "CCDC53",
++      "CCDC85A",
++      "CCK",
++      "CCL2",
++      "CCNA2",
++      "CCNB1",
++      "CCNE2",
++      "CCNG1",
++      "CCR7",
++      "CCRL2",
++      "CD1C",
++      "CD2",
++      "CD33",
++      "CD38",
++      "CD44",
++      "CD53",
++      "CD63",
++      "CD9",
++      "CDC20",
++      "CDC45",
++      "CDCA3",
++      "CDCA7",
++      "CDCA8",
++      "CDK1",
++      "CDK15",
++      "CDKN1A",
++      "CDKN2AIP",
++      "CENPK",
++      "CENPQ",
++      "CFH",
++      "CFHR5",
++      "CFI",
++      "CHCHD4",
++      "CHGB",
++      "CHI3L2",
++      "CHRM5",
++      "CHST8",
++      "CHST9",
++      "CKB",
++      "CLEC3A",
++      "CLK4",
++      "CLLU1OS",
++      "CLU",
++      "CLVS2",
++      "CNIH3",
++      "CNTN1",
++      "COL1A2",
++      "COL3A1",
++      "COL8A1",
++      "COL9A1",
++      "COLEC10",
++      "COMMD1",
++      "COPS4",
++      "CPB1",
++      "CPE",
++      "CPNE4",
++      "CPQ",
++      "CPSF3",
++      "CPVL",
++      "CRADD",
++      "CRLF2",
++      "CRP",
++      "CRYAB",
++      "CRYGD",
++      "CRYGS",
++      "CRYL1",
++      "CRYZ",
++      "CSAG1",
++      "CSF2RB",
++      "CTHRC1",
++      "CTSF",
++      "CTSK",
++      "CTSW",
++      "CYB5R1",
++      "CYBB",
++      "CYP27B1",
++      "CYP4F2",
++      "CYP4X1",
++      "CYSTM1",
++      "DALRD3",
++      "DCN",
++      "DDIT3",
++      "DEDD2",
++      "DENND1C",
++      "DEPDC1B",
++      "DEPDC4",
++      "DEPDC7",
++      "DERA",
++      "DERL2",
++      "DFNA5",
++      "DHCR7",
++      "DHRS7",
++      "DIRAS3",
++      "DKK1",
++      "DLGAP5",
++      "DLL1",
++      "DLX1",
++      "DLX5",
++      "DMRTB1",
++      "DNAJA4",
++      "DNAJB1",
++      "DNAJB4",
++      "DNAJB9",
++      "DNAJC12",
++      "DNASE2B",
++      "DNPH1",
++      "DOK2",
++      "DOK5",
++      "DPM1",
++      "DRAM2",
++      "DUSP26",
++      "DUSP6",
++      "DYNC1I1",
++      "DYNC2LI1",
++      "EAF2",
++      "EAPP",
++      "ECEL1",
++      "ECM1",
++      "EEF1E1",
++      "EFNA4",
++      "EGFR",
++      "EGR1",
++      "EGR2",
++      "EIF2B2",
++      "ELMO1",
++      "ELOVL2",
++      "EMC2",
++      "ENOPH1",
++      "ENPP2",
++      "EPAS1",
++      "ERP27",
++      "ERRFI1",
++      "ESM1",
++      "ETHE1",
++      "ETV7",
++      "EXOSC5",
++      "EYA1",
++      "F3",
++      "FAIM",
++      "FAM180A",
++      "FAM188A",
++      "FAM19A4",
++      "FAM83C",
++      "FAM9B",
++      "FANCL",
++      "FAS",
++      "FASTKD3",
++      "FASTKD5",
++      "FATE1",
++      "FBLN2",
++      "FBXO3",
++      "FBXW9",
++      "FCN1",
++      "FCRL3",
++      "FCRL4",
++      "FCRL6",
++      "FEZF1",
++      "FGA",
++      "FGF10",
++      "FGF3",
++      "FGFBP2",
++      "FGL1",
++      "FN1",
++      "FOLH1",
++      "FOLR1",
++      "FOS",
++      "FOXA1",
++      "FRZB",
++      "FTL",
++      "FUCA1",
++      "GABPB1",
++      "GABRA5",
++      "GABRB1",
++      "GABRD",
++      "GAD1",
++      "GAD2",
++      "GALK1",
++      "GALNT18",
++      "GAP43",
++      "GAPT",
++      "GATA3",
++      "GATM",
++      "GBE1",
++      "GBP1",
++      "GBP2",
++      "GDF3",
++      "GDF9",
++      "GDPD2",
++      "GEM",
++      "GFPT2",
++      "GIMAP2",
++      "GIMAP4",
++      "GIMAP5",
++      "GIPC2",
++      "GJB2",
++      "GJB6",
++      "GLRB",
++      "GLYATL2",
++      "GMFG",
++      "GMNN",
++      "GMPR2",
++      "GNAI1",
++      "GNLY",
++      "GPC3",
++      "GPD1",
++      "GPN3",
++      "GPNMB",
++      "GPR101",
++      "GPR128",
++      "GPR141",
++      "GPR17",
++      "GPR174",
++      "GPR19",
++      "GPR75-ASB3",
++      "GPRC5A",
++      "GPSM2",
++      "GRAP2",
++      "GSN",
++      "GSS",
++      "GSTA4",
++      "GSTT1",
++      "GTF2B",
++      "GYG1",
++      "GZMA",
++      "HABP2",
++      "HARBI1",
++      "HCLS1",
++      "HCST",
++      "HDHD1",
++      "HEPACAM2",
++      "HERC5",
++      "HERPUD1",
++      "HGF",
++      "HHIP",
++      "HIBCH",
++      "HIST1H1D",
++      "HIST1H1T",
++      "HIST1H2AB",
++      "HIST1H3F",
++      "HLA-DRA",
++      "HMBS",
++      "HMOX1",
++      "HNRNPH2",
++      "HOPX",
++      "HOXA9",
++      "HOXB5",
++      "HPGDS",
++      "HPR",
++      "HS3ST1",
++      "HSD11B1",
++      "HSPA2",
++      "HSPA6",
++      "HTR3A",
++      "HUS1B",
++      "IAH1",
++      "ICA1",
++      "ICAM2",
++      "ICT1",
++      "ID1",
++      "IDH1",
++      "IFI44",
++      "IFIT2",
++      "IFITM2",
++      "IGBP1",
++      "IGFBP1",
++      "IGFBP3",
++      "IGFBP7",
++      "IGJ",
++      "IL11RA",
++      "IL13RA2",
++      "IL17F",
++      "IL18RAP",
++      "IL1R2",
++      "IL1RN",
++      "IL2RB",
++      "IL2RG",
++      "IL32",
++      "IL33",
++      "INA",
++      "INPP5D",
++      "INSL6",
++      "INTS12",
++      "IQCB1",
++      "IQCF2",
++      "IRF9",
++      "ISG20",
++      "ISLR",
++      "ISOC2",
++      "ITGA5",
++      "ITM2A",
++      "KBTBD7",
++      "KCNIP1",
++      "KCNJ15",
++      "KCNN4",
++      "KCNS3",
++      "KIAA1279",
++      "KIF20A",
++      "KIF23",
++      "KIF5A",
++      "KIR3DL3",
++      "KLF10",
++      "KLHDC8A",
++      "KLHL13",
++      "KLK6",
++      "KLRC3",
++      "KNSTRN",
++      "KRT16",
++      "KRT20",
++      "KRT222",
++      "KRT75",
++      "KRTAP4-4",
++      "KRTAP4-9",
++      "KRTAP9-4",
++      "LAPTM5",
++      "LCAT",
++      "LCE3D",
++      "LCK",
++      "LCN1",
++      "LCP1",
++      "LDHA",
++      "LECT1",
++      "LEO1",
++      "LGALS3",
++      "LGALS3BP",
++      "LHX8",
++      "LINGO2",
++      "LIPT1",
++      "LMO1",
++      "LOXL4",
++      "LPL",
++      "LRRC17",
++      "LRRC32",
++      "LRRC34",
++      "LRRC3B",
++      "LRRC52",
++      "LRRN3",
++      "LTA4H",
++      "LTF",
++      "LUM",
++      "LUZP4",
++      "LY86",
++      "LY9",
++      "LY96",
++      "MAD2L1",
++      "MAD2L1BP",
++      "MAG",
++      "MAGEA1",
++      "MAGEA12",
++      "MAGEA6",
++      "MAGEA8",
++      "MAGEC2",
++      "MAGEC3",
++      "MALSU1",
++      "MAOB",
++      "MAP2K6",
++      "MAS1L",
++      "MATN2",
++      "MATN4",
++      "MBIP",
++      "MCM3",
++      "MCM5",
++      "MDP1",
++      "MELK",
++      "MEOX2",
++      "MEST",
++      "METTL1",
++      "METTL18",
++      "METTL5",
++      "MFNG",
++      "MFSD2A",
++      "MGST1",
++      "MITD1",
++      "MLKL",
++      "MLPH",
++      "MMP7",
++      "MOS",
++      "MOXD1",
++      "MRPL39",
++      "MRPL46",
++      "MRPS17",
++      "MRPS9",
++      "MS4A1",
++      "MTERFD1",
++      "MTERFD3",
++      "MVP",
++      "MX1",
++      "MX2",
++      "MYBPC1",
++      "MYOD1",
++      "MYPN",
++      "MYZAP",
++      "NAMPT",
++      "NAP1L3",
++      "NAP1L5",
++      "NARS2",
++      "NCF4",
++      "NCKAP1L",
++      "NDC80",
++      "NDP",
++      "NDRG1",
++      "NDRG2",
++      "NDST4",
++      "NDUFA12",
++      "NEDD9",
++      "NELL1",
++      "NEU4",
++      "NFIL3",
++      "NFKBIA",
++      "NFS1",
++      "NKAIN4",
++      "NKG7",
++      "NLGN4Y",
++      "NME7",
++      "NMI",
++      "NMRK1",
++      "NMU",
++      "NNMT",
++      "NOA1",
++      "NOS2",
++      "NPL",
++      "NPNT",
++      "NPPA",
++      "NPTX1",
++      "NPY1R",
++      "NPY2R",
++      "NPY5R",
++      "NQO2",
++      "NRG1",
++      "NRP1",
++      "NSMCE2",
++      "NTF3",
++      "NUDT14",
++      "NUDT2",
++      "NUF2",
++      "NUP107",
++      "NUP37",
++      "NUP62CL",
++      "NXPE1",
++      "NXPH1",
++      "OAS1",
++      "OASL",
++      "OAT",
++      "OCIAD2",
++      "OLFM4",
++      "OLFML3",
++      "OMG",
++      "OR10G8",
++      "OR10H3",
++      "OR10J3",
++      "OR10K2",
++      "OR12D2",
++      "OR13C2",
++      "OR13C8",
++      "OR13G1",
++      "OR1D2",
++      "OR1L8",
++      "OR1Q1",
++      "OR2A14",
++      "OR2A5",
++      "OR2AE1",
++      "OR2AT4",
++      "OR2D3",
++      "OR2F2",
++      "OR2L13",
++      "OR2M4",
++      "OR3A2",
++      "OR4A15",
++      "OR4A16",
++      "OR4D10",
++      "OR4D5",
++      "OR4K2",
++      "OR4L1",
++      "OR4N2",
++      "OR4N4",
++      "OR51A2",
++      "OR51A4",
++      "OR51G1",
++      "OR51G2",
++      "OR52B6",
++      "OR52I1",
++      "OR52I2",
++      "OR52K2",
++      "OR52N1",
++      "OR52N2",
++      "OR52N4",
++      "OR5AS1",
++      "OR5C1",
++      "OR5L2",
++      "OR5M8",
++      "OR6A2",
++      "OR6B3",
++      "OR6C70",
++      "OR7A17",
++      "OR7C1",
++      "OR9I1",
++      "OSTF1",
++      "OTX2",
++      "OXR1",
++      "OXSM",
++      "P4HA1",
++      "P4HA2",
++      "PAAF1",
++      "PADI1",
++      "PADI2",
++      "PAGE5",
++      "PAK3",
++      "PANX3",
++      "PARP3",
++      "PBK",
++      "PCDH20",
++      "PCDH8",
++      "PCDHA2",
++      "PCGF6",
++      "PCNA",
++      "PCOLCE2",
++      "PCP4",
++      "PCSK1",
++      "PDCD10",
++      "PDGFRA",
++      "PDLIM1",
++      "PDLIM3",
++      "PDLIM4",
++      "PDYN",
++      "PDZRN4",
++      "PENK",
++      "PEX12",
++      "PGBD2",
++      "PGLYRP4",
++      "PGRMC1",
++      "PHGDH",
++      "PHYH",
++      "PHYHIPL",
++      "PID1",
++      "PIK3R6",
++      "PIP4K2C",
++      "PIR",
++      "PITX2",
++      "PLA2G4A",
++      "PLAT",
++      "PLAUR",
++      "PLCG2",
++      "PLEKHF1",
++      "PLEKHF2",
++      "PLIN2",
++      "PLK1",
++      "PLK2",
++      "PLP2",
++      "PLS3",
++      "PLSCR4",
++      "PLTP",
++      "PNLDC1",
++      "PNMT",
++      "POP5",
++      "POSTN",
++      "PPA1",
++      "PPP1R15A",
++      "PPP1R3C",
++      "PQLC3",
++      "PRAME",
++      "PRIM1",
++      "PRKRA",
++      "PRMT8",
++      "PRPH",
++      "PRSS35",
++      "PSAT1",
++      "PSMA1",
++      "PSME2",
++      "PSMG1",
++      "PSMG2",
++      "PTGR1",
++      "PTGS2",
++      "PTHLH",
++      "PTN",
++      "PTPRN",
++      "PTPRR",
++      "PUS3",
++      "PUSL1",
++      "PYHIN1",
++      "QPCT",
++      "RAB39B",
++      "RAB3C",
++      "RAC2",
++      "RAD51C",
++      "RALB",
++      "RALYL",
++      "RAMP3",
++      "RARS",
++      "RASL11B",
++      "RBM24",
++      "RBM46",
++      "RBM7",
++      "RCAN1",
++      "REG1B",
++      "REP15",
++      "RFPL4B",
++      "RGN",
++      "RGS1",
++      "RGS16",
++      "RGS17",
++      "RGS2",
++      "RGS3",
++      "RGS4",
++      "RHOH",
++      "RIOK1",
++      "RIT2",
++      "RLBP1",
++      "RNASE13",
++      "RNASE4",
++      "RNASE6",
++      "RNASEH2A",
++      "RND3",
++      "RNF113A",
++      "RNF133",
++      "RNF139",
++      "RPE65",
++      "RPH3A",
++      "RPL13A",
++      "RPP40",
++      "RPRM",
++      "RRAD",
++      "RTN1",
++      "S100Z",
++      "SAAL1",
++      "SAG",
++      "SAMSN1",
++      "SCGN",
++      "SCNN1G",
++      "SCRG1",
++      "SCRN2",
++      "SDC2",
++      "SELENBP1",
++      "SEMG2",
++      "SERPINA3",
++      "SERPINB2",
++      "SERPINB8",
++      "SERPINE1",
++      "SERPING1",
++      "SERPINI1",
++      "SERTAD1",
++      "SFRP4",
++      "SGK1",
++      "SH3YL1",
++      "SIRT4",
++      "SIT1",
++      "SKAP2",
++      "SLA",
++      "SLC10A4",
++      "SLC17A6",
++      "SLC17A8",
++      "SLC1A3",
++      "SLC1A7",
++      "SLC25A14",
++      "SLC25A20",
++      "SLC25A46",
++      "SLC2A3",
++      "SLC2A5",
++      "SLC39A12",
++      "SLC40A1",
++      "SLC46A3",
++      "SLC7A3",
++      "SLC7A8",
++      "SLPI",
++      "SMOX",
++      "SMS",
++      "SMYD2",
++      "SNAI2",
++      "SNAP25",
++      "SNCAIP",
++      "SNX11",
++      "SOCS2",
++      "SOD2",
++      "SOST",
++      "SPAG16",
++      "SPAG7",
++      "SPARCL1",
++      "SPATA7",
++      "SPATA8",
++      "SPESP1",
++      "SPINT2",
++      "SPOCD1",
++      "SPOCK1",
++      "SPP1",
++      "SQRDL",
++      "SRGN",
++      "SRPX",
++      "SRPX2",
++      "ST18",
++      "ST6GALNAC5",
++      "STC1",
++      "STEAP3",
++      "STMN1",
++      "STMN2",
++      "STRA6",
++      "SULT1C4",
++      "SUOX",
++      "SYBU",
++      "SYT4",
++      "SYTL1",
++      "SYTL2",
++      "TAAR5",
++      "TAGLN2",
++      "TAS2R16",
++      "TAS2R38",
++      "TAS2R60",
++      "TCHHL1",
++      "TDP2",
++      "TECTB",
++      "TEX264",
++      "TEX30",
++      "TFB2M",
++      "TFPI2",
++      "TGDS",
++      "TGFBI",
++      "TGM2",
++      "TIE1",
++      "TIMM21",
++      "TM4SF1",
++      "TM4SF5",
++      "TMEFF2",
++      "TMEM126B",
++      "TMEM186",
++      "TMEM208",
++      "TMEM246",
++      "TMEM255B",
++      "TMEM27",
++      "TMEM98",
++      "TMTC4",
++      "TNFRSF11B",
++      "TNFRSF25",
++      "TOP2A",
++      "TP53",
++      "TP53I3",
++      "TPD52L1",
++      "TPSD1",
++      "TPST2",
++      "TPX2",
++      "TRH",
++      "TRIB3",
++      "TRIM21",
++      "TRIM22",
++      "TRIP4",
++      "TSC22D1",
++      "TSPAN12",
++      "TSPAN31",
++      "TTC5",
++      "TTC8",
++      "TTK",
++      "TUBA4A",
++      "TYROBP",
++      "UBA3",
++      "UBD",
++      "UBE2C",
++      "UCHL1",
++      "UCHL3",
++      "UCP2",
++      "UGT1A9",
++      "UMOD",
++      "UNC50",
++      "USHBP1",
++      "VAMP5",
++      "VAMP7",
++      "VAV1",
++      "VCAM1",
++      "VIM",
++      "VMP1",
++      "VPREB1",
++      "VSTM2A",
++      "VWA5A",
++      "WDYHV1",
++      "WIF1",
++      "WIPI1",
++      "WISP1",
++      "WNT7A",
++      "XBP1",
++      "XCL1",
++      "XCL2",
++      "XRCC4",
++      "YAE1D1",
++      "ZBTB16",
++      "ZBTB26",
++      "ZC3HC1",
++      "ZCCHC12",
++      "ZDHHC13",
++      "ZFAND1",
++      "ZFAND6",
++      "ZFP1",
++      "ZFP2",
++      "ZFP37",
++      "ZFP82",
++      "ZFYVE21",
++      "ZIK1",
++      "ZNF134",
++      "ZNF136",
++      "ZNF14",
++      "ZNF143",
++      "ZNF155",
++      "ZNF157",
++      "ZNF16",
++      "ZNF17",
++      "ZNF182",
++      "ZNF19",
++      "ZNF20",
++      "ZNF211",
++      "ZNF212",
++      "ZNF214",
++      "ZNF222",
++      "ZNF223",
++      "ZNF225",
++      "ZNF227",
++      "ZNF23",
++      "ZNF239",
++      "ZNF256",
++      "ZNF267",
++      "ZNF30",
++      "ZNF300",
++      "ZNF32",
++      "ZNF330",
++      "ZNF337",
++      "ZNF34",
++      "ZNF354A",
++      "ZNF383",
++      "ZNF426",
++      "ZNF433",
++      "ZNF442",
++      "ZNF443",
++      "ZNF502",
++      "ZNF567",
++      "ZNF57",
++      "ZNF571",
++      "ZNF582",
++      "ZNF583",
++      "ZNF586",
++      "ZNF597",
++      "ZNF616",
++      "ZNF627",
++      "ZNF630",
++      "ZNF671",
++      "ZNF679",
++      "ZNF684",
++      "ZNF691",
++      "ZNF7",
++      "ZNF799",
++      "ZNF823",
++      "ZNF844",
++      "ZSCAN5A",
++      "ZSCAN9",
++      "ZSWIM3",
++      "ZWINT"
++    ],
++    "gene_symbols_sha256": "c087512ba6a6391d9505572ba2f0bb08d46c7412a5eff61abaf50d0acdd89cc8",
++    "policy": "Exactly the same frozen GBM candidate symbols with scored missense variants in all three diseases; paired gene universe for the principal cross-disease magnitude comparison."
++  },
++  "four_distinct_rules": [
++    "R1_most_recurrent",
++    "R2_highest_pathogenicity",
++    "R3_lowest_pathogenicity",
++    "R4_lowest_integer_position"
++  ],
++  "geneformer_four_gate_gene_check": {
++    "backbone_artifact": "reports/cpu-run/audit/backbone_comparison.json",
++    "backbone_artifact_sha256": "67bc119ca8be3d5a815c0638a59011330dec68db05cbd8ac985030606dd2c89a",
++    "genes": {
++      "EGFR": {
++        "geneformer_ranked": true,
++        "in_geneformer_comparison_panel": true,
++        "note": "Variant verdicts are computed from the frozen GBM mutation and AlphaMissense data; Geneformer only defines the panel membership/ranking.",
++        "scored_variant_count": 51,
++        "six_rule_verdicts": {
++          "R1_most_recurrent": true,
++          "R2_highest_pathogenicity": true,
++          "R3_lowest_pathogenicity": false,
++          "R4_lowest_integer_position": false,
++          "R5_any_variant_passes": true,
++          "R6_all_variants_pass": false
++        }
++      },
++      "IDH1": {
++        "geneformer_ranked": true,
++        "in_geneformer_comparison_panel": true,
++        "note": "Variant verdicts are computed from the frozen GBM mutation and AlphaMissense data; Geneformer only defines the panel membership/ranking.",
++        "scored_variant_count": 3,
++        "six_rule_verdicts": {
++          "R1_most_recurrent": true,
++          "R2_highest_pathogenicity": true,
++          "R3_lowest_pathogenicity": true,
++          "R4_lowest_integer_position": true,
++          "R5_any_variant_passes": true,
++          "R6_all_variants_pass": true
++        }
++      },
++      "RPRM": {
++        "geneformer_ranked": false,
++        "in_geneformer_comparison_panel": true,
++        "note": "Variant verdicts are computed from the frozen GBM mutation and AlphaMissense data; Geneformer only defines the panel membership/ranking.",
++        "scored_variant_count": 1,
++        "six_rule_verdicts": {
++          "R1_most_recurrent": false,
++          "R2_highest_pathogenicity": false,
++          "R3_lowest_pathogenicity": false,
++          "R4_lowest_integer_position": false,
++          "R5_any_variant_passes": false,
++          "R6_all_variants_pass": false
++        }
++      },
++      "TP53": {
++        "geneformer_ranked": true,
++        "in_geneformer_comparison_panel": true,
++        "note": "Variant verdicts are computed from the frozen GBM mutation and AlphaMissense data; Geneformer only defines the panel membership/ranking.",
++        "scored_variant_count": 62,
++        "six_rule_verdicts": {
++          "R1_most_recurrent": true,
++          "R2_highest_pathogenicity": true,
++          "R3_lowest_pathogenicity": false,
++          "R4_lowest_integer_position": true,
++          "R5_any_variant_passes": true,
++          "R6_all_variants_pass": false
++        }
++      }
++    },
++    "interpretation": "The six variant rules contain no embedding or model output. Their verdicts cannot change when scGPT is replaced with Geneformer on the same variants. This gate check documents panel mapping, not independent cross-backbone replication."
++  },
++  "generated_utc": "2026-11-11T05:50:13Z",
++  "held_out_gbm_instability": {
++    "accuracy": 0.9838337182448037,
++    "auprc": 0.9939126801617152,
++    "auroc": 0.9980219024138524,
++    "balanced_accuracy": 0.982985493951035,
++    "confusion": {
++      "FN": 2,
++      "FP": 5,
++      "TN": 321,
++      "TP": 105
++    },
++    "decision_threshold": 0.5,
++    "model": "no_straddle",
++    "note": "Held-out genes from the same GBM mutation cohort; rule-defined label derives from the variant scores, so this is not independent biological validation.",
++    "seed": 1729,
++    "split": {
++      "test_fraction": 0.4,
++      "test_n": 433,
++      "train_fraction": 0.6,
++      "train_n": 649
++    }
++  },
++  "threshold": 0.5643
++}
+diff --git a/scripts/reproduction_gate_2026-11-11.py b/scripts/reproduction_gate_2026-11-11.py
+new file mode 100644
+index 00000000..cb8d1c4b
+--- /dev/null
++++ b/scripts/reproduction_gate_2026-11-11.py
+@@ -0,0 +1,229 @@
++"""Part 0 reproduction gate for the mentor review of 10 November 2026.
++
++Reruns the existing reviewer rule pipeline from the mutation and AlphaMissense
++tables (output writer redirected to a new dated file), then checks:
++
++* R1/R2/R3/R4 at 0.564 on the frozen 1,082-gene GBM list;
++* the rule-dependent R1 count and share;
++* the 961-gene common-universe R2/R3 fold spreads;
++* the model-eligible counts used by the 120-gene panel experiment;
++* the stored 120-gene size-controlled result, by recomputing the Kruskal-Wallis
++  and Holm-corrected p values from the stored per-draw macro-F1 values and by
++  regenerating the stored rule draws from draw seed 260918.
++
++Usage: .venv-scgpt/bin/python scripts/reproduction_gate_2026-11-11.py [--label start|end]
++Existing files are never overwritten.
++"""
++from __future__ import annotations
++
++import argparse
++import hashlib
++import json
++import os
++import random
++import subprocess
++import sys
++from datetime import datetime, timezone
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parents[1]
++if str(ROOT) not in sys.path:
++    sys.path.insert(0, str(ROOT))
++OUT = ROOT / "reports/mentor_revision_2026-11-11"
++SUFFIX = "_2026-11-11"
++os.environ.setdefault("MPLCONFIGDIR", "/private/tmp/mentor_matplotlib_2026-11-11")
++
++EXPECTED = {
++    "frozen_GBM_genes": 1082,
++    "frozen_GBM_counts_R1_R2_R3_R4": [282, 437, 169, 278],
++    "GBM_rule_dependent_R1": 113,
++    "GBM_rule_dependent_R1_percent": "40.1",
++    "common_universe_genes": 961,
++    "common_fold_2dp": {"GBM": "2.79", "LUAD": "9.19", "SKCM": "32.79"},
++    "model_eligible_R1_R2_R3_R4": [250, 395, 152, 246],
++    "eligible_universe": 1566,
++    "baseline_pool": 1171,
++}
++
++
++def digest(path: Path) -> str:
++    return hashlib.sha256(path.read_bytes()).hexdigest()
++
++
++def git_sha() -> str:
++    return subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
++
++
++def main() -> int:
++    parser = argparse.ArgumentParser()
++    parser.add_argument("--label", choices=("start", "end"), default="start")
++    args = parser.parse_args()
++    OUT.mkdir(parents=True, exist_ok=True)
++    name = "reproduction_gate" + SUFFIX + ".json" if args.label == "start" else "reproduction_gate_end" + SUFFIX + ".json"
++    target = OUT / name
++    if target.exists():
++        raise FileExistsError(target)
++
++    from scipy import stats
++
++    from scripts import run_pi_revision_analyses as engine
++    from scripts import run_reviewer_revision as revision
++    from scripts import run_size_controlled_classification as sc
++
++    protected = [ROOT / "config/qc.yaml", engine.FROZEN_CONFIG, revision.GBM_CANDIDATES,
++                 ROOT / "splits/patient_splits.json",
++                 ROOT / "splits/combined_full_cohort_neftel_patient_splits.json",
++                 sc.OUTPUT, sc.AUDIT / "variant_selection_sensitivity.json"]
++    before = {str(p.relative_to(ROOT)): digest(p) for p in protected}
++
++    generated: list[str] = []
++    grouped: dict[str, dict] = {}
++    original_loader = revision.candidate_variants
++
++    def capture_variants(path, disease, candidates, am):
++        value = original_loader(path, disease, candidates, am)
++        grouped[disease] = value
++        return value
++
++    def safe_write(path, payload):
++        stem = path.stem + SUFFIX + ("" if args.label == "start" else "_end")
++        destination = OUT / (stem + path.suffix)
++        with destination.open("x") as stream:
++            json.dump(payload, stream, indent=2, sort_keys=True, allow_nan=False)
++            stream.write("\n")
++        generated.append(str(destination.relative_to(ROOT)))
++
++    revision.candidate_variants = capture_variants
++    revision.write_json = safe_write
++    revision.main()
++    revision.candidate_variants = original_loader
++
++    frozen = set(grouped["GBM"])
++    common = set.intersection(*(set(v) for v in grouped.values()))
++    results = {}
++    sets_at = {}
++    for threshold in (0.564, engine.frozen_threshold()):
++        cohorts = {}
++        for label, data in [("GBM_frozen", grouped["GBM"]), *[
++                (disease + "_common", {g: rows[g] for g in sorted(common)})
++                for disease, rows in grouped.items()]]:
++            sets = engine.confirmed_sets(data, threshold)
++            sets_at[(threshold, label)] = sets
++            counts = [len(sets[r]) for r in engine.RULES[:4]]
++            cohorts[label] = {
++                "scored_genes": len(data),
++                "counts_R1_R2_R3_R4": counts,
++                "fold_spread_R2_over_R3": counts[1] / counts[2],
++                "rule_dependent_R1": len(sets[engine.RULES[0]] - sets[engine.RULES[2]]),
++                "rule_dependent_R1_share": len(sets[engine.RULES[0]] - sets[engine.RULES[2]]) / counts[0],
++            }
++        results[str(threshold)] = cohorts
++    wanted = results["0.564"]
++
++    # Model-eligible counts (the 120-gene experiment's effective set sizes).
++    cfg = sc.config()
++    eligible = sc.eligible_universe(cfg)
++    eligible_set = set(eligible)
++    fresh = sets_at[(0.564, "GBM_frozen")]
++    fresh_eligible = {rule: sorted(fresh[rule] & eligible_set) for rule in engine.RULES}
++    sensitivity = json.loads((sc.AUDIT / "variant_selection_sensitivity.json").read_text())["confirmed_sets"]
++    name_map = {"R4_lowest_integer_position": "R4_first_by_coordinate"}
++    stored_eligible = {rule: sorted(set(sensitivity[name_map.get(rule, rule)]) & eligible_set) for rule in engine.RULES}
++    union_confirmed = set().union(*(set(v) for v in stored_eligible.values()))
++    pool = sorted(eligible_set - union_confirmed)
++
++    # Stored 120-gene result.
++    stored = json.loads(sc.OUTPUT.read_text())
++    distributions = {label: [row["macro_f1"] for row in rows] for label, rows in stored["draws"].items()}
++    kw = stats.kruskal(*(distributions[rule] for rule in engine.RULES))
++    raw = {}
++    labels = list(engine.RULES)
++    for i, left in enumerate(labels):
++        for right in labels[i + 1:]:
++            raw[f"{left}__vs__{right}"] = float(stats.mannwhitneyu(distributions[left], distributions[right], alternative="two-sided").pvalue)
++        raw[f"{left}__vs__common_null"] = float(stats.mannwhitneyu(distributions[left], distributions["common_null"], alternative="two-sided").pvalue)
++    holm = sc.holm(raw)
++    rng = random.Random(sc.DRAW_SEED)
++    regenerated_ok = True
++    for rule in engine.RULES:
++        for row in stored["draws"][rule]:
++            genes = sorted(rng.sample(stored_eligible[rule], sc.COMMON_N))
++            regenerated_ok &= genes == row["genes"]
++    for row in stored["draws"]["common_null"]:
++        genes = sorted(rng.sample(pool, sc.COMMON_N))
++        regenerated_ok &= genes == row["genes"]
++
++    checks = []
++
++    def check(name, observed, expected):
++        checks.append({"name": name, "observed": observed, "expected": expected, "passed": bool(observed == expected)})
++
++    check("frozen_GBM_genes", len(frozen), EXPECTED["frozen_GBM_genes"])
++    check("frozen_GBM_counts_R1_R2_R3_R4_at_0.564", wanted["GBM_frozen"]["counts_R1_R2_R3_R4"], EXPECTED["frozen_GBM_counts_R1_R2_R3_R4"])
++    check("GBM_rule_dependent_R1_at_0.564", wanted["GBM_frozen"]["rule_dependent_R1"], EXPECTED["GBM_rule_dependent_R1"])
++    check("GBM_rule_dependent_R1_percent_at_0.564", format(100 * wanted["GBM_frozen"]["rule_dependent_R1_share"], ".1f"), EXPECTED["GBM_rule_dependent_R1_percent"])
++    check("common_universe_genes", len(common), EXPECTED["common_universe_genes"])
++    for disease, expected in EXPECTED["common_fold_2dp"].items():
++        check(disease + "_common_fold_R2_over_R3_at_0.564", format(wanted[disease + "_common"]["fold_spread_R2_over_R3"], ".2f"), expected)
++    check("eligible_universe_size", len(eligible), EXPECTED["eligible_universe"])
++    check("model_eligible_R1_R2_R3_R4_fresh_engine", [len(fresh_eligible[r]) for r in engine.RULES[:4]], EXPECTED["model_eligible_R1_R2_R3_R4"])
++    check("model_eligible_R1_R2_R3_R4_stored_sets", [len(stored_eligible[r]) for r in engine.RULES[:4]], EXPECTED["model_eligible_R1_R2_R3_R4"])
++    check("model_eligible_sets_fresh_equal_stored", all(fresh_eligible[r] == stored_eligible[r] for r in engine.RULES), True)
++    check("baseline_pool_size", len(pool), EXPECTED["baseline_pool"])
++    check("baseline_pool_equals_stored_first_20", pool[:20], stored["pool_first_20"])
++    check("stored_draws_regenerate_from_seed_260918", regenerated_ok, True)
++    check("size_controlled_kruskal_p_recomputed_equals_stored", float(kw.pvalue), stored["kruskal_wallis"]["p_value"])
++    check("size_controlled_holm_recomputed_equals_stored", holm, stored["pairwise_holm_p"])
++    recomputed_means = {label: float(sum(v) / len(v)) for label, v in distributions.items()}
++    stored_means = {label: row["mean"] for label, row in stored["summary"].items()}
++    check("size_controlled_means_recomputed_equal_stored",
++          {k: round(v, 12) for k, v in recomputed_means.items()},
++          {k: round(v, 12) for k, v in stored_means.items()})
++    after = {str(p.relative_to(ROOT)): digest(p) for p in protected}
++    check("protected_inputs_unchanged", after, before)
++
++    payload = {
++        "generated_utc": datetime.now(timezone.utc).isoformat(),
++        "label": args.label,
++        "git_sha": git_sha(),
++        "requested_threshold": 0.564,
++        "configured_threshold": engine.frozen_threshold(),
++        "pipeline": "scripts.run_reviewer_revision.main (existing code; output writer redirected only)",
++        "pipeline_output": generated,
++        "results": results,
++        "model_eligible": {
++            "eligible_universe_size": len(eligible),
++            "counts_by_rule_fresh_engine_0.564": {r: len(fresh_eligible[r]) for r in engine.RULES},
++            "counts_by_rule_stored_sets": {r: len(stored_eligible[r]) for r in engine.RULES},
++            "stored_sets_source": "reports/cpu-run/audit/variant_selection_sensitivity.json:confirmed_sets",
++            "baseline_pool_size": len(pool),
++            "baseline_pool_first_20": pool[:20],
++        },
++        "size_controlled_120": {
++            "source": str(sc.OUTPUT.relative_to(ROOT)),
++            "source_sha256": digest(sc.OUTPUT),
++            "mean_macro_f1": stored_means,
++            "kruskal_wallis_p_stored": stored["kruskal_wallis"]["p_value"],
++            "kruskal_wallis_statistic_stored": stored["kruskal_wallis"]["statistic"],
++            "kruskal_wallis_p_recomputed": float(kw.pvalue),
++            "holm_p_stored": stored["pairwise_holm_p"],
++            "unique_panels_scored_stored": stored["unique_panels_scored"],
++        },
++        "checks": checks,
++        "pass_count": sum(c["passed"] for c in checks),
++        "fail_count": sum(not c["passed"] for c in checks),
++        "protected_input_sha256": before,
++        "status": "PASS" if all(c["passed"] for c in checks) else "FAIL",
++        "scope": "Rule pipeline from source tables plus stored 120-gene scores; no encoder rerun in this gate.",
++    }
++    with target.open("x") as stream:
++        json.dump(payload, stream, indent=2, sort_keys=True)
++        stream.write("\n")
++    print(json.dumps({k: payload[k] for k in ("status", "pass_count", "fail_count", "git_sha")}, indent=2))
++    for c in checks:
++        print(("PASS " if c["passed"] else "FAIL ") + c["name"])
++    return 0 if payload["fail_count"] == 0 else 2
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())

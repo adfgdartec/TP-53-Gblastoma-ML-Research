@@ -1,0 +1,70 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-09T13:00:02Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "data/import_20260820/TP53 Dataset(preprocessed)/pilot/tcga_pilot_subsample.h5ad",
+      "data/import_20260820/TP53 Dataset(preprocessed)/raw/tcga/data_clinical_sample.txt",
+      "data/import_20260820/TP53 Dataset(preprocessed)/raw/tcga/data_mutations.txt"
+    ],
+    "timebox": "30 minutes allotted; concluded in under 2"
+  },
+  "verdict": "NOT RECOVERABLE - barcodes were synthesized, not transformed",
+  "decision_rationale_recorded": "The validator adjudicates genes, never patients. The patient join was an accidental filter, not a scientific one, so rebuilding gene-level is a bug fix rather than a scope change. The disclosure (Step B) is what makes it publishable, not an alternative to it.",
+  "evidence": {
+    "no_recorded_mapping": {
+      "h5ad_uns_keys": [],
+      "h5ad_obs_columns": [
+        "Sample",
+        "Cohort",
+        "GBMType",
+        "IDH_status",
+        "MGMT_methylation"
+      ],
+      "note": "uns is empty and no obs column carries an original identifier; obs_names and the Sample column hold the same synthetic value"
+    },
+    "no_generating_code_in_repo": "no script under scripts/ or src/ writes tcga_pilot_subsample.h5ad; every hit only reads it, so the synthesis happened before import",
+    "barcode_shape_mismatch": {
+      "h5ad_barcodes": "TCGA-06-0001 .. TCGA-06-0160, contiguous, no gaps",
+      "h5ad_patient_count": 160,
+      "real_site06_patient_count": 157,
+      "real_site06_first_ids": [
+        "TCGA-06-0119",
+        "TCGA-06-0121",
+        "TCGA-06-0122",
+        "TCGA-06-0124",
+        "TCGA-06-0125",
+        "TCGA-06-0126",
+        "TCGA-06-0127",
+        "TCGA-06-0128"
+      ],
+      "real_site06_starts_at": "TCGA-06-0119",
+      "real_site06_is_sparse": true,
+      "real_site06_has_non_numeric_suffixes": true,
+      "conclusion": "the real site has 157 sparse barcodes beginning at 0119; the H5AD has 160 contiguous barcodes beginning at 0001. No order-preserving map can join them."
+    },
+    "clinical_annotation_mismatch": {
+      "h5ad_IDH_status": {
+        "WT": 140,
+        "Mutant": 20
+      },
+      "real_site06_IDH_STATUS": {
+        "WT": 123,
+        "NA": 22,
+        "Mutant": 12
+      },
+      "h5ad_MGMT": {
+        "Unmethylated": 89,
+        "Methylated": 71
+      },
+      "real_site06_MGMT_PROMOTER_STATUS": {
+        "Methylated": 32,
+        "Unmethylated": 50,
+        "NA": 75
+      },
+      "decisive_point": "the real records carry 22 NA IDH values and 75 NA MGMT values; the H5AD carries zero NAs in either field. Synthetic labels cannot be a subset of records that contain missing values."
+    }
+  },
+  "consequence": "The TCGA pilot H5AD's patient identifiers AND its IDH/MGMT annotations are synthetic. Any analysis that joins this file to real TCGA records by patient, or that treats its IDH labels as ground truth, is unsupported.",
+  "next_step": "Proceed to STEP A (gene-level rebuild) with STEP B disclosure alongside."
+}

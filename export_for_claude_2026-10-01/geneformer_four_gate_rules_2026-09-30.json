@@ -1,0 +1,77 @@
+{
+  "geneformer_checkpoint": "artifacts/models/Geneformer/Geneformer-V1-10M",
+  "geneformer_checkpoint_sha256": "a5e33a757431643b3697de7ef6127950cdc49e06e58d4266b3a3ab191b683f14",
+  "generated_utc": "2026-09-30T22:44:13Z",
+  "input_artifact": "reports/cpu-run/audit/reviewer_revision_2026-09-30.json",
+  "interpretation": "Tests downstream Geneformer state classification for rule-selected gate-gene panels. Variant verdicts themselves are backbone independent; this is an internal four-gene sensitivity check, not external replication.",
+  "method": "Frozen Geneformer V1-10M mean-pooled embeddings; deterministic logistic probe on the existing patient split; only the four gate genes may enter each panel.",
+  "rules": {
+    "R1_most_recurrent": {
+      "balanced_accuracy": 0.40459371340124883,
+      "genes": [
+        "EGFR",
+        "IDH1",
+        "TP53"
+      ],
+      "macro_f1": 0.3437054808809943,
+      "mapped_panel_genes": 3,
+      "status": "completed",
+      "wall_seconds": 33.32604408310726
+    },
+    "R2_highest_pathogenicity": {
+      "balanced_accuracy": 0.40459371340124883,
+      "genes": [
+        "EGFR",
+        "IDH1",
+        "TP53"
+      ],
+      "macro_f1": 0.3437054808809943,
+      "mapped_panel_genes": 3,
+      "status": "completed",
+      "wall_seconds": 33.32604408310726
+    },
+    "R3_lowest_pathogenicity": {
+      "balanced_accuracy": 0.28582690372358266,
+      "genes": [
+        "IDH1"
+      ],
+      "macro_f1": 0.17296437659033076,
+      "mapped_panel_genes": 1,
+      "status": "completed",
+      "wall_seconds": 30.64689170802012
+    },
+    "R4_lowest_integer_position": {
+      "balanced_accuracy": 0.28582690372358266,
+      "genes": [
+        "IDH1",
+        "TP53"
+      ],
+      "macro_f1": 0.17296437659033076,
+      "mapped_panel_genes": 2,
+      "status": "completed",
+      "wall_seconds": 31.976321292109787
+    },
+    "R5_any_variant_passes": {
+      "balanced_accuracy": 0.40459371340124883,
+      "genes": [
+        "EGFR",
+        "IDH1",
+        "TP53"
+      ],
+      "macro_f1": 0.3437054808809943,
+      "mapped_panel_genes": 3,
+      "status": "completed",
+      "wall_seconds": 33.32604408310726
+    },
+    "R6_all_variants_pass": {
+      "balanced_accuracy": 0.28582690372358266,
+      "genes": [
+        "IDH1"
+      ],
+      "macro_f1": 0.17296437659033076,
+      "mapped_panel_genes": 1,
+      "status": "completed",
+      "wall_seconds": 30.64689170802012
+    }
+  }
+}

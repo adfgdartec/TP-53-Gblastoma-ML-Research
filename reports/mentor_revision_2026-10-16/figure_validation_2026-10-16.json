@@ -1,0 +1,100 @@
+{
+  "status": "DONE",
+  "figures": [
+    {
+      "file": "fig_method1_2026-10-16.pdf",
+      "width_inches": 5.5,
+      "text_min_pt": 7.5,
+      "text_max_pt": 7.5,
+      "forbidden_metadata_empty": true,
+      "embedded_image_count": 0,
+      "page_count": 1,
+      "vector_drawing_count": 11
+    },
+    {
+      "file": "fig_method2_2026-10-16.pdf",
+      "width_inches": 5.5,
+      "text_min_pt": 7.5,
+      "text_max_pt": 7.5,
+      "forbidden_metadata_empty": true,
+      "embedded_image_count": 0,
+      "page_count": 1,
+      "vector_drawing_count": 5
+    },
+    {
+      "file": "fig_m_robustness_2026-10-16.pdf",
+      "width_inches": 5.5,
+      "text_min_pt": 7.5,
+      "text_max_pt": 7.5,
+      "forbidden_metadata_empty": true,
+      "embedded_image_count": 0,
+      "page_count": 1,
+      "vector_drawing_count": 51
+    },
+    {
+      "file": "fig_sweep_2026-10-16.pdf",
+      "width_inches": 5.5,
+      "text_min_pt": 7.5,
+      "text_max_pt": 7.5,
+      "forbidden_metadata_empty": true,
+      "embedded_image_count": 0,
+      "page_count": 1,
+      "vector_drawing_count": 50
+    },
+    {
+      "file": "fig_cross_disease_2026-10-16.pdf",
+      "width_inches": 5.5,
+      "text_min_pt": 7.5,
+      "text_max_pt": 7.5,
+      "forbidden_metadata_empty": true,
+      "embedded_image_count": 0,
+      "page_count": 1,
+      "vector_drawing_count": 52
+    },
+    {
+      "file": "fig_vrs_coef_2026-10-16.pdf",
+      "width_inches": 5.5,
+      "text_min_pt": 7.5,
+      "text_max_pt": 7.5,
+      "forbidden_metadata_empty": true,
+      "embedded_image_count": 0,
+      "page_count": 1,
+      "vector_drawing_count": 53
+    },
+    {
+      "file": "fig_size_controlled_2026-10-16.pdf",
+      "width_inches": 5.5,
+      "text_min_pt": 7.5,
+      "text_max_pt": 7.5,
+      "forbidden_metadata_empty": true,
+      "embedded_image_count": 0,
+      "page_count": 1,
+      "vector_drawing_count": 81
+    },
+    {
+      "file": "fig_backbone_care_2026-10-16.pdf",
+      "width_inches": 5.5,
+      "text_min_pt": 7.5,
+      "text_max_pt": 7.5,
+      "forbidden_metadata_empty": true,
+      "embedded_image_count": 0,
+      "page_count": 1,
+      "vector_drawing_count": 20
+    },
+    {
+      "file": "fig_timeline_2026-10-16.pdf",
+      "width_inches": 5.5,
+      "text_min_pt": 7.5,
+      "text_max_pt": 7.5,
+      "forbidden_metadata_empty": true,
+      "embedded_image_count": 0,
+      "page_count": 1,
+      "vector_drawing_count": 33
+    }
+  ],
+  "limitations": {
+    "named_originals": "fig_method1, fig_method2, fig_m_robustness, fig_sweep, fig_cross_disease, fig_vrs_coef and fig_backbone_care were not found under those exact names. New trials are mapped to the available code and source artifacts. Identical content to an unavailable manuscript figure is NOT_COMPUTED.",
+    "fig_backbone_nomination": "NOT_COMPUTED: C2 full-universe backbone rankings are unavailable; preflight coverage failure is recorded in backbone_nomination_replication_2026-10-16.json.",
+    "seed_averages": "NOT_COMPUTED for an all-backbone multi-seed figure; available matched comparison artifact has a single seed."
+  }
+}

@@ -1,0 +1,26 @@
+% source: reports/cpu-run/audit/vrs_metric.json
+\begin{tabular}{lrrrr}
+\toprule
+Model & Feature & Coefficient & SE & p \\
+\midrule
+no\_straddle & intercept & -4.95 & 0.848 & 5.37e-09 \\
+no\_straddle & n\_variants & 1.4 & 2.26 & 0.537 \\
+no\_straddle & score\_range & 6.68 & 2.85 & 0.0189 \\
+no\_straddle & score\_sd & 1.28 & 2.09 & 0.541 \\
+no\_straddle & score\_iqr & -1.76 & 1.03 & 0.0868 \\
+no\_straddle & median\_distance\_to\_threshold & -0.903 & 0.361 & 0.0124 \\
+no\_straddle & fraction\_above\_threshold & 1.77 & 0.442 & 6.08e-05 \\
+no\_straddle & cds\_length & -0.376 & 0.333 & 0.259 \\
+no\_straddle & mutation\_count & -1.41 & 1.77 & 0.426 \\
+regularised\_full & intercept & -4.46 & -- & -- \\
+regularised\_full & n\_variants & 0.154 & -- & -- \\
+regularised\_full & score\_range & 0.946 & -- & -- \\
+regularised\_full & score\_sd & 0.894 & -- & -- \\
+regularised\_full & score\_iqr & 0.542 & -- & -- \\
+regularised\_full & median\_distance\_to\_threshold & -0.254 & -- & -- \\
+regularised\_full & fraction\_above\_threshold & 0.433 & -- & -- \\
+regularised\_full & straddles\_threshold & 4.78 & -- & -- \\
+regularised\_full & cds\_length & 0.00207 & -- & -- \\
+regularised\_full & mutation\_count & 0.0959 & -- & -- \\
+\bottomrule
+\end{tabular}

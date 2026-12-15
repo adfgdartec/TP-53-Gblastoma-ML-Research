@@ -1,0 +1,1706 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-20T15:30:01Z",
+    "old_source": "pre-revision reports/cpu-run/ALL_RESULTS.txt",
+    "new_source": "reports/cpu-run/ALL_RESULTS.txt"
+  },
+  "definition": "Every numeric leaf in the PI-revision manuscript tables. Inventory metadata (hashes, filenames, byte counts, and dates) is excluded; the prior result document did not carry this table schema, so each is recorded as a new revision value.",
+  "changed_numbers": [
+    {
+      "path": "tab_master_sweep[0].threshold",
+      "previous_value": null,
+      "current_value": 0.2,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[0].R1",
+      "previous_value": null,
+      "current_value": 557,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[0].R2",
+      "previous_value": null,
+      "current_value": 740,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[0].R3",
+      "previous_value": null,
+      "current_value": 392,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[0].R4",
+      "previous_value": null,
+      "current_value": 553,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[0].R5",
+      "previous_value": null,
+      "current_value": 740,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[0].R6",
+      "previous_value": null,
+      "current_value": 392,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[1].threshold",
+      "previous_value": null,
+      "current_value": 0.25,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[1].R1",
+      "previous_value": null,
+      "current_value": 492,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[1].R2",
+      "previous_value": null,
+      "current_value": 679,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[1].R3",
+      "previous_value": null,
+      "current_value": 330,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[1].R4",
+      "previous_value": null,
+      "current_value": 489,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[1].R5",
+      "previous_value": null,
+      "current_value": 679,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[1].R6",
+      "previous_value": null,
+      "current_value": 330,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[2].threshold",
+      "previous_value": null,
+      "current_value": 0.3,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[2].R1",
+      "previous_value": null,
+      "current_value": 451,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[2].R2",
+      "previous_value": null,
+      "current_value": 627,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[2].R3",
+      "previous_value": null,
+      "current_value": 296,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[2].R4",
+      "previous_value": null,
+      "current_value": 447,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[2].R5",
+      "previous_value": null,
+      "current_value": 627,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[2].R6",
+      "previous_value": null,
+      "current_value": 296,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[3].threshold",
+      "previous_value": null,
+      "current_value": 0.35,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[3].R1",
+      "previous_value": null,
+      "current_value": 418,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[3].R2",
+      "previous_value": null,
+      "current_value": 587,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[3].R3",
+      "previous_value": null,
+      "current_value": 271,
+      "previous_document_occurrences_of_value": 4,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[3].R4",
+      "previous_value": null,
+      "current_value": 414,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[3].R5",
+      "previous_value": null,
+      "current_value": 587,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[3].R6",
+      "previous_value": null,
+      "current_value": 271,
+      "previous_document_occurrences_of_value": 4,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[4].threshold",
+      "previous_value": null,
+      "current_value": 0.4,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[4].R1",
+      "previous_value": null,
+      "current_value": 382,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[4].R2",
+      "previous_value": null,
+      "current_value": 547,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[4].R3",
+      "previous_value": null,
+      "current_value": 241,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[4].R4",
+      "previous_value": null,
+      "current_value": 379,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[4].R5",
+      "previous_value": null,
+      "current_value": 547,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[4].R6",
+      "previous_value": null,
+      "current_value": 241,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[5].threshold",
+      "previous_value": null,
+      "current_value": 0.45,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[5].R1",
+      "previous_value": null,
+      "current_value": 352,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[5].R2",
+      "previous_value": null,
+      "current_value": 513,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[5].R3",
+      "previous_value": null,
+      "current_value": 218,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[5].R4",
+      "previous_value": null,
+      "current_value": 349,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[5].R5",
+      "previous_value": null,
+      "current_value": 513,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[5].R6",
+      "previous_value": null,
+      "current_value": 218,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[6].threshold",
+      "previous_value": null,
+      "current_value": 0.5,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[6].R1",
+      "previous_value": null,
+      "current_value": 325,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[6].R2",
+      "previous_value": null,
+      "current_value": 483,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[6].R3",
+      "previous_value": null,
+      "current_value": 198,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[6].R4",
+      "previous_value": null,
+      "current_value": 322,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[6].R5",
+      "previous_value": null,
+      "current_value": 483,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[6].R6",
+      "previous_value": null,
+      "current_value": 198,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[7].threshold",
+      "previous_value": null,
+      "current_value": 0.55,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[7].R1",
+      "previous_value": null,
+      "current_value": 289,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[7].R2",
+      "previous_value": null,
+      "current_value": 444,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[7].R3",
+      "previous_value": null,
+      "current_value": 173,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[7].R4",
+      "previous_value": null,
+      "current_value": 285,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[7].R5",
+      "previous_value": null,
+      "current_value": 444,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[7].R6",
+      "previous_value": null,
+      "current_value": 173,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[8].threshold",
+      "previous_value": null,
+      "current_value": 0.6,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[8].R1",
+      "previous_value": null,
+      "current_value": 265,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[8].R2",
+      "previous_value": null,
+      "current_value": 416,
+      "previous_document_occurrences_of_value": 4,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[8].R3",
+      "previous_value": null,
+      "current_value": 160,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[8].R4",
+      "previous_value": null,
+      "current_value": 262,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[8].R5",
+      "previous_value": null,
+      "current_value": 416,
+      "previous_document_occurrences_of_value": 4,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[8].R6",
+      "previous_value": null,
+      "current_value": 160,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[9].threshold",
+      "previous_value": null,
+      "current_value": 0.65,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[9].R1",
+      "previous_value": null,
+      "current_value": 244,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[9].R2",
+      "previous_value": null,
+      "current_value": 386,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[9].R3",
+      "previous_value": null,
+      "current_value": 146,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[9].R4",
+      "previous_value": null,
+      "current_value": 241,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[9].R5",
+      "previous_value": null,
+      "current_value": 386,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[9].R6",
+      "previous_value": null,
+      "current_value": 146,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[10].threshold",
+      "previous_value": null,
+      "current_value": 0.7,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[10].R1",
+      "previous_value": null,
+      "current_value": 225,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[10].R2",
+      "previous_value": null,
+      "current_value": 356,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[10].R3",
+      "previous_value": null,
+      "current_value": 134,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[10].R4",
+      "previous_value": null,
+      "current_value": 223,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[10].R5",
+      "previous_value": null,
+      "current_value": 356,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[10].R6",
+      "previous_value": null,
+      "current_value": 134,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[11].threshold",
+      "previous_value": null,
+      "current_value": 0.75,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[11].R1",
+      "previous_value": null,
+      "current_value": 208,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[11].R2",
+      "previous_value": null,
+      "current_value": 334,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[11].R3",
+      "previous_value": null,
+      "current_value": 123,
+      "previous_document_occurrences_of_value": 4,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[11].R4",
+      "previous_value": null,
+      "current_value": 206,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[11].R5",
+      "previous_value": null,
+      "current_value": 334,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[11].R6",
+      "previous_value": null,
+      "current_value": 123,
+      "previous_document_occurrences_of_value": 4,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[12].threshold",
+      "previous_value": null,
+      "current_value": 0.8,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[12].R1",
+      "previous_value": null,
+      "current_value": 182,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[12].R2",
+      "previous_value": null,
+      "current_value": 304,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[12].R3",
+      "previous_value": null,
+      "current_value": 105,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[12].R4",
+      "previous_value": null,
+      "current_value": 180,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[12].R5",
+      "previous_value": null,
+      "current_value": 304,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[12].R6",
+      "previous_value": null,
+      "current_value": 105,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[13].threshold",
+      "previous_value": null,
+      "current_value": 0.85,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[13].R1",
+      "previous_value": null,
+      "current_value": 158,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[13].R2",
+      "previous_value": null,
+      "current_value": 271,
+      "previous_document_occurrences_of_value": 4,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[13].R3",
+      "previous_value": null,
+      "current_value": 92,
+      "previous_document_occurrences_of_value": 10,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[13].R4",
+      "previous_value": null,
+      "current_value": 157,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[13].R5",
+      "previous_value": null,
+      "current_value": 271,
+      "previous_document_occurrences_of_value": 4,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[13].R6",
+      "previous_value": null,
+      "current_value": 92,
+      "previous_document_occurrences_of_value": 10,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[14].threshold",
+      "previous_value": null,
+      "current_value": 0.9,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[14].R1",
+      "previous_value": null,
+      "current_value": 126,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[14].R2",
+      "previous_value": null,
+      "current_value": 226,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[14].R3",
+      "previous_value": null,
+      "current_value": 75,
+      "previous_document_occurrences_of_value": 10,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[14].R4",
+      "previous_value": null,
+      "current_value": 126,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[14].R5",
+      "previous_value": null,
+      "current_value": 226,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_master_sweep[14].R6",
+      "previous_value": null,
+      "current_value": 75,
+      "previous_document_occurrences_of_value": 10,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[0].coefficient",
+      "previous_value": null,
+      "current_value": -4.9454269501554835,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[0].p_value",
+      "previous_value": null,
+      "current_value": 5.373664031255882e-09,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[0].standard_error",
+      "previous_value": null,
+      "current_value": 0.8475210302737965,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[1].coefficient",
+      "previous_value": null,
+      "current_value": 1.3972224970572096,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[1].p_value",
+      "previous_value": null,
+      "current_value": 0.5369899709848511,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[1].standard_error",
+      "previous_value": null,
+      "current_value": 2.263180876625573,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[2].coefficient",
+      "previous_value": null,
+      "current_value": 6.678517110260991,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[2].p_value",
+      "previous_value": null,
+      "current_value": 0.01893386691578874,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[2].standard_error",
+      "previous_value": null,
+      "current_value": 2.8457603419892465,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[3].coefficient",
+      "previous_value": null,
+      "current_value": 1.2757317960682526,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[3].p_value",
+      "previous_value": null,
+      "current_value": 0.5413168782540898,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[3].standard_error",
+      "previous_value": null,
+      "current_value": 2.0885463596497513,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[4].coefficient",
+      "previous_value": null,
+      "current_value": -1.7643559681069068,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[4].p_value",
+      "previous_value": null,
+      "current_value": 0.08678223507368539,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[4].standard_error",
+      "previous_value": null,
+      "current_value": 1.030207895196279,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[5].coefficient",
+      "previous_value": null,
+      "current_value": -0.9034032043541605,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[5].p_value",
+      "previous_value": null,
+      "current_value": 0.012425513577067721,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[5].standard_error",
+      "previous_value": null,
+      "current_value": 0.361386771206988,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[6].coefficient",
+      "previous_value": null,
+      "current_value": 1.7707088697125744,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[6].p_value",
+      "previous_value": null,
+      "current_value": 6.084857432115978e-05,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[6].standard_error",
+      "previous_value": null,
+      "current_value": 0.44162882939373177,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[7].coefficient",
+      "previous_value": null,
+      "current_value": -0.3761409055690257,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[7].p_value",
+      "previous_value": null,
+      "current_value": 0.25880396950093254,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[7].standard_error",
+      "previous_value": null,
+      "current_value": 0.33309723616926257,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[8].coefficient",
+      "previous_value": null,
+      "current_value": -1.405461370372035,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[8].p_value",
+      "previous_value": null,
+      "current_value": 0.42649466721999674,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[8].standard_error",
+      "previous_value": null,
+      "current_value": 1.767421729471751,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[9].coefficient",
+      "previous_value": null,
+      "current_value": -4.462922635631262,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[10].coefficient",
+      "previous_value": null,
+      "current_value": 0.1539627649064015,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[11].coefficient",
+      "previous_value": null,
+      "current_value": 0.946024964571673,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[12].coefficient",
+      "previous_value": null,
+      "current_value": 0.8935439855340541,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[13].coefficient",
+      "previous_value": null,
+      "current_value": 0.5420134385846634,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[14].coefficient",
+      "previous_value": null,
+      "current_value": -0.2536544692821913,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[15].coefficient",
+      "previous_value": null,
+      "current_value": 0.43262120056899,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[16].coefficient",
+      "previous_value": null,
+      "current_value": 4.781521617656913,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[17].coefficient",
+      "previous_value": null,
+      "current_value": 0.0020708201051473033,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_vrs_coefficients[18].coefficient",
+      "previous_value": null,
+      "current_value": 0.0959042148338982,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[0].fold_spread",
+      "previous_value": null,
+      "current_value": 2.5857988165680474,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[0].max_confirmed",
+      "previous_value": null,
+      "current_value": 437,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[0].median_range",
+      "previous_value": null,
+      "current_value": 0.34229999999999994,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[0].min_confirmed",
+      "previous_value": null,
+      "current_value": 169,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[0].multi_variant_fraction",
+      "previous_value": null,
+      "current_value": 0.5489833641404805,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[0].r2_vs_r3_jaccard",
+      "previous_value": null,
+      "current_value": 0.386728,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[0].scored_genes",
+      "previous_value": null,
+      "current_value": 1082,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[0].straddle_count",
+      "previous_value": null,
+      "current_value": 268,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[1].fold_spread",
+      "previous_value": null,
+      "current_value": 18.645569620253166,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[1].max_confirmed",
+      "previous_value": null,
+      "current_value": 13257,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[1].median_range",
+      "previous_value": null,
+      "current_value": 0.8422000000000001,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[1].min_confirmed",
+      "previous_value": null,
+      "current_value": 711,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[1].multi_variant_fraction",
+      "previous_value": null,
+      "current_value": 0.946082353665292,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[1].r2_vs_r3_jaccard",
+      "previous_value": null,
+      "current_value": 0.053632,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[1].scored_genes",
+      "previous_value": null,
+      "current_value": 16247,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[1].straddle_count",
+      "previous_value": null,
+      "current_value": 12546,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[2].fold_spread",
+      "previous_value": null,
+      "current_value": 8.827643630308076,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[2].max_confirmed",
+      "previous_value": null,
+      "current_value": 10602,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[2].median_range",
+      "previous_value": null,
+      "current_value": 0.7579,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[2].min_confirmed",
+      "previous_value": null,
+      "current_value": 1201,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[2].multi_variant_fraction",
+      "previous_value": null,
+      "current_value": 0.8557635077045169,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[2].r2_vs_r3_jaccard",
+      "previous_value": null,
+      "current_value": 0.113281,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[2].scored_genes",
+      "previous_value": null,
+      "current_value": 15121,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_cross_disease[2].straddle_count",
+      "previous_value": null,
+      "current_value": 9401,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[0].effective_set_size",
+      "previous_value": null,
+      "current_value": 250,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[0].holm_p_vs_common_null",
+      "previous_value": null,
+      "current_value": 2.836218404025037e-14,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[0].mean",
+      "previous_value": null,
+      "current_value": 0.6783839321230102,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[0].median",
+      "previous_value": null,
+      "current_value": 0.6748415193888391,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[0].n",
+      "previous_value": null,
+      "current_value": 120,
+      "previous_document_occurrences_of_value": 7,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[0].percentile_against_common_null",
+      "previous_value": null,
+      "current_value": 79.0,
+      "previous_document_occurrences_of_value": 5,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[0].q1",
+      "previous_value": null,
+      "current_value": 0.649278989454829,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[0].q3",
+      "previous_value": null,
+      "current_value": 0.7127520333886218,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[0].sd",
+      "previous_value": null,
+      "current_value": 0.04134122411233681,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[1].effective_set_size",
+      "previous_value": null,
+      "current_value": 395,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[1].holm_p_vs_common_null",
+      "previous_value": null,
+      "current_value": 1.585531313097186e-05,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[1].mean",
+      "previous_value": null,
+      "current_value": 0.6634100652050502,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[1].median",
+      "previous_value": null,
+      "current_value": 0.6656120917502781,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[1].n",
+      "previous_value": null,
+      "current_value": 120,
+      "previous_document_occurrences_of_value": 7,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[1].percentile_against_common_null",
+      "previous_value": null,
+      "current_value": 70.0,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[1].q1",
+      "previous_value": null,
+      "current_value": 0.6324279866868487,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[1].q3",
+      "previous_value": null,
+      "current_value": 0.6967815055607667,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[1].sd",
+      "previous_value": null,
+      "current_value": 0.046884533694511316,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[2].effective_set_size",
+      "previous_value": null,
+      "current_value": 152,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[2].holm_p_vs_common_null",
+      "previous_value": null,
+      "current_value": 3.7527100033170325e-15,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[2].mean",
+      "previous_value": null,
+      "current_value": 0.6745443777204966,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[2].median",
+      "previous_value": null,
+      "current_value": 0.6815477546553528,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[2].n",
+      "previous_value": null,
+      "current_value": 120,
+      "previous_document_occurrences_of_value": 7,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[2].percentile_against_common_null",
+      "previous_value": null,
+      "current_value": 77.5,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[2].q1",
+      "previous_value": null,
+      "current_value": 0.6623152854144855,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[2].q3",
+      "previous_value": null,
+      "current_value": 0.6955573818033366,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[2].sd",
+      "previous_value": null,
+      "current_value": 0.031133779470431822,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[3].effective_set_size",
+      "previous_value": null,
+      "current_value": 246,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[3].holm_p_vs_common_null",
+      "previous_value": null,
+      "current_value": 5.743300180392359e-06,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[3].mean",
+      "previous_value": null,
+      "current_value": 0.6657464335765462,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[3].median",
+      "previous_value": null,
+      "current_value": 0.6658371660641857,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[3].n",
+      "previous_value": null,
+      "current_value": 120,
+      "previous_document_occurrences_of_value": 7,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[3].percentile_against_common_null",
+      "previous_value": null,
+      "current_value": 71.5,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[3].q1",
+      "previous_value": null,
+      "current_value": 0.6271727554503997,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[3].q3",
+      "previous_value": null,
+      "current_value": 0.70438481539345,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[3].sd",
+      "previous_value": null,
+      "current_value": 0.04803231466166278,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[4].effective_set_size",
+      "previous_value": null,
+      "current_value": 395,
+      "previous_document_occurrences_of_value": 3,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[4].holm_p_vs_common_null",
+      "previous_value": null,
+      "current_value": 2.7616652486643622e-11,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[4].mean",
+      "previous_value": null,
+      "current_value": 0.6728703317627879,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[4].median",
+      "previous_value": null,
+      "current_value": 0.6748461433048678,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[4].n",
+      "previous_value": null,
+      "current_value": 120,
+      "previous_document_occurrences_of_value": 7,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[4].percentile_against_common_null",
+      "previous_value": null,
+      "current_value": 76.0,
+      "previous_document_occurrences_of_value": 9,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[4].q1",
+      "previous_value": null,
+      "current_value": 0.6468855614353276,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[4].q3",
+      "previous_value": null,
+      "current_value": 0.7064470347702977,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[4].sd",
+      "previous_value": null,
+      "current_value": 0.04315831596105379,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[5].effective_set_size",
+      "previous_value": null,
+      "current_value": 152,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[5].holm_p_vs_common_null",
+      "previous_value": null,
+      "current_value": 3.618325942235743e-13,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[5].mean",
+      "previous_value": null,
+      "current_value": 0.6730294188957554,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[5].median",
+      "previous_value": null,
+      "current_value": 0.6801888120640899,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[5].n",
+      "previous_value": null,
+      "current_value": 120,
+      "previous_document_occurrences_of_value": 7,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[5].percentile_against_common_null",
+      "previous_value": null,
+      "current_value": 76.5,
+      "previous_document_occurrences_of_value": 1,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[5].q1",
+      "previous_value": null,
+      "current_value": 0.6503904307683556,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[5].q3",
+      "previous_value": null,
+      "current_value": 0.6957245946886043,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[5].sd",
+      "previous_value": null,
+      "current_value": 0.03216389365025806,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[6].mean",
+      "previous_value": null,
+      "current_value": 0.6402140025478724,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[6].median",
+      "previous_value": null,
+      "current_value": 0.6411658976960819,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[6].n",
+      "previous_value": null,
+      "current_value": 120,
+      "previous_document_occurrences_of_value": 7,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[6].q1",
+      "previous_value": null,
+      "current_value": 0.6100967503232344,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[6].q3",
+      "previous_value": null,
+      "current_value": 0.6693585062891492,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_size_controlled[6].sd",
+      "previous_value": null,
+      "current_value": 0.04440921447198292,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[0].AC",
+      "previous_value": null,
+      "current_value": 0.8721804511278195,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[0].MES",
+      "previous_value": null,
+      "current_value": 0.7529812606473595,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[0].NPC",
+      "previous_value": null,
+      "current_value": 0.6482758620689655,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[0].OPC",
+      "previous_value": null,
+      "current_value": 0.34285714285714286,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[0].ci_2_5",
+      "previous_value": null,
+      "current_value": 0.6072714247015086,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[0].ci_97_5",
+      "previous_value": null,
+      "current_value": 0.6970741983518537,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[0].macro_f1",
+      "previous_value": null,
+      "current_value": 0.6540736791753219,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[0].top10_overlap_with_scgpt",
+      "previous_value": null,
+      "current_value": 1.0,
+      "previous_document_occurrences_of_value": 84,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[1].AC",
+      "previous_value": null,
+      "current_value": 0.7125645438898451,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[1].MES",
+      "previous_value": null,
+      "current_value": 0.6967741935483871,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[1].NPC",
+      "previous_value": null,
+      "current_value": 0.5833333333333334,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[1].OPC",
+      "previous_value": null,
+      "current_value": 0.6464339908952959,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[1].ci_2_5",
+      "previous_value": null,
+      "current_value": 0.5518279979963505,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[1].ci_97_5",
+      "previous_value": null,
+      "current_value": 0.7063000310899339,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[1].macro_f1",
+      "previous_value": null,
+      "current_value": 0.6597765154167154,
+      "previous_document_occurrences_of_value": 0,
+      "change_type": "new_PI_revision_table_value"
+    },
+    {
+      "path": "tab_backbone[1].top10_overlap_with_scgpt",
+      "previous_value": null,
+      "current_value": 0.25,
+      "previous_document_occurrences_of_value": 2,
+      "change_type": "new_PI_revision_table_value"
+    }
+  ],
+  "line_diff_source": "reports/cpu-run/audit/ALL_RESULTS.diff",
+  "line_diff_count": 66
+}

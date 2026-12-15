@@ -1,0 +1,530 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-19T01:56:31Z"
+  },
+  "tab_master_sweep": [
+    {
+      "threshold": 0.2,
+      "R1": 557,
+      "R2": 740,
+      "R3": 392,
+      "R4": 553,
+      "R5": 740,
+      "R6": 392
+    },
+    {
+      "threshold": 0.25,
+      "R1": 492,
+      "R2": 679,
+      "R3": 330,
+      "R4": 489,
+      "R5": 679,
+      "R6": 330
+    },
+    {
+      "threshold": 0.3,
+      "R1": 451,
+      "R2": 627,
+      "R3": 296,
+      "R4": 447,
+      "R5": 627,
+      "R6": 296
+    },
+    {
+      "threshold": 0.35,
+      "R1": 418,
+      "R2": 587,
+      "R3": 271,
+      "R4": 414,
+      "R5": 587,
+      "R6": 271
+    },
+    {
+      "threshold": 0.4,
+      "R1": 382,
+      "R2": 547,
+      "R3": 241,
+      "R4": 379,
+      "R5": 547,
+      "R6": 241
+    },
+    {
+      "threshold": 0.45,
+      "R1": 352,
+      "R2": 513,
+      "R3": 218,
+      "R4": 349,
+      "R5": 513,
+      "R6": 218
+    },
+    {
+      "threshold": 0.5,
+      "R1": 325,
+      "R2": 483,
+      "R3": 198,
+      "R4": 322,
+      "R5": 483,
+      "R6": 198
+    },
+    {
+      "threshold": 0.55,
+      "R1": 289,
+      "R2": 444,
+      "R3": 173,
+      "R4": 285,
+      "R5": 444,
+      "R6": 173
+    },
+    {
+      "threshold": 0.6,
+      "R1": 265,
+      "R2": 416,
+      "R3": 160,
+      "R4": 262,
+      "R5": 416,
+      "R6": 160
+    },
+    {
+      "threshold": 0.65,
+      "R1": 244,
+      "R2": 386,
+      "R3": 146,
+      "R4": 241,
+      "R5": 386,
+      "R6": 146
+    },
+    {
+      "threshold": 0.7,
+      "R1": 225,
+      "R2": 356,
+      "R3": 134,
+      "R4": 223,
+      "R5": 356,
+      "R6": 134
+    },
+    {
+      "threshold": 0.75,
+      "R1": 208,
+      "R2": 334,
+      "R3": 123,
+      "R4": 206,
+      "R5": 334,
+      "R6": 123
+    },
+    {
+      "threshold": 0.8,
+      "R1": 182,
+      "R2": 304,
+      "R3": 105,
+      "R4": 180,
+      "R5": 304,
+      "R6": 105
+    },
+    {
+      "threshold": 0.85,
+      "R1": 158,
+      "R2": 271,
+      "R3": 92,
+      "R4": 157,
+      "R5": 271,
+      "R6": 92
+    },
+    {
+      "threshold": 0.9,
+      "R1": 126,
+      "R2": 226,
+      "R3": 75,
+      "R4": 126,
+      "R5": 226,
+      "R6": 75
+    }
+  ],
+  "tab_vrs_coefficients": [
+    {
+      "coefficient": -8.044329216096793,
+      "feature": "intercept",
+      "model": "full",
+      "p_value": 0.9547445100644305,
+      "standard_error": 141.75081551089735
+    },
+    {
+      "coefficient": 0.004268561050467697,
+      "feature": "n_variants",
+      "model": "full",
+      "p_value": 0.9999950366565563,
+      "standard_error": 686.1944972378923
+    },
+    {
+      "coefficient": 1.0384247731673812,
+      "feature": "score_range",
+      "model": "full",
+      "p_value": 0.9991626949448545,
+      "standard_error": 989.5353394812497
+    },
+    {
+      "coefficient": 0.7696124073743728,
+      "feature": "score_sd",
+      "model": "full",
+      "p_value": 0.9992183527376803,
+      "standard_error": 785.59957800336
+    },
+    {
+      "coefficient": 0.33455142969691204,
+      "feature": "score_iqr",
+      "model": "full",
+      "p_value": 0.999486076681713,
+      "standard_error": 519.4031727965372
+    },
+    {
+      "coefficient": 0.03320668129238264,
+      "feature": "median_distance_to_threshold",
+      "model": "full",
+      "p_value": 0.9997865378585202,
+      "standard_error": 124.12082919694154
+    },
+    {
+      "coefficient": 0.35704448256040566,
+      "feature": "fraction_above_threshold",
+      "model": "full",
+      "p_value": 0.9975617952142324,
+      "standard_error": 116.83999573857393
+    },
+    {
+      "coefficient": 12.616167441014058,
+      "feature": "straddles_threshold",
+      "model": "full",
+      "p_value": 0.9355785190405541,
+      "standard_error": 156.08605987391738
+    },
+    {
+      "coefficient": -0.028375481278221103,
+      "feature": "cds_length",
+      "model": "full",
+      "p_value": 0.9998511054586888,
+      "standard_error": 152.05633521867415
+    },
+    {
+      "coefficient": 0.11083512116874929,
+      "feature": "mutation_count",
+      "model": "full",
+      "p_value": 0.999870138924951,
+      "standard_error": 680.9864430233603
+    },
+    {
+      "coefficient": -4.90868052603578,
+      "feature": "intercept",
+      "model": "no_straddle",
+      "p_value": 5.224072280596797e-09,
+      "standard_error": 0.8405458089195971
+    },
+    {
+      "coefficient": 0.9853756945073316,
+      "feature": "n_variants",
+      "model": "no_straddle",
+      "p_value": 0.6636986427532744,
+      "standard_error": 2.2662090982177547
+    },
+    {
+      "coefficient": 7.095228747648956,
+      "feature": "score_range",
+      "model": "no_straddle",
+      "p_value": 0.01358882932484323,
+      "standard_error": 2.8749452495962213
+    },
+    {
+      "coefficient": 0.9261066493280652,
+      "feature": "score_sd",
+      "model": "no_straddle",
+      "p_value": 0.657631880336506,
+      "standard_error": 2.089661231017928
+    },
+    {
+      "coefficient": -1.7805330091559615,
+      "feature": "score_iqr",
+      "model": "no_straddle",
+      "p_value": 0.08442454988289254,
+      "standard_error": 1.0318512570006373
+    },
+    {
+      "coefficient": -0.9086342368974106,
+      "feature": "median_distance_to_threshold",
+      "model": "no_straddle",
+      "p_value": 0.012231753943303336,
+      "standard_error": 0.3626722351285451
+    },
+    {
+      "coefficient": 1.7679062645587513,
+      "feature": "fraction_above_threshold",
+      "model": "no_straddle",
+      "p_value": 6.144447907823036e-05,
+      "standard_error": 0.4411831353748856
+    },
+    {
+      "coefficient": -0.36776040322355363,
+      "feature": "cds_length",
+      "model": "no_straddle",
+      "p_value": 0.26705620996135393,
+      "standard_error": 0.3313552896476755
+    },
+    {
+      "coefficient": -1.098514571572975,
+      "feature": "mutation_count",
+      "model": "no_straddle",
+      "p_value": 0.5411024650748183,
+      "standard_error": 1.797464618841845
+    }
+  ],
+  "tab_cross_disease": [
+    {
+      "disease": "GBM",
+      "fold_spread": 2.5857988165680474,
+      "max_confirmed": 437,
+      "median_range": 0.34229999999999994,
+      "min_confirmed": 169,
+      "multi_variant_fraction": 0.5489833641404805,
+      "r2_vs_r3_jaccard": 0.386728,
+      "scored_genes": 1082,
+      "straddle_count": 268
+    },
+    {
+      "disease": "SKCM",
+      "fold_spread": 18.645569620253166,
+      "max_confirmed": 13257,
+      "median_range": 0.8422000000000001,
+      "min_confirmed": 711,
+      "multi_variant_fraction": 0.946082353665292,
+      "r2_vs_r3_jaccard": 0.053632,
+      "scored_genes": 16247,
+      "straddle_count": 12546
+    },
+    {
+      "disease": "LUAD",
+      "fold_spread": 8.827643630308076,
+      "max_confirmed": 10602,
+      "median_range": 0.7579,
+      "min_confirmed": 1201,
+      "multi_variant_fraction": 0.8557635077045169,
+      "r2_vs_r3_jaccard": 0.113281,
+      "scored_genes": 15121,
+      "straddle_count": 9401
+    }
+  ],
+  "tab_size_controlled": [
+    {
+      "holm_p_vs_common_null": 8.742321901785734e-18,
+      "mean": 0.7079550554191334,
+      "median": 0.7084504963083307,
+      "n": 152,
+      "percentile_against_common_null": 80.0,
+      "q1": 0.6828983792182797,
+      "q3": 0.7385358284497903,
+      "rule": "R1_most_recurrent",
+      "sd": 0.034804259646335614
+    },
+    {
+      "holm_p_vs_common_null": 2.474951112101534e-07,
+      "mean": 0.6928577079009233,
+      "median": 0.6938640915763744,
+      "n": 152,
+      "percentile_against_common_null": 68.5,
+      "q1": 0.670701056435712,
+      "q3": 0.7177128449420239,
+      "rule": "R2_highest_pathogenicity",
+      "sd": 0.03601733092592916
+    },
+    {
+      "holm_p_vs_common_null": 5.619470824585675e-23,
+      "mean": 0.7017730947912252,
+      "median": 0.7017730947912253,
+      "n": 152,
+      "percentile_against_common_null": 77.5,
+      "q1": 0.7017730947912253,
+      "q3": 0.7017730947912253,
+      "rule": "R3_lowest_pathogenicity",
+      "sd": 1.1130090340862554e-16
+    },
+    {
+      "holm_p_vs_common_null": 1.8095909577930848e-07,
+      "mean": 0.6936413301398613,
+      "median": 0.6940467184196771,
+      "n": 152,
+      "percentile_against_common_null": 69.5,
+      "q1": 0.6639277806904469,
+      "q3": 0.725723994461933,
+      "rule": "R4_lowest_integer_position",
+      "sd": 0.04052296568522637
+    },
+    {
+      "holm_p_vs_common_null": 3.459900835768851e-05,
+      "mean": 0.6873809717458604,
+      "median": 0.6922835646124663,
+      "n": 152,
+      "percentile_against_common_null": 64.0,
+      "q1": 0.6658618964260812,
+      "q3": 0.7120681585892528,
+      "rule": "R5_any_variant_passes",
+      "sd": 0.035984369964742136
+    },
+    {
+      "holm_p_vs_common_null": 5.619470824585675e-23,
+      "mean": 0.7017730947912252,
+      "median": 0.7017730947912253,
+      "n": 152,
+      "percentile_against_common_null": 77.5,
+      "q1": 0.7017730947912253,
+      "q3": 0.7017730947912253,
+      "rule": "R6_all_variants_pass",
+      "sd": 1.1130090340862554e-16
+    },
+    {
+      "mean": 0.6682680470596847,
+      "median": 0.6686865613566753,
+      "n": 152,
+      "q1": 0.6418421482074677,
+      "q3": 0.6990674017814318,
+      "rule": "common_null",
+      "sd": 0.04328133001647538
+    }
+  ],
+  "tab_backbone": [
+    {
+      "backbone": "scGPT",
+      "ci_2_5": 0.41221174782062203,
+      "ci_97_5": 0.5318794716639833,
+      "macro_f1": 0.4764344514270859,
+      "per_state_f1": {
+        "AC": 0.72,
+        "MES": 0.5714285714285714,
+        "NPC": 0.5244215938303342,
+        "OPC": 0.0898876404494382
+      },
+      "top10_overlap_with_scgpt": 1.0
+    },
+    {
+      "backbone": "Geneformer-V1-10M",
+      "ci_2_5": 0.36549018264840116,
+      "ci_97_5": 0.5292562716288574,
+      "macro_f1": 0.4651856616003271,
+      "per_state_f1": {
+        "AC": 0.4504854368932039,
+        "MES": 0.43100189035916825,
+        "NPC": 0.5292553191489361,
+        "OPC": 0.45
+      },
+      "top10_overlap_with_scgpt": 0.375
+    },
+    {
+      "backbone": "CellFM-80M",
+      "ci_2_5": null,
+      "ci_97_5": null,
+      "macro_f1": null,
+      "per_state_f1": null,
+      "status": "not_attempted_environment",
+      "top10_overlap_with_scgpt": null
+    }
+  ],
+  "tab_all_figures_index": [
+    {
+      "figure": "fig_sweep_heatmap.pdf",
+      "section": "Results",
+      "claim": "Threshold \u00d7 rule dependence",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_sweep_spread.pdf",
+      "section": "Results",
+      "claim": "Confirmed-count spread across thresholds",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_sweep_jaccard.pdf",
+      "section": "Results",
+      "claim": "Rule-set overlap",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_vrs_roc.pdf",
+      "section": "Results",
+      "claim": "Held-out VRS discrimination",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_vrs_calibration.pdf",
+      "section": "Results",
+      "claim": "VRS calibration",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_vrs_features.pdf",
+      "section": "Results",
+      "claim": "VRS coefficient magnitude",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_cross_disease_spread.pdf",
+      "section": "Results",
+      "claim": "Cross-disease fold spread",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_cross_disease_ecdf.pdf",
+      "section": "Results",
+      "claim": "Within-gene score-range ordering",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_cross_disease_jaccard.pdf",
+      "section": "Results",
+      "claim": "Cross-disease set overlap",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_size_controlled.pdf",
+      "section": "Results",
+      "claim": "Constant-size rule performance",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_size_controlled_ecdf.pdf",
+      "section": "Results",
+      "claim": "Constant-size distribution ordering",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_backbone_macrof1.pdf",
+      "section": "Results",
+      "claim": "Backbone classification",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_backbone_overlap.pdf",
+      "section": "Results",
+      "claim": "Backbone nomination overlap",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_m_sweep_design.pdf",
+      "section": "Methods",
+      "claim": "Sweep methodology",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_m_vrs_pipeline.pdf",
+      "section": "Methods",
+      "claim": "VRS methodology",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_m_cross_disease.pdf",
+      "section": "Methods",
+      "claim": "Cross-disease methodology",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_m_size_control.pdf",
+      "section": "Methods",
+      "claim": "Size-control methodology",
+      "exists": "yes"
+    }
+  ]
+}

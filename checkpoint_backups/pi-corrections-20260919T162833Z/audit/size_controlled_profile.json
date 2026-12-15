@@ -1,0 +1,23 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-18T15:55:06Z",
+    "git_sha": "001cd24256f4e472230c54b9e236f42b795d9819",
+    "sources": [
+      "reports/cpu-run/runtime_week3.yaml",
+      "splits/patient_splits.json"
+    ]
+  },
+  "n": 152,
+  "panel_hash": "3a4f930bf995d54ad103075a65dd39ac3565871724fd1a11f061bb1d58311861",
+  "wall_seconds_including_one_time_model_load": 22.556971832877025,
+  "scoring_result": {
+    "macro_f1": 0.753689137167417,
+    "balanced_accuracy": 0.7611404391555878,
+    "n_panel_genes": 152,
+    "n_input_genes": 152,
+    "seed": 1729,
+    "wall_seconds": 19.72
+  },
+  "unique_panels_total": 1001,
+  "estimated_scoring_seconds_from_inference_only": 19.72
+}

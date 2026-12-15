@@ -1,0 +1,14 @@
+{
+  "job_name": "thermompnn_candidate_stability",
+  "purpose": "Compute structure-based ThermoMPNN-D delta-delta-G estimates for the project candidate-aligned missense variants.",
+  "budget_cap_usd": 8,
+  "input_source": "data/external/protein_evidence.production.csv",
+  "input_rows": 86,
+  "fields_transmitted": ["gene", "protein_accession", "variant_id"],
+  "excluded": ["raw MAF files", "clinical files", "patient identifiers", "credentials", "browser data"],
+  "public_dependencies": [
+    "https://github.com/Kuhlman-Lab/ThermoMPNN-D",
+    "https://alphafold.ebi.ac.uk/files/AF-{accession}-F1-model_v6.pdb"
+  ],
+  "output_interpretation": "Predicted folding stability (computed delta-delta-G); not a measured biochemical delta-delta-G and not a causal validation."
+}

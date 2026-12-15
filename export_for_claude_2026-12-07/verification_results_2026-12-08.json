@@ -1,0 +1,138 @@
+{
+  "checks": [
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-11-11/expression_matched_classification_2026-11-11.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-11-11/gene_expression_covariates_2026-11-11.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-11-11/number_alignment_2026-11-11.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-11-11/reproduction_gate_2026-11-11.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-11-11/second_validator_2026-11-11.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-11-11/threshold_free_instability_2026-11-11.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-12-07/reproduction_gate_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-12-07/reproduction_gate_drivers_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-12-07/biological_consequences_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-12-07/care_matched_linkage_corrected_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-12-07/depmap_dependency_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-12-07/depmap_dependency_rerun_prespecified_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-12-07/depmap_dependency_rerun_gbm_idhwt_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-12-07/depmap_dependency_rerun_diffuse_glioma_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_sha256_unchanged:reports/mentor_revision_2026-12-07/rule_scoreboard_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "registry_entries_match_sources",
+      "passed": true,
+      "detail": {
+        "entries": 21864,
+        "failed": 0,
+        "first_failures": []
+      }
+    },
+    {
+      "name": "R2only_equals_R2_minus_core",
+      "passed": true,
+      "detail": 268
+    },
+    {
+      "name": "A1_GBM_Bailey_drivers",
+      "passed": true,
+      "detail": {
+        "in_R1": {
+          "EGFR": 1,
+          "IDH1": 1,
+          "PDGFRA": 1,
+          "TP53": 1
+        },
+        "in_R2": {
+          "EGFR": 1,
+          "IDH1": 1,
+          "PDGFRA": 1,
+          "TP53": 1
+        },
+        "in_core": {
+          "EGFR": 0,
+          "IDH1": 1,
+          "PDGFRA": 0,
+          "TP53": 0
+        },
+        "in_R4": {
+          "EGFR": 0,
+          "IDH1": 1,
+          "PDGFRA": 0,
+          "TP53": 1
+        }
+      }
+    },
+    {
+      "name": "A1_summary_consistent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CARE_TP53_Neuron_p_recomputed",
+      "passed": true,
+      "detail": {
+        "recomputed": 0.00023236566271462518,
+        "stored": 0.0002323656627146
+      }
+    }
+  ],
+  "pass_count": 20,
+  "fail_count": 0
+}

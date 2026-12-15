@@ -1,0 +1,27 @@
+{
+  "question": "does the 3d baseline rule R1 reproduce the pipeline's confirmed set?",
+  "answer": "yes, exactly, after fixing a defect the reconciliation exposed",
+  "before_fix": {
+    "pipeline": 298,
+    "direct_R1": 282,
+    "agreement": 254,
+    "pipeline_only": 44,
+    "direct_only": 28
+  },
+  "defect_found": {
+    "where": "the inline v2 protein-evidence build in this session",
+    "what": "Protein_position was used as a STRING in the tie-break, so '143' sorted before '63'",
+    "worked_example": "ASNS has three singleton variants; string order picks p.R143I, numeric order picks p.R63Q",
+    "scope": "confined to the v2 build. scripts/build_protein_evidence.py casts int(position) and was always correct, so the earlier 32-gene and 180-gene evidence is unaffected.",
+    "my_earlier_claim": "I attributed the gap to 72 genes lacking AlphaMissense files. That was wrong - all 44 pipeline-only genes had scores that cleared the cutoff."
+  },
+  "after_fix": {
+    "pipeline": 282,
+    "direct_R1": 282,
+    "agreement": 282,
+    "pipeline_only": [],
+    "direct_only": [],
+    "exact_reproduction": true
+  },
+  "consequence": "the confirmed count moves 298 -> 282; every v2 number downstream must be recomputed from the corrected outcomes"
+}

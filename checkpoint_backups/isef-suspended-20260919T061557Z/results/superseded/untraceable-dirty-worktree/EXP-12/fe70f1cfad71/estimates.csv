@@ -1,0 +1,3 @@
+estimator,estimand,point,truth,error,sign_error,policy_version
+WM_B3_nolatent_E1,E1,-0.04221975803375244,-0.028200000000000003,-0.014019758033752439,False,soft
+WM_B3_nolatent_E2,E2,-0.05671912431716919,-0.049339999999999995,-0.0073791243171691945,False,soft

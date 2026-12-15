@@ -1,0 +1,3 @@
+estimator,estimand,point,truth,error,sign_error,policy_version
+WM_bet1_no_vicreg_E1,E1,-0.01765263080596924,-0.027120000000000033,0.009467369194030795,False,soft
+WM_bet1_no_vicreg_E2,E2,-0.021324872970581055,-0.048970000000000014,0.02764512702941896,False,soft

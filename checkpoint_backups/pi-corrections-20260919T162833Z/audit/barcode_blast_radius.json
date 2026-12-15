@@ -1,0 +1,207 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-09T13:15:51Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "data/import_20260820/TP53 Dataset(preprocessed)/pilot/tcga_pilot_subsample.h5ad",
+      "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad",
+      "splits/combined_full_cohort_neftel_patient_splits.json",
+      "config/cross_cohort.yaml",
+      "reports/cpu-run/audit/barcode_recovery.json",
+      "reports/cpu-run/audit/join_integrity.json"
+    ]
+  },
+  "root_cause": "tcga_pilot_subsample.h5ad carries synthesized patient barcodes (TCGA-06-0001..0160 contiguous) and synthesized IDH/MGMT annotations (zero NAs where the real records carry 22 and 75). See barcode_recovery.json.",
+  "neftel_h5ad_synthesis_checks": {
+    "verdict": "REAL - passes all four checks",
+    "check_1_identifiers": {
+      "result": "PASS",
+      "detail": "cell barcodes are plate/well format (MGH100-P5-A01, MGH66-P08-H11) matching the SCP393/GSE131928 convention; 27 Sample values are the published patient IDs (MGH66..MGH152, BT749..BT1187). Not contiguous, not sequential."
+    },
+    "check_2_missingness": {
+      "result": "PASS",
+      "detail": "IDH_status and Bulk_subtype are NA for all 6,576 cells - honest missingness. total_counts has 6,576 distinct values. A synthesized file does not leave two annotation columns entirely empty."
+    },
+    "check_3_uns": {
+      "result": "PASS",
+      "detail": "uns carries 'hvg', a real scanpy HVG artifact"
+    },
+    "check_4_generating_script": {
+      "result": "PASS",
+      "detail": "scripts/extract_neftel_analysis_cohort.py writes this file; it is in the repo. By contrast no script writes tcga_pilot_subsample.h5ad."
+    },
+    "caveat_mito_qc_inert": {
+      "finding": "total_counts_mito and pct_counts_mito are 0.0 for every cell",
+      "consequence": "the mitochondrial-percentage threshold in config/qc.yaml had no effect on this file; either MT- genes were removed upstream or none were matched. Not a synthesis signal, but the QC step should not be described as applied."
+    }
+  },
+  "derived_state_provenance": {
+    "question": "what derived derived_state?",
+    "answer": "an exact cell-ID join, not a re-derivation",
+    "evidence": {
+      "obs.state_source": "data/neftel_qc-002.h5ad exact cell-ID join",
+      "obs.state_source_sha256": "6c20130d22de7a46af288daf31a82138c226650222de2077adb2bb349f2795a1",
+      "recorded_per_cell": true
+    },
+    "counts": {
+      "AC": 1929,
+      "MES": 1614,
+      "NPC": 1986,
+      "OPC": 1047
+    },
+    "verdict": "labels are carried through by exact cell ID from an upstream QC'd Neftel file with a recorded hash. They are not model-derived and not proxies."
+  },
+  "ninety_three_internal_patients": {
+    "question": "cross_cohort/results.json reports 93 internal patients; 27 Neftel + 160 TCGA does not reconcile",
+    "answer": "it never included Neftel",
+    "evidence": {
+      "config/cross_cohort.yaml": "tcga_path: .../pilot/tcga_pilot_subsample.h5ad - TCGA only",
+      "results.json internal_test": "stratified held-out TCGA patients"
+    },
+    "verdict": "93 is a stratified subset of the 160 SYNTHETIC TCGA barcodes. Not a barcode-collision artifact, but entirely synthetic all the same."
+  },
+  "leak_assertion": {
+    "question": "is the patient-level leak assertion checking real or synthetic IDs?",
+    "answer": "real, for every scGPT claim",
+    "evidence": "splits/combined_full_cohort_neftel_patient_splits.json holds 15/6/6 real Neftel patient IDs (BT1187, BT771, MGH100, ...); all 27 start with MGH or BT. assert_zero_patient_overlap operates on these.",
+    "verdict": "VALID for the Neftel expression analysis. It would be vacuous for anything keyed on TCGA barcodes, but no scGPT run uses those."
+  },
+  "classification": {
+    "unaffected": [
+      {
+        "artifact": "reports/cpu-run/week3_experiments/** (12 runs)",
+        "why": "Neftel-only: cell_data_path is neftel_analysis_cohort.h5ad, split_file is the real 15/6/6 Neftel split"
+      },
+      {
+        "artifact": "reports/cpu-run/week3_evaluation/**, summary/**",
+        "why": "evaluates those runs on the same real Neftel test patients"
+      },
+      {
+        "artifact": "reports/cpu-run/baselines/** and baselines/eval/**",
+        "why": "pca_logreg and harmony_knn read the Neftel H5AD and the Neftel split"
+      },
+      {
+        "artifact": "reports/cpu-run/audit/shuffled_control_full.json",
+        "why": "expression-side only, Neftel cohort, Neftel split"
+      },
+      {
+        "artifact": "reports/cpu-evidence/external_validator/results.json",
+        "why": "variant-level: ClinVar and MaveDB DMS labels against AlphaMissense scores. Never touches a TCGA patient identifier."
+      },
+      {
+        "artifact": "reports/cpu-run/paper-pipeline/donor_batch_audit/**",
+        "why": "silhouette over Neftel donors and derived_state"
+      },
+      {
+        "artifact": "reports/cpu-run/audit/env_and_speed.json",
+        "why": "hardware measurement"
+      }
+    ],
+    "invalidated": [
+      {
+        "artifact": "reports/cpu-run/paper-pipeline/cross_cohort/results.json",
+        "why": "internal arm is a stratified split of 160 synthetic TCGA barcodes; the IDH endpoint is scored against synthetic IDH labels",
+        "affected_numbers": [
+          "93 internal patients",
+          "all four arm internal/external macro-F1",
+          "all external IDH AUROC (0.2061, 0.2069, 0.4847, 0.4928)",
+          "every internal-to-external drop"
+        ]
+      },
+      {
+        "artifact": "reports/cpu-run/paper-pipeline/cross_cohort/significance.json",
+        "why": "tests the drops above",
+        "affected_numbers": [
+          "+0.0797 advantage",
+          "p_holm 0.294",
+          "CI [-0.0693, +0.2181]",
+          "all three Holm rows"
+        ]
+      },
+      {
+        "artifact": "paper_results.json requirements external_macro_f1, internal_to_external_performance_drop, confirmed_vs_unconfirmed_significance",
+        "why": "all read cross_cohort outputs"
+      }
+    ],
+    "partially_affected": [
+      {
+        "artifact": "reports/cpu-evidence/week3_validator_outcomes.jsonl",
+        "unaffected_fields": [
+          "gene",
+          "outcome for the 49 genes that had a join row",
+          "the AlphaMissense and pLDDT evidence itself"
+        ],
+        "affected_fields": [
+          "the 2,016 'other' abstentions, which record absence of a join row rather than absence of a testable variant"
+        ],
+        "why": "the validator itself is gene-level and sound; its INPUT was filtered by the broken patient join. Verdicts that were rendered are valid; the set of genes reaching a verdict is not."
+      },
+      {
+        "artifact": "reports/cpu-run/paper-pipeline/stage34/**",
+        "affected_fields": [
+          "bucket totals",
+          "confirmable_count_primary"
+        ],
+        "why": "same input filter"
+      },
+      {
+        "artifact": "reports/cpu-run/paper-pipeline/cohort_characteristics/manifest.json",
+        "unaffected_fields": [
+          "Neftel row: 27 patients, 6,576 cells, AC/MES/NPC/OPC counts",
+          "CGGA row: 1,018 patients (read from CGGA clinical, not TCGA)"
+        ],
+        "affected_fields": [
+          "TCGA-GBM row: 160 patients, IDH mut 20 / wt 140"
+        ],
+        "why": "the TCGA row counts synthetic barcodes and reports synthetic IDH labels"
+      },
+      {
+        "artifact": "reports/cpu-run/ALL_RESULTS.txt and reports/COMPLETE_RESULTS.txt",
+        "why": "aggregate documents mixing all of the above; regenerate after the scope revision"
+      }
+    ]
+  },
+  "surviving_headline_numbers": {
+    "scgpt_validator_off_macro_f1": {
+      "value": 0.658343,
+      "status": "SURVIVES"
+    },
+    "pca_logreg_macro_f1": {
+      "value": 0.518509,
+      "status": "SURVIVES"
+    },
+    "harmony_knn_macro_f1": {
+      "value": 0.438319,
+      "status": "SURVIVES"
+    },
+    "paired_ablation_differences": {
+      "status": "SURVIVES"
+    },
+    "shuffled_control_percentile": {
+      "value": 1.0,
+      "n_draws": 100,
+      "status": "SURVIVES"
+    },
+    "clinvar_variant_auroc": {
+      "value": 0.9626,
+      "status": "SURVIVES"
+    },
+    "dms_variant_auroc": {
+      "value": 0.8069,
+      "status": "SURVIVES"
+    },
+    "donor_vs_state_silhouette": {
+      "value": [
+        0.150893,
+        0.077701
+      ],
+      "status": "SURVIVES"
+    },
+    "coverage_1_28_percent": {
+      "status": "DOES NOT SURVIVE AS STATED - denominator inherits the broken join; recompute under the gene-level rebuild"
+    },
+    "transfer_advantage_and_significance": {
+      "status": "WITHDRAWN - synthetic labels"
+    }
+  }
+}

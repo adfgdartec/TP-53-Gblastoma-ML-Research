@@ -1,0 +1,468 @@
+PAPER EDIT HANDOFF, mentor review of 10 November 2026
+Generated 2026-11-11 for a Claude session that will edit the manuscript.
+=====================================================================
+
+0. WHAT THIS FILE IS AND HOW TO USE IT
+--------------------------------------
+This file lists what the 11 November 2026 analysis task changed, the numbers it
+produced, where each number lives on disk, and which manuscript statements the
+new numbers support, weaken or contradict. It contains no manuscript prose.
+The task that produced it did not open, edit or regenerate any .tex, .bib,
+.sty or checklist file, and did not regenerate the manuscript figures.
+
+Repository: /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research
+Branch: audit/final-20260910T204250Z
+Start commit: 045e445a8aad17f61bab9e958eacb6eb9842039c
+Part commits: 0 = 2d5ce84b, A = 1baab41c, D = 512592e9, C = 6b1efc1f,
+B = 5f0227e8, E = 47d336a5, F = a054764d, G = a2b62db1 plus the commit that
+adds RESULTS_2026-11-11.md and this file.
+Full tables: reports/mentor_revision_2026-11-11/RESULTS_2026-11-11.md
+Export: export_for_claude_2026-11-11/ and export_for_claude_2026-11-11.zip
+
+Citation format. Every number below is followed by {FILE:/json/pointer}. FILE
+is one of these abbreviations, all under reports/mentor_revision_2026-11-11/:
+  G0 = reproduction_gate_2026-11-11.json
+  AL = number_alignment_2026-11-11.json
+  BR = expression_matched_classification_2026-11-11.json
+  CR = threshold_free_instability_2026-11-11.json
+  DR = second_validator_2026-11-11.json
+  VR = verification_results_2026-11-11.json
+The pointer is an RFC 6901 JSON pointer into that file. Every number in this
+file appears in the registry paper_ready_numbers_2026-11-11.json (17,924
+entries, each with part, source_file, source_key_path and value).
+
+Rules for the editing session:
+1. Put a number in the manuscript only if it is in the registry or in a file
+   the registry cites. Do not round differently from the precision you cite.
+2. Do not change config/qc.yaml, config/validator_alphamissense.yaml, the 0.564
+   AlphaMissense threshold, the frozen 1,082-gene GBM list, the 961-gene common
+   universe, any patient split, probe seed 1729 or draw seed 260918.
+3. Where an item below is NOT_COMPUTED, the manuscript should not state a value
+   for it.
+4. "Paper currently says" values below are the values the 11 November task
+   specification gave for the manuscript. This task did not read the .tex
+   files, so the editing session must find each statement in the .tex itself.
+5. After editing, rerun scripts/verify_mentor_numbers_2026-11-11.py only if the
+   artifacts change; manuscript edits do not affect it.
+
+
+1. PART 0: REPRODUCTION GATE
+----------------------------
+The gate reran the rule engine, the reviewer pipeline and the size-controlled
+classification checks from stored inputs. It passed at the start of the task
+and again at the end: status PASS with 19 {G0:/pass_count} of 19 checks at the start
+and 19 at the end (reproduction_gate_end_2026-11-11.json, same key).
+Stored artifacts therefore still reproduce. No manuscript change follows from
+Part 0.
+
+
+2. PART A: NUMBER ALIGNMENT (manuscript corrections)
+----------------------------------------------------
+Each row: what the paper currently says, what the artifacts say, and the
+action for the editing session.
+
+A1. SKCM fold, 961-gene universe.
+  Paper: 32.72 in the abstract and 32.79 in the results.
+  Artifacts: 32.7917 {AL:/A1_SKCM_fold_961/fold_4dp}, from 787 {AL:/A1_SKCM_fold_961/R2}
+  over 24 {AL:/A1_SKCM_fold_961/R3}. The value 32.72 appears in no JSON artifact
+  (search result NOT_FOUND_IN_ANY_JSON_ARTIFACT at /A1_SKCM_fold_961/search_for_32.72/result).
+  Action: CORRECT the abstract to 32.79. The results value is already right.
+
+A2. Folds on the 961 universe: GBM 2.7943 {AL:/A2_folds/GBM_961/fold_4dp},
+  LUAD 9.1918 {AL:/A2_folds/LUAD_961/fold_4dp}. Paper: 2.79 and 9.19. Consistent.
+  Folds on the 1,082 list: GBM 2.5858 {AL:/A2_folds/GBM_1082_list/fold_4dp},
+  LUAD 8.7179 {AL:/A2_folds/LUAD_1082_list/fold_4dp}, SKCM 28.0000
+  {AL:/A2_folds/SKCM_1082_list/fold_4dp}. Paper: 2.59, 8.72 and 28.00. Consistent.
+  Note: on the 1,082 list, LUAD scores 982 {AL:/A2_folds/LUAD_1082_list/scored_genes}
+  genes and SKCM 1,049 {AL:/A2_folds/SKCM_1082_list/scored_genes}, not 1,082.
+  Action: CHECK that the manuscript does not describe the LUAD and SKCM folds
+  as computed on all 1,082 genes.
+
+A3. R1 rule-dependent share on the 961 universe: GBM 107 of 248, LUAD 187 of
+  260, SKCM 225 of 249 (counts at /A3_rule_dependent_share_961/<cohort>/
+  numerator_rule_dependent_R1 and denominator_R1). That is 43.1%, 71.9% and
+  90.4%. Paper: 43.1, 71.9 and 90.4%. Consistent.
+
+A4. Base rates.
+  Random-substitution base rate: 43.77% {AL:/A4_base_rates/random_substitutions_distinct_proteins/percent/value}
+  (4,961,551 of 11,334,450 substitutions over 1,722 distinct accessions). The
+  loader-selected pool gives 43.78% {AL:/A4_base_rates/also_on_disk_loader_selected_pool/percent/value}.
+  Paper: "about 43%". Action: CHANGE to 43.77% (or 43.8% at one decimal).
+  Observed-variant base rate: 28.46% {AL:/A4_base_rates/observed_variants/percent/value}
+  (717 of 2,519). Paper: 28.6%. Action: CORRECT 28.6% to 28.46% (28.5% at one
+  decimal). The 28.6% figure is an older quoted value (/A4_base_rates/quoted_older_percentages).
+
+A5. Threshold sweep. At t = 0.20 the fold is 1.887755 {AL:/A5_threshold_sweep/t_0.2/fold_spread/value},
+  and at t = 0.90 it is 3.013333 {AL:/A5_threshold_sweep/t_0.9/fold_spread/value}.
+  R2 keeps 226 of 740 genes and R3 keeps 75 of 392 genes from 0.20 to 0.90.
+  Paper: 1.89 and 3.01. Consistent.
+
+A6. Random single-variant rule. GBM (frozen 1,082 list): mean 286.847
+  {AL:/A6_random_single_variant_rule/GBM_frozen_1082/mean/value}, 95% range 272 to
+  301.025, and R1 = 282 sits at percentile 28.5
+  {AL:/A6_random_single_variant_rule/GBM_frozen_1082/R1_empirical_percentile/value},
+  inside the range. LUAD R1 = 260 is at percentile 0.1
+  {AL:/A6_random_single_variant_rule/LUAD_common_961/R1_empirical_percentile/value} and
+  SKCM R1 = 249 is at percentile 0.0
+  {AL:/A6_random_single_variant_rule/SKCM_common_961/R1_empirical_percentile/value}.
+  Both are below the range. Paper: 287 [272, 301], [270, 313] and [266, 311].
+  Consistent. Action: CHECK that the text says R1 falls outside the random
+  band in LUAD and SKCM but not in GBM.
+
+A7. Original 32-gene check (scripts/run_matched_null.py). Panel mean
+  expression 0.5600 {AL:/A7_32_gene_check/panel_mean_expression/value} against
+  0.2669 {AL:/A7_32_gene_check/pool_mean_expression/value} for the pool. Panel
+  macro-F1 0.4614 {AL:/A7_32_gene_check/panel_macro_f1/value} against a
+  20-panel matched-null mean of 0.4808
+  {AL:/A7_32_gene_check/matched_null_mean_macro_f1/value}.
+  Paper: 0.560 vs 0.267; 0.461; 20; 0.481. Consistent. See section 3.6 for
+  the redone check.
+
+A8. Prespecification. The gate genes were defined in commit ae1fd3a5 on
+  2026-08-10T21:20:04Z. The 0.564 threshold, the R1 default and the first
+  all-rule comparison all come from one commit, 0d58326e, on
+  2026-09-10T20:42:52Z. No external registration was found
+  (/A8_prespecification/external_registration, rechecked on 2026-11-11).
+  Paper: 8/10/2026, then 9/10/2026 in the same commit. Consistent.
+  Action: CHECK that the manuscript does not call the analysis preregistered.
+  It should also not imply that R1 was fixed before the all-rule comparison,
+  because both were committed together.
+
+A9. Instability model coefficient.
+  Paper: score-range coefficient 7.10, p = 0.14.
+  Artifacts: the primary no_straddle model gives 6.6785
+  {AL:/A9_instability_model/no_straddle_score_range_coefficient/value} with
+  p = 0.0189 {AL:/A9_instability_model/no_straddle_score_range_p/value}. The
+  full model with the straddle indicator gives 0.8803
+  {AL:/A9_instability_model/full_model_score_range_coefficient/value} with
+  p = 0.9758 {AL:/A9_instability_model/full_model_score_range_p/value}. The
+  value 7.10 does not appear as a coefficient in any JSON artifact. The
+  straddle indicator separates the outcome completely: counts
+  [[814, 0], [0, 268]] (/A9_instability_model/separation_diagnosis). So the
+  full model's coefficients and p values cannot be interpreted.
+  Test accuracy is 426 of 433 (0.9838 {AL:/A9_instability_model/test_accuracy/value}).
+  AUROC is 0.9980 {AL:/A9_instability_model/no_straddle_auroc/value}.
+  Action: CORRECT 7.10 / p = 0.14 to 6.68 / p = 0.019 for the no_straddle
+  model, and say which model it is. The stored p = 0.0189 is below 0.05,
+  while the paper's p = 0.14 is above it; any sentence that relies on the
+  coefficient being non-significant must change. Part C gives a model without
+  the threshold dependence (section 4).
+
+A10. OPC share among ranking cells: 555 of 3,791 (14.6%), train split of
+  splits/combined_full_cohort_neftel_patient_splits.json
+  (/A10_OPC_share/OPC_cells). Paper: 14.6%. Consistent.
+
+A11. Non-foundation-model nominators: folds 1.7692 to 2.5776
+  (/A11_nonfm_nominators/fold_range) and R1 rule-dependent share 23.5% to
+  39.2%. All 8 lists fall inside the random 95% band for both measures.
+  The lower share is 0.23529 {AL:/A11_nonfm_nominators/rule_dependent_share_range/0},
+  which is 23.5% and rounds to 24% at integer precision.
+  Paper: 1.77 to 2.58; 24 to 39%; yes. Consistent.
+
+
+3. PART B: EXPRESSION-MATCHED 120-GENE CONTROL (new analysis)
+------------------------------------------------------------
+Question: do the confirmed-set 120-gene panels beat random 120-gene panels
+because of which genes they contain, or because the genes are expressed
+differently?
+
+Setup: stored rule panels (200 per rule, from
+reports/cpu-run/audit/size_controlled_classification.json). Each rule panel is
+paired with a null panel built from genes outside every confirmed set, matched
+gene by gene on expression covariates. Matching is greedy nearest neighbour
+without replacement, seed 260918, caliper 0.25 pooled SD. The covariates come
+from the training cells of splits/patient_splits.json fold 0. The scorer is
+the same frozen scGPT forward pass with a logistic probe (seed 1729) used for
+the stored size-controlled result. The task scored 6,204
+{BR:/B5_scoring/new_unique_panels_scored_this_task} new panels, and 3 stored panels
+re-scored bit-identically.
+Statistics: paired Wilcoxon test with Holm correction over the 6 rules within
+each design, and a bootstrap 95% CI on the mean paired difference (10,000
+resamples).
+
+3.1 Reference (stored, unmatched). Rule-panel mean macro-F1 ranges from 0.6634
+  (R2) to 0.6784 (R1), against an unmatched random-panel mean of 0.6402
+  {BR:/B6_designs/primary/rules/R1_most_recurrent/unmatched_null_mean_f1}.
+
+3.2 Primary design: Mahalanobis matching on log mean and log variance.
+  After matching, every covariate has a mean absolute SMD of 0.008 or less,
+  and 0 gene pairs fall outside the caliper.
+  R1: matched null 0.6662 {BR:/B6_designs/primary/rules/R1_most_recurrent/matched_null_mean_f1};
+      paired difference 0.0122 {BR:/B6_designs/primary/rules/R1_most_recurrent/paired_diff_mean},
+      95% CI [0.0051, 0.0195]; Holm p 0.0053 {BR:/B6_designs/primary/rules/R1_most_recurrent/wilcoxon_p_holm};
+      retains 0.320 {BR:/B6_designs/primary/rules/R1_most_recurrent/gap_retained_fraction}
+      of the unmatched gap.
+  R2: paired difference 0.0057 {BR:/B6_designs/primary/rules/R2_highest_pathogenicity/paired_diff_mean},
+      CI [-0.0022, 0.0137]; Holm p 0.2407 {BR:/B6_designs/primary/rules/R2_highest_pathogenicity/wilcoxon_p_holm}.
+      Not significant.
+  R3: 0.0146 {BR:/B6_designs/primary/rules/R3_lowest_pathogenicity/paired_diff_mean};
+      Holm p 2.52e-07; retains 0.425.
+  R4: -0.0026 {BR:/B6_designs/primary/rules/R4_lowest_integer_position/paired_diff_mean},
+      CI [-0.0101, 0.0048]; Holm p 0.7134 {BR:/B6_designs/primary/rules/R4_lowest_integer_position/wilcoxon_p_holm}.
+      Not significant; the rule panels score below their matched null.
+  R5: 0.0174 {BR:/B6_designs/primary/rules/R5_any_variant_passes/paired_diff_mean};
+      retains 0.533 {BR:/B6_designs/primary/rules/R5_any_variant_passes/gap_retained_fraction}.
+  R6: 0.0136 {BR:/B6_designs/primary/rules/R6_all_variants_pass/paired_diff_mean};
+      retains 0.414.
+  Summary: under the primary design, the share of the unmatched gap that
+  remains after matching runs from -0.101 (R4) to 0.533 (R5). R2 and R4 have
+  no significant advantage after Holm correction. The R1 rule mean sits at
+  percentile 65.0
+  {BR:/B6_designs/primary/rules/R1_most_recurrent/percentile_rule_mean_in_matched_null}
+  of its matched null.
+
+3.3 Design (i): matching on log mean only. Matched nulls score lower than the
+  unmatched null (R1 matched null 0.6275
+  {BR:/B6_designs/i/rules/R1_most_recurrent/matched_null_mean_f1}). Every rule
+  keeps 0.910 or more of the gap (R5 0.910
+  {BR:/B6_designs/i/rules/R5_any_variant_passes/gap_retained_fraction}).
+  Mean expression alone therefore does not account for the gap. The reduction
+  in 3.2 comes from adding variance.
+
+3.4 Design (ii): log mean, log variance and detection rate. Retained share runs
+  from 0.444 {BR:/B6_designs/ii/rules/R2_highest_pathogenicity/gap_retained_fraction} (R2)
+  to 0.993 {BR:/B6_designs/ii/rules/R4_lowest_integer_position/gap_retained_fraction} (R4).
+  All six rules stay significant after Holm correction; R2 is the weakest at
+  Holm p 0.0080 {BR:/B6_designs/ii/rules/R2_highest_pathogenicity/wilcoxon_p_holm}.
+  Between 0% (R3, R6) and 0.47% (R4) of gene pairs fall outside the caliper.
+
+3.5 Design (iii): common support. Rule genes and the pool are limited to the
+  pool's 2.5th to 97.5th percentile of mean expression. That leaves a pool of
+  1,111 {BR:/B6_designs/iii/restricted_pool_size} genes. Rule panels of 120
+  genes are redrawn from the restricted rule sets.
+  R1 restricted panels: mean 0.6407 {BR:/B6_designs/iii/rules/R1_most_recurrent/rule_mean_f1},
+  below their matched null of 0.6483 {BR:/B6_designs/iii/rules/R1_most_recurrent/matched_null_mean_f1}.
+  The paired difference is -0.0076 {BR:/B6_designs/iii/rules/R1_most_recurrent/paired_diff_mean},
+  CI [-0.0143, -0.0010], Holm p 0.0479 {BR:/B6_designs/iii/rules/R1_most_recurrent/wilcoxon_p_holm}.
+  R3, R4 and R6 restricted panels also score below their matched nulls (R3
+  -0.0365 {BR:/B6_designs/iii/rules/R3_lowest_pathogenicity/paired_diff_mean}).
+  They also score below the unmatched restricted null of 0.6281
+  {BR:/B6_designs/iii/rules/R1_most_recurrent/unmatched_null_mean_f1}.
+  R2 and R5 score above their matched nulls (R2 0.0179
+  {BR:/B6_designs/iii/rules/R2_highest_pathogenicity/paired_diff_mean}).
+  When the highest- and lowest-expressed genes are removed, R1 panels lose
+  0.0377 macro-F1: 0.6784 under the stored draws against 0.6407 restricted.
+
+3.6 32-gene check redone in the 120-gene scorer framework. The 32-gene panel
+  scores 0.6353 {BR:/B6_gene32/gene32_pool1171/panel_macro_f1_seed_1729_patient_splits}.
+  Its expression-matched comparator scores 0.5502
+  {BR:/B6_gene32/gene32_pool1171/matched_null_mean} from the 1,160-gene pool
+  (pool 1,171 minus the panel's own genes). From the full 1,534-gene pool it
+  scores 0.5734 {BR:/B6_gene32/gene32_pool1534/matched_null_mean}. Greedy
+  nearest-neighbour matching returned only 2
+  {BR:/B6_gene32/gene32_pool1171/matched_unique_panels} distinct panels and 1
+  {BR:/B6_gene32/gene32_pool1534/matched_unique_panels} distinct panel over
+  200 draws. So there is no null distribution, and the percentile and
+  empirical p are NOT_COMPUTED. This framework (splits/patient_splits.json
+  fold 0, seed 1729) differs from the original check in A7 (seeds 17/42/101 on
+  splits/combined_full_cohort_neftel_patient_splits.json). The original check
+  put the panel below its null (0.4614 vs 0.4808). Here the panel scores above
+  its single matched comparator.
+  Action: do not cite 3.6 as a significance test. The A7 statement can stay as
+  it is, labelled as the original framework.
+
+3.7 Pooled regression over 7,600 unique 120-gene panels (OLS, HC3). The
+  confirmed-set coefficient is 0.0075
+  {BR:/B7_pooled_regression/with_expression_terms/confirmed_coefficient}
+  (95% CI [0.0056, 0.0093], p = 1.25e-14) with expression terms and 0.0031
+  {BR:/B7_pooled_regression/without_expression_terms/confirmed_coefficient}
+  (p = 0.0025) without. Most of these panels are matched nulls that were built
+  to resemble confirmed panels in expression. So this regression is not an
+  independent test of the confounding question; 3.2 to 3.5 are the direct
+  tests.
+
+3.8 What Part B means for the manuscript.
+  WEAKENED: any statement that confirmed-set panels classify better than
+  size-matched random panels because of the genes they contain.
+  - After matching on expression mean and variance, the advantage is 0.0122
+    macro-F1 for R1, which is 32% of the unmatched gap.
+  - The advantage is not significant for R2 or R4.
+  - Under common support, R1 panels score below their matched null.
+  SUPPORTED: a smaller, expression-adjusted advantage exists for R1, R3, R5
+  and R6 under the primary design. All four have Holm p below 0.01.
+  ADD AS LIMITATIONS: the gap fraction is undefined for design (iii) R3, R4
+  and R6 because their unmatched gap is negative, and the 32-gene matched null
+  is degenerate (3.6).
+  Two post-hoc reporting rules were set by this task after the results were
+  seen. Gap fractions are reported only when the unmatched gap is positive.
+  32-gene percentiles are reported only when there are at least 20 distinct
+  matched panels. Neither rule changes a computed number.
+
+
+4. PART C: THRESHOLD-FREE INSTABILITY MODEL (new analysis)
+---------------------------------------------------------
+Question: can rule instability be predicted from per-gene score-distribution
+features that do not use the 0.564 threshold (no straddle indicator)?
+Features: n_variants, mutation_count, cds_length, median_score, score_range,
+score_sd, score_iqr, score_skew. The model is a standardised logistic
+regression with L2 penalty, C = 10, trained on GBM.
+
+4.1 Headline, GBM test, multi-variant genes, t = 0.564: AUROC 0.9964
+  {CR:/C3_b/tests/GBM_test_multi_variant/models/full_threshold_free/auroc}
+  (95% CI [0.9917, 0.9994]), 243 genes, 107 unstable.
+  score_range alone reaches 0.9937
+  {CR:/C3_b/tests/GBM_test_multi_variant/models/score_range_only/auroc}.
+  The full model's gain over score_range alone is 0.0026
+  {CR:/C3_e/rows/4/auroc_gain} with a paired bootstrap CI of [-0.0024, 0.0085],
+  which includes 0.
+  n_variants alone reaches 0.6263
+  {CR:/C3_b/tests/GBM_test_multi_variant/models/n_variants_only/auroc}.
+
+4.2 Separation. The threshold-free model shows neither complete nor
+  quasi-complete separation (/C4/separation_check, LP tests). Unpenalised Wald
+  p values: median_score 3.81e-04 {CR:/C4/wald_inference_unpenalised/7/p_value},
+  score_skew 0.0016, score_sd 0.0198, score_range 0.1512.
+  Bootstrap 95% CIs on the standardised L2 coefficients exclude 0 for
+  median_score, score_range, score_sd and score_skew.
+
+4.3 Transfer GBM to LUAD and SKCM, multi-variant, t = 0.564. AUROC is 0.9946
+  {CR:/C3_c/multi_variant_model/tests/LUAD_common961_multi_variant/models/full_threshold_free/auroc}
+  in LUAD 961 and 0.9947
+  {CR:/C3_c/multi_variant_model/tests/SKCM_common961_multi_variant/models/full_threshold_free/auroc}
+  in SKCM 961.
+  score_range alone is at least as high in both cohorts.
+
+4.4 Other thresholds (C3_d). At t = 0.30 and t = 0.70 the full model beats
+  score_range alone in GBM (gain 0.0390 {CR:/C3_e/rows/43/auroc_gain} at
+  t = 0.30). At t = 0.85 in SKCM 961 the full model is worse than score_range
+  alone: gain -0.0401 {CR:/C3_e/rows/112/auroc_gain}, CI [-0.0578, -0.0237].
+
+4.5 Side-by-side at t = 0.564 (C5). On GBM multi-variant genes, the original
+  8-feature unpenalised model reaches AUROC 0.9949
+  {CR:/C5/multi_variant_training/tests/GBM_test_multi_variant/models/original8_unpenalised/auroc}
+  and the threshold-free L2 model reaches 0.9964. Their CIs overlap. The
+  original 8-feature model was not refitted at the C3_d thresholds.
+
+4.6 What Part C means for the manuscript.
+  SUPPORTED: instability can be predicted without the straddle indicator. The
+  threshold-free model has no separation, so its coefficients can be
+  interpreted, unlike the full model in A9.
+  WEAKENED: any claim that the multi-feature model adds information beyond
+  score range at 0.564. Its gain over score_range alone has a CI that
+  includes 0, and at t = 0.85 in SKCM it is lower.
+  At 0.564, score range alone explains almost all of the instability signal.
+
+
+5. PART D: SECOND VALIDATOR, ESM1b (new analysis)
+------------------------------------------------
+Source: ESM1b log-likelihood ratios, all human isoforms (Brandes et al.
+2023). Downloaded from the Hugging Face Space ntranoslab/esm_variants at
+commit 90e7e891; SHA-256 42b90ce7...; 1,335,361,543 bytes. Damaging if
+LLR <= -7.5. Config: config/validator_esm1b_2026-11-11.yaml. The data licence
+is CC-BY-NC-4.0, so the manuscript must cite the source and state the
+licence. The data sit in data/external/esm1b_2026-11-11/, which is gitignored.
+REVEL was not used.
+
+5.1 Coverage. ESM1b scores almost all variants AlphaMissense scores. The
+  unmapped variants are 15 in GBM, 35 in LUAD and 80 in SKCM, all from
+  reference-residue mismatches.
+
+5.2 Agreement with AlphaMissense (GBM). Spearman rho 0.6987
+  {DR:/D3_score_agreement/GBM/spearman_rho_AM_vs_negLLR} and Cohen kappa
+  0.4947 {DR:/D3_score_agreement/GBM/cohen_kappa}. LUAD and SKCM give rho of
+  0.6838 and 0.6843 and kappa of 0.4897 and 0.4962. ESM1b calls more variants damaging:
+  GBM ESM1b-only 472 against AM-only 118.
+
+5.3 Rule analysis under ESM1b, 961 universe (fold R2/R3):
+  GBM 2.2593 {DR:/D4_D5_D6_rule_analysis/gene_sets/set_ii_paired_universe_ge1_both_scored_variant_in_all_three_cohorts/cohorts/GBM/scorings/ESM1b/fold_R2_over_R3},
+  LUAD 6.0738 {DR:/D4_D5_D6_rule_analysis/gene_sets/set_ii_paired_universe_ge1_both_scored_variant_in_all_three_cohorts/cohorts/LUAD/scorings/ESM1b/fold_R2_over_R3},
+  SKCM 14.4828 {DR:/D4_D5_D6_rule_analysis/gene_sets/set_ii_paired_universe_ge1_both_scored_variant_in_all_three_cohorts/cohorts/SKCM/scorings/ESM1b/fold_R2_over_R3}.
+  On the GBM 1,082 list: fold 2.0719
+  {DR:/D4_D5_D6_rule_analysis/gene_sets/set_i_GBM_frozen_with_ge1_both_scored_variant/cohorts/GBM/scorings/ESM1b/fold_R2_over_R3},
+  with R1 427, R2 605, R3 292, R4 421.
+  The cohort ordering GBM < LUAD < SKCM holds under both scores. ESM1b folds
+  are smaller than AlphaMissense folds in every cohort.
+  R1 rule-dependent share under ESM1b on the 961 universe: GBM 133 of 376,
+  LUAD 227 of 349, SKCM 314 of 372. That is 35.4%, 65.0% and 84.4%, against
+  43.1%, 71.9% and 90.4% under AlphaMissense.
+  As under AlphaMissense, R1 falls outside the random single-variant band in
+  LUAD and SKCM. Its percentile is 0.0 in LUAD and 0.4 in SKCM.
+  R2 - R3 = straddle count holds for every scoring, and there are no envelope
+  violations.
+
+5.4 AND / OR of the two scores (D6). Requiring both scores (AND) lowers the
+  straddle count in every gene set. In GBM 961 it is 217, against 253 for
+  AlphaMissense and 306 for ESM1b. But AND widens the fold in every gene set
+  (GBM 961: 2.8870 {DR:/D4_D5_D6_rule_analysis/gene_sets/set_ii_paired_universe_ge1_both_scored_variant_in_all_three_cohorts/cohorts/GBM/D6_AND_narrowing/fold_by_scoring/AND}
+  against 2.7943 for AlphaMissense). Fold ordering in every set:
+  OR < ESM1b < AlphaMissense < AND.
+
+5.5 Independent labels, same variants for both scores.
+  ClinVar AUROC: ESM1b 0.9441
+  {DR:/D7_independent_labels/clinvar/ESM1b_negLLR_on_mapped_subset/auroc} against
+  AlphaMissense 0.9626 {DR:/D7_independent_labels/clinvar/AM_on_ESM1b_mapped_subset/auroc}
+  (n = 1,106).
+  TP53 assay AUROC: ESM1b 0.7700
+  {DR:/D7_independent_labels/tp53_assay_dms/ESM1b_negLLR_on_mapped_subset/auroc}
+  against AlphaMissense 0.8069 (n = 7,448).
+
+5.6 Gate genes under ESM1b. TP53 and EGFR are confirmed under R1, R2 and R4
+  but not R3. IDH1 is confirmed under all four rules. RPRM is confirmed under
+  none.
+
+5.7 What Part D means for the manuscript.
+  SUPPORTED: the rule-dependence finding is not specific to AlphaMissense.
+  - With a second, independent pathogenicity score, the fold stays above 2 in
+    GBM and keeps the GBM < LUAD < SKCM ordering.
+  - R1 stays outside the random band in LUAD and SKCM.
+  - The straddle identity holds.
+  NOT SUPPORTED: any suggestion that requiring two validators to agree would
+  narrow the rule spread. AND lowers the straddle count but widens the fold.
+  Also note that ESM1b discriminates ClinVar and TP53 assay labels less well
+  than AlphaMissense on the same variants.
+
+
+6. NOT_COMPUTED AND NOT_FOUND ITEMS
+-----------------------------------
+- A1: the value 32.72 was searched for and is in no JSON artifact.
+- A9: the value 7.10 was searched for and is not a coefficient in any JSON
+  artifact.
+- B design (iii) R3, R4 and R6: gap_retained_fraction is NOT_COMPUTED. Their
+  unmatched gap is not positive, so a retained share of it is undefined.
+- B 32-gene check, both pools: the percentile and the empirical p are
+  NOT_COMPUTED, because there are fewer than 20 distinct matched panels
+  (2 and 1).
+- C: the original 8-feature model was refitted only at t = 0.564 (C5), not at
+  the C3_d thresholds.
+- A8: no external registration exists, so the manuscript cannot cite one.
+
+
+7. VERIFICATION AND REPRODUCIBILITY LIMITS
+------------------------------------------
+- Registry: 17,924 {VR:/registry_pass_count} entries, all equal to their
+  source pointers. The verifier ran 260 {VR:/check_pass_count} further checks,
+  and 0 {VR:/check_fail_count} failed. They cover
+  Part A ratios, Part B paired statistics, Holm, percentiles and degeneracy
+  recomputed from the plan and checkpoints, Part D straddle identities and
+  protected input hashes. The verifier does not refit Part C models or
+  redownload Part D data.
+- No .tex, .bib, .sty or checklist file is in the task diff or was written on
+  disk during the task (reports/mentor_revision_2026-11-11/part_f_checks_2026-11-11.txt).
+- The Part B panel plan, expression_matched_panels_2026-11-11.json (282 MB), is
+  not in git because of its size. It is in the export zip, and its SHA-256 is
+  in expression_matched_panels_2026-11-11.sha256.txt.
+- These scripts are imported by this task but are untracked in git:
+  scripts/run_size_controlled_classification.py,
+  scripts/run_pi_revision_analyses.py and scripts/run_reviewer_revision.py.
+  A clean clone cannot rerun Parts 0, B, C or D until they are committed.
+- These files were already modified in the working tree before this task and
+  were not touched by it: docs/PAPER_RESULTS_AND_DISCUSSION.md,
+  reports/cpu-run/ALL_RESULTS.txt, reports/cpu-run/audit/CHANGES.md,
+  reports/cpu-run/audit/paper_ready_numbers.json and scripts/run_matched_null.py.
+
+
+8. EDIT CHECKLIST FOR THE MANUSCRIPT SESSION (in priority order)
+----------------------------------------------------------------
+1. A9: replace 7.10 / p = 0.14 with the no_straddle values 6.68 / p = 0.019.
+   Name the model, and state that the full model is completely separated.
+2. B: revise every statement that confirmed-set 120-gene panels beat random
+   panels, using the matched results in 3.2 and 3.5. Add the expression-matched
+   control to the methods and the limitations.
+3. A1: change 32.72 in the abstract to 32.79.
+4. A4: change 28.6% to 28.46%, and change "about 43%" to 43.77%.
+5. C: add the threshold-free model as the interpretable instability model, and
+   report its gain over score range alone (section 4).
+6. D: add ESM1b as a second validator (section 5), with the CC-BY-NC-4.0
+   licence and the Hugging Face commit.
+7. A2 and A8: check the gene counts behind the 1,082-list folds, and check the
+   prespecification wording.

@@ -1,0 +1,124 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-09T06:12:53Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "data/import_20260820/TP53 Dataset(preprocessed)/pilot/patient_gene_mutation_join.csv",
+      "data/import_20260820/TP53 Dataset(preprocessed)/raw/tcga/data_mutations.txt",
+      "data/pilot/internal_candidate_universe.jsonl",
+      "reports/cpu-evidence/week3_validator_outcomes.jsonl"
+    ]
+  },
+  "verdict": "INCOMPLETE SOURCE / BROKEN PATIENT JOIN",
+  "verdict_basis": [
+    "The join retains 33 of the 812 patient barcodes present in the raw MAF (4.1%); only 21 carry any missense row.",
+    "Every retained barcode is TCGA-06-XXXX, a single tissue-source site, while the MAF spans many sites (TCGA-02-, TCGA-06-, ...). The filter is on patient identity, not gene.",
+    "TP53 carries 2 missense rows in the join against 314 in the raw MAF. TP53 is mutated in roughly a third of GBM; 2 rows across a nominal 160-patient cohort is not survivable.",
+    "RB1, a recurrent GBM driver, has zero rows."
+  ],
+  "join_overview": {
+    "path": "data/import_20260820/TP53 Dataset(preprocessed)/pilot/patient_gene_mutation_join.csv",
+    "total_rows": 5792,
+    "distinct_genes": 4493,
+    "distinct_patients": 33,
+    "patients_with_any_missense": 21,
+    "per_source_file": {
+      "data/import_20260820/TP53 Dataset(preprocessed)/raw/tcga/data_cna.txt": {
+        "rows": 5160,
+        "genes": 4016,
+        "patients": 30,
+        "alteration_types": {
+          "deletion": 2337,
+          "amplification": 2823
+        },
+        "genes_with_missense": 0
+      },
+      "data/import_20260820/TP53 Dataset(preprocessed)/raw/tcga/data_mutations.txt": {
+        "rows": 632,
+        "genes": 576,
+        "patients": 21,
+        "alteration_types": {
+          "missense": 632
+        },
+        "genes_with_missense": 576
+      }
+    }
+  },
+  "raw_maf_reference": {
+    "path": "data/import_20260820/TP53 Dataset(preprocessed)/raw/tcga/data_mutations.txt",
+    "distinct_tumor_sample_barcodes": 812,
+    "distinct_genes_any_variant": 11064,
+    "distinct_genes_with_missense_and_hgvsp": 8845,
+    "tp53_missense_rows": 314
+  },
+  "identifier_check": {
+    "candidate_id_type": "HGNC symbol",
+    "join_gene_key_type": "HGNC symbol, with some CNA rows carrying 'SYMBOL|ENSG...' composites",
+    "candidates_matching_join_genes": 422,
+    "candidates_matching_any_maf_gene": 942,
+    "candidates_with_missense_row_in_maf": 744,
+    "conclusion": "gene identifiers align on both sides; the loss is not an identifier bug"
+  },
+  "alias_check": {
+    "sampled_unmatched_candidates": 50,
+    "present_in_raw_maf_under_same_symbol": 25,
+    "conclusion": "half the sampled unmatched candidates are in the MAF under the identical symbol, so they were dropped by the patient filter, not by symbol mismatch"
+  },
+  "sanity_anchors": {
+    "TP53": {
+      "join_rows": 2,
+      "join_patients": 2,
+      "alteration_types": {
+        "missense": 2
+      }
+    },
+    "IDH1": {
+      "join_rows": 2,
+      "join_patients": 2,
+      "alteration_types": {
+        "missense": 2
+      }
+    },
+    "EGFR": {
+      "join_rows": 23,
+      "join_patients": 19,
+      "alteration_types": {
+        "missense": 4,
+        "amplification": 19
+      }
+    },
+    "PTEN": {
+      "join_rows": 5,
+      "join_patients": 5,
+      "alteration_types": {
+        "missense": 2,
+        "deletion": 3
+      }
+    },
+    "NF1": {
+      "join_rows": 1,
+      "join_patients": 1,
+      "alteration_types": {
+        "missense": 1
+      }
+    },
+    "RB1": {
+      "join_rows": 0,
+      "join_patients": 0,
+      "alteration_types": {}
+    },
+    "CDKN2A": {
+      "join_rows": 15,
+      "join_patients": 15,
+      "alteration_types": {
+        "deletion": 15
+      }
+    }
+  },
+  "impact_if_rebuilt_from_full_maf": {
+    "testable_missense_candidates_now": 49,
+    "testable_missense_candidates_if_rebuilt": 744,
+    "note": "gene-level count over the full MAF; a rebuilt join would still be limited by which patients the expression side can match"
+  },
+  "recommended_action": "STOP. Do not revise any coverage number downstream until the join is rebuilt or the patient-matching limitation is accepted and stated. The 1.28% figure and the 2,372 abstention count both inherit this."
+}

@@ -1,0 +1,3 @@
+estimator,estimand,point,truth,error,sign_error,policy_version
+WM_bet6_pure_E1,E1,0.03418391942977905,-0.028200000000000003,0.062383919429779056,True,soft
+WM_bet6_pure_E2,E2,0.052846759557724,-0.049339999999999995,0.102186759557724,True,soft

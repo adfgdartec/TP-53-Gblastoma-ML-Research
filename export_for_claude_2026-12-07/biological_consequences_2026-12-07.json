@@ -1,0 +1,4625 @@
+{
+  "A1": {
+    "absent_counts": {
+      "GBM_961|Bailey_PANCAN|in candidate universe; not scored in all three cohorts (outside the 961-gene universe)": 6,
+      "GBM_961|Bailey_PANCAN|not in candidate universe (internal_candidate_universe.jsonl)": 186,
+      "GBM_961|Bailey_cancer|not in candidate universe (internal_candidate_universe.jsonl)": 13,
+      "GBM_961|IntOGen_cancer|in candidate universe; not scored in all three cohorts (outside the 961-gene universe)": 1,
+      "GBM_961|IntOGen_cancer|not in candidate universe (internal_candidate_universe.jsonl)": 43,
+      "GBM_frozen_1082|Bailey_PANCAN|in candidate universe; no AlphaMissense-scored observed missense variant in this cohort": 3,
+      "GBM_frozen_1082|Bailey_PANCAN|not in candidate universe (internal_candidate_universe.jsonl)": 186,
+      "GBM_frozen_1082|Bailey_cancer|not in candidate universe (internal_candidate_universe.jsonl)": 13,
+      "GBM_frozen_1082|IntOGen_cancer|in candidate universe; no AlphaMissense-scored observed missense variant in this cohort": 1,
+      "GBM_frozen_1082|IntOGen_cancer|not in candidate universe (internal_candidate_universe.jsonl)": 43,
+      "LUAD_961|Bailey_PANCAN|in candidate universe; not scored in all three cohorts (outside the 961-gene universe)": 6,
+      "LUAD_961|Bailey_PANCAN|not in candidate universe (internal_candidate_universe.jsonl)": 186,
+      "LUAD_961|Bailey_cancer|in candidate universe; not scored in all three cohorts (outside the 961-gene universe)": 1,
+      "LUAD_961|Bailey_cancer|not in candidate universe (internal_candidate_universe.jsonl)": 17,
+      "LUAD_961|IntOGen_cancer|in candidate universe; not scored in all three cohorts (outside the 961-gene universe)": 1,
+      "LUAD_961|IntOGen_cancer|not in candidate universe (internal_candidate_universe.jsonl)": 72,
+      "SKCM_961|Bailey_PANCAN|in candidate universe; not scored in all three cohorts (outside the 961-gene universe)": 6,
+      "SKCM_961|Bailey_PANCAN|not in candidate universe (internal_candidate_universe.jsonl)": 186,
+      "SKCM_961|Bailey_cancer|not in candidate universe (internal_candidate_universe.jsonl)": 22,
+      "SKCM_961|IntOGen_cancer|in candidate universe; not scored in all three cohorts (outside the 961-gene universe)": 2,
+      "SKCM_961|IntOGen_cancer|not in candidate universe (internal_candidate_universe.jsonl)": 91
+    },
+    "summary": {
+      "GBM_961|AlphaMissense|Bailey_PANCAN": {
+        "drivers_in_list": 200,
+        "drivers_scored": 8,
+        "in_R1": 4,
+        "in_R2": 5,
+        "in_R2only": 3,
+        "in_R3": 2,
+        "in_R4": 3,
+        "in_core": 2
+      },
+      "GBM_961|AlphaMissense|Bailey_cancer": {
+        "drivers_in_list": 17,
+        "drivers_scored": 4,
+        "in_R1": 4,
+        "in_R2": 4,
+        "in_R2only": 3,
+        "in_R3": 1,
+        "in_R4": 2,
+        "in_core": 1
+      },
+      "GBM_961|AlphaMissense|IntOGen_cancer": {
+        "drivers_in_list": 48,
+        "drivers_scored": 4,
+        "in_R1": 4,
+        "in_R2": 4,
+        "in_R2only": 3,
+        "in_R3": 1,
+        "in_R4": 2,
+        "in_core": 1
+      },
+      "GBM_961|ESM1b|Bailey_PANCAN": {
+        "drivers_in_list": 200,
+        "drivers_scored": 8,
+        "in_R1": 4,
+        "in_R2": 4,
+        "in_R2only": 2,
+        "in_R3": 2,
+        "in_R4": 4,
+        "in_core": 2
+      },
+      "GBM_961|ESM1b|Bailey_cancer": {
+        "drivers_in_list": 17,
+        "drivers_scored": 4,
+        "in_R1": 4,
+        "in_R2": 4,
+        "in_R2only": 3,
+        "in_R3": 1,
+        "in_R4": 3,
+        "in_core": 1
+      },
+      "GBM_961|ESM1b|IntOGen_cancer": {
+        "drivers_in_list": 48,
+        "drivers_scored": 4,
+        "in_R1": 4,
+        "in_R2": 4,
+        "in_R2only": 3,
+        "in_R3": 1,
+        "in_R4": 3,
+        "in_core": 1
+      },
+      "GBM_frozen_1082|AlphaMissense|Bailey_PANCAN": {
+        "drivers_in_list": 200,
+        "drivers_scored": 11,
+        "in_R1": 5,
+        "in_R2": 6,
+        "in_R2only": 3,
+        "in_R3": 3,
+        "in_R4": 4,
+        "in_core": 3
+      },
+      "GBM_frozen_1082|AlphaMissense|Bailey_cancer": {
+        "drivers_in_list": 17,
+        "drivers_scored": 4,
+        "in_R1": 4,
+        "in_R2": 4,
+        "in_R2only": 3,
+        "in_R3": 1,
+        "in_R4": 2,
+        "in_core": 1
+      },
+      "GBM_frozen_1082|AlphaMissense|IntOGen_cancer": {
+        "drivers_in_list": 48,
+        "drivers_scored": 4,
+        "in_R1": 4,
+        "in_R2": 4,
+        "in_R2only": 3,
+        "in_R3": 1,
+        "in_R4": 2,
+        "in_core": 1
+      },
+      "GBM_frozen_1082|ESM1b|Bailey_PANCAN": {
+        "drivers_in_list": 200,
+        "drivers_scored": 11,
+        "in_R1": 5,
+        "in_R2": 5,
+        "in_R2only": 2,
+        "in_R3": 3,
+        "in_R4": 5,
+        "in_core": 3
+      },
+      "GBM_frozen_1082|ESM1b|Bailey_cancer": {
+        "drivers_in_list": 17,
+        "drivers_scored": 4,
+        "in_R1": 4,
+        "in_R2": 4,
+        "in_R2only": 3,
+        "in_R3": 1,
+        "in_R4": 3,
+        "in_core": 1
+      },
+      "GBM_frozen_1082|ESM1b|IntOGen_cancer": {
+        "drivers_in_list": 48,
+        "drivers_scored": 4,
+        "in_R1": 4,
+        "in_R2": 4,
+        "in_R2only": 3,
+        "in_R3": 1,
+        "in_R4": 3,
+        "in_core": 1
+      },
+      "LUAD_961|AlphaMissense|Bailey_PANCAN": {
+        "drivers_in_list": 200,
+        "drivers_scored": 8,
+        "in_R1": 4,
+        "in_R2": 6,
+        "in_R2only": 5,
+        "in_R3": 1,
+        "in_R4": 2,
+        "in_core": 1
+      },
+      "LUAD_961|AlphaMissense|Bailey_cancer": {
+        "drivers_in_list": 20,
+        "drivers_scored": 2,
+        "in_R1": 2,
+        "in_R2": 2,
+        "in_R2only": 2,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0
+      },
+      "LUAD_961|AlphaMissense|IntOGen_cancer": {
+        "drivers_in_list": 77,
+        "drivers_scored": 4,
+        "in_R1": 3,
+        "in_R2": 4,
+        "in_R2only": 4,
+        "in_R3": 0,
+        "in_R4": 2,
+        "in_core": 0
+      },
+      "LUAD_961|ESM1b|Bailey_PANCAN": {
+        "drivers_in_list": 200,
+        "drivers_scored": 8,
+        "in_R1": 4,
+        "in_R2": 6,
+        "in_R2only": 4,
+        "in_R3": 2,
+        "in_R4": 4,
+        "in_core": 2
+      },
+      "LUAD_961|ESM1b|Bailey_cancer": {
+        "drivers_in_list": 20,
+        "drivers_scored": 2,
+        "in_R1": 2,
+        "in_R2": 2,
+        "in_R2only": 2,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0
+      },
+      "LUAD_961|ESM1b|IntOGen_cancer": {
+        "drivers_in_list": 77,
+        "drivers_scored": 4,
+        "in_R1": 3,
+        "in_R2": 4,
+        "in_R2only": 4,
+        "in_R3": 0,
+        "in_R4": 2,
+        "in_core": 0
+      },
+      "SKCM_961|AlphaMissense|Bailey_PANCAN": {
+        "drivers_in_list": 200,
+        "drivers_scored": 8,
+        "in_R1": 3,
+        "in_R2": 8,
+        "in_R2only": 8,
+        "in_R3": 0,
+        "in_R4": 3,
+        "in_core": 0
+      },
+      "SKCM_961|AlphaMissense|Bailey_cancer": {
+        "drivers_in_list": 24,
+        "drivers_scored": 2,
+        "in_R1": 2,
+        "in_R2": 2,
+        "in_R2only": 2,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0
+      },
+      "SKCM_961|AlphaMissense|IntOGen_cancer": {
+        "drivers_in_list": 96,
+        "drivers_scored": 3,
+        "in_R1": 2,
+        "in_R2": 2,
+        "in_R2only": 2,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0
+      },
+      "SKCM_961|ESM1b|Bailey_PANCAN": {
+        "drivers_in_list": 200,
+        "drivers_scored": 8,
+        "in_R1": 4,
+        "in_R2": 8,
+        "in_R2only": 8,
+        "in_R3": 0,
+        "in_R4": 2,
+        "in_core": 0
+      },
+      "SKCM_961|ESM1b|Bailey_cancer": {
+        "drivers_in_list": 24,
+        "drivers_scored": 2,
+        "in_R1": 2,
+        "in_R2": 2,
+        "in_R2only": 2,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0
+      },
+      "SKCM_961|ESM1b|IntOGen_cancer": {
+        "drivers_in_list": 96,
+        "drivers_scored": 3,
+        "in_R1": 2,
+        "in_R2": 2,
+        "in_R2only": 2,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0
+      }
+    }
+  },
+  "A2": {
+    "Geneformer|AlphaMissense": {
+      "by_k": {
+        "10": {
+          "R1_not_core": [
+            "ATP1A2",
+            "EGFR",
+            "NFKBIA",
+            "PDGFRA"
+          ],
+          "R2_not_core": [
+            "ANXA1",
+            "ATP1A2",
+            "EGFR",
+            "GAD1",
+            "KLF10",
+            "NFKBIA",
+            "NXPH1",
+            "PDGFRA"
+          ],
+          "confirmed": {
+            "R1": 6,
+            "R2": 10,
+            "R2only": 8,
+            "R3": 2,
+            "R4": 4,
+            "core": 2
+          },
+          "jaccard": {
+            "R1_R2": 0.6,
+            "R1_R3": 0.3333333333333333,
+            "R1_R4": 0.6666666666666666,
+            "R1_core": 0.3333333333333333,
+            "R2_R3": 0.2,
+            "R2_R4": 0.4,
+            "R2_core": 0.2,
+            "R3_R4": 0.5,
+            "R3_core": 1.0,
+            "R4_core": 0.5
+          },
+          "n": 10
+        },
+        "20": {
+          "R1_not_core": [
+            "ATP1A2",
+            "BPGM",
+            "EGFR",
+            "NFKBIA",
+            "PDGFRA"
+          ],
+          "R2_not_core": [
+            "ANXA1",
+            "ATP1A2",
+            "BPGM",
+            "CCNG1",
+            "EGFR",
+            "GAD1",
+            "KLF10",
+            "NFKBIA",
+            "NXPH1",
+            "PDGFRA"
+          ],
+          "confirmed": {
+            "R1": 12,
+            "R2": 17,
+            "R2only": 10,
+            "R3": 7,
+            "R4": 10,
+            "core": 7
+          },
+          "jaccard": {
+            "R1_R2": 0.7058823529411765,
+            "R1_R3": 0.5833333333333334,
+            "R1_R4": 0.8333333333333334,
+            "R1_core": 0.5833333333333334,
+            "R2_R3": 0.4117647058823529,
+            "R2_R4": 0.5882352941176471,
+            "R2_core": 0.4117647058823529,
+            "R3_R4": 0.7,
+            "R3_core": 1.0,
+            "R4_core": 0.7
+          },
+          "n": 20
+        },
+        "26": {
+          "R1_not_core": [
+            "ATP1A2",
+            "BPGM",
+            "EGFR",
+            "LTA4H",
+            "NFKBIA",
+            "PDGFRA",
+            "TP53"
+          ],
+          "R2_not_core": [
+            "ANXA1",
+            "ATP1A2",
+            "BPGM",
+            "CCNG1",
+            "EGFR",
+            "GAD1",
+            "IRF9",
+            "KLF10",
+            "LTA4H",
+            "NFKBIA",
+            "NXPH1",
+            "PDGFRA",
+            "TP53"
+          ],
+          "confirmed": {
+            "R1": 15,
+            "R2": 21,
+            "R2only": 13,
+            "R3": 8,
+            "R4": 13,
+            "core": 8
+          },
+          "jaccard": {
+            "R1_R2": 0.7142857142857143,
+            "R1_R3": 0.5333333333333333,
+            "R1_R4": 0.8666666666666667,
+            "R1_core": 0.5333333333333333,
+            "R2_R3": 0.38095238095238093,
+            "R2_R4": 0.6190476190476191,
+            "R2_core": 0.38095238095238093,
+            "R3_R4": 0.6153846153846154,
+            "R3_core": 1.0,
+            "R4_core": 0.6153846153846154
+          },
+          "n": 26
+        },
+        "50": {
+          "R1_not_core": [
+            "ATP1A2",
+            "BPGM",
+            "EGFR",
+            "LTA4H",
+            "NFKBIA",
+            "PDGFRA",
+            "TP53"
+          ],
+          "R2_not_core": [
+            "ANXA1",
+            "ATP1A2",
+            "BPGM",
+            "CCNG1",
+            "EGFR",
+            "GAD1",
+            "IRF9",
+            "KLF10",
+            "LTA4H",
+            "NFKBIA",
+            "NXPH1",
+            "PDGFRA",
+            "TP53"
+          ],
+          "confirmed": {
+            "R1": 15,
+            "R2": 21,
+            "R2only": 13,
+            "R3": 8,
+            "R4": 13,
+            "core": 8
+          },
+          "jaccard": {
+            "R1_R2": 0.7142857142857143,
+            "R1_R3": 0.5333333333333333,
+            "R1_R4": 0.8666666666666667,
+            "R1_core": 0.5333333333333333,
+            "R2_R3": 0.38095238095238093,
+            "R2_R4": 0.6190476190476191,
+            "R2_core": 0.38095238095238093,
+            "R3_R4": 0.6153846153846154,
+            "R3_core": 1.0,
+            "R4_core": 0.6153846153846154
+          },
+          "n": 26
+        }
+      },
+      "first_verdict_change_R1_vs_core": {
+        "gene": "ATP1A2",
+        "overall_rank_position": 2,
+        "rank_among_scored": 2
+      },
+      "first_verdict_change_R2_vs_core": {
+        "gene": "ANXA1",
+        "overall_rank_position": 1,
+        "rank_among_scored": 1
+      },
+      "overall_order_first_20_scored": [
+        "ANXA1",
+        "ATP1A2",
+        "PDGFRA",
+        "BRIX1",
+        "EGFR",
+        "NXPH1",
+        "KLF10",
+        "GAD1",
+        "IDH1",
+        "NFKBIA",
+        "GATM",
+        "CCNG1",
+        "EFEMP1",
+        "RGS2",
+        "CDKN2C",
+        "BPGM",
+        "ZBTB16",
+        "CPSF3",
+        "DERL2",
+        "PSMB8"
+      ],
+      "per_state_top10": {
+        "AC": {
+          "confirmed": {
+            "R1": [
+              "ATP1A2",
+              "EGFR",
+              "GATM",
+              "NFKBIA"
+            ],
+            "R2": [
+              "ANXA1",
+              "ATP1A2",
+              "EGFR",
+              "GATM",
+              "IRF9",
+              "NFKBIA",
+              "NXPH1"
+            ],
+            "R2only": [
+              "ANXA1",
+              "ATP1A2",
+              "EGFR",
+              "IRF9",
+              "NFKBIA",
+              "NXPH1"
+            ],
+            "R3": [
+              "GATM"
+            ],
+            "R4": [
+              "ATP1A2",
+              "GATM",
+              "NFKBIA"
+            ],
+            "core": [
+              "GATM"
+            ]
+          },
+          "genes": [
+            "ATP1A2",
+            "EGFR",
+            "ANXA1",
+            "GATM",
+            "TIMP1",
+            "EFEMP1",
+            "CDKN2C",
+            "NFKBIA",
+            "NXPH1",
+            "IRF9"
+          ],
+          "scored": [
+            "ATP1A2",
+            "EGFR",
+            "ANXA1",
+            "GATM",
+            "EFEMP1",
+            "CDKN2C",
+            "NFKBIA",
+            "NXPH1",
+            "IRF9"
+          ]
+        },
+        "MES": {
+          "confirmed": {
+            "R1": [
+              "BPGM",
+              "DERL2",
+              "LTA4H",
+              "NFKBIA"
+            ],
+            "R2": [
+              "ANXA1",
+              "BPGM",
+              "DERL2",
+              "KLF10",
+              "LTA4H",
+              "NFKBIA"
+            ],
+            "R2only": [
+              "ANXA1",
+              "BPGM",
+              "KLF10",
+              "LTA4H",
+              "NFKBIA"
+            ],
+            "R3": [
+              "DERL2"
+            ],
+            "R4": [
+              "BPGM",
+              "DERL2",
+              "LTA4H",
+              "NFKBIA"
+            ],
+            "core": [
+              "DERL2"
+            ]
+          },
+          "genes": [
+            "ANXA1",
+            "TIMP1",
+            "KLF10",
+            "NFKBIA",
+            "EFEMP1",
+            "CMAS",
+            "BPGM",
+            "TANK",
+            "DERL2",
+            "LTA4H"
+          ],
+          "scored": [
+            "ANXA1",
+            "KLF10",
+            "NFKBIA",
+            "EFEMP1",
+            "BPGM",
+            "DERL2",
+            "LTA4H"
+          ]
+        },
+        "NPC": {
+          "confirmed": {
+            "R1": [
+              "BRIX1",
+              "CPSF3",
+              "PDGFRA",
+              "RGS2"
+            ],
+            "R2": [
+              "BRIX1",
+              "CPSF3",
+              "GAD1",
+              "KLF10",
+              "NXPH1",
+              "PDGFRA",
+              "RGS2"
+            ],
+            "R2only": [
+              "GAD1",
+              "KLF10",
+              "NXPH1",
+              "PDGFRA"
+            ],
+            "R3": [
+              "BRIX1",
+              "CPSF3",
+              "RGS2"
+            ],
+            "R4": [
+              "BRIX1",
+              "CPSF3",
+              "RGS2"
+            ],
+            "core": [
+              "BRIX1",
+              "CPSF3",
+              "RGS2"
+            ]
+          },
+          "genes": [
+            "PDGFRA",
+            "BRIX1",
+            "NXPH1",
+            "CMAS",
+            "GAD1",
+            "NAA20",
+            "RGS2",
+            "ZBTB16",
+            "CPSF3",
+            "KLF10"
+          ],
+          "scored": [
+            "PDGFRA",
+            "BRIX1",
+            "NXPH1",
+            "GAD1",
+            "RGS2",
+            "ZBTB16",
+            "CPSF3",
+            "KLF10"
+          ]
+        },
+        "OPC": {
+          "confirmed": {
+            "R1": [
+              "GATM",
+              "IDH1",
+              "PDGFRA",
+              "PSMB8"
+            ],
+            "R2": [
+              "CCNG1",
+              "GAD1",
+              "GATM",
+              "IDH1",
+              "NXPH1",
+              "PDGFRA",
+              "PSMB8"
+            ],
+            "R2only": [
+              "CCNG1",
+              "GAD1",
+              "NXPH1",
+              "PDGFRA"
+            ],
+            "R3": [
+              "GATM",
+              "IDH1",
+              "PSMB8"
+            ],
+            "R4": [
+              "GATM",
+              "IDH1",
+              "PSMB8"
+            ],
+            "core": [
+              "GATM",
+              "IDH1",
+              "PSMB8"
+            ]
+          },
+          "genes": [
+            "PDGFRA",
+            "NXPH1",
+            "GAD1",
+            "IDH1",
+            "CCNG1",
+            "GATM",
+            "CDKN2C",
+            "SEC11C",
+            "CKS2",
+            "PSMB8"
+          ],
+          "scored": [
+            "PDGFRA",
+            "NXPH1",
+            "GAD1",
+            "IDH1",
+            "CCNG1",
+            "GATM",
+            "CDKN2C",
+            "PSMB8"
+          ]
+        }
+      },
+      "ranked_genes": 32,
+      "ranked_genes_with_scored_variant": 26
+    },
+    "Geneformer|ESM1b": {
+      "by_k": {
+        "10": {
+          "R1_not_core": [
+            "EGFR",
+            "PDGFRA"
+          ],
+          "R2_not_core": [
+            "EGFR",
+            "KLF10",
+            "NXPH1",
+            "PDGFRA"
+          ],
+          "confirmed": {
+            "R1": 7,
+            "R2": 9,
+            "R2only": 4,
+            "R3": 5,
+            "R4": 6,
+            "core": 5
+          },
+          "jaccard": {
+            "R1_R2": 0.7777777777777778,
+            "R1_R3": 0.7142857142857143,
+            "R1_R4": 0.8571428571428571,
+            "R1_core": 0.7142857142857143,
+            "R2_R3": 0.5555555555555556,
+            "R2_R4": 0.6666666666666666,
+            "R2_core": 0.5555555555555556,
+            "R3_R4": 0.8333333333333334,
+            "R3_core": 1.0,
+            "R4_core": 0.8333333333333334
+          },
+          "n": 10
+        },
+        "20": {
+          "R1_not_core": [
+            "EGFR",
+            "PDGFRA",
+            "ZBTB16"
+          ],
+          "R2_not_core": [
+            "CCNG1",
+            "EGFR",
+            "GATM",
+            "KLF10",
+            "NXPH1",
+            "PDGFRA",
+            "ZBTB16"
+          ],
+          "confirmed": {
+            "R1": 13,
+            "R2": 17,
+            "R2only": 7,
+            "R3": 10,
+            "R4": 12,
+            "core": 10
+          },
+          "jaccard": {
+            "R1_R2": 0.7647058823529411,
+            "R1_R3": 0.7692307692307693,
+            "R1_R4": 0.9230769230769231,
+            "R1_core": 0.7692307692307693,
+            "R2_R3": 0.5882352941176471,
+            "R2_R4": 0.7058823529411765,
+            "R2_core": 0.5882352941176471,
+            "R3_R4": 0.8333333333333334,
+            "R3_core": 1.0,
+            "R4_core": 0.8333333333333334
+          },
+          "n": 20
+        },
+        "26": {
+          "R1_not_core": [
+            "EGFR",
+            "PDGFRA",
+            "PHGDH",
+            "TP53",
+            "ZBTB16"
+          ],
+          "R2_not_core": [
+            "CCNG1",
+            "EGFR",
+            "GATM",
+            "IRF9",
+            "KLF10",
+            "NXPH1",
+            "PDGFRA",
+            "PHGDH",
+            "TP53",
+            "UROD",
+            "ZBTB16"
+          ],
+          "confirmed": {
+            "R1": 17,
+            "R2": 23,
+            "R2only": 11,
+            "R3": 12,
+            "R4": 16,
+            "core": 12
+          },
+          "jaccard": {
+            "R1_R2": 0.7391304347826086,
+            "R1_R3": 0.7058823529411765,
+            "R1_R4": 0.9411764705882353,
+            "R1_core": 0.7058823529411765,
+            "R2_R3": 0.5217391304347826,
+            "R2_R4": 0.6956521739130435,
+            "R2_core": 0.5217391304347826,
+            "R3_R4": 0.75,
+            "R3_core": 1.0,
+            "R4_core": 0.75
+          },
+          "n": 26
+        },
+        "50": {
+          "R1_not_core": [
+            "EGFR",
+            "PDGFRA",
+            "PHGDH",
+            "TP53",
+            "ZBTB16"
+          ],
+          "R2_not_core": [
+            "CCNG1",
+            "EGFR",
+            "GATM",
+            "IRF9",
+            "KLF10",
+            "NXPH1",
+            "PDGFRA",
+            "PHGDH",
+            "TP53",
+            "UROD",
+            "ZBTB16"
+          ],
+          "confirmed": {
+            "R1": 17,
+            "R2": 23,
+            "R2only": 11,
+            "R3": 12,
+            "R4": 16,
+            "core": 12
+          },
+          "jaccard": {
+            "R1_R2": 0.7391304347826086,
+            "R1_R3": 0.7058823529411765,
+            "R1_R4": 0.9411764705882353,
+            "R1_core": 0.7058823529411765,
+            "R2_R3": 0.5217391304347826,
+            "R2_R4": 0.6956521739130435,
+            "R2_core": 0.5217391304347826,
+            "R3_R4": 0.75,
+            "R3_core": 1.0,
+            "R4_core": 0.75
+          },
+          "n": 26
+        }
+      },
+      "first_verdict_change_R1_vs_core": {
+        "gene": "PDGFRA",
+        "overall_rank_position": 3,
+        "rank_among_scored": 3
+      },
+      "first_verdict_change_R2_vs_core": {
+        "gene": "PDGFRA",
+        "overall_rank_position": 3,
+        "rank_among_scored": 3
+      },
+      "overall_order_first_20_scored": [
+        "ANXA1",
+        "ATP1A2",
+        "PDGFRA",
+        "BRIX1",
+        "EGFR",
+        "NXPH1",
+        "KLF10",
+        "GAD1",
+        "IDH1",
+        "NFKBIA",
+        "GATM",
+        "CCNG1",
+        "EFEMP1",
+        "RGS2",
+        "CDKN2C",
+        "BPGM",
+        "ZBTB16",
+        "CPSF3",
+        "DERL2",
+        "PSMB8"
+      ],
+      "per_state_top10": {
+        "AC": {
+          "confirmed": {
+            "R1": [
+              "ANXA1",
+              "ATP1A2",
+              "EGFR"
+            ],
+            "R2": [
+              "ANXA1",
+              "ATP1A2",
+              "EGFR",
+              "GATM",
+              "IRF9",
+              "NXPH1"
+            ],
+            "R2only": [
+              "EGFR",
+              "GATM",
+              "IRF9",
+              "NXPH1"
+            ],
+            "R3": [
+              "ANXA1",
+              "ATP1A2"
+            ],
+            "R4": [
+              "ANXA1",
+              "ATP1A2",
+              "EGFR"
+            ],
+            "core": [
+              "ANXA1",
+              "ATP1A2"
+            ]
+          },
+          "genes": [
+            "ATP1A2",
+            "EGFR",
+            "ANXA1",
+            "GATM",
+            "TIMP1",
+            "EFEMP1",
+            "CDKN2C",
+            "NFKBIA",
+            "NXPH1",
+            "IRF9"
+          ],
+          "scored": [
+            "ATP1A2",
+            "EGFR",
+            "ANXA1",
+            "GATM",
+            "EFEMP1",
+            "CDKN2C",
+            "NFKBIA",
+            "NXPH1",
+            "IRF9"
+          ]
+        },
+        "MES": {
+          "confirmed": {
+            "R1": [
+              "ANXA1",
+              "BPGM",
+              "DERL2",
+              "LTA4H"
+            ],
+            "R2": [
+              "ANXA1",
+              "BPGM",
+              "DERL2",
+              "KLF10",
+              "LTA4H"
+            ],
+            "R2only": [
+              "KLF10"
+            ],
+            "R3": [
+              "ANXA1",
+              "BPGM",
+              "DERL2",
+              "LTA4H"
+            ],
+            "R4": [
+              "ANXA1",
+              "BPGM",
+              "DERL2",
+              "LTA4H"
+            ],
+            "core": [
+              "ANXA1",
+              "BPGM",
+              "DERL2",
+              "LTA4H"
+            ]
+          },
+          "genes": [
+            "ANXA1",
+            "TIMP1",
+            "KLF10",
+            "NFKBIA",
+            "EFEMP1",
+            "CMAS",
+            "BPGM",
+            "TANK",
+            "DERL2",
+            "LTA4H"
+          ],
+          "scored": [
+            "ANXA1",
+            "KLF10",
+            "NFKBIA",
+            "EFEMP1",
+            "BPGM",
+            "DERL2",
+            "LTA4H"
+          ]
+        },
+        "NPC": {
+          "confirmed": {
+            "R1": [
+              "BRIX1",
+              "CPSF3",
+              "GAD1",
+              "PDGFRA",
+              "RGS2",
+              "ZBTB16"
+            ],
+            "R2": [
+              "BRIX1",
+              "CPSF3",
+              "GAD1",
+              "KLF10",
+              "NXPH1",
+              "PDGFRA",
+              "RGS2",
+              "ZBTB16"
+            ],
+            "R2only": [
+              "KLF10",
+              "NXPH1",
+              "PDGFRA",
+              "ZBTB16"
+            ],
+            "R3": [
+              "BRIX1",
+              "CPSF3",
+              "GAD1",
+              "RGS2"
+            ],
+            "R4": [
+              "BRIX1",
+              "CPSF3",
+              "GAD1",
+              "RGS2",
+              "ZBTB16"
+            ],
+            "core": [
+              "BRIX1",
+              "CPSF3",
+              "GAD1",
+              "RGS2"
+            ]
+          },
+          "genes": [
+            "PDGFRA",
+            "BRIX1",
+            "NXPH1",
+            "CMAS",
+            "GAD1",
+            "NAA20",
+            "RGS2",
+            "ZBTB16",
+            "CPSF3",
+            "KLF10"
+          ],
+          "scored": [
+            "PDGFRA",
+            "BRIX1",
+            "NXPH1",
+            "GAD1",
+            "RGS2",
+            "ZBTB16",
+            "CPSF3",
+            "KLF10"
+          ]
+        },
+        "OPC": {
+          "confirmed": {
+            "R1": [
+              "GAD1",
+              "IDH1",
+              "PDGFRA",
+              "PSMB8"
+            ],
+            "R2": [
+              "CCNG1",
+              "GAD1",
+              "GATM",
+              "IDH1",
+              "NXPH1",
+              "PDGFRA",
+              "PSMB8"
+            ],
+            "R2only": [
+              "CCNG1",
+              "GATM",
+              "NXPH1",
+              "PDGFRA"
+            ],
+            "R3": [
+              "GAD1",
+              "IDH1",
+              "PSMB8"
+            ],
+            "R4": [
+              "GAD1",
+              "IDH1",
+              "PSMB8"
+            ],
+            "core": [
+              "GAD1",
+              "IDH1",
+              "PSMB8"
+            ]
+          },
+          "genes": [
+            "PDGFRA",
+            "NXPH1",
+            "GAD1",
+            "IDH1",
+            "CCNG1",
+            "GATM",
+            "CDKN2C",
+            "SEC11C",
+            "CKS2",
+            "PSMB8"
+          ],
+          "scored": [
+            "PDGFRA",
+            "NXPH1",
+            "GAD1",
+            "IDH1",
+            "CCNG1",
+            "GATM",
+            "CDKN2C",
+            "PSMB8"
+          ]
+        }
+      },
+      "ranked_genes": 32,
+      "ranked_genes_with_scored_variant": 26
+    },
+    "scGPT|AlphaMissense": {
+      "by_k": {
+        "10": {
+          "R1_not_core": [
+            "ATP1A2",
+            "EGFR",
+            "PDGFRA"
+          ],
+          "R2_not_core": [
+            "ATP1A2",
+            "EGFR",
+            "PDGFRA"
+          ],
+          "confirmed": {
+            "R1": 5,
+            "R2": 5,
+            "R2only": 3,
+            "R3": 2,
+            "R4": 3,
+            "core": 2
+          },
+          "jaccard": {
+            "R1_R2": 1.0,
+            "R1_R3": 0.4,
+            "R1_R4": 0.6,
+            "R1_core": 0.4,
+            "R2_R3": 0.4,
+            "R2_R4": 0.6,
+            "R2_core": 0.4,
+            "R3_R4": 0.6666666666666666,
+            "R3_core": 1.0,
+            "R4_core": 0.6666666666666666
+          },
+          "n": 10
+        },
+        "20": {
+          "R1_not_core": [
+            "ATP1A2",
+            "EGFR",
+            "PDGFRA"
+          ],
+          "R2_not_core": [
+            "ANXA1",
+            "ATP1A2",
+            "EGFR",
+            "GAD1",
+            "NXPH1",
+            "PDGFRA",
+            "TAGLN2"
+          ],
+          "confirmed": {
+            "R1": 8,
+            "R2": 12,
+            "R2only": 7,
+            "R3": 5,
+            "R4": 6,
+            "core": 5
+          },
+          "jaccard": {
+            "R1_R2": 0.6666666666666666,
+            "R1_R3": 0.625,
+            "R1_R4": 0.75,
+            "R1_core": 0.625,
+            "R2_R3": 0.4166666666666667,
+            "R2_R4": 0.5,
+            "R2_core": 0.4166666666666667,
+            "R3_R4": 0.8333333333333334,
+            "R3_core": 1.0,
+            "R4_core": 0.8333333333333334
+          },
+          "n": 20
+        },
+        "49": {
+          "R1_not_core": [
+            "ATP1A2",
+            "BPGM",
+            "EGFR",
+            "LTA4H",
+            "NFKBIA",
+            "PDGFRA",
+            "TP53"
+          ],
+          "R2_not_core": [
+            "ANXA1",
+            "ATP1A2",
+            "BPGM",
+            "CCNG1",
+            "EGFR",
+            "GAD1",
+            "IRF9",
+            "KLF10",
+            "LTA4H",
+            "NFKBIA",
+            "NXPH1",
+            "PDGFRA",
+            "TAGLN2",
+            "TP53"
+          ],
+          "confirmed": {
+            "R1": 21,
+            "R2": 28,
+            "R2only": 14,
+            "R3": 14,
+            "R4": 19,
+            "core": 14
+          },
+          "jaccard": {
+            "R1_R2": 0.75,
+            "R1_R3": 0.6666666666666666,
+            "R1_R4": 0.9047619047619048,
+            "R1_core": 0.6666666666666666,
+            "R2_R3": 0.5,
+            "R2_R4": 0.6785714285714286,
+            "R2_core": 0.5,
+            "R3_R4": 0.7368421052631579,
+            "R3_core": 1.0,
+            "R4_core": 0.7368421052631579
+          },
+          "n": 49
+        },
+        "50": {
+          "R1_not_core": [
+            "ATP1A2",
+            "BPGM",
+            "EGFR",
+            "LTA4H",
+            "NFKBIA",
+            "PDGFRA",
+            "TP53"
+          ],
+          "R2_not_core": [
+            "ANXA1",
+            "ATP1A2",
+            "BPGM",
+            "CCNG1",
+            "EGFR",
+            "GAD1",
+            "IRF9",
+            "KLF10",
+            "LTA4H",
+            "NFKBIA",
+            "NXPH1",
+            "PDGFRA",
+            "TAGLN2",
+            "TP53"
+          ],
+          "confirmed": {
+            "R1": 21,
+            "R2": 28,
+            "R2only": 14,
+            "R3": 14,
+            "R4": 19,
+            "core": 14
+          },
+          "jaccard": {
+            "R1_R2": 0.75,
+            "R1_R3": 0.6666666666666666,
+            "R1_R4": 0.9047619047619048,
+            "R1_core": 0.6666666666666666,
+            "R2_R3": 0.5,
+            "R2_R4": 0.6785714285714286,
+            "R2_core": 0.5,
+            "R3_R4": 0.7368421052631579,
+            "R3_core": 1.0,
+            "R4_core": 0.7368421052631579
+          },
+          "n": 49
+        }
+      },
+      "first_verdict_change_R1_vs_core": {
+        "gene": "ATP1A2",
+        "overall_rank_position": 5,
+        "rank_among_scored": 3
+      },
+      "first_verdict_change_R2_vs_core": {
+        "gene": "ATP1A2",
+        "overall_rank_position": 5,
+        "rank_among_scored": 3
+      },
+      "overall_order_first_20_scored": [
+        "ANXA2",
+        "STMN2",
+        "ATP1A2",
+        "PGRMC1",
+        "EGFR",
+        "GATM",
+        "LGALS3",
+        "PDGFRA",
+        "GSTA4",
+        "HOPX",
+        "DDIT3",
+        "IDH1",
+        "ANXA1",
+        "GAD1",
+        "S100A10",
+        "TAGLN2",
+        "LGALS1",
+        "SPARCL1",
+        "NXPH1",
+        "CPSF3"
+      ],
+      "per_state_top10": {
+        "AC": {
+          "confirmed": {
+            "R1": [
+              "ATP1A2",
+              "EGFR",
+              "GATM"
+            ],
+            "R2": [
+              "ATP1A2",
+              "EGFR",
+              "GATM"
+            ],
+            "R2only": [
+              "ATP1A2",
+              "EGFR"
+            ],
+            "R3": [
+              "GATM"
+            ],
+            "R4": [
+              "ATP1A2",
+              "GATM"
+            ],
+            "core": [
+              "GATM"
+            ]
+          },
+          "genes": [
+            "HEPN1",
+            "ATP1A2",
+            "GATM",
+            "HOPX",
+            "MT3",
+            "GFAP",
+            "PMP22",
+            "EGFR",
+            "SPARCL1",
+            "ZFP36"
+          ],
+          "scored": [
+            "ATP1A2",
+            "GATM",
+            "HOPX",
+            "EGFR",
+            "SPARCL1"
+          ]
+        },
+        "MES": {
+          "confirmed": {
+            "R1": [
+              "S100A10"
+            ],
+            "R2": [
+              "ANXA1",
+              "S100A10",
+              "TAGLN2"
+            ],
+            "R2only": [
+              "ANXA1",
+              "TAGLN2"
+            ],
+            "R3": [
+              "S100A10"
+            ],
+            "R4": [
+              "S100A10"
+            ],
+            "core": [
+              "S100A10"
+            ]
+          },
+          "genes": [
+            "ANXA2",
+            "BNIP3",
+            "LGALS3",
+            "DDIT3",
+            "ANXA1",
+            "S100A10",
+            "TAGLN2",
+            "LGALS1",
+            "RPL21",
+            "CLIC1"
+          ],
+          "scored": [
+            "ANXA2",
+            "LGALS3",
+            "DDIT3",
+            "ANXA1",
+            "S100A10",
+            "TAGLN2",
+            "LGALS1"
+          ]
+        },
+        "NPC": {
+          "confirmed": {
+            "R1": [
+              "EGFR",
+              "STMN2"
+            ],
+            "R2": [
+              "EGFR",
+              "GAD1",
+              "NXPH1",
+              "STMN2"
+            ],
+            "R2only": [
+              "EGFR",
+              "GAD1",
+              "NXPH1"
+            ],
+            "R3": [
+              "STMN2"
+            ],
+            "R4": [
+              "STMN2"
+            ],
+            "core": [
+              "STMN2"
+            ]
+          },
+          "genes": [
+            "STMN2",
+            "EGFR",
+            "GSTA4",
+            "BTG2",
+            "GAD1",
+            "DANCR",
+            "POLR2K",
+            "BEX1",
+            "NXPH1",
+            "BEX4"
+          ],
+          "scored": [
+            "STMN2",
+            "EGFR",
+            "GSTA4",
+            "GAD1",
+            "NXPH1"
+          ]
+        },
+        "OPC": {
+          "confirmed": {
+            "R1": [
+              "CPSF3",
+              "IDH1",
+              "PDGFRA"
+            ],
+            "R2": [
+              "CPSF3",
+              "GAD1",
+              "IDH1",
+              "NXPH1",
+              "PDGFRA"
+            ],
+            "R2only": [
+              "GAD1",
+              "NXPH1",
+              "PDGFRA"
+            ],
+            "R3": [
+              "CPSF3",
+              "IDH1"
+            ],
+            "R4": [
+              "CPSF3",
+              "IDH1"
+            ],
+            "core": [
+              "CPSF3",
+              "IDH1"
+            ]
+          },
+          "genes": [
+            "LHFPL3",
+            "PGRMC1",
+            "PDGFRA",
+            "IDH1",
+            "GSTA4",
+            "DANCR",
+            "BEX1",
+            "GAD1",
+            "NXPH1",
+            "CPSF3"
+          ],
+          "scored": [
+            "PGRMC1",
+            "PDGFRA",
+            "IDH1",
+            "GSTA4",
+            "GAD1",
+            "NXPH1",
+            "CPSF3"
+          ]
+        }
+      },
+      "ranked_genes": 91,
+      "ranked_genes_with_scored_variant": 49
+    },
+    "scGPT|ESM1b": {
+      "by_k": {
+        "10": {
+          "R1_not_core": [
+            "EGFR",
+            "PDGFRA"
+          ],
+          "R2_not_core": [
+            "EGFR",
+            "GATM",
+            "GSTA4",
+            "PDGFRA"
+          ],
+          "confirmed": {
+            "R1": 6,
+            "R2": 8,
+            "R2only": 4,
+            "R3": 4,
+            "R4": 5,
+            "core": 4
+          },
+          "jaccard": {
+            "R1_R2": 0.75,
+            "R1_R3": 0.6666666666666666,
+            "R1_R4": 0.8333333333333334,
+            "R1_core": 0.6666666666666666,
+            "R2_R3": 0.5,
+            "R2_R4": 0.625,
+            "R2_core": 0.5,
+            "R3_R4": 0.8,
+            "R3_core": 1.0,
+            "R4_core": 0.8
+          },
+          "n": 10
+        },
+        "20": {
+          "R1_not_core": [
+            "EGFR",
+            "PDGFRA"
+          ],
+          "R2_not_core": [
+            "EGFR",
+            "GATM",
+            "GSTA4",
+            "NXPH1",
+            "PDGFRA",
+            "TAGLN2"
+          ],
+          "confirmed": {
+            "R1": 11,
+            "R2": 15,
+            "R2only": 6,
+            "R3": 9,
+            "R4": 10,
+            "core": 9
+          },
+          "jaccard": {
+            "R1_R2": 0.7333333333333333,
+            "R1_R3": 0.8181818181818182,
+            "R1_R4": 0.9090909090909091,
+            "R1_core": 0.8181818181818182,
+            "R2_R3": 0.6,
+            "R2_R4": 0.6666666666666666,
+            "R2_core": 0.6,
+            "R3_R4": 0.9,
+            "R3_core": 1.0,
+            "R4_core": 0.9
+          },
+          "n": 20
+        },
+        "49": {
+          "R1_not_core": [
+            "EGFR",
+            "GAP43",
+            "PDGFRA",
+            "PHGDH",
+            "TP53",
+            "ZBTB16"
+          ],
+          "R2_not_core": [
+            "CCNG1",
+            "EGFR",
+            "GAP43",
+            "GATM",
+            "GSTA4",
+            "IRF9",
+            "KLF10",
+            "LGALS3BP",
+            "NXPH1",
+            "PDGFRA",
+            "PHGDH",
+            "PPA1",
+            "TAGLN2",
+            "TP53",
+            "UROD",
+            "ZBTB16"
+          ],
+          "confirmed": {
+            "R1": 26,
+            "R2": 36,
+            "R2only": 16,
+            "R3": 20,
+            "R4": 25,
+            "core": 20
+          },
+          "jaccard": {
+            "R1_R2": 0.7222222222222222,
+            "R1_R3": 0.7692307692307693,
+            "R1_R4": 0.9615384615384616,
+            "R1_core": 0.7692307692307693,
+            "R2_R3": 0.5555555555555556,
+            "R2_R4": 0.6944444444444444,
+            "R2_core": 0.5555555555555556,
+            "R3_R4": 0.8,
+            "R3_core": 1.0,
+            "R4_core": 0.8
+          },
+          "n": 49
+        },
+        "50": {
+          "R1_not_core": [
+            "EGFR",
+            "GAP43",
+            "PDGFRA",
+            "PHGDH",
+            "TP53",
+            "ZBTB16"
+          ],
+          "R2_not_core": [
+            "CCNG1",
+            "EGFR",
+            "GAP43",
+            "GATM",
+            "GSTA4",
+            "IRF9",
+            "KLF10",
+            "LGALS3BP",
+            "NXPH1",
+            "PDGFRA",
+            "PHGDH",
+            "PPA1",
+            "TAGLN2",
+            "TP53",
+            "UROD",
+            "ZBTB16"
+          ],
+          "confirmed": {
+            "R1": 26,
+            "R2": 36,
+            "R2only": 16,
+            "R3": 20,
+            "R4": 25,
+            "core": 20
+          },
+          "jaccard": {
+            "R1_R2": 0.7222222222222222,
+            "R1_R3": 0.7692307692307693,
+            "R1_R4": 0.9615384615384616,
+            "R1_core": 0.7692307692307693,
+            "R2_R3": 0.5555555555555556,
+            "R2_R4": 0.6944444444444444,
+            "R2_core": 0.5555555555555556,
+            "R3_R4": 0.8,
+            "R3_core": 1.0,
+            "R4_core": 0.8
+          },
+          "n": 49
+        }
+      },
+      "first_verdict_change_R1_vs_core": {
+        "gene": "EGFR",
+        "overall_rank_position": 8,
+        "rank_among_scored": 5
+      },
+      "first_verdict_change_R2_vs_core": {
+        "gene": "EGFR",
+        "overall_rank_position": 8,
+        "rank_among_scored": 5
+      },
+      "overall_order_first_20_scored": [
+        "ANXA2",
+        "STMN2",
+        "ATP1A2",
+        "PGRMC1",
+        "EGFR",
+        "GATM",
+        "LGALS3",
+        "PDGFRA",
+        "GSTA4",
+        "HOPX",
+        "DDIT3",
+        "IDH1",
+        "ANXA1",
+        "GAD1",
+        "S100A10",
+        "TAGLN2",
+        "LGALS1",
+        "SPARCL1",
+        "NXPH1",
+        "CPSF3"
+      ],
+      "per_state_top10": {
+        "AC": {
+          "confirmed": {
+            "R1": [
+              "ATP1A2",
+              "EGFR"
+            ],
+            "R2": [
+              "ATP1A2",
+              "EGFR",
+              "GATM"
+            ],
+            "R2only": [
+              "EGFR",
+              "GATM"
+            ],
+            "R3": [
+              "ATP1A2"
+            ],
+            "R4": [
+              "ATP1A2",
+              "EGFR"
+            ],
+            "core": [
+              "ATP1A2"
+            ]
+          },
+          "genes": [
+            "HEPN1",
+            "ATP1A2",
+            "GATM",
+            "HOPX",
+            "MT3",
+            "GFAP",
+            "PMP22",
+            "EGFR",
+            "SPARCL1",
+            "ZFP36"
+          ],
+          "scored": [
+            "ATP1A2",
+            "GATM",
+            "HOPX",
+            "EGFR",
+            "SPARCL1"
+          ]
+        },
+        "MES": {
+          "confirmed": {
+            "R1": [
+              "ANXA1",
+              "ANXA2",
+              "LGALS3",
+              "S100A10"
+            ],
+            "R2": [
+              "ANXA1",
+              "ANXA2",
+              "LGALS3",
+              "S100A10",
+              "TAGLN2"
+            ],
+            "R2only": [
+              "TAGLN2"
+            ],
+            "R3": [
+              "ANXA1",
+              "ANXA2",
+              "LGALS3",
+              "S100A10"
+            ],
+            "R4": [
+              "ANXA1",
+              "ANXA2",
+              "LGALS3",
+              "S100A10"
+            ],
+            "core": [
+              "ANXA1",
+              "ANXA2",
+              "LGALS3",
+              "S100A10"
+            ]
+          },
+          "genes": [
+            "ANXA2",
+            "BNIP3",
+            "LGALS3",
+            "DDIT3",
+            "ANXA1",
+            "S100A10",
+            "TAGLN2",
+            "LGALS1",
+            "RPL21",
+            "CLIC1"
+          ],
+          "scored": [
+            "ANXA2",
+            "LGALS3",
+            "DDIT3",
+            "ANXA1",
+            "S100A10",
+            "TAGLN2",
+            "LGALS1"
+          ]
+        },
+        "NPC": {
+          "confirmed": {
+            "R1": [
+              "EGFR",
+              "GAD1"
+            ],
+            "R2": [
+              "EGFR",
+              "GAD1",
+              "GSTA4",
+              "NXPH1"
+            ],
+            "R2only": [
+              "EGFR",
+              "GSTA4",
+              "NXPH1"
+            ],
+            "R3": [
+              "GAD1"
+            ],
+            "R4": [
+              "EGFR",
+              "GAD1"
+            ],
+            "core": [
+              "GAD1"
+            ]
+          },
+          "genes": [
+            "STMN2",
+            "EGFR",
+            "GSTA4",
+            "BTG2",
+            "GAD1",
+            "DANCR",
+            "POLR2K",
+            "BEX1",
+            "NXPH1",
+            "BEX4"
+          ],
+          "scored": [
+            "STMN2",
+            "EGFR",
+            "GSTA4",
+            "GAD1",
+            "NXPH1"
+          ]
+        },
+        "OPC": {
+          "confirmed": {
+            "R1": [
+              "CPSF3",
+              "GAD1",
+              "IDH1",
+              "PDGFRA",
+              "PGRMC1"
+            ],
+            "R2": [
+              "CPSF3",
+              "GAD1",
+              "GSTA4",
+              "IDH1",
+              "NXPH1",
+              "PDGFRA",
+              "PGRMC1"
+            ],
+            "R2only": [
+              "GSTA4",
+              "NXPH1",
+              "PDGFRA"
+            ],
+            "R3": [
+              "CPSF3",
+              "GAD1",
+              "IDH1",
+              "PGRMC1"
+            ],
+            "R4": [
+              "CPSF3",
+              "GAD1",
+              "IDH1",
+              "PGRMC1"
+            ],
+            "core": [
+              "CPSF3",
+              "GAD1",
+              "IDH1",
+              "PGRMC1"
+            ]
+          },
+          "genes": [
+            "LHFPL3",
+            "PGRMC1",
+            "PDGFRA",
+            "IDH1",
+            "GSTA4",
+            "DANCR",
+            "BEX1",
+            "GAD1",
+            "NXPH1",
+            "CPSF3"
+          ],
+          "scored": [
+            "PGRMC1",
+            "PDGFRA",
+            "IDH1",
+            "GSTA4",
+            "GAD1",
+            "NXPH1",
+            "CPSF3"
+          ]
+        }
+      },
+      "ranked_genes": 91,
+      "ranked_genes_with_scored_variant": 49
+    }
+  },
+  "A3": {
+    "provenance": {
+      "cell_data_path": "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad",
+      "cells_per_state": {
+        "AC": 1019,
+        "MES": 1137,
+        "NPC": 1080,
+        "OPC": 555
+      },
+      "n_training_cells": 3791,
+      "split_file": "splits/combined_full_cohort_neftel_patient_splits.json"
+    },
+    "results": {
+      "AlphaMissense": {
+        "chi_square_core_vs_R2only": {
+          "dof": 3,
+          "min_expected": 26.102689486552567,
+          "p": 0.021300400175504608,
+          "statistic": 9.699565914406055
+        },
+        "composition": {
+          "R1": {
+            "CARE_program_members": {
+              "AC": 1,
+              "MES": 1,
+              "NPC": 3,
+              "OPC": 1
+            },
+            "counts": {
+              "AC": 50,
+              "MES": 86,
+              "NPC": 51,
+              "OPC": 73
+            },
+            "n_with_state": 260,
+            "n_without_state": 22,
+            "order": [
+              "MES",
+              "OPC",
+              "NPC",
+              "AC"
+            ],
+            "shares": {
+              "AC": 0.19230769230769232,
+              "MES": 0.33076923076923076,
+              "NPC": 0.19615384615384615,
+              "OPC": 0.28076923076923077
+            }
+          },
+          "R2": {
+            "CARE_program_members": {
+              "AC": 1,
+              "MES": 1,
+              "NPC": 3,
+              "OPC": 3
+            },
+            "counts": {
+              "AC": 70,
+              "MES": 154,
+              "NPC": 68,
+              "OPC": 117
+            },
+            "n_with_state": 409,
+            "n_without_state": 28,
+            "order": [
+              "MES",
+              "OPC",
+              "AC",
+              "NPC"
+            ],
+            "shares": {
+              "AC": 0.17114914425427874,
+              "MES": 0.3765281173594132,
+              "NPC": 0.16625916870415647,
+              "OPC": 0.2860635696821516
+            }
+          },
+          "R2only": {
+            "CARE_program_members": {
+              "AC": 0,
+              "MES": 1,
+              "NPC": 0,
+              "OPC": 2
+            },
+            "counts": {
+              "AC": 36,
+              "MES": 109,
+              "NPC": 40,
+              "OPC": 67
+            },
+            "n_with_state": 252,
+            "n_without_state": 16,
+            "order": [
+              "MES",
+              "OPC",
+              "NPC",
+              "AC"
+            ],
+            "shares": {
+              "AC": 0.14285714285714285,
+              "MES": 0.43253968253968256,
+              "NPC": 0.15873015873015872,
+              "OPC": 0.26587301587301587
+            }
+          },
+          "R3": {
+            "CARE_program_members": {
+              "AC": 1,
+              "MES": 0,
+              "NPC": 3,
+              "OPC": 1
+            },
+            "counts": {
+              "AC": 34,
+              "MES": 45,
+              "NPC": 28,
+              "OPC": 50
+            },
+            "n_with_state": 157,
+            "n_without_state": 12,
+            "order": [
+              "OPC",
+              "MES",
+              "AC",
+              "NPC"
+            ],
+            "shares": {
+              "AC": 0.21656050955414013,
+              "MES": 0.28662420382165604,
+              "NPC": 0.17834394904458598,
+              "OPC": 0.3184713375796178
+            }
+          },
+          "R4": {
+            "CARE_program_members": {
+              "AC": 1,
+              "MES": 1,
+              "NPC": 3,
+              "OPC": 1
+            },
+            "counts": {
+              "AC": 49,
+              "MES": 83,
+              "NPC": 51,
+              "OPC": 73
+            },
+            "n_with_state": 256,
+            "n_without_state": 22,
+            "order": [
+              "MES",
+              "OPC",
+              "NPC",
+              "AC"
+            ],
+            "shares": {
+              "AC": 0.19140625,
+              "MES": 0.32421875,
+              "NPC": 0.19921875,
+              "OPC": 0.28515625
+            }
+          },
+          "core": {
+            "CARE_program_members": {
+              "AC": 1,
+              "MES": 0,
+              "NPC": 3,
+              "OPC": 1
+            },
+            "counts": {
+              "AC": 34,
+              "MES": 45,
+              "NPC": 28,
+              "OPC": 50
+            },
+            "n_with_state": 157,
+            "n_without_state": 12,
+            "order": [
+              "OPC",
+              "MES",
+              "AC",
+              "NPC"
+            ],
+            "shares": {
+              "AC": 0.21656050955414013,
+              "MES": 0.28662420382165604,
+              "NPC": 0.17834394904458598,
+              "OPC": 0.3184713375796178
+            }
+          },
+          "universe": {
+            "CARE_program_members": {
+              "AC": 3,
+              "MES": 8,
+              "NPC": 3,
+              "OPC": 4
+            },
+            "counts": {
+              "AC": 171,
+              "MES": 363,
+              "NPC": 137,
+              "OPC": 278
+            },
+            "n_with_state": 949,
+            "n_without_state": 133,
+            "order": [
+              "MES",
+              "OPC",
+              "AC",
+              "NPC"
+            ],
+            "shares": {
+              "AC": 0.18018967334035826,
+              "MES": 0.38250790305584825,
+              "NPC": 0.14436248682824027,
+              "OPC": 0.2929399367755532
+            }
+          }
+        },
+        "most_common_by_set": {
+          "R1": "MES",
+          "R2": "MES",
+          "R2only": "MES",
+          "R3": "OPC",
+          "R4": "MES",
+          "core": "OPC"
+        },
+        "state_order_identical_across_R1_R4_core": false
+      },
+      "ESM1b": {
+        "chi_square_core_vs_R2only": {
+          "dof": 3,
+          "min_expected": 39.70260223048327,
+          "p": 0.4271722793616076,
+          "statistic": 2.777771069669951
+        },
+        "composition": {
+          "R1": {
+            "CARE_program_members": {
+              "AC": 0,
+              "MES": 3,
+              "NPC": 2,
+              "OPC": 1
+            },
+            "counts": {
+              "AC": 71,
+              "MES": 143,
+              "NPC": 56,
+              "OPC": 107
+            },
+            "n_with_state": 377,
+            "n_without_state": 50,
+            "order": [
+              "MES",
+              "OPC",
+              "AC",
+              "NPC"
+            ],
+            "shares": {
+              "AC": 0.1883289124668435,
+              "MES": 0.3793103448275862,
+              "NPC": 0.14854111405835543,
+              "OPC": 0.2838196286472148
+            }
+          },
+          "R2": {
+            "CARE_program_members": {
+              "AC": 1,
+              "MES": 6,
+              "NPC": 2,
+              "OPC": 3
+            },
+            "counts": {
+              "AC": 95,
+              "MES": 214,
+              "NPC": 80,
+              "OPC": 149
+            },
+            "n_with_state": 538,
+            "n_without_state": 67,
+            "order": [
+              "MES",
+              "OPC",
+              "AC",
+              "NPC"
+            ],
+            "shares": {
+              "AC": 0.17657992565055763,
+              "MES": 0.39776951672862454,
+              "NPC": 0.14869888475836432,
+              "OPC": 0.27695167286245354
+            }
+          },
+          "R2only": {
+            "CARE_program_members": {
+              "AC": 1,
+              "MES": 5,
+              "NPC": 0,
+              "OPC": 2
+            },
+            "counts": {
+              "AC": 42,
+              "MES": 114,
+              "NPC": 43,
+              "OPC": 72
+            },
+            "n_with_state": 271,
+            "n_without_state": 42,
+            "order": [
+              "MES",
+              "OPC",
+              "NPC",
+              "AC"
+            ],
+            "shares": {
+              "AC": 0.15498154981549817,
+              "MES": 0.42066420664206644,
+              "NPC": 0.15867158671586715,
+              "OPC": 0.2656826568265683
+            }
+          },
+          "R3": {
+            "CARE_program_members": {
+              "AC": 0,
+              "MES": 1,
+              "NPC": 2,
+              "OPC": 1
+            },
+            "counts": {
+              "AC": 53,
+              "MES": 100,
+              "NPC": 37,
+              "OPC": 77
+            },
+            "n_with_state": 267,
+            "n_without_state": 25,
+            "order": [
+              "MES",
+              "OPC",
+              "AC",
+              "NPC"
+            ],
+            "shares": {
+              "AC": 0.19850187265917604,
+              "MES": 0.37453183520599254,
+              "NPC": 0.13857677902621723,
+              "OPC": 0.2883895131086142
+            }
+          },
+          "R4": {
+            "CARE_program_members": {
+              "AC": 0,
+              "MES": 3,
+              "NPC": 2,
+              "OPC": 1
+            },
+            "counts": {
+              "AC": 71,
+              "MES": 140,
+              "NPC": 56,
+              "OPC": 105
+            },
+            "n_with_state": 372,
+            "n_without_state": 49,
+            "order": [
+              "MES",
+              "OPC",
+              "AC",
+              "NPC"
+            ],
+            "shares": {
+              "AC": 0.19086021505376344,
+              "MES": 0.3763440860215054,
+              "NPC": 0.15053763440860216,
+              "OPC": 0.28225806451612906
+            }
+          },
+          "core": {
+            "CARE_program_members": {
+              "AC": 0,
+              "MES": 1,
+              "NPC": 2,
+              "OPC": 1
+            },
+            "counts": {
+              "AC": 53,
+              "MES": 100,
+              "NPC": 37,
+              "OPC": 77
+            },
+            "n_with_state": 267,
+            "n_without_state": 25,
+            "order": [
+              "MES",
+              "OPC",
+              "AC",
+              "NPC"
+            ],
+            "shares": {
+              "AC": 0.19850187265917604,
+              "MES": 0.37453183520599254,
+              "NPC": 0.13857677902621723,
+              "OPC": 0.2883895131086142
+            }
+          },
+          "universe": {
+            "CARE_program_members": {
+              "AC": 3,
+              "MES": 8,
+              "NPC": 3,
+              "OPC": 4
+            },
+            "counts": {
+              "AC": 171,
+              "MES": 363,
+              "NPC": 137,
+              "OPC": 278
+            },
+            "n_with_state": 949,
+            "n_without_state": 133,
+            "order": [
+              "MES",
+              "OPC",
+              "AC",
+              "NPC"
+            ],
+            "shares": {
+              "AC": 0.18018967334035826,
+              "MES": 0.38250790305584825,
+              "NPC": 0.14436248682824027,
+              "OPC": 0.2929399367755532
+            }
+          }
+        },
+        "most_common_by_set": {
+          "R1": "MES",
+          "R2": "MES",
+          "R2only": "MES",
+          "R3": "MES",
+          "R4": "MES",
+          "core": "MES"
+        },
+        "state_order_identical_across_R1_R4_core": true
+      }
+    }
+  },
+  "A4": {
+    "rows": [
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "EGFR",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 51,
+        "reason_absent": null,
+        "score": "AlphaMissense",
+        "score_max": 0.9993,
+        "score_min": 0.0612
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "EGFR",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 51,
+        "reason_absent": null,
+        "score": "ESM1b",
+        "score_max": 15.608,
+        "score_min": 1.329
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "EGFR",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 51,
+        "reason_absent": null,
+        "score": "AND",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "EGFR",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 51,
+        "reason_absent": null,
+        "score": "OR",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "EGFR",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 51,
+        "reason_absent": null,
+        "score": "AlphaMissense",
+        "score_max": 0.9993,
+        "score_min": 0.0612
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "EGFR",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 51,
+        "reason_absent": null,
+        "score": "ESM1b",
+        "score_max": 15.608,
+        "score_min": 1.329
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "EGFR",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 51,
+        "reason_absent": null,
+        "score": "AND",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "EGFR",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 51,
+        "reason_absent": null,
+        "score": "OR",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "EGFR",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 25,
+        "reason_absent": null,
+        "score": "AlphaMissense",
+        "score_max": 0.9996,
+        "score_min": 0.0898
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "EGFR",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 25,
+        "reason_absent": null,
+        "score": "ESM1b",
+        "score_max": 16.344,
+        "score_min": 3.857
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "EGFR",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 25,
+        "reason_absent": null,
+        "score": "AND",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "EGFR",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 25,
+        "reason_absent": null,
+        "score": "OR",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "EGFR",
+        "in_R1": 0,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 39,
+        "reason_absent": null,
+        "score": "AlphaMissense",
+        "score_max": 0.9974,
+        "score_min": 0.0467
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "EGFR",
+        "in_R1": 0,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 39,
+        "reason_absent": null,
+        "score": "ESM1b",
+        "score_max": 12.702,
+        "score_min": -1.517
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "EGFR",
+        "in_R1": 0,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 39,
+        "reason_absent": null,
+        "score": "AND",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "EGFR",
+        "in_R1": 0,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 1,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "AC",
+        "n_variants": 39,
+        "reason_absent": null,
+        "score": "OR",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "PDGFRA",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 17,
+        "reason_absent": null,
+        "score": "AlphaMissense",
+        "score_max": 0.9999,
+        "score_min": 0.0866
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "PDGFRA",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 17,
+        "reason_absent": null,
+        "score": "ESM1b",
+        "score_max": 15.07,
+        "score_min": 2.703
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "PDGFRA",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 17,
+        "reason_absent": null,
+        "score": "AND",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "PDGFRA",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 17,
+        "reason_absent": null,
+        "score": "OR",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "PDGFRA",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 17,
+        "reason_absent": null,
+        "score": "AlphaMissense",
+        "score_max": 0.9999,
+        "score_min": 0.0866
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "PDGFRA",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 17,
+        "reason_absent": null,
+        "score": "ESM1b",
+        "score_max": 15.07,
+        "score_min": 2.703
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "PDGFRA",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 17,
+        "reason_absent": null,
+        "score": "AND",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "PDGFRA",
+        "in_R1": 1,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 17,
+        "reason_absent": null,
+        "score": "OR",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "PDGFRA",
+        "in_R1": 0,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 40,
+        "reason_absent": null,
+        "score": "AlphaMissense",
+        "score_max": 0.9998,
+        "score_min": 0.0575
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "PDGFRA",
+        "in_R1": 0,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 40,
+        "reason_absent": null,
+        "score": "ESM1b",
+        "score_max": 15.949,
+        "score_min": 0.811
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "PDGFRA",
+        "in_R1": 0,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 40,
+        "reason_absent": null,
+        "score": "AND",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "PDGFRA",
+        "in_R1": 0,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 40,
+        "reason_absent": null,
+        "score": "OR",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "PDGFRA",
+        "in_R1": 0,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 40,
+        "reason_absent": null,
+        "score": "AlphaMissense",
+        "score_max": 0.9994,
+        "score_min": 0.0509
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "PDGFRA",
+        "in_R1": 0,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 40,
+        "reason_absent": null,
+        "score": "ESM1b",
+        "score_max": 16.147,
+        "score_min": 2.646
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "PDGFRA",
+        "in_R1": 0,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 40,
+        "reason_absent": null,
+        "score": "AND",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "PDGFRA",
+        "in_R1": 0,
+        "in_R2": 1,
+        "in_R2only": 1,
+        "in_R3": 0,
+        "in_R4": 0,
+        "in_core": 0,
+        "in_list": true,
+        "linked_state": "OPC",
+        "n_variants": 40,
+        "reason_absent": null,
+        "score": "OR",
+        "score_max": 1.0,
+        "score_min": 0.0
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "AlphaMissense"
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "ESM1b"
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "AND"
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "OR"
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "AlphaMissense"
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "ESM1b"
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "AND"
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "OR"
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "AlphaMissense"
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "ESM1b"
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "AND"
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "OR"
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "AlphaMissense"
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "ESM1b"
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "AND"
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "CDK4",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "NPC",
+        "reason_absent": "not in candidate universe",
+        "score": "OR"
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "AlphaMissense"
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "ESM1b"
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "AND"
+      },
+      {
+        "cohort": "GBM_frozen_1082",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "OR"
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "AlphaMissense"
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "ESM1b"
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "AND"
+      },
+      {
+        "cohort": "GBM_961",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "OR"
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "AlphaMissense"
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "ESM1b"
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "AND"
+      },
+      {
+        "cohort": "LUAD_961",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "OR"
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "AlphaMissense"
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "ESM1b"
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "AND"
+      },
+      {
+        "cohort": "SKCM_961",
+        "gene": "NF1",
+        "in_list": false,
+        "in_neftel_matrix": true,
+        "in_scgpt_vocab": true,
+        "linked_state": "MES",
+        "reason_absent": "not in candidate universe",
+        "score": "OR"
+      }
+    ]
+  },
+  "A5": {
+    "AlphaMissense": {
+      "R1": {
+        "significant_fdr_0.05": [],
+        "top10": [
+          {
+            "expected": 6.255083179297597,
+            "fdr": 0.968085058808354,
+            "overlap": 11,
+            "p": 0.027339794365064833,
+            "set_size": 282,
+            "term": "HALLMARK_E2F_TARGETS",
+            "term_in_universe": 24,
+            "universe": 1082
+          },
+          {
+            "expected": 3.1275415896487986,
+            "fdr": 0.968085058808354,
+            "overlap": 6,
+            "p": 0.06422907332638694,
+            "set_size": 282,
+            "term": "HALLMARK_APICAL_JUNCTION",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 3.1275415896487986,
+            "fdr": 0.968085058808354,
+            "overlap": 6,
+            "p": 0.06422907332638694,
+            "set_size": 282,
+            "term": "HALLMARK_MITOTIC_SPINDLE",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 6.77634011090573,
+            "fdr": 0.968085058808354,
+            "overlap": 10,
+            "p": 0.11140535101716491,
+            "set_size": 282,
+            "term": "HALLMARK_ESTROGEN_RESPONSE_LATE",
+            "term_in_universe": 26,
+            "universe": 1082
+          },
+          {
+            "expected": 5.99445471349353,
+            "fdr": 0.968085058808354,
+            "overlap": 9,
+            "p": 0.11666998031190877,
+            "set_size": 282,
+            "term": "HALLMARK_GLYCOLYSIS",
+            "term_in_universe": 23,
+            "universe": 1082
+          },
+          {
+            "expected": 5.212569316081331,
+            "fdr": 0.968085058808354,
+            "overlap": 8,
+            "p": 0.12174234070433619,
+            "set_size": 282,
+            "term": "HALLMARK_G2M_CHECKPOINT",
+            "term_in_universe": 20,
+            "universe": 1082
+          },
+          {
+            "expected": 0.7818853974121996,
+            "fdr": 0.968085058808354,
+            "overlap": 2,
+            "p": 0.16811772795056565,
+            "set_size": 282,
+            "term": "HALLMARK_PANCREAS_BETA_CELLS",
+            "term_in_universe": 3,
+            "universe": 1082
+          },
+          {
+            "expected": 3.1275415896487986,
+            "fdr": 0.968085058808354,
+            "overlap": 5,
+            "p": 0.1791885304049409,
+            "set_size": 282,
+            "term": "HALLMARK_PI3K_AKT_MTOR_SIGNALING",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 1.5637707948243993,
+            "fdr": 0.968085058808354,
+            "overlap": 3,
+            "p": 0.18606600074789045,
+            "set_size": 282,
+            "term": "HALLMARK_PEROXISOME",
+            "term_in_universe": 6,
+            "universe": 1082
+          },
+          {
+            "expected": 1.0425138632162663,
+            "fdr": 0.968085058808354,
+            "overlap": 2,
+            "p": 0.27960243432532006,
+            "set_size": 282,
+            "term": "HALLMARK_MYC_TARGETS_V2",
+            "term_in_universe": 4,
+            "universe": 1082
+          }
+        ]
+      },
+      "R2": {
+        "significant_fdr_0.05": [],
+        "top10": [
+          {
+            "expected": 11.71256931608133,
+            "fdr": 0.7138460568044841,
+            "overlap": 17,
+            "p": 0.034283788892216546,
+            "set_size": 437,
+            "term": "HALLMARK_P53_PATHWAY",
+            "term_in_universe": 29,
+            "universe": 1082
+          },
+          {
+            "expected": 9.289279112754159,
+            "fdr": 0.7138460568044841,
+            "overlap": 14,
+            "p": 0.036456026797507146,
+            "set_size": 437,
+            "term": "HALLMARK_GLYCOLYSIS",
+            "term_in_universe": 23,
+            "universe": 1082
+          },
+          {
+            "expected": 4.846580406654343,
+            "fdr": 0.7138460568044841,
+            "overlap": 8,
+            "p": 0.059604888111876135,
+            "set_size": 437,
+            "term": "HALLMARK_APICAL_JUNCTION",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 19.386321626617374,
+            "fdr": 0.7138460568044841,
+            "overlap": 25,
+            "p": 0.06296238725596937,
+            "set_size": 437,
+            "term": "HALLMARK_HYPOXIA",
+            "term_in_universe": 48,
+            "universe": 1082
+          },
+          {
+            "expected": 9.693160813308687,
+            "fdr": 0.7138460568044841,
+            "overlap": 13,
+            "p": 0.11949385371590418,
+            "set_size": 437,
+            "term": "HALLMARK_E2F_TARGETS",
+            "term_in_universe": 24,
+            "universe": 1082
+          },
+          {
+            "expected": 5.654343807763401,
+            "fdr": 0.7138460568044841,
+            "overlap": 8,
+            "p": 0.15583375984802506,
+            "set_size": 437,
+            "term": "HALLMARK_UV_RESPONSE_UP",
+            "term_in_universe": 14,
+            "universe": 1082
+          },
+          {
+            "expected": 13.731977818853974,
+            "fdr": 0.7138460568044841,
+            "overlap": 17,
+            "p": 0.16269090980888684,
+            "set_size": 437,
+            "term": "HALLMARK_MTORC1_SIGNALING",
+            "term_in_universe": 34,
+            "universe": 1082
+          },
+          {
+            "expected": 0.8077634011090573,
+            "fdr": 0.7138460568044841,
+            "overlap": 2,
+            "p": 0.16289770716167853,
+            "set_size": 437,
+            "term": "HALLMARK_HEDGEHOG_SIGNALING",
+            "term_in_universe": 2,
+            "universe": 1082
+          },
+          {
+            "expected": 16.559149722735675,
+            "fdr": 0.7138460568044841,
+            "overlap": 20,
+            "p": 0.16976551546066201,
+            "set_size": 437,
+            "term": "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION",
+            "term_in_universe": 41,
+            "universe": 1082
+          },
+          {
+            "expected": 3.2310536044362292,
+            "fdr": 0.7138460568044841,
+            "overlap": 5,
+            "p": 0.17887955621592666,
+            "set_size": 437,
+            "term": "HALLMARK_ANGIOGENESIS",
+            "term_in_universe": 8,
+            "universe": 1082
+          }
+        ]
+      },
+      "R2only": {
+        "significant_fdr_0.05": [],
+        "top10": [
+          {
+            "expected": 7.182994454713493,
+            "fdr": 0.23075497097370692,
+            "overlap": 14,
+            "p": 0.004615099419474139,
+            "set_size": 268,
+            "term": "HALLMARK_P53_PATHWAY",
+            "term_in_universe": 29,
+            "universe": 1082
+          },
+          {
+            "expected": 11.88909426987061,
+            "fdr": 0.35519315961570797,
+            "overlap": 19,
+            "p": 0.014632594527164677,
+            "set_size": 268,
+            "term": "HALLMARK_HYPOXIA",
+            "term_in_universe": 48,
+            "universe": 1082
+          },
+          {
+            "expected": 10.155268022181145,
+            "fdr": 0.35519315961570797,
+            "overlap": 16,
+            "p": 0.02815454898065857,
+            "set_size": 268,
+            "term": "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION",
+            "term_in_universe": 41,
+            "universe": 1082
+          },
+          {
+            "expected": 2.7245841035120146,
+            "fdr": 0.35519315961570797,
+            "overlap": 6,
+            "p": 0.032139512544539936,
+            "set_size": 268,
+            "term": "HALLMARK_HEME_METABOLISM",
+            "term_in_universe": 11,
+            "universe": 1082
+          },
+          {
+            "expected": 3.467652495378928,
+            "fdr": 0.35519315961570797,
+            "overlap": 7,
+            "p": 0.0355193159615708,
+            "set_size": 268,
+            "term": "HALLMARK_UV_RESPONSE_UP",
+            "term_in_universe": 14,
+            "universe": 1082
+          },
+          {
+            "expected": 0.4953789279112754,
+            "fdr": 0.5098141140622515,
+            "overlap": 2,
+            "p": 0.061177693687470176,
+            "set_size": 268,
+            "term": "HALLMARK_HEDGEHOG_SIGNALING",
+            "term_in_universe": 2,
+            "universe": 1082
+          },
+          {
+            "expected": 5.696857670979667,
+            "fdr": 0.639062603330071,
+            "overlap": 9,
+            "p": 0.08946876446620994,
+            "set_size": 268,
+            "term": "HALLMARK_GLYCOLYSIS",
+            "term_in_universe": 23,
+            "universe": 1082
+          },
+          {
+            "expected": 1.9815157116451017,
+            "fdr": 0.6865044220365727,
+            "overlap": 4,
+            "p": 0.10984070752585164,
+            "set_size": 268,
+            "term": "HALLMARK_ANGIOGENESIS",
+            "term_in_universe": 8,
+            "universe": 1082
+          },
+          {
+            "expected": 1.4861367837338262,
+            "fdr": 0.7068603160377959,
+            "overlap": 3,
+            "p": 0.16524138034971664,
+            "set_size": 268,
+            "term": "HALLMARK_PEROXISOME",
+            "term_in_universe": 6,
+            "universe": 1082
+          },
+          {
+            "expected": 3.9630314232902033,
+            "fdr": 0.7068603160377959,
+            "overlap": 6,
+            "p": 0.1820365138483487,
+            "set_size": 268,
+            "term": "HALLMARK_UV_RESPONSE_DN",
+            "term_in_universe": 16,
+            "universe": 1082
+          }
+        ]
+      },
+      "R3": {
+        "significant_fdr_0.05": [],
+        "top10": [
+          {
+            "expected": 0.4685767097966728,
+            "fdr": 1.0,
+            "overlap": 2,
+            "p": 0.06531529400544023,
+            "set_size": 169,
+            "term": "HALLMARK_PANCREAS_BETA_CELLS",
+            "term_in_universe": 3,
+            "universe": 1082
+          },
+          {
+            "expected": 1.8743068391866913,
+            "fdr": 1.0,
+            "overlap": 4,
+            "p": 0.10269207332156388,
+            "set_size": 169,
+            "term": "HALLMARK_APICAL_JUNCTION",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 1.8743068391866913,
+            "fdr": 1.0,
+            "overlap": 4,
+            "p": 0.10269207332156388,
+            "set_size": 169,
+            "term": "HALLMARK_PI3K_AKT_MTOR_SIGNALING",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 1.4057301293900184,
+            "fdr": 1.0,
+            "overlap": 3,
+            "p": 0.15357241019223525,
+            "set_size": 169,
+            "term": "HALLMARK_OXIDATIVE_PHOSPHORYLATION",
+            "term_in_universe": 9,
+            "universe": 1082
+          },
+          {
+            "expected": 1.7181146025878005,
+            "fdr": 1.0,
+            "overlap": 3,
+            "p": 0.23956387007658966,
+            "set_size": 169,
+            "term": "HALLMARK_DNA_REPAIR",
+            "term_in_universe": 11,
+            "universe": 1082
+          },
+          {
+            "expected": 3.5924214417744915,
+            "fdr": 1.0,
+            "overlap": 5,
+            "p": 0.28344686481795806,
+            "set_size": 169,
+            "term": "HALLMARK_GLYCOLYSIS",
+            "term_in_universe": 23,
+            "universe": 1082
+          },
+          {
+            "expected": 1.8743068391866913,
+            "fdr": 1.0,
+            "overlap": 3,
+            "p": 0.2851878023282648,
+            "set_size": 169,
+            "term": "HALLMARK_MITOTIC_SPINDLE",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 3.7486136783733826,
+            "fdr": 1.0,
+            "overlap": 5,
+            "p": 0.3163986973029809,
+            "set_size": 169,
+            "term": "HALLMARK_E2F_TARGETS",
+            "term_in_universe": 24,
+            "universe": 1082
+          },
+          {
+            "expected": 5.622920517560074,
+            "fdr": 1.0,
+            "overlap": 7,
+            "p": 0.32609728771027385,
+            "set_size": 169,
+            "term": "HALLMARK_KRAS_SIGNALING_UP",
+            "term_in_universe": 36,
+            "universe": 1082
+          },
+          {
+            "expected": 1.2495378927911276,
+            "fdr": 1.0,
+            "overlap": 2,
+            "p": 0.3625399287772521,
+            "set_size": 169,
+            "term": "HALLMARK_MYC_TARGETS_V1",
+            "term_in_universe": 8,
+            "universe": 1082
+          }
+        ]
+      },
+      "R4": {
+        "significant_fdr_0.05": [],
+        "top10": [
+          {
+            "expected": 6.166358595194085,
+            "fdr": 0.9803294561023395,
+            "overlap": 11,
+            "p": 0.02463410809413764,
+            "set_size": 278,
+            "term": "HALLMARK_E2F_TARGETS",
+            "term_in_universe": 24,
+            "universe": 1082
+          },
+          {
+            "expected": 3.0831792975970425,
+            "fdr": 0.9803294561023395,
+            "overlap": 6,
+            "p": 0.06030883147822382,
+            "set_size": 278,
+            "term": "HALLMARK_MITOTIC_SPINDLE",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 6.6802218114602585,
+            "fdr": 0.9803294561023395,
+            "overlap": 10,
+            "p": 0.1029562466315619,
+            "set_size": 278,
+            "term": "HALLMARK_ESTROGEN_RESPONSE_LATE",
+            "term_in_universe": 26,
+            "universe": 1082
+          },
+          {
+            "expected": 5.138632162661738,
+            "fdr": 0.9803294561023395,
+            "overlap": 8,
+            "p": 0.11379376469780454,
+            "set_size": 278,
+            "term": "HALLMARK_G2M_CHECKPOINT",
+            "term_in_universe": 20,
+            "universe": 1082
+          },
+          {
+            "expected": 0.7707948243992606,
+            "fdr": 0.9803294561023395,
+            "overlap": 2,
+            "p": 0.16386157283833666,
+            "set_size": 278,
+            "term": "HALLMARK_PANCREAS_BETA_CELLS",
+            "term_in_universe": 3,
+            "universe": 1082
+          },
+          {
+            "expected": 3.0831792975970425,
+            "fdr": 0.9803294561023395,
+            "overlap": 5,
+            "p": 0.17110343487060495,
+            "set_size": 278,
+            "term": "HALLMARK_APICAL_JUNCTION",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 1.5415896487985212,
+            "fdr": 0.9803294561023395,
+            "overlap": 3,
+            "p": 0.18001030709438795,
+            "set_size": 278,
+            "term": "HALLMARK_PEROXISOME",
+            "term_in_universe": 6,
+            "universe": 1082
+          },
+          {
+            "expected": 5.909426987060998,
+            "fdr": 0.9803294561023395,
+            "overlap": 8,
+            "p": 0.2169497600951052,
+            "set_size": 278,
+            "term": "HALLMARK_GLYCOLYSIS",
+            "term_in_universe": 23,
+            "universe": 1082
+          },
+          {
+            "expected": 1.0277264325323474,
+            "fdr": 0.9803294561023395,
+            "overlap": 2,
+            "p": 0.27328725402803805,
+            "set_size": 278,
+            "term": "HALLMARK_MYC_TARGETS_V2",
+            "term_in_universe": 4,
+            "universe": 1082
+          },
+          {
+            "expected": 1.0277264325323474,
+            "fdr": 0.9803294561023395,
+            "overlap": 2,
+            "p": 0.27328725402803805,
+            "set_size": 278,
+            "term": "HALLMARK_WNT_BETA_CATENIN_SIGNALING",
+            "term_in_universe": 4,
+            "universe": 1082
+          }
+        ]
+      },
+      "core": {
+        "significant_fdr_0.05": [],
+        "top10": [
+          {
+            "expected": 0.4685767097966728,
+            "fdr": 1.0,
+            "overlap": 2,
+            "p": 0.06531529400544023,
+            "set_size": 169,
+            "term": "HALLMARK_PANCREAS_BETA_CELLS",
+            "term_in_universe": 3,
+            "universe": 1082
+          },
+          {
+            "expected": 1.8743068391866913,
+            "fdr": 1.0,
+            "overlap": 4,
+            "p": 0.10269207332156388,
+            "set_size": 169,
+            "term": "HALLMARK_APICAL_JUNCTION",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 1.8743068391866913,
+            "fdr": 1.0,
+            "overlap": 4,
+            "p": 0.10269207332156388,
+            "set_size": 169,
+            "term": "HALLMARK_PI3K_AKT_MTOR_SIGNALING",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 1.4057301293900184,
+            "fdr": 1.0,
+            "overlap": 3,
+            "p": 0.15357241019223525,
+            "set_size": 169,
+            "term": "HALLMARK_OXIDATIVE_PHOSPHORYLATION",
+            "term_in_universe": 9,
+            "universe": 1082
+          },
+          {
+            "expected": 1.7181146025878005,
+            "fdr": 1.0,
+            "overlap": 3,
+            "p": 0.23956387007658966,
+            "set_size": 169,
+            "term": "HALLMARK_DNA_REPAIR",
+            "term_in_universe": 11,
+            "universe": 1082
+          },
+          {
+            "expected": 3.5924214417744915,
+            "fdr": 1.0,
+            "overlap": 5,
+            "p": 0.28344686481795806,
+            "set_size": 169,
+            "term": "HALLMARK_GLYCOLYSIS",
+            "term_in_universe": 23,
+            "universe": 1082
+          },
+          {
+            "expected": 1.8743068391866913,
+            "fdr": 1.0,
+            "overlap": 3,
+            "p": 0.2851878023282648,
+            "set_size": 169,
+            "term": "HALLMARK_MITOTIC_SPINDLE",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 3.7486136783733826,
+            "fdr": 1.0,
+            "overlap": 5,
+            "p": 0.3163986973029809,
+            "set_size": 169,
+            "term": "HALLMARK_E2F_TARGETS",
+            "term_in_universe": 24,
+            "universe": 1082
+          },
+          {
+            "expected": 5.622920517560074,
+            "fdr": 1.0,
+            "overlap": 7,
+            "p": 0.32609728771027385,
+            "set_size": 169,
+            "term": "HALLMARK_KRAS_SIGNALING_UP",
+            "term_in_universe": 36,
+            "universe": 1082
+          },
+          {
+            "expected": 1.2495378927911276,
+            "fdr": 1.0,
+            "overlap": 2,
+            "p": 0.3625399287772521,
+            "set_size": 169,
+            "term": "HALLMARK_MYC_TARGETS_V1",
+            "term_in_universe": 8,
+            "universe": 1082
+          }
+        ]
+      },
+      "significant_in_one_rule_only": {}
+    },
+    "ESM1b": {
+      "R1": {
+        "significant_fdr_0.05": [],
+        "top10": [
+          {
+            "expected": 10.260628465804066,
+            "fdr": 0.307608939411003,
+            "overlap": 17,
+            "p": 0.00615217878822006,
+            "set_size": 427,
+            "term": "HALLMARK_ESTROGEN_RESPONSE_LATE",
+            "term_in_universe": 26,
+            "universe": 1082
+          },
+          {
+            "expected": 2.367837338262477,
+            "fdr": 0.655052809648796,
+            "overlap": 5,
+            "p": 0.03813193954328206,
+            "set_size": 427,
+            "term": "HALLMARK_PEROXISOME",
+            "term_in_universe": 6,
+            "universe": 1082
+          },
+          {
+            "expected": 4.735674676524954,
+            "fdr": 0.655052809648796,
+            "overlap": 8,
+            "p": 0.05195643976452102,
+            "set_size": 427,
+            "term": "HALLMARK_MITOTIC_SPINDLE",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 5.524953789279113,
+            "fdr": 0.655052809648796,
+            "overlap": 9,
+            "p": 0.05240422477190368,
+            "set_size": 427,
+            "term": "HALLMARK_UV_RESPONSE_UP",
+            "term_in_universe": 14,
+            "universe": 1082
+          },
+          {
+            "expected": 9.076709796672828,
+            "fdr": 0.6613027704093585,
+            "overlap": 13,
+            "p": 0.07138204975233067,
+            "set_size": 427,
+            "term": "HALLMARK_GLYCOLYSIS",
+            "term_in_universe": 23,
+            "universe": 1082
+          },
+          {
+            "expected": 4.3410351201478745,
+            "fdr": 0.6613027704093585,
+            "overlap": 7,
+            "p": 0.09180937510489957,
+            "set_size": 427,
+            "term": "HALLMARK_KRAS_SIGNALING_DN",
+            "term_in_universe": 11,
+            "universe": 1082
+          },
+          {
+            "expected": 3.5517560073937156,
+            "fdr": 0.6613027704093585,
+            "overlap": 6,
+            "p": 0.09258238785731018,
+            "set_size": 427,
+            "term": "HALLMARK_OXIDATIVE_PHOSPHORYLATION",
+            "term_in_universe": 9,
+            "universe": 1082
+          },
+          {
+            "expected": 5.524953789279113,
+            "fdr": 0.819247108381771,
+            "overlap": 8,
+            "p": 0.13896135936891765,
+            "set_size": 427,
+            "term": "HALLMARK_MYOGENESIS",
+            "term_in_universe": 14,
+            "universe": 1082
+          },
+          {
+            "expected": 4.735674676524954,
+            "fdr": 0.819247108381771,
+            "overlap": 7,
+            "p": 0.1476034845814296,
+            "set_size": 427,
+            "term": "HALLMARK_PI3K_AKT_MTOR_SIGNALING",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 6.708872458410351,
+            "fdr": 0.819247108381771,
+            "overlap": 9,
+            "p": 0.18443377744974432,
+            "set_size": 427,
+            "term": "HALLMARK_FATTY_ACID_METABOLISM",
+            "term_in_universe": 17,
+            "universe": 1082
+          }
+        ]
+      },
+      "R2": {
+        "significant_fdr_0.05": [],
+        "top10": [
+          {
+            "expected": 16.215341959334566,
+            "fdr": 0.4401362341645707,
+            "overlap": 22,
+            "p": 0.02043490579363002,
+            "set_size": 605,
+            "term": "HALLMARK_P53_PATHWAY",
+            "term_in_universe": 29,
+            "universe": 1082
+          },
+          {
+            "expected": 14.537892791127542,
+            "fdr": 0.4401362341645707,
+            "overlap": 20,
+            "p": 0.021288161449727255,
+            "set_size": 605,
+            "term": "HALLMARK_ESTROGEN_RESPONSE_LATE",
+            "term_in_universe": 26,
+            "universe": 1082
+          },
+          {
+            "expected": 3.354898336414048,
+            "fdr": 0.4401362341645707,
+            "overlap": 6,
+            "p": 0.030227290512710496,
+            "set_size": 605,
+            "term": "HALLMARK_PEROXISOME",
+            "term_in_universe": 6,
+            "universe": 1082
+          },
+          {
+            "expected": 22.92513863216266,
+            "fdr": 0.4401362341645707,
+            "overlap": 29,
+            "p": 0.03521089873316566,
+            "set_size": 605,
+            "term": "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION",
+            "term_in_universe": 41,
+            "universe": 1082
+          },
+          {
+            "expected": 12.860443622920517,
+            "fdr": 0.5050720105877032,
+            "overlap": 17,
+            "p": 0.058818106112872574,
+            "set_size": 605,
+            "term": "HALLMARK_GLYCOLYSIS",
+            "term_in_universe": 23,
+            "universe": 1082
+          },
+          {
+            "expected": 9.50554528650647,
+            "fdr": 0.5050720105877032,
+            "overlap": 13,
+            "p": 0.06746638217336072,
+            "set_size": 605,
+            "term": "HALLMARK_ESTROGEN_RESPONSE_EARLY",
+            "term_in_universe": 17,
+            "universe": 1082
+          },
+          {
+            "expected": 7.828096118299445,
+            "fdr": 0.5050720105877032,
+            "overlap": 11,
+            "p": 0.07083054633791898,
+            "set_size": 605,
+            "term": "HALLMARK_UV_RESPONSE_UP",
+            "term_in_universe": 14,
+            "universe": 1082
+          },
+          {
+            "expected": 16.77449168207024,
+            "fdr": 0.5050720105877032,
+            "overlap": 21,
+            "p": 0.08081152169403252,
+            "set_size": 605,
+            "term": "HALLMARK_COMPLEMENT",
+            "term_in_universe": 30,
+            "universe": 1082
+          },
+          {
+            "expected": 2.2365988909426986,
+            "fdr": 0.5406739639027544,
+            "overlap": 4,
+            "p": 0.09732131350249577,
+            "set_size": 605,
+            "term": "HALLMARK_WNT_BETA_CATENIN_SIGNALING",
+            "term_in_universe": 4,
+            "universe": 1082
+          },
+          {
+            "expected": 19.01109057301294,
+            "fdr": 0.5474098228407567,
+            "overlap": 23,
+            "p": 0.10948196456815135,
+            "set_size": 605,
+            "term": "HALLMARK_MTORC1_SIGNALING",
+            "term_in_universe": 34,
+            "universe": 1082
+          }
+        ]
+      },
+      "R2only": {
+        "significant_fdr_0.05": [
+          "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION"
+        ],
+        "top10": [
+          {
+            "expected": 11.860443622920517,
+            "fdr": 0.030633846849199224,
+            "overlap": 22,
+            "p": 0.0006126769369839845,
+            "set_size": 313,
+            "term": "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION",
+            "term_in_universe": 41,
+            "universe": 1082
+          },
+          {
+            "expected": 8.38909426987061,
+            "fdr": 0.1848903174542896,
+            "overlap": 15,
+            "p": 0.007395612698171584,
+            "set_size": 313,
+            "term": "HALLMARK_P53_PATHWAY",
+            "term_in_universe": 29,
+            "universe": 1082
+          },
+          {
+            "expected": 1.1571164510166358,
+            "fdr": 0.7671711108947122,
+            "overlap": 3,
+            "p": 0.07544806734042334,
+            "set_size": 313,
+            "term": "HALLMARK_WNT_BETA_CATENIN_SIGNALING",
+            "term_in_universe": 4,
+            "universe": 1082
+          },
+          {
+            "expected": 0.5785582255083179,
+            "fdr": 0.7671711108947122,
+            "overlap": 2,
+            "p": 0.08349221385688954,
+            "set_size": 313,
+            "term": "HALLMARK_HEDGEHOG_SIGNALING",
+            "term_in_universe": 2,
+            "universe": 1082
+          },
+          {
+            "expected": 2.8927911275415896,
+            "fdr": 0.7671711108947122,
+            "overlap": 5,
+            "p": 0.13145602339389592,
+            "set_size": 313,
+            "term": "HALLMARK_ANDROGEN_RESPONSE",
+            "term_in_universe": 10,
+            "universe": 1082
+          },
+          {
+            "expected": 4.628465804066543,
+            "fdr": 0.7671711108947122,
+            "overlap": 7,
+            "p": 0.14935834373702533,
+            "set_size": 313,
+            "term": "HALLMARK_UV_RESPONSE_DN",
+            "term_in_universe": 16,
+            "universe": 1082
+          },
+          {
+            "expected": 9.835489833641406,
+            "fdr": 0.7671711108947122,
+            "overlap": 13,
+            "p": 0.15293253066654783,
+            "set_size": 313,
+            "term": "HALLMARK_MTORC1_SIGNALING",
+            "term_in_universe": 34,
+            "universe": 1082
+          },
+          {
+            "expected": 9.835489833641406,
+            "fdr": 0.7671711108947122,
+            "overlap": 13,
+            "p": 0.15293253066654783,
+            "set_size": 313,
+            "term": "HALLMARK_TNFA_SIGNALING_VIA_NFKB",
+            "term_in_universe": 34,
+            "universe": 1082
+          },
+          {
+            "expected": 2.3142329020332717,
+            "fdr": 0.7671711108947122,
+            "overlap": 4,
+            "p": 0.17431653296031588,
+            "set_size": 313,
+            "term": "HALLMARK_ANGIOGENESIS",
+            "term_in_universe": 8,
+            "universe": 1082
+          },
+          {
+            "expected": 3.1820702402957486,
+            "fdr": 0.7671711108947122,
+            "overlap": 5,
+            "p": 0.18624751612110937,
+            "set_size": 313,
+            "term": "HALLMARK_HEME_METABOLISM",
+            "term_in_universe": 11,
+            "universe": 1082
+          }
+        ]
+      },
+      "R3": {
+        "significant_fdr_0.05": [],
+        "top10": [
+          {
+            "expected": 2.4288354898336415,
+            "fdr": 0.40031805652958946,
+            "overlap": 6,
+            "p": 0.014455778335587229,
+            "set_size": 292,
+            "term": "HALLMARK_OXIDATIVE_PHOSPHORYLATION",
+            "term_in_universe": 9,
+            "universe": 1082
+          },
+          {
+            "expected": 3.77818853974122,
+            "fdr": 0.40031805652958946,
+            "overlap": 8,
+            "p": 0.01601272226118358,
+            "set_size": 292,
+            "term": "HALLMARK_UV_RESPONSE_UP",
+            "term_in_universe": 14,
+            "universe": 1082
+          },
+          {
+            "expected": 3.77818853974122,
+            "fdr": 0.5632121003423921,
+            "overlap": 7,
+            "p": 0.05501316979900349,
+            "set_size": 292,
+            "term": "HALLMARK_MYOGENESIS",
+            "term_in_universe": 14,
+            "universe": 1082
+          },
+          {
+            "expected": 7.0166358595194085,
+            "fdr": 0.5632121003423921,
+            "overlap": 11,
+            "p": 0.06381436560074495,
+            "set_size": 292,
+            "term": "HALLMARK_ESTROGEN_RESPONSE_LATE",
+            "term_in_universe": 26,
+            "universe": 1082
+          },
+          {
+            "expected": 3.2384473197781887,
+            "fdr": 0.5632121003423921,
+            "overlap": 6,
+            "p": 0.0747598998931256,
+            "set_size": 292,
+            "term": "HALLMARK_MITOTIC_SPINDLE",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 3.2384473197781887,
+            "fdr": 0.5632121003423921,
+            "overlap": 6,
+            "p": 0.0747598998931256,
+            "set_size": 292,
+            "term": "HALLMARK_PI3K_AKT_MTOR_SIGNALING",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 4.048059149722736,
+            "fdr": 0.5632121003423921,
+            "overlap": 7,
+            "p": 0.08003206644633393,
+            "set_size": 292,
+            "term": "HALLMARK_CHOLESTEROL_HOMEOSTASIS",
+            "term_in_universe": 15,
+            "universe": 1082
+          },
+          {
+            "expected": 1.3493530499075785,
+            "fdr": 0.5632121003423921,
+            "overlap": 3,
+            "p": 0.12507555255714822,
+            "set_size": 292,
+            "term": "HALLMARK_BILE_ACID_METABOLISM",
+            "term_in_universe": 5,
+            "universe": 1082
+          },
+          {
+            "expected": 1.3493530499075785,
+            "fdr": 0.5632121003423921,
+            "overlap": 3,
+            "p": 0.12507555255714822,
+            "set_size": 292,
+            "term": "HALLMARK_REACTIVE_OXYGEN_SPECIES_PATHWAY",
+            "term_in_universe": 5,
+            "universe": 1082
+          },
+          {
+            "expected": 7.0166358595194085,
+            "fdr": 0.5632121003423921,
+            "overlap": 10,
+            "p": 0.13438178535163137,
+            "set_size": 292,
+            "term": "HALLMARK_XENOBIOTIC_METABOLISM",
+            "term_in_universe": 26,
+            "universe": 1082
+          }
+        ]
+      },
+      "R4": {
+        "significant_fdr_0.05": [],
+        "top10": [
+          {
+            "expected": 10.11645101663586,
+            "fdr": 0.2590246990635432,
+            "overlap": 17,
+            "p": 0.0051804939812708645,
+            "set_size": 421,
+            "term": "HALLMARK_ESTROGEN_RESPONSE_LATE",
+            "term_in_universe": 26,
+            "universe": 1082
+          },
+          {
+            "expected": 2.33456561922366,
+            "fdr": 0.5978901669649948,
+            "overlap": 5,
+            "p": 0.03575999917717529,
+            "set_size": 421,
+            "term": "HALLMARK_PEROXISOME",
+            "term_in_universe": 6,
+            "universe": 1082
+          },
+          {
+            "expected": 4.66913123844732,
+            "fdr": 0.5978901669649948,
+            "overlap": 8,
+            "p": 0.04773282019315389,
+            "set_size": 421,
+            "term": "HALLMARK_MITOTIC_SPINDLE",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 5.44731977818854,
+            "fdr": 0.5978901669649948,
+            "overlap": 9,
+            "p": 0.04783121335719958,
+            "set_size": 421,
+            "term": "HALLMARK_UV_RESPONSE_UP",
+            "term_in_universe": 14,
+            "universe": 1082
+          },
+          {
+            "expected": 8.94916820702403,
+            "fdr": 0.6199422093474951,
+            "overlap": 13,
+            "p": 0.06399174799184426,
+            "set_size": 421,
+            "term": "HALLMARK_GLYCOLYSIS",
+            "term_in_universe": 23,
+            "universe": 1082
+          },
+          {
+            "expected": 4.2800369685767095,
+            "fdr": 0.6199422093474951,
+            "overlap": 7,
+            "p": 0.0854894804287784,
+            "set_size": 421,
+            "term": "HALLMARK_KRAS_SIGNALING_DN",
+            "term_in_universe": 11,
+            "universe": 1082
+          },
+          {
+            "expected": 3.5018484288354896,
+            "fdr": 0.6199422093474951,
+            "overlap": 6,
+            "p": 0.08679190930864931,
+            "set_size": 421,
+            "term": "HALLMARK_OXIDATIVE_PHOSPHORYLATION",
+            "term_in_universe": 9,
+            "universe": 1082
+          },
+          {
+            "expected": 4.66913123844732,
+            "fdr": 0.8270006691408774,
+            "overlap": 7,
+            "p": 0.13834880475865266,
+            "set_size": 421,
+            "term": "HALLMARK_PI3K_AKT_MTOR_SIGNALING",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 6.61460258780037,
+            "fdr": 0.8270006691408774,
+            "overlap": 9,
+            "p": 0.17179471451820122,
+            "set_size": 421,
+            "term": "HALLMARK_FATTY_ACID_METABOLISM",
+            "term_in_universe": 17,
+            "universe": 1082
+          },
+          {
+            "expected": 7.003696857670979,
+            "fdr": 0.8270006691408774,
+            "overlap": 9,
+            "p": 0.2307668812915493,
+            "set_size": 421,
+            "term": "HALLMARK_ADIPOGENESIS",
+            "term_in_universe": 18,
+            "universe": 1082
+          }
+        ]
+      },
+      "core": {
+        "significant_fdr_0.05": [],
+        "top10": [
+          {
+            "expected": 2.4288354898336415,
+            "fdr": 0.40031805652958946,
+            "overlap": 6,
+            "p": 0.014455778335587229,
+            "set_size": 292,
+            "term": "HALLMARK_OXIDATIVE_PHOSPHORYLATION",
+            "term_in_universe": 9,
+            "universe": 1082
+          },
+          {
+            "expected": 3.77818853974122,
+            "fdr": 0.40031805652958946,
+            "overlap": 8,
+            "p": 0.01601272226118358,
+            "set_size": 292,
+            "term": "HALLMARK_UV_RESPONSE_UP",
+            "term_in_universe": 14,
+            "universe": 1082
+          },
+          {
+            "expected": 3.77818853974122,
+            "fdr": 0.5632121003423921,
+            "overlap": 7,
+            "p": 0.05501316979900349,
+            "set_size": 292,
+            "term": "HALLMARK_MYOGENESIS",
+            "term_in_universe": 14,
+            "universe": 1082
+          },
+          {
+            "expected": 7.0166358595194085,
+            "fdr": 0.5632121003423921,
+            "overlap": 11,
+            "p": 0.06381436560074495,
+            "set_size": 292,
+            "term": "HALLMARK_ESTROGEN_RESPONSE_LATE",
+            "term_in_universe": 26,
+            "universe": 1082
+          },
+          {
+            "expected": 3.2384473197781887,
+            "fdr": 0.5632121003423921,
+            "overlap": 6,
+            "p": 0.0747598998931256,
+            "set_size": 292,
+            "term": "HALLMARK_MITOTIC_SPINDLE",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 3.2384473197781887,
+            "fdr": 0.5632121003423921,
+            "overlap": 6,
+            "p": 0.0747598998931256,
+            "set_size": 292,
+            "term": "HALLMARK_PI3K_AKT_MTOR_SIGNALING",
+            "term_in_universe": 12,
+            "universe": 1082
+          },
+          {
+            "expected": 4.048059149722736,
+            "fdr": 0.5632121003423921,
+            "overlap": 7,
+            "p": 0.08003206644633393,
+            "set_size": 292,
+            "term": "HALLMARK_CHOLESTEROL_HOMEOSTASIS",
+            "term_in_universe": 15,
+            "universe": 1082
+          },
+          {
+            "expected": 1.3493530499075785,
+            "fdr": 0.5632121003423921,
+            "overlap": 3,
+            "p": 0.12507555255714822,
+            "set_size": 292,
+            "term": "HALLMARK_BILE_ACID_METABOLISM",
+            "term_in_universe": 5,
+            "universe": 1082
+          },
+          {
+            "expected": 1.3493530499075785,
+            "fdr": 0.5632121003423921,
+            "overlap": 3,
+            "p": 0.12507555255714822,
+            "set_size": 292,
+            "term": "HALLMARK_REACTIVE_OXYGEN_SPECIES_PATHWAY",
+            "term_in_universe": 5,
+            "universe": 1082
+          },
+          {
+            "expected": 7.0166358595194085,
+            "fdr": 0.5632121003423921,
+            "overlap": 10,
+            "p": 0.13438178535163137,
+            "set_size": 292,
+            "term": "HALLMARK_XENOBIOTIC_METABOLISM",
+            "term_in_universe": 26,
+            "universe": 1082
+          }
+        ]
+      },
+      "significant_in_one_rule_only": {
+        "R2only_not_R1": [
+          "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION"
+        ],
+        "R2only_not_R2": [
+          "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION"
+        ],
+        "R2only_not_R3": [
+          "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION"
+        ],
+        "R2only_not_R4": [
+          "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION"
+        ],
+        "R2only_not_core": [
+          "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "A2_ranking": "backbone_comparison.json scgpt_reference.rankings (91-gene panel, validator_off, seed 17; one rank per state) and geneformer rankings; overall order = each gene's best per-state rank, ties by higher score",
+    "A3_published_lists": "Neftel 2019 meta-module tables are not on disk: NOT_COMPUTED. Added instead: CARE malignant metaprograms (Nomura 2025 Table S2) MP_4_AC, MP_6_MES, MP_7_NPC, MP_2_OPC",
+    "A3_state": "state with the largest mean of the probe's log-normalised expression over training-patient cells (split from runtime_week3.yaml); margin = largest minus second-largest state mean",
+    "A5": "one-sided hypergeometric of each set against the scored GBM frozen universe, MSigDB Hallmark v7.4 (CARE repository copy), Benjamini-Hochberg within each set",
+    "R2only": "in R2 and not in the core",
+    "core": "intersection of R1-R6 (equals R3) from rule_membership_2026-11-23.csv",
+    "driver_lists": "Bailey 2018 Table S1 Cancer = cohort cancer / PANCAN; IntOGen DRIVER = True and FILTER = PASS, CANCER_TYPE as in driver_test_criteria_addendum_2026-11-25.md"
+  },
+  "generated_utc": "2026-12-08T00:17:27.636097+00:00",
+  "git_sha": "b8418468e541a61ebd6cb98178e7d5efe31fe585",
+  "inputs_sha256": {
+    "data/external/bailey2018/NIHMS948705-supplement-8.xlsx": "806a39951ab8c7caa6965ab7029b99498c9630e7508fe054b299168f16618790",
+    "data/external/care/annotations/GBM-CARE-WT-main/data/msigdb/h.all.v7.4.symbols.gmt": "53adce93e699353f59947ead34a228ef1a6483473bca12ca8f32971087cd4ed0",
+    "data/external/care/annotations/GBM-CARE-WT-main/data/nomura_supptables.xlsx": "deff6d5a43f5d02bfa92b93a440555d77e6b91331a9ad90f61df125c2c85067f",
+    "data/external/intogen/Unfiltered_drivers.tsv": "c29b29108961bbd84237edb5c2d6eb41a5e305eedb9c32f9bd6cfd69eba767e9",
+    "data/pilot/internal_candidate_universe.jsonl": "7cc2d50fdeb681637901844cbed23eb83f0f4d66ad853c5d2f6bbb8c87835866",
+    "reports/cpu-run/audit/backbone_comparison.json": "67bc119ca8be3d5a815c0638a59011330dec68db05cbd8ac985030606dd2c89a",
+    "reports/mentor_revision_2026-11-23/rule_membership_2026-11-23.csv": "28671956fe7c43b2aff4c568e6910ccbfee0d8f508e3de351b78e4b161975ca0"
+  },
+  "outputs": {
+    "A1_driver_absence": "reports/mentor_revision_2026-12-07/A1_driver_absence_2026-12-07.csv",
+    "A1_driver_membership": "reports/mentor_revision_2026-12-07/A1_driver_membership_2026-12-07.csv",
+    "A2_top_ranked": "reports/mentor_revision_2026-12-07/A2_top_ranked_2026-12-07.csv",
+    "A3_gene_states": "reports/mentor_revision_2026-12-07/A3_gene_states_2026-12-07.csv",
+    "A3_set_states": "reports/mentor_revision_2026-12-07/A3_set_states_2026-12-07.csv",
+    "A4_anchors": "reports/mentor_revision_2026-12-07/A4_anchors_2026-12-07.csv",
+    "A5_hallmark": "reports/mentor_revision_2026-12-07/A5_hallmark_2026-12-07.csv"
+  }
+}

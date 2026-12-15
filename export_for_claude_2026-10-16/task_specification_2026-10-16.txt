@@ -1,0 +1,130 @@
+# Codex task: mentor revision of 16 October 2026 (prespecification timeline, backbone robustness, figures, full reproduction)
+
+Repository: /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research
+Current state: reviewer revision of 30 September 2026 plus the export of 1 October 2026 (`export_for_claude_2026-10-01/`).
+Paper numbers that must still reproduce exactly: R1/R2/R3/R4 = 282/437/169/278 at 0.564 on the frozen 1,082-gene GBM list; 961-gene common universe fold spreads 2.79 / 9.19 / 32.79 (GBM / LUAD / SKCM); 113 of 282 R1 genes rule dependent (40.1%).
+
+## DECISIONS (filled in by the authors before running; do not change these yourself)
+
+```
+PREREG_WORDING      = prespecified        # one of: preregistered | prespecified
+THIRD_BACKBONE      = none                # one of: none | CellFM | UCE | scFoundation | Nicheformer
+RUN_NOMINATION_REPL = yes                 # yes | no   (Part C)
+RUN_NONFM_NOMINATORS= yes                 # yes | no   (Part C3)
+TARGET_TEMPLATE     = neurips             # neurips | aaai   (figure sizes only, Part F)
+```
+
+If a value is left blank, stop and report instead of choosing one.
+
+## Rules
+
+1. Every number you report must be read from an artifact on disk or computed by a script you commit in this task. Never estimate, round from memory, or carry a value from an older draft.
+2. Do not change `config/qc.yaml`, `config/validator_alphamissense.yaml`, the 0.564 threshold, the frozen 1,082-gene GBM list, the 961-gene common universe, any patient split, or seed 1729.
+3. Do not overwrite any existing artifact. Every new file gets the suffix `_2026-10-16`.
+4. If something cannot be computed, write `NOT_COMPUTED` with the exact reason (error message, missing file, missing checkpoint). Do not substitute a proxy and do not silently skip.
+5. Do not use controlled-access data, synthetic data, or anything under `examples/`.
+6. Before any new experiment, rerun the existing pipeline end to end and confirm the reproduction numbers above. If any differs, stop and report the difference.
+7. Write all prose outputs (markdown reports) in plain, factual sentences. No interpretation beyond what the numbers show.
+
+## Part A: prespecification timeline (answers "be extra explicit about the timeline in methods")
+
+The mentor's concern: R1 was specified before the study; R2 to R4 were specified later, and reviewers will ask whether they were chosen after seeing results. We need a dated, verifiable record, not a narrative.
+
+A1. From git history, build a timeline of first appearance for each of these, with commit SHA, author date (UTC), file path, and the verbatim line(s) that first define it:
+- the R1 rule (most recurrent variant) as the validator's default
+- the 0.564 AlphaMissense threshold
+- the four gate genes (TP53, IDH1, EGFR, RPRM) and their expected outcomes
+- each of R2, R3, R4, R5, R6 in the rule engine
+- the threshold sweep (0.20 to 0.90)
+- the cross-cancer analysis (LUAD, SKCM) and the frozen 1,082 list
+- the 961-gene common universe
+- the size-controlled 120-gene comparison and its null pool
+- the held-out instability model and seed 1729
+
+Use `git log --diff-filter=A --follow`, `git log -S '<token>'` and `git log -G '<regex>'` as needed. Record the exact command used for each row.
+
+A2. For the same items, record the timestamp of the first result artifact that contains an output of that item (file path, mtime, `generated_utc` field if present, and the commit that first added it).
+
+A3. For each of R2, R3, R4: state from A1 and A2 whether its definition commit predates or postdates (a) the first R1 confirmed-set artifact and (b) the first artifact containing its own counts. Report only the comparison of timestamps, as `BEFORE`, `AFTER`, or `SAME_COMMIT`.
+
+A4. Search the repository, docs and any `protocol`, `prereg`, `plan` or `README` files for an external registration (OSF, AsPredicted, a dated PDF, an email). If none exists, write `EXTERNAL_REGISTRATION: NONE_FOUND`. Do not infer one.
+
+Write `prespecification_timeline_2026-10-16.json` and `PRESPECIFICATION_TIMELINE_2026-10-16.md` (one table, columns: item, defined in commit, defined date UTC, first result artifact, first result date UTC, order).
+
+## Part B: the rule envelope (defends R2 and R3 against "chosen after seeing data")
+
+Any rule that represents a gene by one of its scored variants confirms a set that lies between R3 and R2. This makes R2 and R3 the bounds of all single-variant rules, not two arbitrary picks. Verify it empirically and add a continuous family.
+
+B1. For every gene and every cohort (GBM frozen 1,082; common 961 in GBM, LUAD, SKCM), assert R3 ⊆ R1 ⊆ R2 and R3 ⊆ R4 ⊆ R2. Report violations (expected zero).
+
+B2. Quantile rule Rq: the representative score is the q-th quantile of the gene's scored variants (linear interpolation), q from 0 to 1 by 0.05. Verify that q = 0 reproduces R3 and q = 1 reproduces R2 in every cohort; stop if not. Report the confirmed count, Jaccard with R1, Jaccard with R2 and Jaccard with R3 for each q and cohort.
+
+B3. Random single-variant rule: for each gene, pick one scored variant uniformly at random; 1,000 draws, seed 1729. Report the distribution of confirmed counts (mean, 2.5th, 50th, 97.5th percentiles) per cohort, and where R1 and R4 fall in that distribution (empirical percentile).
+
+B4. If `quantile_rule_family_2026-10-01.json` already exists from the earlier Codex task, reuse it after confirming it matches B2, and say so.
+
+Write `rule_envelope_2026-10-16.json`.
+
+## Part C: backbone robustness of the main result (answers "add one more backbone or say why two is enough")
+
+Important fact to establish first: the variant verdicts do not use backbone outputs. The rule engine reads mutation recurrence and AlphaMissense scores only (see `REVIEWER_REVISION_RESULTS_2026-09-30.md`). A backbone can change the result only through which genes it nominates as candidates.
+
+C1. Find and document exactly how the candidate list is produced today: the source of the 2,503 candidate genes (the paper reports 282 of 2,503 = 11.27% confirmed under R1), how the 1,082 scored genes are derived from it, and which steps use scGPT outputs. Record the script, function and config for each step. If the 2,503 list does not depend on the backbone, say so explicitly and explain what it does depend on.
+
+C2 (if `RUN_NOMINATION_REPL = yes`). Backbone-specific nomination. For each available backbone (scGPT, Geneformer, and `THIRD_BACKBONE` if not `none`), using the same patient split, classifier, seed and ranking procedure (Monte Carlo dropout, 20 paired passes, as for scGPT):
+- produce the gene ranking over the same gene universe the original nomination used;
+- form candidate lists from the top 100, 250 and 500 ranked genes and from the full nominated list, each restricted to genes with at least one scored GBM variant;
+- apply R1 to R4 at 0.564 and report for each list: scored genes, R1/R2/R3/R4 counts, fold spread R2/R3, straddle count, rule-dependent count and fraction of the R1 set, and whether max minus min equals straddle count;
+- report the Jaccard overlap of each rule's confirmed set between every pair of backbones.
+
+C3 (if `RUN_NONFM_NOMINATORS = yes`). Non-foundation-model nominators, as controls that use no pretrained model:
+- PCA (50 components) plus the same logistic regression, ranking genes by summed absolute loading times coefficient;
+- Wilcoxon one-vs-rest differential expression (scanpy `rank_genes_groups`) on training patients only, ranking by the maximum score across the four states;
+- 1,000 random candidate lists of the same sizes, drawn from the genes with a scored variant, seed 1729.
+Apply the same rule analysis as C2.
+
+C4 (if `THIRD_BACKBONE` is not `none`). Third backbone classification, matched to the existing comparison: same 91-gene panel, same logistic probe, same patient split, seeds 0, 1 and 2. Report macro-F1 with the patient-clustered bootstrap 95% interval over 1,000 replicates, per-state F1, the number of test patients that contribute, and the top-ten genes per state with their overlap against scGPT and Geneformer. Also rerun Geneformer on seeds 1 and 2 so all backbones have three seeds. Record the checkpoint path and SHA-256. If the model cannot run (for CellFM, the earlier failure), record the full error and the environment, try once with the model authors' published environment, and if it still fails write `NOT_COMPUTED`.
+
+Write `backbone_nomination_replication_2026-10-16.json` and, if C4 ran, `third_backbone_comparison_2026-10-16.json`.
+
+## Part D: the 40% figure and its denominators
+
+D1. Report the rule-dependent fraction under each denominator, read from artifacts: of the R1 set (113/282), of the R2 set (268/437), of the model-eligible R1 set, of genes with more than one scored variant (268/594), and of model-eligible multi-variant genes (243/488). Report numerator and denominator for each.
+
+D2. Report the same fractions in LUAD and SKCM on the 961-gene universe.
+
+Write `rule_dependent_fractions_2026-10-16.json`.
+
+## Part E: open provenance items
+
+E1. Re-export the base rates currently quoted from the older 09-10 register: the fraction of random substitutions in the GBM candidate proteins scoring at least 0.564 (paper: about 43%) and the fraction of observed GBM variants scoring at least 0.564 (paper: 28.6%). Recompute them from current inputs and give the counts. If they differ from 43.3% and 28.6%, report both.
+
+E2. Recompute the OPC count among the cells used to rank genes (paper: 555 of 3,791) and the per-state counts, and state which split they come from.
+
+Write `provenance_followups_2026-10-16.json`.
+
+## Part F: figures (new trial of every figure)
+
+Palette: #4b6d60 #88a5a2 #cfe0e3 #495362 #8997a2 #d1dfe6. Serif font, vector PDF, 7 to 8 pt text at the placed width. Placed widths: if `TARGET_TEMPLATE = neurips`, full width 5.5 in and half width 2.7 in; if `aaai`, column width 3.3 in and full width 7.0 in. Strip PDF metadata (Creator, Producer, Title) from every figure.
+
+Regenerate from the artifacts, not from hard-coded numbers:
+1. `fig_method1`, `fig_method2`, `fig_m_robustness` (methods; keep content, fix legibility). Add to `fig_m_robustness` a panel for the backbone nomination replication if Part C ran.
+2. `fig_sweep` (threshold sweep; add the quantile family from B2 as a shaded band between R3 and R2 with R1 and R4 drawn on top).
+3. `fig_cross_disease` (cross cancer; unchanged content).
+4. `fig_vrs_coef` and `fig_size_controlled` (unchanged content).
+5. `fig_backbone_care` (add the third backbone if C4 ran; show seed-averaged values with intervals).
+6. New `fig_backbone_nomination` (if C2 ran): x axis candidate list (top 100, 250, 500, full) per nominator; y axis fold spread R2/R3 and, in a second panel, rule-dependent fraction of the R1 set; one marker per nominator, random-list nominator as a 95% band.
+7. New `fig_timeline` (from Part A): a single horizontal timeline of definition dates and first-result dates for R1, gate genes, R2 to R6, sweep, cross cancer and size control. Dates only, no commentary.
+
+List every file with its intended width in `FIGURES_2026-10-16.txt`.
+
+## Part G: export and verification
+
+1. Update `paper_ready_numbers.json` into a new `paper_ready_numbers_2026-10-16.json` that adds every number from Parts A to E with its JSON key path and source file.
+2. Extend the verification script so it checks every number in that file against its source, and run it. Report pass and fail counts.
+3. Create `export_for_claude_2026-10-16/` at the repo root and copy into it, flat: every new JSON and markdown file from this task, every regenerated figure, the scripts you added or changed, `paper_ready_numbers_2026-10-16.json`, `FIGURES_2026-10-16.txt`, and a `MANIFEST.txt` (original path, size in bytes, SHA-256, mtime, git SHA at export).
+4. Write `KEY_NUMBERS_2026-10-16.txt`: plain list, with JSON key paths, of the timeline table (Part A), envelope checks (B1 violations, B2 endpoints, B3 percentiles), every C2/C3/C4 result, every D1/D2 fraction, and E1/E2 values.
+
+## Final report
+
+Print a short table: part, status (DONE / NOT_COMPUTED / SKIPPED_BY_DECISION), output path, one-line result. Do not interpret results beyond what the numbers show. Stop after the report.

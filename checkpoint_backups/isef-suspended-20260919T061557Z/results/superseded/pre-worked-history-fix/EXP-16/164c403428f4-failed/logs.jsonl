@@ -1,0 +1,4 @@
+{"ts": "2026-09-19T02:07:07Z", "level": "INFO", "event": "trial_start", "trial_id": "164c403428f4", "experiment": "EXP-16", "variant": "B2_recon", "seed": 0, "n": 1900, "gamma": 0.0, "seeds": {"data": 844565069, "model": 2092413404, "eval": 2919761303}}
+{"ts": "2026-09-19T02:07:07Z", "level": "INFO", "event": "cohort_built", "trial_id": "164c403428f4", "experiment": "EXP-16", "n_stays": 1900, "variant": "B2_recon", "train_fraction": 1.0}
+{"ts": "2026-09-19T02:07:28Z", "level": "FLAG", "event": "wm_behavior_check_within_2pp", "trial_id": "164c403428f4", "experiment": "EXP-16", "variant": "B2_recon"}
+{"ts": "2026-09-19T02:07:40Z", "level": "ERROR", "event": "run_failed", "trial_id": "164c403428f4", "experiment": "EXP-16", "error_type": "RuntimeError", "error": "input has inconsistent input_size: got 23 expected 24"}

@@ -1,0 +1,12 @@
+{
+  "primary_selected_protein_rate": {
+    "numerator": 4931335,
+    "denominator": 11263447,
+    "fraction": 0.43781757041161556,
+    "percent": 43.781757041161555
+  },
+  "selected_distinct_accessions": 1714,
+  "selected_gene_tables": 1715,
+  "verification_pass_count": 169572,
+  "verification_fail_count": 0
+}

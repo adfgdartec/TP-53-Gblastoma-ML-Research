@@ -1,0 +1,277 @@
+GBM VARIANT-RULE-SENSITIVITY PROJECT — CURRENT HANDOFF FOR CLAUDE
+Updated: 2026-09-20
+Repository: /Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research
+
+PURPOSE OF THIS FILE
+This is the single source of truth for taking over the project. It separates
+completed analyses from results that must not be overclaimed, lists the exact
+remaining work, and names the local artifacts, code, data provenance, and
+commands needed to continue.
+
+CORE QUESTION
+The paper tests whether a seemingly minor, often hidden choice of which
+missense variant represents a multi-variant gene changes the final set of
+genes called pathogenic/confirmed. Six prespecified variant-selection rules
+are applied to the same mutation data and AlphaMissense scores:
+  R1: most recurrent variant
+  R2: highest-pathogenicity variant
+  R3: lowest-pathogenicity variant
+  R4: lowest integer protein position
+  R5: any variant passes the threshold
+  R6: all variants pass the threshold
+
+The strongest defensible paper claim today is about RULE SENSITIVITY OF GENE
+VERDICTS. It is not yet a clinical driver-discovery or protein-stability paper.
+
+PI REVISION STATUS — COMPLETED AND AUDITABLE
+
+1. VRS general metric (completed)
+   Artifact: reports/cpu-run/audit/vrs_metric.json
+   Code: scripts/run_pi_revision_analyses.py (phases 1–2)
+   Population: frozen GBM universe, 1,082 genes with scored missense variants.
+   Split: random 60% train / 40% held-out test; seed 1729.
+   Definition: gene-level features from variant data, including number of
+   variants, score range, score SD, IQR, distance to threshold, fraction above
+   threshold, CDS length, and mutation count. No rule outcome is a feature.
+   Primary prespecified model: excludes straddle indicator because it is
+   definitionally entangled with outcome instability.
+   Held-out primary AUROC: 0.9980219024
+   Held-out primary AUPRC: 0.9939126802
+   Caveat that must remain: straddle status perfectly separates the derived
+   instability label in this dataset: [[814, 0], [0, 268]]. Therefore the full
+   model is degenerate under complete separation. Do not present the full-model
+   AUROC=1.0 as independent validation. The no-straddle model is the primary
+   result, but it still predicts a label mechanically linked to the rule system.
+   Correct contribution: a reusable exposure/diagnostic metric for a defined
+   multiverse, not a causal biological predictor.
+   Figures: reports/cpu-run/audit/fig_vrs_roc.pdf,
+   fig_vrs_calibration.pdf, fig_vrs_features.pdf, fig_m_vrs_pipeline.pdf.
+
+2. Threshold × rule sweep (completed)
+   Artifact: reports/cpu-run/audit/threshold_rule_sweep.json
+   Figure: reports/cpu-run/audit/fig_sweep_heatmap.pdf,
+   fig_sweep_spread.pdf, fig_sweep_jaccard.pdf, fig_m_sweep_design.pdf.
+   Sweep: AlphaMissense thresholds 0.20 through 0.90 by 0.05, all six rules.
+   Result: fold spread never drops below 1.5×; it ranges from 1.887755× at 0.20
+   to 3.013333× at 0.90. At the original 0.564 cutoff the GBM spread is 2.586×
+   (max 437 genes, min 169 genes). This addresses the "one arbitrary cutoff"
+   objection: the phenomenon remains across the entire reasonable sweep.
+   Important correction: the audit field named fold_spread_above_2x_full_range
+   is FALSE because 0.20 is 1.888×. Do not write that the effect is >2× at every
+   threshold. Write that it persists at every threshold and exceeds 2× for most
+   of the range.
+
+3. Cross-disease variant-data replication (completed)
+   Artifact: reports/cpu-run/audit/cross_disease_multiverse.json
+   Integrity/provenance: reports/cpu-run/audit/cross_disease_integrity.json,
+   docs/DATA_PROVENANCE_AND_REUSE.md.
+   Public source studies:
+     GBM: TCGA/cBioPortal baseline
+     LUAD: luad_tcga_pan_can_atlas_2018
+     SKCM: skcm_tcga_pan_can_atlas_2018
+   These are public de-identified cBioPortal DataHub sources. Their fetched
+   files have provenance records and SHA-256 checksums in data/external/cbioportal.
+   Result table:
+     GBM:  1,082 scored genes; multi-variant fraction 0.5490; median score
+           range 0.3423; R2-v-R3 Jaccard 0.3867; spread 2.5858× (437 / 169).
+     LUAD: 16,203 scored genes; multi-variant fraction 0.8558; median score
+           range 0.7579; R2-v-R3 Jaccard approximately 0.10; spread 8.8276×
+           (10,602 / 1,201).
+     SKCM: 16,247 scored genes; multi-variant fraction 0.9461; median score
+           range 0.8422; R2-v-R3 Jaccard 0.0536; spread 18.6456×
+           (13,257 / 711).
+   Interpretation: the pattern replicates and strengthens in high-TMB tumors;
+   disease-level ranking is descriptive (three diseases is not a regression).
+   A pooled gene-level L2 model across 32,450 gene-disease rows has apparent
+   AUROC 0.9976 using score range, variant count, and disease fixed effects.
+   Do not call that external clinical validation; it is a cross-disease,
+   within-analysis-family robustness result.
+   Figures: fig_cross_disease_spread.pdf, fig_cross_disease_jaccard.pdf,
+   fig_cross_disease_ecdf.pdf, fig_spread_predicts_instability.pdf,
+   fig_m_cross_disease.pdf.
+
+4. Size-controlled six-rule classification experiment (completed)
+   Artifact: reports/cpu-run/audit/size_controlled_classification.json
+   Figure: reports/cpu-run/audit/fig_size_controlled.pdf and
+   fig_size_controlled_ecdf.pdf.
+   Design: 120 genes per rule, 200 random panels/rule, plus 200 common-null
+   panels; same panel size by construction. Exact scGPT forward passes with
+   deterministic classifier probe; 1,400 unique panels scored.
+   Mean macro-F1:
+     R1 0.67838 (SD 0.04134)
+     R2 0.66341 (SD 0.04688)
+     R3 0.67454 (SD 0.03113)
+     R4 0.66575 (SD 0.04803)
+     R5 0.67287 (SD 0.04316)
+     R6 0.67303 (SD 0.03216)
+     common null 0.64021 (SD 0.04441)
+   Omnibus Kruskal–Wallis p = 0.016014664 (from the artifact). All six rule
+   distributions outperform the common null after Holm correction.
+   Correct interpretation: selection rule has a modest, size-controlled effect
+   in this internal classification setup. Do not claim a large performance
+   advantage for any single rule without emphasizing effect size and panel
+   resampling variability.
+
+5. Geneformer backbone comparison (completed); CellFM not completed
+   Artifact: reports/cpu-run/audit/backbone_comparison.json
+   Matched configuration: 91-gene candidate panel, validator OFF, GRN ON,
+   MC dropout ON, seed 17. This is the correct comparison to scGPT's 91-gene
+   validator-off result, not to the 32-gene validator-on arm.
+   Geneformer V1-10M result: macro-F1 0.6597765154; balanced accuracy
+   0.6711196643; patient-bootstrap 95% CI [0.5518280, 0.7063000], 1,000 draws,
+   five distinct test patients. Per-state F1: AC 0.7126, MES 0.6968,
+   NPC 0.5833, OPC 0.6464. 90/91 comparison-panel genes mapped.
+   scGPT historical matched reference: macro-F1 0.6540736792.
+   Correct interpretation: the observed classification behavior is not unique
+   to scGPT in this matched internal comparison. It does NOT validate CellFM.
+   CellFM status: official CellFM-80M checkpoint downloaded, model instantiated,
+   and official checkpoint loaded in an isolated MindSpore environment. Real
+   CPU encoder forward reproducibly fails on this macOS environment at
+   ValueEncoder MatMul: "bad err=11 in Xbyak::Error" / "RuntimeError: internal
+   error." NumPy downgrade did not fix it. This is a platform/runtime blocker,
+   not missing weights.
+   Remaining action: run CellFM in Linux/GPU (or compatible Linux CPU) and use
+   the same 91-gene matched configuration. Hugging Face account is authenticated
+   but is not Pro, so it cannot launch paid GPU Jobs. A Stanford Slurm/A100 route
+   or HF Pro plus budget is required.
+
+6. Newly completed: actual validator 32-versus-91 panel confound control
+   Artifacts:
+     reports/cpu-run/audit/validator_on_32_expression_variance_null.json
+     reports/cpu-run/audit/validator_on_32_expression_variance_null.checkpoint.jsonl
+     reports/cpu-run/audit/validator_on_panel_32.json
+   Code: scripts/run_matched_null.py (updated to checkpoint each completed draw)
+   Why this matters: a previous size-controlled six-rule experiment did NOT
+   answer the separate original confound where validator-on uses 32 genes and
+   validator-off uses 91 genes. This new test does.
+   Design: reference = the exact original 32-gene validator-on panel. Null =
+   20 panels sampled from the full 1,566-gene model-eligible universe, matched
+   without replacement to the reference on TRAINING-CELL mean expression and
+   variance. Three seeds (17, 42, 101) are averaged per panel. Test cells never
+   influence panel construction.
+   Quality of matching: expression SMD +0.00499 and variance SMD -0.00913;
+   both are negligible. Unmatched SMDs were -1.082 and -1.378 respectively.
+   Result: validator-on 32-gene reference macro-F1 = 0.461379. Matched-null
+   mean = 0.480769, SD = 0.003012, range = [0.478342, 0.484860]. All 20/20
+   matched null draws are at or above the validator-on panel; its percentile is
+   0; add-one empirical p = 1.0 for the direction "panel beats null."
+   Honest conclusion: the 32-gene validator-on panel DOES NOT improve internal
+   classification beyond a size- and expression-matched random panel. This
+   removes the confound by producing a negative result. The manuscript must NOT
+   claim that the validator improves macro-F1. Retain it only as evidence that
+   the mutation-rule verdict instability is a separate phenomenon from the
+   downstream classification score.
+
+WHAT IS STILL REQUIRED FOR A FULL ARCHIVAL/ICLR-LEVEL PAPER
+
+A. Independent external single-cell replication, not merely bulk CGGA/TCGA.
+   Candidate legal public cohort identified: GEO GSE274546, "The Multi-Layered
+   Transcriptional Architecture of Glioblastoma Ecosystems" (public January
+   2025). It provides snRNA-seq from 121 IDH-wildtype GBMs, 457,442 cells,
+   including 271,444 malignant cells, and describes AC-like, MES-like,
+   NPC-like, and OPC-like malignant states. Download only processed public
+   matrices and metadata under the dataset's public reuse terms; write a
+   checksum and sample-level provenance manifest. Do not use EGA controlled
+   data unless an authorized account and approval are supplied.
+   Required analysis: map the frozen 91-gene panel, apply the same state-label
+   policy without tuning on test labels, hold out patients, report macro-F1 and
+   per-state F1 with patient bootstrap CI. If source labels differ, explicitly
+   call it a transferred-label external replication, not direct label reuse.
+
+B. Genuine protein-stability evidence.
+   AlphaMissense is pathogenicity, not ΔΔG. Existing production evidence lacks
+   measured/computed ΔΔG for sufficient candidate-aligned variants. The schema
+   is schemas/protein_evidence.schema.json. The required production table is
+   data/external/protein_evidence.production.csv, one observed missense variant
+   per gene, versioned AlphaFold pLDDT, sequence-effect score, stability source,
+   stability version, and delta_delta_g.
+   Best route for computed ΔΔG: FoldX with an academic license, or a publicly
+   licensed structure-model such as ThermoMPNN run on GPU. State clearly that
+   the result is COMPUTED stability, never measured stability. If experimental
+   ΔΔG is claimed, source exact experimental values from a licensed/public
+   database such as ProTherm/MaveDB only where the exact observed variant is
+   covered; do not fill missing genes with predictions and label them measured.
+   The 20-gene confirmation gate is still vulnerable without this source.
+
+C. CellFM compatible compute run.
+   Need a Linux GPU/compatible runtime. The current macOS failure has been
+   documented and should not be repeated. Do a one-batch smoke forward first,
+   save environment lockfile and checkpoint hash, then full matched 91-gene
+   inference. Do not use a different gene panel or seed than the comparison
+   without marking it as a separate result.
+
+D. Other pre-existing paper data gates remain open.
+   Authoritative checklist: docs/final_dataset_requirements.md. It includes:
+   real TCGA barcode-linked expression/clinical H5AD; documented silencing
+   source; production protein evidence; publication-grade four-gene gate;
+   independent all-candidate truth for shuffled control; ClinVar predictions;
+   and DMS predictions. Do not call these complete based on templates, synthetic
+   examples, or inferred labels.
+
+E. Poster/Google Slides/Slack are deliverables, not research completion.
+   Poster bullet content and exact figure placement are ready in
+   docs/POSTER_DRAFT_CONTENT.md. It has not been created in Google Slides or
+   posted to Slack. Do not state that it has been sent.
+
+DATA PROVENANCE AND LEGALITY
+  - TCGA/cBioPortal mutation and clinical inputs: public, de-identified;
+    cite TCGA PanCancer Atlas and cBioPortal.
+  - LUAD and SKCM: public cBioPortal DataHub study files; local provenance and
+    checksums are stored alongside the data.
+  - AlphaMissense/AlphaFold DB: follow CC BY 4.0 attribution; cite Cheng et al.
+    (2023) and AlphaFold DB. It is not a stability measurement.
+  - See docs/DATA_PROVENANCE_AND_REUSE.md for URLs, hashes, commands, and the
+    frozen GBM reference rule.
+
+REPRODUCTION COMMANDS
+  # Verify public-cohort input integrity
+  PYTHONPATH=src:. .venv-scgpt/bin/python scripts/run_gate0_integrity.py
+
+  # Recompute frozen GBM VRS and threshold phases only
+  PYTHONPATH=src:. .venv-scgpt/bin/python scripts/run_pi_revision_analyses.py --phase 1-2
+
+  # Rebuild tables and figures from audited JSON
+  PYTHONPATH=src:. .venv-scgpt/bin/python scripts/build_pi_revision_artifacts.py
+
+  # Re-run the validator-panel matched null; it resumes from its checkpoint
+  PYTHONPATH=src:. .venv-scgpt/bin/python scripts/run_matched_null.py \\
+    --config reports/cpu-run/runtime_week3.yaml \\
+    --pool-source data/pilot/internal_candidate_universe.jsonl \\
+    --panel reports/cpu-run/audit/validator_on_panel_32.json \\
+    --draws 20 --seeds 17 42 101 --match expression_variance \\
+    --output reports/cpu-run/audit/validator_on_32_expression_variance_null.json \\
+    --checkpoint reports/cpu-run/audit/validator_on_32_expression_variance_null.checkpoint.jsonl
+
+FIGURES AND TABLES READY FOR THE PAPER/POSTER
+  - VRS: fig_vrs_roc.pdf, fig_vrs_calibration.pdf, fig_vrs_features.pdf,
+    fig_m_vrs_pipeline.pdf, tab_vrs_coefficients.tex
+  - Threshold sweep: fig_sweep_heatmap.pdf, fig_sweep_spread.pdf,
+    fig_sweep_jaccard.pdf, fig_m_sweep_design.pdf, tab_master_sweep.tex
+  - Cross-disease: fig_cross_disease_ecdf.pdf, fig_cross_disease_jaccard.pdf,
+    fig_cross_disease_spread.pdf, fig_spread_predicts_instability.pdf,
+    fig_m_cross_disease.pdf, tab_cross_disease.tex
+  - Size control: fig_size_controlled.pdf, fig_size_controlled_ecdf.pdf,
+    fig_m_size_control.pdf, tab_size_controlled.tex
+  - Backbone: fig_backbone_macrof1.pdf, fig_backbone_overlap.pdf,
+    tab_backbone.tex
+  - Index: reports/cpu-run/audit/tab_all_figures_index.tex
+
+MANUSCRIPT-SAFETY RULES FOR CLAUDE
+  1. Do not write that all PI revisions are complete. Four core research gaps
+     remain: external single-cell replication, CellFM run, protein stability
+     evidence, and the broader final dataset gates.
+  2. Do not represent AlphaMissense as ΔΔG or experimental protein stability.
+  3. Do not write that the 32-gene validator panel improves F1. The matched-null
+     result rejects that claim in the tested direction.
+  4. Do not call the three-disease descriptive trend a disease-level predictive
+     model. Use pooled gene-level results for predictive language, with caveats.
+  5. Do not change the frozen 1,082-gene GBM universe because later contrast
+     data acquisition can otherwise silently alter published GBM values.
+  6. Do not use controlled EGA data without authorization, and do not use
+     synthetic/example evidence as paper data.
+  7. The strongest current novelty statement is: "Variant representative choice
+     is an unreported analysis degree of freedom that changes gene-level
+     pathogenicity verdicts robustly across thresholds and mutational regimes;
+     VRS quantifies exposure to this instability before downstream analysis."
+
+END OF HANDOFF

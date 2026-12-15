@@ -1,0 +1,195 @@
+CLAUDE PAPER REWRITE BRIEF — GBM VARIANT-RULE SENSITIVITY
+Updated: 2026-09-22
+
+YOUR JOB
+Rewrite the manuscript around the strongest evidence actually completed. Do not
+invent a clinical-driver discovery claim, a protein-stability claim, a CellFM
+result, or an external pretrained-backbone result. The paper's contribution is
+a multiverse/measurement result: gene-level pathogenic verdicts change when a
+pipeline must collapse multiple missense variants into one gene-level value.
+
+ONE-SENTENCE THESIS
+Across prespecified variant-selection rules, gene-level pathogenic verdicts are
+materially unstable; this dependence survives a broad AlphaMissense threshold
+sweep, replicates in mutation landscapes with different burden/signatures, and
+can be quantified by a gene-level exposure metric.
+
+WHAT IS COMPLETED AND MAY BE REPORTED
+
+1. VRS METRIC — COMPLETE, BUT DESCRIBE CAREFULLY
+Frozen GBM analysis: 1,082 genes with scored missense variants. Train/test split
+is 60/40, seed 1729. The primary model deliberately excludes the threshold-
+straddling indicator because that feature is definitionally tied to the verdict
+instability target. Primary held-out AUROC = 0.9980; AUPRC = 0.9939.
+
+The VRS features are within-gene score range, dispersion, variant count,
+distance/fraction relative to the cutoff, and related mutation-data features.
+State that VRS is a diagnostic/exposure metric for a specified rule multiverse.
+Do NOT call it an independent clinical predictor. The full model's AUROC = 1.0
+is not a result to highlight because threshold straddling perfectly separates
+the derived instability label in this data.
+
+Source: reports/cpu-run/audit/vrs_metric.json
+Figures: fig_vrs_roc.pdf, fig_vrs_calibration.pdf, fig_vrs_features.pdf,
+fig_m_vrs_pipeline.pdf
+
+2. THRESHOLD × RULE ROBUSTNESS SURFACE — COMPLETE
+All six rules were swept over AlphaMissense thresholds 0.20 to 0.90 in 0.05
+increments. The fold spread persists at every operating point: 1.8878x at 0.20
+to 3.0133x at 0.90. At the original 0.564 cutoff, GBM spans 437 to 169 confirmed
+genes (2.586x).
+
+Write: "rule sensitivity persists across the entire tested threshold range."
+Do NOT write: "the spread exceeds 2x at every threshold"; it does not at 0.20.
+
+Source: reports/cpu-run/audit/threshold_rule_sweep.json
+Figures: fig_sweep_heatmap.pdf, fig_sweep_spread.pdf, fig_sweep_jaccard.pdf,
+fig_m_sweep_design.pdf
+
+3. CROSS-DISEASE MUTATION-DATA REPLICATION — COMPLETE
+Six-rule analysis of public cBioPortal PanCancer Atlas mutation cohorts:
+  GBM: 7,551 scored genes, spread 2.1275x, median spread 2.1351x
+  LUAD: 15,121 scored genes, spread 8.8276x, median spread 8.8255x
+  SKCM: 16,247 scored genes, spread 18.6456x, median spread 18.4228x
+
+Use this as replication across contrasting mutation landscapes, not as a
+three-point disease-level causal regression. The descriptive ordering is GBM <
+LUAD < SKCM. A pooled gene-level model identifies within-gene score range as
+the strongest association with instability; phrase this as an association
+inside the multiverse, not external clinical validation.
+
+Sources: reports/cpu-run/audit/cross_disease_controlled.json and
+reports/cpu-run/audit/cross_disease_integrity.json
+Figures: fig_cross_disease_spread.pdf, fig_cross_disease_jaccard.pdf,
+fig_cross_disease_ecdf.pdf, fig_spread_predicts_instability.pdf,
+fig_m_cross_disease.pdf
+
+4. SIZE-CONTROLLED CLASSIFICATION — COMPLETE
+Each rule was subsampled to 120 genes for 200 panels/rule. A common 120-gene
+null was also evaluated 200 times. This removes the panel-size confound.
+
+Mean macro-F1 (SD): R1 0.6784 (0.0413); R2 0.6634 (0.0469);
+R3 0.6745 (0.0311); R4 0.6658 (0.0480); R5 0.6729 (0.0432);
+R6 0.6730 (0.0322); common null 0.6402 (0.0444).
+Kruskal-Wallis p = 0.0160. Rule panels exceed the common null after Holm
+correction.
+
+Write that rule choice has a modest size-controlled effect in this internal
+classification experiment. Do not claim a decisive superiority of one rule.
+
+Source: reports/cpu-run/audit/size_controlled_classification.json
+Figures: fig_size_controlled.pdf, fig_size_controlled_ecdf.pdf,
+fig_m_size_control.pdf
+
+5. GENEFORMER BACKBONE COMPARISON — COMPLETE FOR THE REQUESTED "GENEFORMER OR
+CELLFM" BACKBONE-SWAP REVISION
+Matched internal configuration: 91-gene candidate panel, validator off, GRN on,
+MC dropout on, seed 17. Geneformer V1-10M macro-F1 = 0.6598; balanced accuracy
+= 0.6711; patient-bootstrap 95% CI for macro-F1 = [0.5518, 0.7063] across five
+test patients. scGPT's matched historical macro-F1 = 0.6541. 90/91 comparison
+genes mapped. Per-state Geneformer F1: AC 0.7126, MES 0.6968, NPC 0.5833,
+OPC 0.6464.
+
+Write that the internal downstream classification pattern is not unique to
+scGPT. Do not claim equivalence or generality beyond this matched configuration
+because the CI is wide and there are five test patients.
+
+Source: reports/cpu-run/audit/backbone_comparison.json
+Figures: fig_backbone_macrof1.pdf, fig_backbone_perstate.pdf,
+fig_backbone_overlap.pdf
+
+6. VALIDATOR/PANEL-CONFOUND REPAIR — COMPLETE NEGATIVE RESULT
+The original validator-on panel had 32 genes; validator-off had 91. The 32-gene
+panel was compared with 20 expression- and variance-matched random 32-gene
+panels, each evaluated across three seeds. Matching was successful: expression
+SMD +0.00499 and variance SMD -0.00913. Validator-on macro-F1 = 0.4614;
+matched-null mean = 0.4808 (range 0.4783–0.4849). All 20/20 null panels were at
+or above the validator-on result.
+
+Write this as a negative result: the validator-on 32-gene panel does not show
+an internal classification advantage over matched panels. Remove any previous
+claim that the validator improved F1.
+
+Sources: reports/cpu-run/audit/validator_on_32_expression_variance_null.json
+and reports/cpu-run/audit/validator_on_panel_32.json
+
+7. NEW PUBLIC CARE EXTERNAL-COHORT RESULT — SUPPLEMENTARY BIOLOGICAL CHECK ONLY
+Public GSE274546 / CARE metadata and the public CARE state-program score table
+were evaluated on 132,493 malignant cells from 120 patients. Assigning AC,
+MES, NPC, or OPC by the maximum of public CARE programs gives cell macro-F1
+0.9848. Patient-level mean macro-F1 is 0.8620, bootstrap 95% CI
+[0.8229, 0.8948].
+
+This verifies recovery of the CARE authors' public annotations by their public
+state-program scores. It is NOT an independent held-out model evaluation, NOT a
+Geneformer result, and NOT a CellFM result. If included, label it explicitly as
+an "external cohort state-program concordance check" in Supplementary Results,
+not as a headline replication.
+
+Source: reports/cpu-run/audit/hf_care_external_state_program_result.json
+
+8. CELLFM — NOT COMPLETE; DO NOT CLAIM IT
+Official CellFM has not produced an encoder-forward or classification result.
+On HF A10G / CUDA 11.6, its required official mindspore-gpu==2.2.10 runtime is
+unavailable; the job stopped before model execution. An earlier macOS attempt
+loaded the official checkpoint but failed during its first encoder forward in
+MindSpore. These are compatibility failures, not experimental results.
+
+Source: reports/cpu-run/audit/hf_official_cellfm_preflight_2026-09-22.json
+and the cellfm section of backbone_comparison.json.
+
+PI REVISION COMPLETION ASSESSMENT
+
+Revision                                      Status       Evidence strength
+VRS general metric with held-out test         COMPLETE     High, with mechanical-label caveat
+Threshold × rule sweep                        COMPLETE     High
+Cross-disease six-rule replication            COMPLETE     High for mutation-data claim
+Size-controlled classification                COMPLETE     Moderate; internal only
+Backbone swap (Geneformer OR CellFM)          COMPLETE     Moderate; Geneformer internal matched run
+CellFM specifically                            OPEN         No executable official run
+Independent external pretrained-backbone test  OPEN         CARE check is not that test
+Protein-stability / ΔΔG evidence               OPEN         No validated production evidence
+
+Thus, all five named PI revisions are addressed in their requested minimum
+form if the backbone item is read as "Geneformer or CellFM." The paper is
+substantially stronger and workshop/archival-submission capable as a robust,
+carefully scoped computational-methods paper. It is NOT yet ICLR-level on the
+basis of these analyses alone because the VRS target has a mechanical component,
+downstream classification is internal/small, and no independent pretrained-
+backbone or mechanistic protein-stability validation exists.
+
+RECOMMENDED PAPER STRUCTURE
+1. Introduction: hidden variant-to-gene aggregation choice as an unreported
+   degree of freedom in genomics pipelines.
+2. Methods: preregistered/frozen six rules; AlphaMissense threshold; VRS;
+   threshold surface; cBioPortal diseases; size-controlled panels; matched
+   backbone configuration.
+3. Results 1: GBM rule divergence and threshold surface.
+4. Results 2: cross-disease replication and VRS association.
+5. Results 3: size-controlled downstream classification and Geneformer swap.
+6. Results 4/Supplement: matched validator negative control and CARE state-
+   program concordance check.
+7. Discussion: report the instability, the diagnostic, and precisely bounded
+   applicability. State that rule choice must be declared/sensitivity-tested.
+8. Limitations: derived VRS label; public mutation cohorts; lack of CellFM;
+   internal downstream labels; no ΔΔG/mechanistic confirmation; CARE concordance
+   is not independent model validation.
+
+FILES TO PROVIDE WITH THIS BRIEF
+CLAUDE_RESEARCH_HANDOFF_2026-09-20.txt
+docs/PAPER_RESULTS_AND_DISCUSSION.md
+reports/cpu-run/audit/paper_ready_numbers.json
+reports/cpu-run/audit/vrs_metric.json
+reports/cpu-run/audit/threshold_rule_sweep.json
+reports/cpu-run/audit/cross_disease_controlled.json
+reports/cpu-run/audit/size_controlled_classification.json
+reports/cpu-run/audit/backbone_comparison.json
+reports/cpu-run/audit/validator_on_32_expression_variance_null.json
+reports/cpu-run/audit/hf_care_external_state_program_result.json
+reports/cpu-run/audit/hf_official_cellfm_preflight_2026-09-22.json
+reports/cpu-run/audit/fig_*.pdf
+docs/DATA_PROVENANCE_AND_REUSE.md
+
+FINAL WRITING RULE
+Every numerical result must trace to one of the listed JSON artifacts. If an
+old draft conflicts with this brief, this brief and the JSON artifacts control.

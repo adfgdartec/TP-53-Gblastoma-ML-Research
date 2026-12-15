@@ -1,0 +1,113 @@
+{
+  "E1_all_substitutions_distinct_proteins": {
+    "denominator": 11334450,
+    "fraction": 0.4377407814230069,
+    "numerator": 4961551,
+    "percent": 43.77407814230069
+  },
+  "E1_observed_distinct_gene_variant_pairs": {
+    "denominator": 2519,
+    "fraction": 0.2846367606192934,
+    "numerator": 717,
+    "percent": 28.463676061929338
+  },
+  "E2": {
+    "OPC_ranking_cells": 555,
+    "expression_file": "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad",
+    "ranking_split": "train",
+    "split_counts": {
+      "test": {
+        "cells": 1289,
+        "patients": [
+          "MGH104",
+          "MGH106",
+          "MGH113",
+          "MGH129",
+          "MGH143",
+          "MGH151"
+        ],
+        "per_state": {
+          "AC": 794,
+          "MES": 286,
+          "NPC": 155,
+          "OPC": 54
+        }
+      },
+      "train": {
+        "cells": 3791,
+        "patients": [
+          "BT1187",
+          "BT771",
+          "BT786",
+          "BT830",
+          "BT920",
+          "MGH100",
+          "MGH101",
+          "MGH102",
+          "MGH105",
+          "MGH110",
+          "MGH121",
+          "MGH125",
+          "MGH136",
+          "MGH152",
+          "MGH66"
+        ],
+        "per_state": {
+          "AC": 1019,
+          "MES": 1137,
+          "NPC": 1080,
+          "OPC": 555
+        }
+      },
+      "validation": {
+        "cells": 1496,
+        "patients": [
+          "BT1160",
+          "BT749",
+          "MGH115",
+          "MGH122",
+          "MGH124",
+          "MGH128"
+        ],
+        "per_state": {
+          "AC": 116,
+          "MES": 191,
+          "NPC": 751,
+          "OPC": 438
+        }
+      }
+    },
+    "split_file": "splits/combined_full_cohort_neftel_patient_splits.json",
+    "split_sha256": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
+    "total_ranking_cells": 3791
+  },
+  "distinct_protein_accessions": 1722,
+  "duplicate_accession_tables": [
+    {
+      "accession": "P43235",
+      "files": [
+        "data/external/alphamissense/CTSK_P43235_aa_substitutions.csv",
+        "data/external/alphamissense/CTSO_P43235_aa_substitutions.csv"
+      ],
+      "sha256": "5f7467abdb917d9b0082f32da055cdb983cfc908bf931d56d08f91db142559c8"
+    }
+  ],
+  "exact_reason": "Two gene-labeled files for one accession have identical bytes. Summing both counts the same protein substitution table twice. The distinct-protein enumeration counts each accession once. No variant verdict, score file, candidate list or patient split was changed.",
+  "gene_labeled_tables": 1723,
+  "mapping_limit": "The duplicated filenames are reported as found on disk. This artifact does not independently resolve the gene-to-accession mapping.",
+  "older_base_rate_artifact": "reports/cpu-run/audit/confirmation_base_rate_v2.json",
+  "prior_gene_labeled_table_sum": {
+    "denominator": 11269698,
+    "fraction": 0.4378587607227807,
+    "numerator": 4934536,
+    "percent": 43.78587607227807
+  },
+  "prior_result_status": "SUPERSEDED_FOR_DISTINCT_PROTEIN_DENOMINATOR",
+  "quoted_older_percentages": {
+    "all_substitutions": 43.3,
+    "observed": 28.6
+  },
+  "status": "DONE",
+  "supersedes": "provenance_followups_2026-10-16.json/E1/all_substitutions_current_candidate_proteins and E1/current_scored_proteins",
+  "threshold": 0.564
+}

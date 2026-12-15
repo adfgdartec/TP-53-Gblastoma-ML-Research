@@ -1,0 +1,18 @@
+{
+  "checkpoint": {
+    "confirmed_gene_count": 282,
+    "passed": true,
+    "rule": "R1_most_recurrent",
+    "threshold": 0.564
+  },
+  "configuration_threshold": 0.5643,
+  "model_seed": 1729,
+  "new_analysis_threshold": 0.564,
+  "phases": [
+    "scripts.run_pi_revision_analyses.phase1",
+    "scripts.run_pi_revision_analyses.phase2",
+    "scripts.run_reviewer_revision.main"
+  ],
+  "scope": "Rule sweep, held-out instability fit, and cross-cohort rule pipeline. Encoder classification and mask ranking are not included in this analytical reproduction.",
+  "status": "DONE"
+}

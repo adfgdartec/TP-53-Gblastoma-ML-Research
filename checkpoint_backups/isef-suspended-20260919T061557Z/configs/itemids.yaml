@@ -1,0 +1,92 @@
+# Every itemid here is validated against d_items / d_labitems by scripts/s0_validate_data.py.
+# The run fails if the label in the database does not match `label_regex`.
+# Entries marked `discover: true` have NO trusted itemid yet: run sql/00_discover.sql,
+# review the candidates with your clinical mentor, fill in `itemids`, and commit the change
+# with the reviewer's initials in the commit message.
+
+chart_features:            # icu.chartevents -> per-block last value
+  heart_rate:   {itemids: [220045], label_regex: "^Heart Rate$"}
+  map:          {itemids: [220052, 220181], label_regex: "Arterial Blood Pressure mean|Non Invasive Blood Pressure mean"}
+  resp_rate:    {itemids: [220210], label_regex: "^Respiratory Rate"}
+  spo2:         {itemids: [220277], label_regex: "O2 saturation pulseoxymetry"}
+  temp_c:       {itemids: [223762], label_regex: "Temperature Celsius"}
+  gcs_eye:      {itemids: [220739], label_regex: "GCS - Eye Opening"}
+  gcs_verbal:   {itemids: [223900], label_regex: "GCS - Verbal Response"}
+  gcs_motor:    {itemids: [223901], label_regex: "GCS - Motor Response"}
+  rass:         {itemids: [228096], label_regex: "Richmond-RAS Scale"}
+
+lab_features:              # hosp.labevents -> per-block last value
+  sodium:      {itemids: [50983], label_regex: "^Sodium$"}
+  potassium:   {itemids: [50971], label_regex: "^Potassium$"}
+  creatinine:  {itemids: [50912], label_regex: "^Creatinine$"}
+  bun:         {itemids: [51006], label_regex: "Urea Nitrogen"}
+  glucose:     {itemids: [50931], label_regex: "^Glucose$"}
+  calcium:     {itemids: [50893], label_regex: "Calcium, Total"}
+  bilirubin:   {itemids: [50885], label_regex: "Bilirubin, Total"}
+  wbc:         {itemids: [51301], label_regex: "White Blood Cells"}
+  platelets:   {itemids: [51265], label_regex: "Platelet Count"}
+  lactate:     {itemids: [50813], label_regex: "^Lactate$"}
+  ammonia:     {itemids: [], label_regex: "^Ammonia$", discover: true}
+
+infusion_classes:          # icu.inputevents -> count of active sedative/opioid classes per block
+  benzodiazepine: {itemids: [221668, 221385], label_regex: "Midazolam|Lorazepam"}
+  propofol:       {itemids: [222168], label_regex: "Propofol"}
+  dexmedetomidine: {itemids: [225150], label_regex: "Dexmedetomidine"}
+  opioid:         {itemids: [221744, 221833, 225154], label_regex: "Fentanyl|Hydromorphone|Morphine"}
+
+code_status:
+  itemids: [223758]
+  label_regex: "Code Status"
+  comfort_value_regex: "comfort"
+
+cam_icu:
+  discover: true
+  # roles: overall | f1_acute_change | f2_inattention | f3_altered_loc | f4_disorganized
+  items: []                # e.g. - {itemid: 000000, role: f2_inattention}
+  positive_value_regex: "positive|^yes"
+  unable_value_regex: "unable|uta"
+
+workup_tier1:
+  eeg:
+    hcpcs_prefixes: ["9581", "9582", "957", "9595"]   # verify every code against the AMA CPT list for the data years
+    procedureevents: {itemids: [], label_regex: "EEG", discover: true}
+  lumbar_puncture:
+    csf_lab_fluid: "Cerebrospinal Fluid"
+    micro_spec_regex: "CSF"
+    icd10_pcs: ["009U3ZX", "009U3ZZ"]
+    icd9_proc: ["0331"]
+    hcpcs: ["62270", "62272", "62328", "62329"]
+  mri_brain:
+    hcpcs: ["70551", "70552", "70553"]
+    radiology_exam_regex: "MR.*(HEAD|BRAIN)"
+  neurology_consult:
+    discover: true         # poe order_type 'Consults' may not name the specialty; if unrecoverable, drop from Tier 1 and say so
+    poe_order_type: "Consults"
+
+workup_tier2_extra:        # sensitivity analysis only; near-universal ordering will break positivity
+  ct_head: {hcpcs: ["70450", "70460", "70470"]}
+  ammonia_drawn: {use_lab_feature: ammonia}
+
+icd:
+  cancer_icd10_prefix: ["C"]
+  cancer_icd10_extra_prefix: ["D45", "D46", "D47"]
+  cancer_icd9_range: ["140", "209"]          # 140-208 inclusive, 209.0-209.3 via prefix list below
+  cancer_icd9_extra_prefix: ["2090", "2091", "2092", "2093"]
+  dementia_icd10_prefix: ["F01", "F02", "F03", "G30", "G310"]
+  dementia_icd9_prefix: ["290", "2941", "3310", "3311", "33182"]
+  delirium_icd10_prefix: ["F05"]
+  delirium_icd9_prefix: ["2930", "2931"]
+
+etiology_weak_labels:      # validation only; never used as model input. Verify against ICD-10-CM tabular.
+  systemic_metabolic:
+    icd10_prefix: ["G9341", "K729", "K7682", "E871", "E8352"]
+    icd9_prefix: ["34831", "5722", "2761", "27542"]
+  medication:
+    icd10_prefix: ["G92", "T40", "T424"]
+    icd9_prefix: ["34982", "E935", "E937"]
+  reversible_neuro:
+    icd10_prefix: ["G40", "G03", "G04", "G05", "A87", "B004", "I6783"]
+    icd9_prefix: ["345", "320", "321", "322", "323"]
+  structural:
+    icd10_prefix: ["C7931", "C7932", "C70", "C71", "C72", "I61", "I63", "S06"]
+    icd9_prefix: ["1983", "191", "192", "430", "431", "432", "433", "434"]

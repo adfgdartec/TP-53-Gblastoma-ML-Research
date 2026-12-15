@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-10T01:27:41Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "data/external/cbioportal_gbm/data_mutations.txt",
+      "data/external/cbioportal_gbm/data_cna.txt",
+      "data/external/cbioportal_gbm/data_clinical_patient.txt",
+      "data/pilot/internal_candidate_universe.jsonl"
+    ],
+    "output": "data/external/cbioportal_gbm/patient_gene_mutation_join.csv",
+    "id_policy": "patient IDs read from data_clinical_patient.txt; sample barcodes matched on the TCGA-XX-NNNN prefix; rows whose patient is absent were DROPPED, never generated",
+    "cna_coding": "GISTIC 2 = amplification, -2 = deep deletion; 1 and -1 excluded as shallow"
+  },
+  "totals": {
+    "rows": 12932,
+    "mutation_rows": 5117,
+    "cna_rows": 7815,
+    "distinct_patients": 558,
+    "distinct_genes": 2239,
+    "alteration_types": {
+      "missense": 2900,
+      "other_coding": 1008,
+      "silencing": 362,
+      "non_coding": 847,
+      "amplification": 6145,
+      "deletion": 1670
+    }
+  },
+  "candidate_coverage": {
+    "candidates": 2503,
+    "with_a_join_row": 2239,
+    "testable_missense_with_hgvsp": 1177
+  },
+  "comparison": {
+    "broken_patient_join": {
+      "with_row": 422,
+      "testable": 49,
+      "cause": "patient filter on synthetic barcodes"
+    },
+    "gene_level_maf_rebuild": {
+      "with_row": 942,
+      "testable": 744,
+      "cause": "patient identity ignored; CNV lost"
+    },
+    "real_cbioportal_join": {
+      "with_row": 2239,
+      "testable": 1177,
+      "cause": "real patient-level linkage with CNV retained"
+    }
+  }
+}

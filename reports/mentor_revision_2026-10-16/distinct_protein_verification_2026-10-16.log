@@ -1,0 +1,11 @@
+{
+  "distinct_protein_base_rate": {
+    "numerator": 4961551,
+    "denominator": 11334450,
+    "fraction": 0.4377407814230069,
+    "percent": 43.77407814230069
+  },
+  "proteins": 1722,
+  "verification_pass_count": 166063,
+  "verification_fail_count": 0
+}

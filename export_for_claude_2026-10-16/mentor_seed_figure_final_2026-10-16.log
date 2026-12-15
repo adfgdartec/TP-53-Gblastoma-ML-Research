@@ -1,0 +1,1 @@
+{'scGPT': {'seeds': [17, 42, 101], 'mean_macro_f1': 0.6583430736653487, 'bootstrap_low': 0.6122863741090108, 'bootstrap_high': 0.7123160140359579}, 'Geneformer': {'seeds': [17], 'mean_macro_f1': 0.6597765154167154, 'bootstrap_low': 0.5519590744513103, 'bootstrap_high': 0.7069109910075356}}

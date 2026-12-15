@@ -1,0 +1,65 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-09T23:24:39Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "reports/cpu-evidence/week3_validator_outcomes.jsonl",
+      "reports/cpu-evidence/rebuilt/week3_validator_outcomes.jsonl",
+      "data/import_20260820/TP53 Dataset(preprocessed)/pilot/patient_gene_mutation_join.csv",
+      "reports/cpu-evidence/rebuilt/gene_level_mutation_join.csv"
+    ]
+  },
+  "framing": "coverage-and-linkage audit, secondary section. Replaces the single 1.28% figure.",
+  "note": "every candidate falls in exactly one terminal bucket; totals are asserted to partition",
+  "broken_patient_join": {
+    "total_candidates": 2503,
+    "terminal_buckets": {
+      "confirmed": 32,
+      "data_deficient_no_stability_evidence": 50,
+      "data_deficient_no_variant_effect_score": 49,
+      "no_variant_call": 2016,
+      "non_missense_amplification": 218,
+      "non_missense_deletion": 138
+    },
+    "sub_funnel_model_eligible_only": {
+      "confirmed": 32,
+      "data_deficient_no_stability_evidence": 50,
+      "data_deficient_no_variant_effect_score": 36,
+      "no_variant_call": 1207,
+      "non_missense_amplification": 150,
+      "non_missense_deletion": 91
+    },
+    "model_eligible_total": 1566
+  },
+  "rebuilt_gene_level_join": {
+    "total_candidates": 2503,
+    "terminal_buckets": {
+      "confirmed": 180,
+      "data_deficient_no_stability_evidence": 492,
+      "data_deficient_no_variant_effect_score": 72,
+      "no_variant_call": 1759
+    },
+    "sub_funnel_model_eligible_only": {
+      "confirmed": 160,
+      "data_deficient_no_stability_evidence": 366,
+      "data_deficient_no_variant_effect_score": 61,
+      "no_variant_call": 979
+    },
+    "model_eligible_total": 1566
+  },
+  "headline_coverage": {
+    "broken_join": {
+      "confirmed_over_all_candidates": "32/2503",
+      "percent": 1.28
+    },
+    "rebuilt_join": {
+      "confirmed_over_all_candidates": "180/2503",
+      "percent": 7.19
+    },
+    "rebuilt_among_model_eligible": {
+      "confirmed": 160,
+      "denominator": 1566,
+      "percent": 10.22
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "B_aipw": {
+    "rd_lo": -0.0308855350424381,
+    "rd_hi": 0.10303274230980444,
+    "rr": 1.114240841336719,
+    "evalue": {
+      "rr": 1.114240841336719,
+      "e_point": 1.4710206209852306,
+      "e_ci": 1.0
+    },
+    "overlap": {
+      "ps_treated_q": [
+        0.0682,
+        0.1035,
+        0.3261,
+        0.6937,
+        0.8279
+      ],
+      "ps_control_q": [
+        0.0256,
+        0.0444,
+        0.1811,
+        0.5056,
+        0.6595
+      ],
+      "frac_outside_trim": 0.0005263157894736842,
+      "n_treated": 469,
+      "n_control": 1431
+    }
+  },
+  "B_aipw_max_abs_smd": 0.08338259171620535,
+  "B_ccw": {
+    "risk_early": 0.3499747649512848,
+    "risk_never": 0.3726807523806883,
+    "rr": 0.9390738929114063,
+    "ess_early": 281.8627988441631,
+    "ess_never": 294.4427485435558,
+    "n_early_uncensored": 469,
+    "n_never_uncensored": 922,
+    "max_w_early": 38.27834926353867,
+    "max_w_never": 81.7014327227489
+  },
+  "C0_ess_early": 332.4594093532454,
+  "C0_behavior_check": {
+    "observed_risk": 0.31105263157894736,
+    "fqe_risk": 0.31282195788721356,
+    "abs_gap": 0.0017693263082662058,
+    "within_tolerance": true
+  },
+  "C0_flags": [],
+  "C1_ess_early": 322.0423849571935,
+  "C1_behavior_check": {
+    "observed_risk": 0.31105263157894736,
+    "fqe_risk": 0.3131359283154198,
+    "abs_gap": 0.002083296736472451,
+    "within_tolerance": true
+  },
+  "C1_flags": [],
+  "belief_bic": 110782.74254305458,
+  "belief_alignment": {
+    "matched_acc": 0.5994736842105263,
+    "nmi": 0.6086975014903422,
+    "mapping": {
+      "0": 3,
+      "1": 1,
+      "2": 2,
+      "3": 0
+    },
+    "n_labelled": 1900
+  },
+  "truth": {
+    "det": {
+      "risk_early": 0.31085,
+      "risk_never": 0.37075,
+      "risk_delay_usual": 0.338575,
+      "E1_RD_early_vs_usual": -0.027725,
+      "E2_RD_early_vs_never": -0.05990000000000001
+    },
+    "soft": {
+      "risk_early": 0.31379,
+      "risk_never": 0.36338,
+      "risk_delay_usual": 0.33717,
+      "E1_RD_early_vs_usual": -0.023380000000000012,
+      "E2_RD_early_vs_never": -0.04958999999999997
+    },
+    "risk_behavior": 0.32698
+  },
+  "flags": []
+}

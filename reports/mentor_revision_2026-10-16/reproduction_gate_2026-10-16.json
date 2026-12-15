@@ -1,0 +1,193 @@
+{
+  "checks": [
+    {
+      "expected": 1082,
+      "name": "frozen_GBM_genes",
+      "observed": 1082,
+      "passed": true
+    },
+    {
+      "expected": [
+        282,
+        437,
+        169,
+        278
+      ],
+      "name": "frozen_GBM_counts_at_0.564",
+      "observed": [
+        282,
+        437,
+        169,
+        278
+      ],
+      "passed": true
+    },
+    {
+      "expected": 961,
+      "name": "common_universe_genes",
+      "observed": 961,
+      "passed": true
+    },
+    {
+      "expected": "2.79",
+      "name": "GBM_common_fold_spread_at_0.564",
+      "observed": "2.79",
+      "passed": true
+    },
+    {
+      "expected": "9.19",
+      "name": "LUAD_common_fold_spread_at_0.564",
+      "observed": "9.19",
+      "passed": true
+    },
+    {
+      "expected": "32.79",
+      "name": "SKCM_common_fold_spread_at_0.564",
+      "observed": "32.79",
+      "passed": true
+    },
+    {
+      "expected": 113,
+      "name": "GBM_rule_dependent_R1_at_0.564",
+      "observed": 113,
+      "passed": true
+    },
+    {
+      "expected": "40.1",
+      "name": "GBM_rule_dependent_R1_percent_at_0.564",
+      "observed": "40.1",
+      "passed": true
+    },
+    {
+      "expected": {
+        "config/qc.yaml": "eac60bcbc53d34f6f13804f75a60dfc8cfbc70b8b9936e840361ab5ba0c5fc0a",
+        "config/validator_alphamissense.yaml": "741939b3ca3b615fc907ac9f4e095ac978e5a9dfec7d5d00c6b30fe78d2c7e29",
+        "reports/cpu-run/audit/vrs_metric.json": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20",
+        "splits/combined_full_cohort_neftel_patient_splits.json": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
+        "splits/patient_splits.json": "808916c2fe86a936071ffa69cc138de7f60283646b198cd2ddaaab2a67a0b591"
+      },
+      "name": "protected_inputs_unchanged",
+      "observed": {
+        "config/qc.yaml": "eac60bcbc53d34f6f13804f75a60dfc8cfbc70b8b9936e840361ab5ba0c5fc0a",
+        "config/validator_alphamissense.yaml": "741939b3ca3b615fc907ac9f4e095ac978e5a9dfec7d5d00c6b30fe78d2c7e29",
+        "reports/cpu-run/audit/vrs_metric.json": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20",
+        "splits/combined_full_cohort_neftel_patient_splits.json": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
+        "splits/patient_splits.json": "808916c2fe86a936071ffa69cc138de7f60283646b198cd2ddaaab2a67a0b591"
+      },
+      "passed": true
+    }
+  ],
+  "configured_threshold": 0.5643,
+  "fail_count": 0,
+  "generated_utc": "2026-10-17T04:48:47.894554+00:00",
+  "git_sha": "001cd24256f4e472230c54b9e236f42b795d9819",
+  "pass_count": 9,
+  "pipeline": "scripts.run_reviewer_revision.main (existing code; output writer redirected only)",
+  "pipeline_output": [
+    "reports/mentor_revision_2026-10-16/reviewer_revision_2026-09-30_2026-10-16.json"
+  ],
+  "protected_input_sha256": {
+    "config/qc.yaml": "eac60bcbc53d34f6f13804f75a60dfc8cfbc70b8b9936e840361ab5ba0c5fc0a",
+    "config/validator_alphamissense.yaml": "741939b3ca3b615fc907ac9f4e095ac978e5a9dfec7d5d00c6b30fe78d2c7e29",
+    "reports/cpu-run/audit/vrs_metric.json": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20",
+    "splits/combined_full_cohort_neftel_patient_splits.json": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
+    "splits/patient_splits.json": "808916c2fe86a936071ffa69cc138de7f60283646b198cd2ddaaab2a67a0b591"
+  },
+  "requested_threshold": 0.564,
+  "results": {
+    "0.564": {
+      "GBM_common": {
+        "counts_R1_R2_R3_R4": [
+          248,
+          394,
+          141,
+          244
+        ],
+        "fold_spread": 2.7943262411347516,
+        "rule_dependent_R1": 107,
+        "scored_genes": 961
+      },
+      "GBM_frozen": {
+        "counts_R1_R2_R3_R4": [
+          282,
+          437,
+          169,
+          278
+        ],
+        "fold_spread": 2.5857988165680474,
+        "rule_dependent_R1": 113,
+        "scored_genes": 1082
+      },
+      "LUAD_common": {
+        "counts_R1_R2_R3_R4": [
+          260,
+          671,
+          73,
+          259
+        ],
+        "fold_spread": 9.191780821917808,
+        "rule_dependent_R1": 187,
+        "scored_genes": 961
+      },
+      "SKCM_common": {
+        "counts_R1_R2_R3_R4": [
+          249,
+          787,
+          24,
+          209
+        ],
+        "fold_spread": 32.791666666666664,
+        "rule_dependent_R1": 225,
+        "scored_genes": 961
+      }
+    },
+    "0.5643": {
+      "GBM_common": {
+        "counts_R1_R2_R3_R4": [
+          248,
+          394,
+          141,
+          244
+        ],
+        "fold_spread": 2.7943262411347516,
+        "rule_dependent_R1": 107,
+        "scored_genes": 961
+      },
+      "GBM_frozen": {
+        "counts_R1_R2_R3_R4": [
+          282,
+          437,
+          169,
+          278
+        ],
+        "fold_spread": 2.5857988165680474,
+        "rule_dependent_R1": 113,
+        "scored_genes": 1082
+      },
+      "LUAD_common": {
+        "counts_R1_R2_R3_R4": [
+          260,
+          671,
+          73,
+          259
+        ],
+        "fold_spread": 9.191780821917808,
+        "rule_dependent_R1": 187,
+        "scored_genes": 961
+      },
+      "SKCM_common": {
+        "counts_R1_R2_R3_R4": [
+          249,
+          787,
+          24,
+          209
+        ],
+        "fold_spread": 32.791666666666664,
+        "rule_dependent_R1": 225,
+        "scored_genes": 961
+      }
+    }
+  },
+  "scope": "Reviewer-revision rule pipeline from source tables; not a rerun of encoder training/classification.",
+  "status": "DONE"
+}

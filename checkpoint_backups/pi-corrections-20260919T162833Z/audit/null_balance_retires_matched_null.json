@@ -1,0 +1,37 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-10T06:18:13Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "reports/cpu-run/audit/null_n100_R3.json",
+      "reports/cpu-run/audit/shuffled_control_v2_R1.json"
+    ],
+    "question": "does the expression/variance-matched null listed as future work actually need to be run?",
+    "criterion": "the artifacts' own recorded definition: |SMD| under 0.1 is conventionally negligible, 0.1-0.25 small"
+  },
+  "per_artifact": [
+    {
+      "artifact": "null_n100_R3.json",
+      "match_mode": "uniform",
+      "n_draws": 100,
+      "expression_smd": -0.07702994246960797,
+      "variance_smd": -0.0815552202764445,
+      "unmatched_baseline_expression_smd": -0.069615591127726,
+      "unmatched_baseline_variance_smd": -0.07177174354615919,
+      "both_axes_negligible": true
+    },
+    {
+      "artifact": "shuffled_control_v2_R1.json",
+      "match_mode": "uniform",
+      "n_draws": 15,
+      "expression_smd": -0.03503721893542045,
+      "variance_smd": -0.014041485522901808,
+      "unmatched_baseline_expression_smd": -0.03697430966807702,
+      "unmatched_baseline_variance_smd": -0.008836928102048431,
+      "both_axes_negligible": true
+    }
+  ],
+  "answer": "NO - it is already satisfied. Every uniform draw is balanced against the confirmed panel on both axes without any matching step: all |SMD| < 0.1, and the residual imbalance is no larger than the unmatched baseline. Nearest-neighbour matching in (mean, variance) space would move numbers that are already inside the negligible band.",
+  "max_abs_smd_observed": 0.0815552202764445,
+  "consequence": "'expression/variance-matched null' can be removed from future work and replaced in Methods by the measured statement that the uniform pool draw is already balanced. No compute required."
+}

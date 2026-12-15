@@ -1,0 +1,927 @@
+{
+  "amendment": "reports/mentor_revision_2026-12-07/depmap_criteria_amendment_2026-12-08.md",
+  "criteria": "reports/mentor_revision_2026-12-07/depmap_criteria_2026-12-07.md",
+  "generated_utc": "2026-12-08T14:18:25.872617+00:00",
+  "git_sha": "6d9d51273314f2ba4e1c5e8f483d25d1290f5394",
+  "inputs_sha256": {
+    "data/external/depmap/CRISPRGeneEffect.csv": "1e0c492944a7297c0eda179081a1e81a1cfe41a97628facd7eddbdda1a7504ee",
+    "data/external/depmap/Model.csv": "65eb1895800e71a963a3ab56e5d08c8d006cb0d9e7aa68f7e34a3810a2a3cbc7",
+    "reports/mentor_revision_2026-11-23/rule_membership_2026-11-23.csv": "28671956fe7c43b2aff4c568e6910ccbfee0d8f508e3de351b78e4b161975ca0"
+  },
+  "line_ids": [
+    "ACH-000273",
+    "ACH-000756"
+  ],
+  "line_names": [
+    "GI-1",
+    "SF539"
+  ],
+  "line_set": "prespecified",
+  "n_lines": 2,
+  "release": "unrecorded; see sha256",
+  "results": {
+    "AlphaMissense": {
+      "core_vs_R2only_wilcoxon": {
+        "U": 19533.0,
+        "n_R2only": 257,
+        "n_core": 162,
+        "p": 0.2876659398367776
+      },
+      "missing_from_depmap": [
+        "ADCK3",
+        "AGPAT9",
+        "ASAH2B",
+        "C10ORF10",
+        "C14ORF37",
+        "C18ORF21",
+        "C1ORF110",
+        "C1ORF200",
+        "C1ORF85",
+        "C20ORF196",
+        "C3ORF30",
+        "C4ORF6",
+        "C6ORF211",
+        "C9ORF156",
+        "CCDC53",
+        "CLLU1OS",
+        "DFNA5",
+        "FAM188A",
+        "FAM19A4",
+        "FAM64A",
+        "FAM83C",
+        "GPR128",
+        "GPR75-ASB3",
+        "GSTT1",
+        "H3F3A",
+        "HDHD1",
+        "HIST1H1D",
+        "HIST1H1T",
+        "HIST1H2AB",
+        "HIST1H2BG",
+        "HIST1H3F",
+        "ICT1",
+        "IGJ",
+        "KIAA1279",
+        "KRTAP9-4",
+        "LECT1",
+        "MTERF",
+        "MTERFD1",
+        "MTERFD3",
+        "OR10J3",
+        "OR12D2",
+        "OR3A2",
+        "OR4A15",
+        "OR4N4",
+        "OR51G1",
+        "OR52I2",
+        "PQLC3",
+        "RARS",
+        "SPATA8",
+        "SQRDL",
+        "TMEM246",
+        "TMEM27",
+        "TVP23B",
+        "VCX3A",
+        "WDYHV1",
+        "WISP1",
+        "XRCC6BP1",
+        "YAE1D1",
+        "ZNF330",
+        "ZNRD1"
+      ],
+      "sets": {
+        "R1": {
+          "empirical_p": 0.0013998600139986002,
+          "holm_p": 0.008399160083991601,
+          "n_with_depmap": 269,
+          "random_95": [
+            0.05204460966542751,
+            0.10408921933085502
+          ],
+          "random_mean": 0.07766096654275093,
+          "share_dependent": 0.11895910780669144,
+          "top10_dependent": [
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PCNA",
+              "mean_effect": -3.182249341761131
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PLK1",
+              "mean_effect": -2.839569527026791
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDK1",
+              "mean_effect": -2.1998847285309457
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "TOP2A",
+              "mean_effect": -2.177691053898106
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "KIF23",
+              "mean_effect": -2.1134295724689096
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ACTL6A",
+              "mean_effect": -2.110791995462313
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "RPL13A",
+              "mean_effect": -1.9414066483730366
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PRIM1",
+              "mean_effect": -1.6257689413427343
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDCA8",
+              "mean_effect": -1.6191493631151603
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ALDOA",
+              "mean_effect": -1.5132649923177177
+            }
+          ]
+        },
+        "R2": {
+          "empirical_p": 0.09759024097590241,
+          "holm_p": 0.19518048195180482,
+          "n_with_depmap": 419,
+          "random_95": [
+            0.057279236276849645,
+            0.09307875894988067
+          ],
+          "random_mean": 0.07510095465393794,
+          "share_dependent": 0.0883054892601432,
+          "top10_dependent": [
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PCNA",
+              "mean_effect": -3.182249341761131
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PLK1",
+              "mean_effect": -2.839569527026791
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDK1",
+              "mean_effect": -2.1998847285309457
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "TOP2A",
+              "mean_effect": -2.177691053898106
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "KIF23",
+              "mean_effect": -2.1134295724689096
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ACTL6A",
+              "mean_effect": -2.110791995462313
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "RPL13A",
+              "mean_effect": -1.9414066483730366
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "POP5",
+              "mean_effect": -1.9282248136340847
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PRIM1",
+              "mean_effect": -1.6257689413427343
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDCA8",
+              "mean_effect": -1.6191493631151603
+            }
+          ]
+        },
+        "R2only": {
+          "empirical_p": 0.8739126087391261,
+          "holm_p": 0.8739126087391261,
+          "n_with_depmap": 257,
+          "random_95": [
+            0.04669260700389105,
+            0.09727626459143969
+          ],
+          "random_mean": 0.07184630350194553,
+          "share_dependent": 0.058365758754863814,
+          "top10_dependent": [
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PLK1",
+              "mean_effect": -2.839569527026791
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "TOP2A",
+              "mean_effect": -2.177691053898106
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "POP5",
+              "mean_effect": -1.9282248136340847
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ALDOA",
+              "mean_effect": -1.5132649923177177
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDC20",
+              "mean_effect": -1.4456934549303935
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "SLC39A7",
+              "mean_effect": -0.9965715084390273
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "NUP107",
+              "mean_effect": -0.9234257561686894
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "MCM3",
+              "mean_effect": -0.8830250063081204
+            },
+            {
+              "fraction_lines_lt_cut": 0.5,
+              "gene": "METTL1",
+              "mean_effect": -0.882805881223468
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "TTK",
+              "mean_effect": -0.7559027975772366
+            }
+          ]
+        },
+        "R3": {
+          "empirical_p": 0.0040995900409959,
+          "holm_p": 0.020497950204979503,
+          "n_with_depmap": 162,
+          "random_95": [
+            0.043209876543209874,
+            0.11728395061728394
+          ],
+          "random_mean": 0.08031419753086419,
+          "share_dependent": 0.13580246913580246,
+          "top10_dependent": [
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PCNA",
+              "mean_effect": -3.182249341761131
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDK1",
+              "mean_effect": -2.1998847285309457
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "KIF23",
+              "mean_effect": -2.1134295724689096
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ACTL6A",
+              "mean_effect": -2.110791995462313
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "RPL13A",
+              "mean_effect": -1.9414066483730366
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PRIM1",
+              "mean_effect": -1.6257689413427343
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDCA8",
+              "mean_effect": -1.6191493631151603
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "COPS4",
+              "mean_effect": -1.3857681837975706
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CPSF3",
+              "mean_effect": -1.3854976118883795
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "BRIX1",
+              "mean_effect": -1.3006227180958694
+            }
+          ]
+        },
+        "R4": {
+          "empirical_p": 0.0040995900409959,
+          "holm_p": 0.020497950204979503,
+          "n_with_depmap": 265,
+          "random_95": [
+            0.052830188679245285,
+            0.10566037735849057
+          ],
+          "random_mean": 0.07760301886792452,
+          "share_dependent": 0.1169811320754717,
+          "top10_dependent": [
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PCNA",
+              "mean_effect": -3.182249341761131
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PLK1",
+              "mean_effect": -2.839569527026791
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDK1",
+              "mean_effect": -2.1998847285309457
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "TOP2A",
+              "mean_effect": -2.177691053898106
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "KIF23",
+              "mean_effect": -2.1134295724689096
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ACTL6A",
+              "mean_effect": -2.110791995462313
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "RPL13A",
+              "mean_effect": -1.9414066483730366
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PRIM1",
+              "mean_effect": -1.6257689413427343
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDCA8",
+              "mean_effect": -1.6191493631151603
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ALDOA",
+              "mean_effect": -1.5132649923177177
+            }
+          ]
+        },
+        "core": {
+          "empirical_p": 0.006099390060993901,
+          "holm_p": 0.020497950204979503,
+          "n_with_depmap": 162,
+          "random_95": [
+            0.043209876543209874,
+            0.11728395061728394
+          ],
+          "random_mean": 0.08080308641975309,
+          "share_dependent": 0.13580246913580246,
+          "top10_dependent": [
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PCNA",
+              "mean_effect": -3.182249341761131
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDK1",
+              "mean_effect": -2.1998847285309457
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "KIF23",
+              "mean_effect": -2.1134295724689096
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ACTL6A",
+              "mean_effect": -2.110791995462313
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "RPL13A",
+              "mean_effect": -1.9414066483730366
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PRIM1",
+              "mean_effect": -1.6257689413427343
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDCA8",
+              "mean_effect": -1.6191493631151603
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "COPS4",
+              "mean_effect": -1.3857681837975706
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CPSF3",
+              "mean_effect": -1.3854976118883795
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "BRIX1",
+              "mean_effect": -1.3006227180958694
+            }
+          ]
+        }
+      },
+      "universe_with_depmap": 1022
+    },
+    "ESM1b": {
+      "core_vs_R2only_wilcoxon": {
+        "U": NaN,
+        "n_R2only": 299,
+        "n_core": 277,
+        "p": NaN
+      },
+      "missing_from_depmap": [
+        "ADCK3",
+        "AGPAT9",
+        "ASAH2B",
+        "C10ORF10",
+        "C14ORF37",
+        "C18ORF21",
+        "C1ORF110",
+        "C1ORF200",
+        "C1ORF85",
+        "C20ORF196",
+        "C3ORF30",
+        "C4ORF6",
+        "C6ORF211",
+        "C9ORF156",
+        "CCDC53",
+        "CLLU1OS",
+        "DFNA5",
+        "FAM188A",
+        "FAM19A4",
+        "FAM64A",
+        "FAM83C",
+        "GPR128",
+        "GPR75-ASB3",
+        "GSTT1",
+        "H3F3A",
+        "HDHD1",
+        "HIST1H1D",
+        "HIST1H1T",
+        "HIST1H2AB",
+        "HIST1H2BG",
+        "HIST1H3F",
+        "ICT1",
+        "IGJ",
+        "KIAA1279",
+        "KRTAP9-4",
+        "LECT1",
+        "MTERF",
+        "MTERFD1",
+        "MTERFD3",
+        "OR10J3",
+        "OR12D2",
+        "OR3A2",
+        "OR4A15",
+        "OR4N4",
+        "OR51G1",
+        "OR52I2",
+        "PQLC3",
+        "RARS",
+        "SPATA8",
+        "SQRDL",
+        "TMEM246",
+        "TMEM27",
+        "TVP23B",
+        "VCX3A",
+        "WDYHV1",
+        "WISP1",
+        "XRCC6BP1",
+        "YAE1D1",
+        "ZNF330",
+        "ZNRD1"
+      ],
+      "sets": {
+        "R1": {
+          "empirical_p": 0.1297870212978702,
+          "holm_p": 0.7787221277872212,
+          "n_with_depmap": 403,
+          "random_95": [
+            0.05459057071960298,
+            0.09429280397022333
+          ],
+          "random_mean": 0.07454590570719602,
+          "share_dependent": 0.08684863523573201,
+          "top10_dependent": [
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PCNA",
+              "mean_effect": -3.182249341761131
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PLK1",
+              "mean_effect": -2.839569527026791
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "POLR1C",
+              "mean_effect": -2.7284060325861335
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDK1",
+              "mean_effect": -2.1998847285309457
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "TOP2A",
+              "mean_effect": -2.177691053898106
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "KIF23",
+              "mean_effect": -2.1134295724689096
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ACTL6A",
+              "mean_effect": -2.110791995462313
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "RPL13A",
+              "mean_effect": -1.9414066483730366
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "NUF2",
+              "mean_effect": -1.707149255194106
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PRIM1",
+              "mean_effect": -1.6257689413427343
+            }
+          ]
+        },
+        "R2": {
+          "empirical_p": 0.7058294170582942,
+          "holm_p": 1.0,
+          "n_with_depmap": 576,
+          "random_95": [
+            0.059027777777777776,
+            0.08506944444444445
+          ],
+          "random_mean": 0.07231684027777778,
+          "share_dependent": 0.06944444444444445,
+          "top10_dependent": [
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PCNA",
+              "mean_effect": -3.182249341761131
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PLK1",
+              "mean_effect": -2.839569527026791
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "POLR1C",
+              "mean_effect": -2.7284060325861335
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDK1",
+              "mean_effect": -2.1998847285309457
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "TOP2A",
+              "mean_effect": -2.177691053898106
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "KIF23",
+              "mean_effect": -2.1134295724689096
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ACTL6A",
+              "mean_effect": -2.110791995462313
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "RPL13A",
+              "mean_effect": -1.9414066483730366
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "NUF2",
+              "mean_effect": -1.707149255194106
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PRIM1",
+              "mean_effect": -1.6257689413427343
+            }
+          ]
+        },
+        "R2only": {
+          "empirical_p": 0.919008099190081,
+          "holm_p": 1.0,
+          "n_with_depmap": 299,
+          "random_95": [
+            0.043478260869565216,
+            0.0903010033444816
+          ],
+          "random_mean": 0.0652344481605351,
+          "share_dependent": 0.05016722408026756,
+          "top10_dependent": [
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "GTF2B",
+              "mean_effect": -1.4667121009380293
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDC20",
+              "mean_effect": -1.4456934549303935
+            },
+            {
+              "fraction_lines_lt_cut": 0.0,
+              "gene": "ASNS",
+              "mean_effect": -0.2505062540511959
+            },
+            {
+              "fraction_lines_lt_cut": 0.0,
+              "gene": "CNTN1",
+              "mean_effect": -0.19280571779489647
+            },
+            {
+              "fraction_lines_lt_cut": 0.0,
+              "gene": "CDKN2AIP",
+              "mean_effect": -0.18665565703349224
+            },
+            {
+              "fraction_lines_lt_cut": 0.0,
+              "gene": "CCNG1",
+              "mean_effect": -0.15304774230161386
+            },
+            {
+              "fraction_lines_lt_cut": 0.0,
+              "gene": "ADAMTS1",
+              "mean_effect": -0.1372781175179248
+            },
+            {
+              "fraction_lines_lt_cut": 0.0,
+              "gene": "CA12",
+              "mean_effect": -0.06358668005291765
+            },
+            {
+              "fraction_lines_lt_cut": 0.0,
+              "gene": "B4GALNT1",
+              "mean_effect": -0.04847978935241955
+            },
+            {
+              "fraction_lines_lt_cut": 0.0,
+              "gene": "CFH",
+              "mean_effect": -0.047369018965764446
+            }
+          ]
+        },
+        "R3": {
+          "empirical_p": 0.2608739126087391,
+          "holm_p": 1.0,
+          "n_with_depmap": 277,
+          "random_95": [
+            0.05415162454873646,
+            0.10469314079422383
+          ],
+          "random_mean": 0.08002238267148014,
+          "share_dependent": 0.09025270758122744,
+          "top10_dependent": [
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PCNA",
+              "mean_effect": -3.182249341761131
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "POLR1C",
+              "mean_effect": -2.7284060325861335
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDK1",
+              "mean_effect": -2.1998847285309457
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "KIF23",
+              "mean_effect": -2.1134295724689096
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ACTL6A",
+              "mean_effect": -2.110791995462313
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "RPL13A",
+              "mean_effect": -1.9414066483730366
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PRIM1",
+              "mean_effect": -1.6257689413427343
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "TPX2",
+              "mean_effect": -1.5327605589503484
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ALDOA",
+              "mean_effect": -1.5132649923177177
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "COPS4",
+              "mean_effect": -1.3857681837975706
+            }
+          ]
+        },
+        "R4": {
+          "empirical_p": 0.16998300169983002,
+          "holm_p": 0.8499150084991501,
+          "n_with_depmap": 397,
+          "random_95": [
+            0.055415617128463476,
+            0.09326196473551546
+          ],
+          "random_mean": 0.07507178841309822,
+          "share_dependent": 0.08564231738035265,
+          "top10_dependent": [
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PCNA",
+              "mean_effect": -3.182249341761131
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PLK1",
+              "mean_effect": -2.839569527026791
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "POLR1C",
+              "mean_effect": -2.7284060325861335
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDK1",
+              "mean_effect": -2.1998847285309457
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "TOP2A",
+              "mean_effect": -2.177691053898106
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "KIF23",
+              "mean_effect": -2.1134295724689096
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ACTL6A",
+              "mean_effect": -2.110791995462313
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "RPL13A",
+              "mean_effect": -1.9414066483730366
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "NUF2",
+              "mean_effect": -1.707149255194106
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PRIM1",
+              "mean_effect": -1.6257689413427343
+            }
+          ]
+        },
+        "core": {
+          "empirical_p": 0.25407459254074594,
+          "holm_p": 1.0,
+          "n_with_depmap": 277,
+          "random_95": [
+            0.05415162454873646,
+            0.10469314079422383
+          ],
+          "random_mean": 0.07988375451263538,
+          "share_dependent": 0.09025270758122744,
+          "top10_dependent": [
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PCNA",
+              "mean_effect": -3.182249341761131
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "POLR1C",
+              "mean_effect": -2.7284060325861335
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "CDK1",
+              "mean_effect": -2.1998847285309457
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "KIF23",
+              "mean_effect": -2.1134295724689096
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ACTL6A",
+              "mean_effect": -2.110791995462313
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "RPL13A",
+              "mean_effect": -1.9414066483730366
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "PRIM1",
+              "mean_effect": -1.6257689413427343
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "TPX2",
+              "mean_effect": -1.5327605589503484
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "ALDOA",
+              "mean_effect": -1.5132649923177177
+            },
+            {
+              "fraction_lines_lt_cut": 1.0,
+              "gene": "COPS4",
+              "mean_effect": -1.3857681837975706
+            }
+          ]
+        }
+      },
+      "universe_with_depmap": 1022
+    }
+  },
+  "status": "DONE"
+}

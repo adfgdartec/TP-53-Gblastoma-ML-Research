@@ -1,0 +1,2 @@
+status,reason
+NOT_COMPUTED,"DepMap files not on disk (data/external/depmap/CRISPRGeneEffect.csv, Model.csv). Download attempts on 2026-12-07 failed: depmap.org, api.figshare.com, ndownloader.figshare.com and plus.figshare.com are refused by the network allowlist of both the cloud container (proxy CONNECT 403) and the desktop Linux workspace (no connection, curl code 000). Place both files from https://depmap.org/portal/data_page/ in data/external/depmap/ and rerun this script with --release <name> --tag _rerun."

@@ -1,0 +1,20 @@
+{
+  "time_utc": "2026-09-16T02:13:13Z",
+  "git_commit": "no-git",
+  "python": "3.12.3",
+  "config": {
+    "seeds": 6,
+    "ns": [
+      5000
+    ],
+    "gammas": [
+      0.0,
+      2.0
+    ],
+    "include_randomized": false,
+    "eps": 0.05,
+    "n_truth": 200000
+  },
+  "inputs": {},
+  "extra": {}
+}

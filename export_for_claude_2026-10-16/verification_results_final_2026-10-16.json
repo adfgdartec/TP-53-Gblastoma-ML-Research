@@ -1,0 +1,24 @@
+{
+  "check_families": [
+    "every registered numeric source pointer",
+    "all legacy artifact values",
+    "timeline row source pointers",
+    "B1 containment",
+    "all B2 counts and Jaccards",
+    "B3 exact seeded draws and percentiles",
+    "D numerator/denominator sets and ratios",
+    "C3 ranking order and deterministic list summaries",
+    "every C3 seeded random-list count, spread, straddle and R1 dependence",
+    "protected input hashes",
+    "PDF width, text size, vector content, clipping and metadata"
+  ],
+  "fail_count": 0,
+  "failures": [],
+  "limits": "Source-pointer equality verifies transcription against artifacts. It does not establish historical prespecification, independently validate input biology, re-fit the PCA/Wilcoxon rankings, or perform missing full-universe encoder experiments.",
+  "numeric_source_pointer_fail_count": 0,
+  "numeric_source_pointer_pass_count": 109714,
+  "pass_count": 166063,
+  "scientific_and_structure_fail_count": 0,
+  "scientific_and_structure_pass_count": 56349,
+  "status": "DONE"
+}

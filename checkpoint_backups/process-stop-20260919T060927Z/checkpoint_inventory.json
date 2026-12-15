@@ -1,0 +1,2937 @@
+[
+  {
+    "path": "reports/cross_cohort_combined/checkpoint.json",
+    "bytes": 264,
+    "modified_utc": "2026-08-20T02:46:34.663197+00:00"
+  },
+  {
+    "path": "reports/cross_cohort_combined/checkpoint.txt",
+    "bytes": 393,
+    "modified_utc": "2026-08-20T02:46:34.663364+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-mc_dropout_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-08T04:10:11.806729+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-mc_dropout_off/embedding_checkpoint.npz",
+    "bytes": 12528000,
+    "modified_utc": "2026-09-08T04:07:34.212838+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-mc_dropout_off/ranking_checkpoint.jsonl",
+    "bytes": 29544,
+    "modified_utc": "2026-09-08T04:10:11.802751+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-mc_dropout_off/ranking_checkpoint.txt",
+    "bytes": 514,
+    "modified_utc": "2026-09-08T04:10:11.803075+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-mc_dropout_off/checkpoint_status.txt",
+    "bytes": 481,
+    "modified_utc": "2026-09-08T04:10:11.806955+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-all_on/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-06T16:43:23.428353+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-all_on/embedding_checkpoint.npz",
+    "bytes": 24563622,
+    "modified_utc": "2026-09-06T13:28:32.535792+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-all_on/ranking_checkpoint.jsonl",
+    "bytes": 33910,
+    "modified_utc": "2026-09-06T16:43:23.415625+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-all_on/ranking_checkpoint.txt",
+    "bytes": 506,
+    "modified_utc": "2026-09-06T16:43:23.415914+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-all_on/checkpoint_status.txt",
+    "bytes": 473,
+    "modified_utc": "2026-09-06T16:43:23.429189+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-all_on/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-06T16:43:49.114661+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-all_on/embedding_checkpoint.npz",
+    "bytes": 24564142,
+    "modified_utc": "2026-09-06T13:28:36.626278+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-all_on/ranking_checkpoint.jsonl",
+    "bytes": 33902,
+    "modified_utc": "2026-09-06T16:43:49.103026+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-all_on/ranking_checkpoint.txt",
+    "bytes": 506,
+    "modified_utc": "2026-09-06T16:43:49.103532+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-all_on/checkpoint_status.txt",
+    "bytes": 473,
+    "modified_utc": "2026-09-06T16:43:49.114932+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-all_on/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-06T16:44:15.577651+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-all_on/embedding_checkpoint.npz",
+    "bytes": 24563204,
+    "modified_utc": "2026-09-06T13:28:36.525102+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-all_on/ranking_checkpoint.jsonl",
+    "bytes": 34028,
+    "modified_utc": "2026-09-06T16:44:15.567261+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-all_on/ranking_checkpoint.txt",
+    "bytes": 507,
+    "modified_utc": "2026-09-06T16:44:15.567624+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-all_on/checkpoint_status.txt",
+    "bytes": 474,
+    "modified_utc": "2026-09-06T16:44:15.577908+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-08T02:37:27.433244+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 24516196,
+    "modified_utc": "2026-09-06T16:58:12.478084+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 96713,
+    "modified_utc": "2026-09-08T02:37:27.408164+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 513,
+    "modified_utc": "2026-09-08T02:37:27.408520+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 480,
+    "modified_utc": "2026-09-08T02:37:27.433521+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-08T02:42:36.106699+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 24516701,
+    "modified_utc": "2026-09-06T16:59:13.516799+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 97078,
+    "modified_utc": "2026-09-08T02:42:36.073313+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 514,
+    "modified_utc": "2026-09-08T02:42:36.073773+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 481,
+    "modified_utc": "2026-09-08T02:42:36.106950+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-grn_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-08T04:07:15.308324+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-grn_off/embedding_checkpoint.npz",
+    "bytes": 24571778,
+    "modified_utc": "2026-09-08T02:41:31.678437+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-grn_off/ranking_checkpoint.jsonl",
+    "bytes": 33872,
+    "modified_utc": "2026-09-08T04:07:15.303907+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-grn_off/ranking_checkpoint.txt",
+    "bytes": 507,
+    "modified_utc": "2026-09-08T04:07:15.304205+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-grn_off/checkpoint_status.txt",
+    "bytes": 474,
+    "modified_utc": "2026-09-08T04:07:15.308469+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-grn_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-08T04:08:30.952243+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-grn_off/embedding_checkpoint.npz",
+    "bytes": 24571255,
+    "modified_utc": "2026-09-08T02:42:36.518889+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-grn_off/ranking_checkpoint.jsonl",
+    "bytes": 33870,
+    "modified_utc": "2026-09-08T04:08:30.947799+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-grn_off/ranking_checkpoint.txt",
+    "bytes": 507,
+    "modified_utc": "2026-09-08T04:08:30.948135+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-grn_off/checkpoint_status.txt",
+    "bytes": 474,
+    "modified_utc": "2026-09-08T04:08:30.952449+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-mc_dropout_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-08T04:11:10.257549+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-mc_dropout_off/embedding_checkpoint.npz",
+    "bytes": 12527998,
+    "modified_utc": "2026-09-08T04:08:53.564613+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-mc_dropout_off/ranking_checkpoint.jsonl",
+    "bytes": 29544,
+    "modified_utc": "2026-09-08T04:11:10.247551+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-mc_dropout_off/ranking_checkpoint.txt",
+    "bytes": 514,
+    "modified_utc": "2026-09-08T04:11:10.247709+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed17-mc_dropout_off/checkpoint_status.txt",
+    "bytes": 481,
+    "modified_utc": "2026-09-08T04:11:10.257970+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-mc_dropout_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-08T04:14:14.945676+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-mc_dropout_off/embedding_checkpoint.npz",
+    "bytes": 12527998,
+    "modified_utc": "2026-09-08T04:12:52.799919+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-mc_dropout_off/ranking_checkpoint.jsonl",
+    "bytes": 29672,
+    "modified_utc": "2026-09-08T04:14:14.942094+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-mc_dropout_off/ranking_checkpoint.txt",
+    "bytes": 515,
+    "modified_utc": "2026-09-08T04:14:14.942250+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-mc_dropout_off/checkpoint_status.txt",
+    "bytes": 482,
+    "modified_utc": "2026-09-08T04:14:14.945825+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-08T02:36:23.665116+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 24517266,
+    "modified_utc": "2026-09-06T16:57:38.818890+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 96699,
+    "modified_utc": "2026-09-08T02:36:23.644712+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 513,
+    "modified_utc": "2026-09-08T02:36:23.645037+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 480,
+    "modified_utc": "2026-09-08T02:36:23.665412+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-grn_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-08T04:12:41.800577+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-grn_off/embedding_checkpoint.npz",
+    "bytes": 24571938,
+    "modified_utc": "2026-09-08T02:47:25.434289+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-grn_off/ranking_checkpoint.jsonl",
+    "bytes": 34003,
+    "modified_utc": "2026-09-08T04:12:41.796743+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-grn_off/ranking_checkpoint.txt",
+    "bytes": 508,
+    "modified_utc": "2026-09-08T04:12:41.797080+00:00"
+  },
+  {
+    "path": "reports/cpu-run/week3_experiments/week3-scgpt-seed101-grn_off/checkpoint_status.txt",
+    "bytes": 475,
+    "modified_utc": "2026-09-08T04:12:41.800725+00:00"
+  },
+  {
+    "path": "reports/cpu-run/paper-pipeline/cross_cohort/checkpoint.json",
+    "bytes": 264,
+    "modified_utc": "2026-09-08T04:52:15.791340+00:00"
+  },
+  {
+    "path": "reports/cpu-run/paper-pipeline/cross_cohort/checkpoint.txt",
+    "bytes": 407,
+    "modified_utc": "2026-09-08T04:52:15.791482+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/geneformer_ranking_checkpoint.jsonl",
+    "bytes": 21439,
+    "modified_utc": "2026-09-18T21:40:23.291891+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/size_controlled_classification_checkpoint.jsonl",
+    "bytes": 250145,
+    "modified_utc": "2026-09-18T18:29:43.191371+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/geneformer_size_control_checkpoint.jsonl",
+    "bytes": 230822,
+    "modified_utc": "2026-09-19T00:53:24.445112+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/r0_ranking/week3-scgpt-seed17-mc_dropout_off/checkpoint_status.json",
+    "bytes": 1139,
+    "modified_utc": "2026-09-10T01:47:58.684257+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/r0_ranking/week3-scgpt-seed17-mc_dropout_off/embedding_checkpoint.npz",
+    "bytes": 12523424,
+    "modified_utc": "2026-09-10T01:26:39.560638+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/r0_ranking/week3-scgpt-seed17-mc_dropout_off/ranking_checkpoint.jsonl",
+    "bytes": 185260,
+    "modified_utc": "2026-09-10T01:47:58.679450+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/r0_ranking/week3-scgpt-seed17-mc_dropout_off/ranking_checkpoint.txt",
+    "bytes": 513,
+    "modified_utc": "2026-09-10T01:47:58.679578+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/r0_ranking/week3-scgpt-seed17-mc_dropout_off/checkpoint_status.txt",
+    "bytes": 480,
+    "modified_utc": "2026-09-10T01:47:58.684738+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-mc_dropout_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-10T20:38:43.233141+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-mc_dropout_off/embedding_checkpoint.npz",
+    "bytes": 12531641,
+    "modified_utc": "2026-09-10T20:37:27.967405+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-mc_dropout_off/ranking_checkpoint.jsonl",
+    "bytes": 59330,
+    "modified_utc": "2026-09-10T20:38:43.230017+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-mc_dropout_off/ranking_checkpoint.txt",
+    "bytes": 512,
+    "modified_utc": "2026-09-10T20:38:43.230215+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-mc_dropout_off/checkpoint_status.txt",
+    "bytes": 479,
+    "modified_utc": "2026-09-10T20:38:43.233284+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-all_on/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-10T12:18:58.830490+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-all_on/embedding_checkpoint.npz",
+    "bytes": 24563674,
+    "modified_utc": "2026-09-10T06:13:49.851648+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-all_on/ranking_checkpoint.jsonl",
+    "bytes": 68082,
+    "modified_utc": "2026-09-10T12:18:58.825336+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-all_on/ranking_checkpoint.txt",
+    "bytes": 504,
+    "modified_utc": "2026-09-10T12:18:58.826062+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-all_on/checkpoint_status.txt",
+    "bytes": 471,
+    "modified_utc": "2026-09-10T12:18:58.830763+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-all_on/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-10T12:18:08.261152+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-all_on/embedding_checkpoint.npz",
+    "bytes": 24564761,
+    "modified_utc": "2026-09-10T06:13:50.433649+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-all_on/ranking_checkpoint.jsonl",
+    "bytes": 68045,
+    "modified_utc": "2026-09-10T12:18:08.255659+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-all_on/ranking_checkpoint.txt",
+    "bytes": 504,
+    "modified_utc": "2026-09-10T12:18:08.256113+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-all_on/checkpoint_status.txt",
+    "bytes": 471,
+    "modified_utc": "2026-09-10T12:18:08.261426+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-all_on/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-10T12:18:16.654510+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-all_on/embedding_checkpoint.npz",
+    "bytes": 24564893,
+    "modified_utc": "2026-09-10T06:13:50.071142+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-all_on/ranking_checkpoint.jsonl",
+    "bytes": 68313,
+    "modified_utc": "2026-09-10T12:18:16.649711+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-all_on/ranking_checkpoint.txt",
+    "bytes": 505,
+    "modified_utc": "2026-09-10T12:18:16.650292+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-all_on/checkpoint_status.txt",
+    "bytes": 472,
+    "modified_utc": "2026-09-10T12:18:16.654869+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1139,
+    "modified_utc": "2026-09-10T19:02:46.347630+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 24521276,
+    "modified_utc": "2026-09-10T12:27:24.661433+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 106327,
+    "modified_utc": "2026-09-10T19:02:46.342377+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 511,
+    "modified_utc": "2026-09-10T19:02:46.342799+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 478,
+    "modified_utc": "2026-09-10T19:02:46.347903+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1139,
+    "modified_utc": "2026-09-10T19:03:34.803883+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 24521094,
+    "modified_utc": "2026-09-10T12:27:33.966832+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 106732,
+    "modified_utc": "2026-09-10T19:03:34.799307+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 512,
+    "modified_utc": "2026-09-10T19:03:34.799677+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 479,
+    "modified_utc": "2026-09-10T19:03:34.804104+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-grn_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-10T20:37:17.640394+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-grn_off/embedding_checkpoint.npz",
+    "bytes": 24574046,
+    "modified_utc": "2026-09-10T19:11:53.909826+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-grn_off/ranking_checkpoint.jsonl",
+    "bytes": 68039,
+    "modified_utc": "2026-09-10T20:37:17.636232+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-grn_off/ranking_checkpoint.txt",
+    "bytes": 505,
+    "modified_utc": "2026-09-10T20:37:17.636630+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-grn_off/checkpoint_status.txt",
+    "bytes": 472,
+    "modified_utc": "2026-09-10T20:37:17.640543+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-grn_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-10T20:32:59.747259+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-grn_off/embedding_checkpoint.npz",
+    "bytes": 24574046,
+    "modified_utc": "2026-09-10T19:07:29.202923+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-grn_off/ranking_checkpoint.jsonl",
+    "bytes": 68038,
+    "modified_utc": "2026-09-10T20:32:59.742305+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-grn_off/ranking_checkpoint.txt",
+    "bytes": 505,
+    "modified_utc": "2026-09-10T20:32:59.742560+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-grn_off/checkpoint_status.txt",
+    "bytes": 472,
+    "modified_utc": "2026-09-10T20:32:59.747513+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-mc_dropout_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-10T20:35:37.519590+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-mc_dropout_off/embedding_checkpoint.npz",
+    "bytes": 12531641,
+    "modified_utc": "2026-09-10T20:33:17.530178+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-mc_dropout_off/ranking_checkpoint.jsonl",
+    "bytes": 59330,
+    "modified_utc": "2026-09-10T20:35:37.515852+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-mc_dropout_off/ranking_checkpoint.txt",
+    "bytes": 512,
+    "modified_utc": "2026-09-10T20:35:37.516059+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-mc_dropout_off/checkpoint_status.txt",
+    "bytes": 479,
+    "modified_utc": "2026-09-10T20:35:37.519792+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-mc_dropout_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-10T20:36:22.102851+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-mc_dropout_off/embedding_checkpoint.npz",
+    "bytes": 12531642,
+    "modified_utc": "2026-09-10T20:34:14.093179+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-mc_dropout_off/ranking_checkpoint.jsonl",
+    "bytes": 59586,
+    "modified_utc": "2026-09-10T20:36:22.099351+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-mc_dropout_off/ranking_checkpoint.txt",
+    "bytes": 513,
+    "modified_utc": "2026-09-10T20:36:22.099697+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-mc_dropout_off/checkpoint_status.txt",
+    "bytes": 480,
+    "modified_utc": "2026-09-10T20:36:22.103021+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1139,
+    "modified_utc": "2026-09-10T19:07:16.547596+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 24521504,
+    "modified_utc": "2026-09-10T12:28:21.063264+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 106286,
+    "modified_utc": "2026-09-10T19:07:16.542704+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 511,
+    "modified_utc": "2026-09-10T19:07:16.543115+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 478,
+    "modified_utc": "2026-09-10T19:07:16.547866+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-grn_off/checkpoint_status.json",
+    "bytes": 1137,
+    "modified_utc": "2026-09-10T20:33:56.141144+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-grn_off/embedding_checkpoint.npz",
+    "bytes": 24574352,
+    "modified_utc": "2026-09-10T19:08:14.903764+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-grn_off/ranking_checkpoint.jsonl",
+    "bytes": 68282,
+    "modified_utc": "2026-09-10T20:33:56.136268+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-grn_off/ranking_checkpoint.txt",
+    "bytes": 506,
+    "modified_utc": "2026-09-10T20:33:56.136598+00:00"
+  },
+  {
+    "path": "reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-grn_off/checkpoint_status.txt",
+    "bytes": 473,
+    "modified_utc": "2026-09-10T20:33:56.141425+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/cross_cohort/checkpoint.json",
+    "bytes": 264,
+    "modified_utc": "2026-09-03T12:06:03.541908+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/cross_cohort/checkpoint.txt",
+    "bytes": 400,
+    "modified_utc": "2026-09-03T12:06:03.542057+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-mc_dropout_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T16:31:47.775380+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-mc_dropout_off/embedding_checkpoint.npz",
+    "bytes": 944288,
+    "modified_utc": "2026-09-03T16:31:46.448870+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-mc_dropout_off/ranking_checkpoint.jsonl",
+    "bytes": 1811,
+    "modified_utc": "2026-09-03T16:31:47.774341+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-mc_dropout_off/ranking_checkpoint.txt",
+    "bytes": 522,
+    "modified_utc": "2026-09-03T16:31:47.774654+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-mc_dropout_off/checkpoint_status.txt",
+    "bytes": 489,
+    "modified_utc": "2026-09-03T16:31:47.775519+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-all_on/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T11:58:17.263725+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-all_on/embedding_checkpoint.npz",
+    "bytes": 2251583,
+    "modified_utc": "2026-09-03T11:57:52.580508+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-all_on/ranking_checkpoint.jsonl",
+    "bytes": 2069,
+    "modified_utc": "2026-09-03T11:58:17.262437+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-all_on/ranking_checkpoint.txt",
+    "bytes": 514,
+    "modified_utc": "2026-09-03T11:58:17.262788+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-all_on/checkpoint_status.txt",
+    "bytes": 481,
+    "modified_utc": "2026-09-03T11:58:17.263914+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-all_on/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T11:57:38.553696+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-all_on/embedding_checkpoint.npz",
+    "bytes": 2251678,
+    "modified_utc": "2026-09-03T11:57:14.707947+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-all_on/ranking_checkpoint.jsonl",
+    "bytes": 2068,
+    "modified_utc": "2026-09-03T11:57:38.552377+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-all_on/ranking_checkpoint.txt",
+    "bytes": 514,
+    "modified_utc": "2026-09-03T11:57:38.552715+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-all_on/checkpoint_status.txt",
+    "bytes": 481,
+    "modified_utc": "2026-09-03T11:57:38.553845+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-all_on/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T11:58:56.156410+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-all_on/embedding_checkpoint.npz",
+    "bytes": 2251772,
+    "modified_utc": "2026-09-03T11:58:31.357714+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-all_on/ranking_checkpoint.jsonl",
+    "bytes": 2075,
+    "modified_utc": "2026-09-03T11:58:56.152969+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-all_on/ranking_checkpoint.txt",
+    "bytes": 515,
+    "modified_utc": "2026-09-03T11:58:56.153311+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-all_on/checkpoint_status.txt",
+    "bytes": 482,
+    "modified_utc": "2026-09-03T11:58:56.156841+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1139,
+    "modified_utc": "2026-09-03T13:31:31.785258+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2239265,
+    "modified_utc": "2026-09-03T12:00:08.248413+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 134656,
+    "modified_utc": "2026-09-03T13:31:31.783087+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 521,
+    "modified_utc": "2026-09-03T13:31:31.783234+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 488,
+    "modified_utc": "2026-09-03T13:31:31.785407+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1139,
+    "modified_utc": "2026-09-03T16:30:39.215914+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2239477,
+    "modified_utc": "2026-09-03T15:01:55.269755+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 135191,
+    "modified_utc": "2026-09-03T16:30:39.214026+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 522,
+    "modified_utc": "2026-09-03T16:30:39.214229+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 489,
+    "modified_utc": "2026-09-03T16:30:39.216063+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-grn_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T16:31:21.893458+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-grn_off/embedding_checkpoint.npz",
+    "bytes": 2258453,
+    "modified_utc": "2026-09-03T16:31:08.897548+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-grn_off/ranking_checkpoint.jsonl",
+    "bytes": 2074,
+    "modified_utc": "2026-09-03T16:31:21.892214+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-grn_off/ranking_checkpoint.txt",
+    "bytes": 515,
+    "modified_utc": "2026-09-03T16:31:21.892528+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-grn_off/checkpoint_status.txt",
+    "bytes": 482,
+    "modified_utc": "2026-09-03T16:31:21.893605+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-grn_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T16:31:00.794245+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-grn_off/embedding_checkpoint.npz",
+    "bytes": 2258532,
+    "modified_utc": "2026-09-03T16:30:47.771303+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-grn_off/ranking_checkpoint.jsonl",
+    "bytes": 2067,
+    "modified_utc": "2026-09-03T16:31:00.793199+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-grn_off/ranking_checkpoint.txt",
+    "bytes": 515,
+    "modified_utc": "2026-09-03T16:31:00.793489+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-grn_off/checkpoint_status.txt",
+    "bytes": 482,
+    "modified_utc": "2026-09-03T16:31:00.794386+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-mc_dropout_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T16:31:45.346421+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-mc_dropout_off/embedding_checkpoint.npz",
+    "bytes": 944289,
+    "modified_utc": "2026-09-03T16:31:44.181142+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-mc_dropout_off/ranking_checkpoint.jsonl",
+    "bytes": 1811,
+    "modified_utc": "2026-09-03T16:31:45.345250+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-mc_dropout_off/ranking_checkpoint.txt",
+    "bytes": 522,
+    "modified_utc": "2026-09-03T16:31:45.345638+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed17-mc_dropout_off/checkpoint_status.txt",
+    "bytes": 489,
+    "modified_utc": "2026-09-03T16:31:45.346568+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-mc_dropout_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T16:31:49.987600+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-mc_dropout_off/embedding_checkpoint.npz",
+    "bytes": 944289,
+    "modified_utc": "2026-09-03T16:31:48.816666+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-mc_dropout_off/ranking_checkpoint.jsonl",
+    "bytes": 1819,
+    "modified_utc": "2026-09-03T16:31:49.986554+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-mc_dropout_off/ranking_checkpoint.txt",
+    "bytes": 523,
+    "modified_utc": "2026-09-03T16:31:49.986866+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-mc_dropout_off/checkpoint_status.txt",
+    "bytes": 490,
+    "modified_utc": "2026-09-03T16:31:49.987742+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1139,
+    "modified_utc": "2026-09-03T15:00:57.645696+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2239274,
+    "modified_utc": "2026-09-03T13:32:29.142442+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 134639,
+    "modified_utc": "2026-09-03T15:00:57.643419+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 521,
+    "modified_utc": "2026-09-03T15:00:57.643752+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 488,
+    "modified_utc": "2026-09-03T15:00:57.645894+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-grn_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T16:31:43.078887+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-grn_off/embedding_checkpoint.npz",
+    "bytes": 2258767,
+    "modified_utc": "2026-09-03T16:31:30.048272+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-grn_off/ranking_checkpoint.jsonl",
+    "bytes": 2083,
+    "modified_utc": "2026-09-03T16:31:43.077719+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-grn_off/ranking_checkpoint.txt",
+    "bytes": 516,
+    "modified_utc": "2026-09-03T16:31:43.078074+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/week3_experiments/week3-scgpt-seed101-grn_off/checkpoint_status.txt",
+    "bytes": 483,
+    "modified_utc": "2026-09-03T16:31:43.079036+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/cross_cohort_pilot/checkpoint.json",
+    "bytes": 264,
+    "modified_utc": "2026-09-03T12:06:44.151159+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/cross_cohort_pilot/checkpoint.txt",
+    "bytes": 406,
+    "modified_utc": "2026-09-03T12:06:44.151318+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:55:48.761895+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2256146,
+    "modified_utc": "2026-09-03T22:55:36.104043+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2099,
+    "modified_utc": "2026-09-03T22:55:48.760469+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:55:48.760881+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:55:48.762107+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:56:33.877449+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2256222,
+    "modified_utc": "2026-09-03T22:56:19.864444+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2098,
+    "modified_utc": "2026-09-03T22:56:33.876285+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T22:56:33.876469+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T22:56:33.877653+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:56:10.360086+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2255499,
+    "modified_utc": "2026-09-03T22:55:57.355358+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2096,
+    "modified_utc": "2026-09-03T22:56:10.358742+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:56:10.359073+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_11/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:56:10.360232+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:03:43.443294+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2259985,
+    "modified_utc": "2026-09-03T23:03:33.006457+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2092,
+    "modified_utc": "2026-09-03T23:03:43.442139+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:03:43.442494+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:03:43.443442+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:04:18.902416+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2260154,
+    "modified_utc": "2026-09-03T23:04:08.837643+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2094,
+    "modified_utc": "2026-09-03T23:04:18.901303+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T23:04:18.901639+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T23:04:18.902562+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:04:01.226266+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2259989,
+    "modified_utc": "2026-09-03T23:03:51.195124+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2093,
+    "modified_utc": "2026-09-03T23:04:01.225007+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:04:01.225455+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_16/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:04:01.226411+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:07:37.193766+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2261343,
+    "modified_utc": "2026-09-03T23:07:23.119959+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2074,
+    "modified_utc": "2026-09-03T23:07:37.192000+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:07:37.192388+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:07:37.193949+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:08:17.786189+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2261772,
+    "modified_utc": "2026-09-03T23:08:06.077614+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2084,
+    "modified_utc": "2026-09-03T23:08:17.784785+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T23:08:17.785189+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T23:08:17.786397+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:07:57.610435+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2261621,
+    "modified_utc": "2026-09-03T23:07:45.378689+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2076,
+    "modified_utc": "2026-09-03T23:07:57.609285+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:07:57.609492+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_20/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:07:57.610579+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:05:38.559127+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2253249,
+    "modified_utc": "2026-09-03T23:05:29.920120+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2068,
+    "modified_utc": "2026-09-03T23:05:38.557497+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:05:38.557837+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:05:38.559305+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:06:12.781764+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2253098,
+    "modified_utc": "2026-09-03T23:06:04.024053+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2078,
+    "modified_utc": "2026-09-03T23:06:12.780637+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T23:06:12.780833+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T23:06:12.781909+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:05:55.812118+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2253361,
+    "modified_utc": "2026-09-03T23:05:47.121446+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2068,
+    "modified_utc": "2026-09-03T23:05:55.811030+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:05:55.811348+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_18/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:05:55.812265+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:06:34.893258+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2259104,
+    "modified_utc": "2026-09-03T23:06:22.165152+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2070,
+    "modified_utc": "2026-09-03T23:06:34.892041+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:06:34.892436+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:06:34.893407+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:07:14.557314+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2259368,
+    "modified_utc": "2026-09-03T23:07:02.969066+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2079,
+    "modified_utc": "2026-09-03T23:07:14.556328+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T23:07:14.556504+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T23:07:14.557464+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:06:54.478477+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2259231,
+    "modified_utc": "2026-09-03T23:06:43.274556+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2074,
+    "modified_utc": "2026-09-03T23:06:54.477561+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:06:54.477721+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_19/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:06:54.478621+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:04:40.218048+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2258687,
+    "modified_utc": "2026-09-03T23:04:28.113638+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2072,
+    "modified_utc": "2026-09-03T23:04:40.216269+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:04:40.216677+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:04:40.218310+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:05:21.852842+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2258551,
+    "modified_utc": "2026-09-03T23:05:11.073956+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2083,
+    "modified_utc": "2026-09-03T23:05:21.851712+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T23:05:21.852049+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T23:05:21.852992+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:05:02.342803+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2258782,
+    "modified_utc": "2026-09-03T23:04:49.857363+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2069,
+    "modified_utc": "2026-09-03T23:05:02.341181+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:05:02.341537+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_17/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:05:02.342960+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:54:49.199850+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2258104,
+    "modified_utc": "2026-09-03T22:54:38.353551+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2090,
+    "modified_utc": "2026-09-03T22:54:49.192392+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:54:49.198862+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:54:49.199999+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:55:27.515083+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2258113,
+    "modified_utc": "2026-09-03T22:55:16.007116+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2095,
+    "modified_utc": "2026-09-03T22:55:27.513660+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T22:55:27.514066+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T22:55:27.515229+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:55:07.874901+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2258064,
+    "modified_utc": "2026-09-03T22:54:57.373634+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2086,
+    "modified_utc": "2026-09-03T22:55:07.873802+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:55:07.874126+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_10/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:55:07.875044+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:46:50.265874+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2260610,
+    "modified_utc": "2026-09-03T22:46:40.079888+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2097,
+    "modified_utc": "2026-09-03T22:46:50.264792+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:46:50.264950+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:46:50.266016+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:47:30.210819+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2260617,
+    "modified_utc": "2026-09-03T22:47:18.925550+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2104,
+    "modified_utc": "2026-09-03T22:47:30.209515+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T22:47:30.209873+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T22:47:30.210964+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:47:09.790127+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2260556,
+    "modified_utc": "2026-09-03T22:46:58.545240+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2091,
+    "modified_utc": "2026-09-03T22:47:09.788878+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:47:09.789189+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_03/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:47:09.790273+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:47:59.248012+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2250121,
+    "modified_utc": "2026-09-03T22:47:42.864236+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2082,
+    "modified_utc": "2026-09-03T22:47:59.246871+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:47:59.247037+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:47:59.248160+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:49:07.374583+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2250654,
+    "modified_utc": "2026-09-03T22:48:47.474548+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2097,
+    "modified_utc": "2026-09-03T22:49:07.373238+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T22:49:07.373605+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T22:49:07.374738+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:48:33.069878+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2250400,
+    "modified_utc": "2026-09-03T22:48:13.321804+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2083,
+    "modified_utc": "2026-09-03T22:48:33.068616+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:48:33.068774+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_04/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:48:33.070029+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:49:30.843651+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2259765,
+    "modified_utc": "2026-09-03T22:49:16.649730+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2076,
+    "modified_utc": "2026-09-03T22:49:30.842438+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:49:30.842757+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:49:30.843796+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:50:13.177071+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2259453,
+    "modified_utc": "2026-09-03T22:50:01.893345+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2085,
+    "modified_utc": "2026-09-03T22:50:13.175797+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T22:50:13.176139+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T22:50:13.177281+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:49:53.056627+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2259385,
+    "modified_utc": "2026-09-03T22:49:40.554350+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2084,
+    "modified_utc": "2026-09-03T22:49:53.055292+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:49:53.055695+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_05/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:49:53.056825+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:45:46.216885+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2257374,
+    "modified_utc": "2026-09-03T22:45:33.333512+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2087,
+    "modified_utc": "2026-09-03T22:45:46.214809+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:45:46.215184+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:45:46.217231+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:46:31.700906+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2257574,
+    "modified_utc": "2026-09-03T22:46:17.329980+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2092,
+    "modified_utc": "2026-09-03T22:46:31.699614+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T22:46:31.699789+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T22:46:31.701117+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:46:08.100614+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2257639,
+    "modified_utc": "2026-09-03T22:45:55.482756+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2087,
+    "modified_utc": "2026-09-03T22:46:08.099014+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:46:08.099346+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_02/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:46:08.100762+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:02:42.967344+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2256701,
+    "modified_utc": "2026-09-03T23:02:23.998371+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2096,
+    "modified_utc": "2026-09-03T23:02:42.966211+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:02:42.966354+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:02:42.967488+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:03:25.073021+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2256985,
+    "modified_utc": "2026-09-03T23:03:13.583723+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2109,
+    "modified_utc": "2026-09-03T23:03:25.071985+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T23:03:25.072208+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T23:03:25.073169+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:03:05.255675+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2256649,
+    "modified_utc": "2026-09-03T23:02:51.998137+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2095,
+    "modified_utc": "2026-09-03T23:03:05.252693+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:03:05.253023+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_15/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:03:05.256712+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:57:03.241761+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2249306,
+    "modified_utc": "2026-09-03T22:56:46.880704+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2078,
+    "modified_utc": "2026-09-03T22:57:03.238872+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:57:03.240883+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:57:03.241998+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:58:22.572009+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2249554,
+    "modified_utc": "2026-09-03T22:57:53.669614+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2081,
+    "modified_utc": "2026-09-03T22:58:22.569606+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T22:58:22.569767+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T22:58:22.572275+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:57:33.418582+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2249321,
+    "modified_utc": "2026-09-03T22:57:15.348593+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2082,
+    "modified_utc": "2026-09-03T22:57:33.417026+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:57:33.417443+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_12/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:57:33.418798+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:58:55.689188+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2260257,
+    "modified_utc": "2026-09-03T22:58:38.585472+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2081,
+    "modified_utc": "2026-09-03T22:58:55.686697+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:58:55.687307+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:58:55.689674+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:00:00.287264+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2260765,
+    "modified_utc": "2026-09-03T22:59:43.087543+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2089,
+    "modified_utc": "2026-09-03T23:00:00.285397+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T23:00:00.285612+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T23:00:00.287623+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:59:27.889389+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2260195,
+    "modified_utc": "2026-09-03T22:59:10.887241+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2084,
+    "modified_utc": "2026-09-03T22:59:27.887507+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:59:27.887862+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_13/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:59:27.889716+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:00:39.644683+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2263414,
+    "modified_utc": "2026-09-03T23:00:16.154806+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2074,
+    "modified_utc": "2026-09-03T23:00:39.641996+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:00:39.642513+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:00:39.644981+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:02:05.607992+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2263308,
+    "modified_utc": "2026-09-03T23:01:39.757562+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2083,
+    "modified_utc": "2026-09-03T23:02:05.606245+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T23:02:05.606418+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T23:02:05.608426+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:01:20.770477+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2263078,
+    "modified_utc": "2026-09-03T23:00:55.321108+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2075,
+    "modified_utc": "2026-09-03T23:01:20.769167+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T23:01:20.769429+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_14/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T23:01:20.770700+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:54:06.223686+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2254289,
+    "modified_utc": "2026-09-03T22:54:01.128266+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2107,
+    "modified_utc": "2026-09-03T22:54:06.222532+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:54:06.222897+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:54:06.223834+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:54:30.108491+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2254532,
+    "modified_utc": "2026-09-03T22:54:25.093441+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2118,
+    "modified_utc": "2026-09-03T22:54:30.107052+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T22:54:30.107533+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T22:54:30.108709+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:54:18.107842+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2254088,
+    "modified_utc": "2026-09-03T22:54:13.062840+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2108,
+    "modified_utc": "2026-09-03T22:54:18.106750+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:54:18.107072+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_09/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:54:18.107986+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:51:47.172021+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2261634,
+    "modified_utc": "2026-09-03T22:51:32.540482+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2068,
+    "modified_utc": "2026-09-03T22:51:47.170676+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:51:47.171015+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:51:47.172171+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:52:44.172489+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2261561,
+    "modified_utc": "2026-09-03T22:52:21.319402+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2073,
+    "modified_utc": "2026-09-03T22:52:44.171017+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T22:52:44.171350+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T22:52:44.173644+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:52:09.044294+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2261603,
+    "modified_utc": "2026-09-03T22:51:56.924528+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2069,
+    "modified_utc": "2026-09-03T22:52:09.043042+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:52:09.043363+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_07/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:52:09.044441+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:45:21.210197+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2259905,
+    "modified_utc": "2026-09-03T22:44:11.920355+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2096,
+    "modified_utc": "2026-09-03T22:44:24.803280+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:44:24.803442+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:45:21.210803+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:45:23.846516+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2260143,
+    "modified_utc": "2026-09-03T22:44:56.136109+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2102,
+    "modified_utc": "2026-09-03T22:45:08.182127+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T22:45:08.182336+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T22:45:23.846801+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:45:22.256048+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2259873,
+    "modified_utc": "2026-09-03T22:44:33.850819+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2092,
+    "modified_utc": "2026-09-03T22:44:46.244097+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:44:46.244251+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_01/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:45:22.256321+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:50:34.944957+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2259950,
+    "modified_utc": "2026-09-03T22:50:21.618240+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2085,
+    "modified_utc": "2026-09-03T22:50:34.943859+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:50:34.944034+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:50:34.945100+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:51:23.750583+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2259867,
+    "modified_utc": "2026-09-03T22:51:10.439036+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2095,
+    "modified_utc": "2026-09-03T22:51:23.749240+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T22:51:23.749614+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T22:51:23.750751+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:51:00.192194+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2259624,
+    "modified_utc": "2026-09-03T22:50:44.821440+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2094,
+    "modified_utc": "2026-09-03T22:51:00.190952+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:51:00.191183+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_06/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:51:00.192348+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:53:17.728605+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2258058,
+    "modified_utc": "2026-09-03T22:52:59.625392+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2091,
+    "modified_utc": "2026-09-03T22:53:17.726887+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:53:17.727091+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:53:17.728803+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:53:54.091911+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2258434,
+    "modified_utc": "2026-09-03T22:53:45.282535+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2098,
+    "modified_utc": "2026-09-03T22:53:54.090750+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 533,
+    "modified_utc": "2026-09-03T22:53:54.091115+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 500,
+    "modified_utc": "2026-09-03T22:53:54.092055+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T22:53:36.995514+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2258207,
+    "modified_utc": "2026-09-03T22:53:26.415404+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 2090,
+    "modified_utc": "2026-09-03T22:53:36.993457+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 532,
+    "modified_utc": "2026-09-03T22:53:36.993805+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot/size_matched_control/draw_08/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 499,
+    "modified_utc": "2026-09-03T22:53:36.995866+00:00"
+  },
+  {
+    "path": "reports/cross_cohort_combined_v2/checkpoint.json",
+    "bytes": 264,
+    "modified_utc": "2026-08-20T02:47:00.382887+00:00"
+  },
+  {
+    "path": "reports/cross_cohort_combined_v2/checkpoint.txt",
+    "bytes": 396,
+    "modified_utc": "2026-08-20T02:47:00.383269+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-mc_dropout_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:18:04.993999+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-mc_dropout_off/embedding_checkpoint.npz",
+    "bytes": 944288,
+    "modified_utc": "2026-09-03T23:18:03.621889+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-mc_dropout_off/ranking_checkpoint.jsonl",
+    "bytes": 1811,
+    "modified_utc": "2026-09-03T23:18:04.993096+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-mc_dropout_off/ranking_checkpoint.txt",
+    "bytes": 519,
+    "modified_utc": "2026-09-03T23:18:04.993248+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-mc_dropout_off/checkpoint_status.txt",
+    "bytes": 486,
+    "modified_utc": "2026-09-03T23:18:04.994144+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-all_on/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:16:17.451865+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-all_on/embedding_checkpoint.npz",
+    "bytes": 2251583,
+    "modified_utc": "2026-09-03T23:15:57.655401+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-all_on/ranking_checkpoint.jsonl",
+    "bytes": 2069,
+    "modified_utc": "2026-09-03T23:16:17.450650+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-all_on/ranking_checkpoint.txt",
+    "bytes": 511,
+    "modified_utc": "2026-09-03T23:16:17.451042+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-all_on/checkpoint_status.txt",
+    "bytes": 478,
+    "modified_utc": "2026-09-03T23:16:17.452012+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-all_on/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:15:46.092325+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-all_on/embedding_checkpoint.npz",
+    "bytes": 2251678,
+    "modified_utc": "2026-09-03T23:15:26.300315+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-all_on/ranking_checkpoint.jsonl",
+    "bytes": 2068,
+    "modified_utc": "2026-09-03T23:15:46.091205+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-all_on/ranking_checkpoint.txt",
+    "bytes": 511,
+    "modified_utc": "2026-09-03T23:15:46.091530+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-all_on/checkpoint_status.txt",
+    "bytes": 478,
+    "modified_utc": "2026-09-03T23:15:46.092481+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-all_on/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:16:49.005827+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-all_on/embedding_checkpoint.npz",
+    "bytes": 2251773,
+    "modified_utc": "2026-09-03T23:16:28.882639+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-all_on/ranking_checkpoint.jsonl",
+    "bytes": 2075,
+    "modified_utc": "2026-09-03T23:16:49.004595+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-all_on/ranking_checkpoint.txt",
+    "bytes": 512,
+    "modified_utc": "2026-09-03T23:16:49.005006+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-all_on/checkpoint_status.txt",
+    "bytes": 479,
+    "modified_utc": "2026-09-03T23:16:49.005982+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-validator_off/checkpoint_status.json",
+    "bytes": 1139,
+    "modified_utc": "2026-09-04T03:54:30.917127+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-validator_off/embedding_checkpoint.npz",
+    "bytes": 2239266,
+    "modified_utc": "2026-09-03T23:22:50.726425+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 134656,
+    "modified_utc": "2026-09-04T00:56:30.183176+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-validator_off/ranking_checkpoint.txt",
+    "bytes": 518,
+    "modified_utc": "2026-09-04T00:56:30.183379+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-validator_off/checkpoint_status.txt",
+    "bytes": 485,
+    "modified_utc": "2026-09-04T03:54:30.917592+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-validator_off/checkpoint_status.json",
+    "bytes": 1139,
+    "modified_utc": "2026-09-04T05:20:49.110412+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-validator_off/embedding_checkpoint.npz",
+    "bytes": 2239478,
+    "modified_utc": "2026-09-04T02:49:28.082266+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 135191,
+    "modified_utc": "2026-09-04T05:20:49.107492+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-validator_off/ranking_checkpoint.txt",
+    "bytes": 519,
+    "modified_utc": "2026-09-04T05:20:49.107815+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-validator_off/checkpoint_status.txt",
+    "bytes": 486,
+    "modified_utc": "2026-09-04T05:20:49.111087+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-grn_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:17:37.041666+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-grn_off/embedding_checkpoint.npz",
+    "bytes": 2258453,
+    "modified_utc": "2026-09-03T23:17:21.591894+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-grn_off/ranking_checkpoint.jsonl",
+    "bytes": 2074,
+    "modified_utc": "2026-09-03T23:17:37.040351+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-grn_off/ranking_checkpoint.txt",
+    "bytes": 512,
+    "modified_utc": "2026-09-03T23:17:37.040507+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-grn_off/checkpoint_status.txt",
+    "bytes": 479,
+    "modified_utc": "2026-09-03T23:17:37.042594+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-grn_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:17:12.867127+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-grn_off/embedding_checkpoint.npz",
+    "bytes": 2258533,
+    "modified_utc": "2026-09-03T23:16:58.094577+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-grn_off/ranking_checkpoint.jsonl",
+    "bytes": 2067,
+    "modified_utc": "2026-09-03T23:17:12.865373+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-grn_off/ranking_checkpoint.txt",
+    "bytes": 512,
+    "modified_utc": "2026-09-03T23:17:12.865721+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-grn_off/checkpoint_status.txt",
+    "bytes": 479,
+    "modified_utc": "2026-09-03T23:17:12.867274+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-mc_dropout_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:18:02.338596+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-mc_dropout_off/embedding_checkpoint.npz",
+    "bytes": 944289,
+    "modified_utc": "2026-09-03T23:18:00.975936+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-mc_dropout_off/ranking_checkpoint.jsonl",
+    "bytes": 1811,
+    "modified_utc": "2026-09-03T23:18:02.336045+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-mc_dropout_off/ranking_checkpoint.txt",
+    "bytes": 519,
+    "modified_utc": "2026-09-03T23:18:02.336270+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed17-mc_dropout_off/checkpoint_status.txt",
+    "bytes": 486,
+    "modified_utc": "2026-09-03T23:18:02.339174+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-mc_dropout_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:18:08.117351+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-mc_dropout_off/embedding_checkpoint.npz",
+    "bytes": 944289,
+    "modified_utc": "2026-09-03T23:18:06.270115+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-mc_dropout_off/ranking_checkpoint.jsonl",
+    "bytes": 1819,
+    "modified_utc": "2026-09-03T23:18:08.116291+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-mc_dropout_off/ranking_checkpoint.txt",
+    "bytes": 520,
+    "modified_utc": "2026-09-03T23:18:08.116600+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-mc_dropout_off/checkpoint_status.txt",
+    "bytes": 487,
+    "modified_utc": "2026-09-03T23:18:08.117497+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-validator_off/checkpoint_status.json",
+    "bytes": 1139,
+    "modified_utc": "2026-09-04T03:54:31.628428+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-validator_off/embedding_checkpoint.npz",
+    "bytes": 2239274,
+    "modified_utc": "2026-09-04T00:57:35.323103+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl",
+    "bytes": 134639,
+    "modified_utc": "2026-09-04T02:48:29.691077+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-validator_off/ranking_checkpoint.txt",
+    "bytes": 518,
+    "modified_utc": "2026-09-04T02:48:29.691431+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed42-validator_off/checkpoint_status.txt",
+    "bytes": 485,
+    "modified_utc": "2026-09-04T03:54:31.628760+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-grn_off/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-03T23:17:59.704370+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-grn_off/embedding_checkpoint.npz",
+    "bytes": 2258767,
+    "modified_utc": "2026-09-03T23:17:46.365664+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-grn_off/ranking_checkpoint.jsonl",
+    "bytes": 2083,
+    "modified_utc": "2026-09-03T23:17:59.702796+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-grn_off/ranking_checkpoint.txt",
+    "bytes": 513,
+    "modified_utc": "2026-09-03T23:17:59.703207+00:00"
+  },
+  {
+    "path": "reports/reproduction/week3_experiments/week3-scgpt-seed101-grn_off/checkpoint_status.txt",
+    "bytes": 480,
+    "modified_utc": "2026-09-03T23:17:59.704583+00:00"
+  },
+  {
+    "path": "reports/reproduction/cross_cohort_pilot/checkpoint.json",
+    "bytes": 264,
+    "modified_utc": "2026-09-03T23:19:14.931517+00:00"
+  },
+  {
+    "path": "reports/reproduction/cross_cohort_pilot/checkpoint.txt",
+    "bytes": 403,
+    "modified_utc": "2026-09-03T23:19:14.931668+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot-300/week3_experiments/week3-scgpt-seed17-all_on/checkpoint_status.json",
+    "bytes": 1133,
+    "modified_utc": "2026-09-05T03:37:20.945276+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot-300/week3_experiments/week3-scgpt-seed17-all_on/embedding_checkpoint.npz",
+    "bytes": 2251674,
+    "modified_utc": "2026-09-05T03:37:04.977932+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot-300/week3_experiments/week3-scgpt-seed17-all_on/ranking_checkpoint.jsonl",
+    "bytes": 2068,
+    "modified_utc": "2026-09-05T03:37:20.944147+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot-300/week3_experiments/week3-scgpt-seed17-all_on/ranking_checkpoint.txt",
+    "bytes": 518,
+    "modified_utc": "2026-09-05T03:37:20.944354+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot-300/week3_experiments/week3-scgpt-seed17-all_on/checkpoint_status.txt",
+    "bytes": 485,
+    "modified_utc": "2026-09-05T03:37:20.945422+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot-300/cross_cohort_pilot/checkpoint.json",
+    "bytes": 264,
+    "modified_utc": "2026-09-05T03:37:46.550158+00:00"
+  },
+  {
+    "path": "reports/three-day-pilot-300/cross_cohort_pilot/checkpoint.txt",
+    "bytes": 410,
+    "modified_utc": "2026-09-05T03:37:46.550328+00:00"
+  },
+  {
+    "path": "reports/cross_cohort_20260820/checkpoint.json",
+    "bytes": 264,
+    "modified_utc": "2026-08-20T01:20:04.974037+00:00"
+  },
+  {
+    "path": "reports/cross_cohort_20260820/checkpoint.txt",
+    "bytes": 393,
+    "modified_utc": "2026-08-20T01:20:04.974224+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/csv/.ipynb_checkpoints/gene_info-checkpoint.csv",
+    "bytes": 1970280,
+    "modified_utc": "2026-09-18T16:11:15.613128+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/csv/.ipynb_checkpoints/dump-checkpoint.json",
+    "bytes": 388,
+    "modified_utc": "2026-09-18T16:11:15.603710+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/csv/.ipynb_checkpoints/updated_hgcn-checkpoint.tsv",
+    "bytes": 5004395,
+    "modified_utc": "2026-09-18T16:11:15.627769+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/csv/.ipynb_checkpoints/genemap-checkpoint.csv",
+    "bytes": 360414,
+    "modified_utc": "2026-09-18T16:11:15.614962+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/metrics-checkpoint.py",
+    "bytes": 5597,
+    "modified_utc": "2026-09-18T16:11:15.599164+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/model-checkpoint.py",
+    "bytes": 10099,
+    "modified_utc": "2026-09-18T16:11:15.599311+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/loss_function-checkpoint.py",
+    "bytes": 3983,
+    "modified_utc": "2026-09-18T16:11:15.599035+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/utils-checkpoint.py",
+    "bytes": 8984,
+    "modified_utc": "2026-09-18T16:11:15.599782+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/worker_sc100m-checkpoint.sh",
+    "bytes": 1383,
+    "modified_utc": "2026-09-18T16:11:15.599855+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/scheduler_sc100m-checkpoint.sh",
+    "bytes": 1703,
+    "modified_utc": "2026-09-18T16:11:15.599572+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/1node_train-checkpoint.sh",
+    "bytes": 1542,
+    "modified_utc": "2026-09-18T16:11:15.598548+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/data_process-checkpoint.py",
+    "bytes": 7098,
+    "modified_utc": "2026-09-18T16:11:15.598774+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/readme-checkpoint.md",
+    "bytes": 3255,
+    "modified_utc": "2026-09-18T16:11:15.599398+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/earlystop-checkpoint.py",
+    "bytes": 6925,
+    "modified_utc": "2026-09-18T16:11:15.598894+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/attention-checkpoint.py",
+    "bytes": 3861,
+    "modified_utc": "2026-09-18T16:11:15.598645+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/retention-checkpoint.py",
+    "bytes": 9238,
+    "modified_utc": "2026-09-18T16:11:15.599490+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/train-checkpoint.py",
+    "bytes": 4793,
+    "modified_utc": "2026-09-18T16:11:15.599694+00:00"
+  },
+  {
+    "path": "artifacts/models/CellFM-code/.ipynb_checkpoints/lora-checkpoint.py",
+    "bytes": 1014,
+    "modified_utc": "2026-09-18T16:11:15.598964+00:00"
+  }
+]

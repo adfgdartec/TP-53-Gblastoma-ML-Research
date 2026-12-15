@@ -1,0 +1,135 @@
+[
+  {
+    "pid": 4702,
+    "ppid": 88565,
+    "pgid": 88557,
+    "command": "/private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/.venv-mtg/bin/python scripts/run_trial.py --experiment EXP-21 --shard 0/9 --results results --force",
+    "started": "Sat Sep 19 01:08:33 2026"
+  },
+  {
+    "pid": 5109,
+    "ppid": 88570,
+    "pgid": 88557,
+    "command": "/private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/.venv-mtg/bin/python scripts/run_trial.py --experiment EXP-13 --shard 3/9 --results results --force",
+    "started": "Sat Sep 19 01:10:12 2026"
+  },
+  {
+    "pid": 5513,
+    "ppid": 88576,
+    "pgid": 88557,
+    "command": "/private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/.venv-mtg/bin/python scripts/run_trial.py --experiment EXP-24 --shard 6/9 --results results --force",
+    "started": "Sat Sep 19 01:15:05 2026"
+  },
+  {
+    "pid": 88560,
+    "ppid": 1,
+    "pgid": 88557,
+    "command": "/bin/bash /private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/sweep.sh",
+    "started": "Fri Sep 18 23:24:45 2026"
+  },
+  {
+    "pid": 88565,
+    "ppid": 88560,
+    "pgid": 88557,
+    "command": "/bin/bash /private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/sweep.sh",
+    "started": "Fri Sep 18 23:24:45 2026"
+  },
+  {
+    "pid": 88566,
+    "ppid": 88560,
+    "pgid": 88557,
+    "command": "/bin/bash /private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/sweep.sh",
+    "started": "Fri Sep 18 23:24:45 2026"
+  },
+  {
+    "pid": 88568,
+    "ppid": 88560,
+    "pgid": 88557,
+    "command": "/bin/bash /private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/sweep.sh",
+    "started": "Fri Sep 18 23:24:45 2026"
+  },
+  {
+    "pid": 88570,
+    "ppid": 88560,
+    "pgid": 88557,
+    "command": "/bin/bash /private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/sweep.sh",
+    "started": "Fri Sep 18 23:24:45 2026"
+  },
+  {
+    "pid": 88572,
+    "ppid": 88560,
+    "pgid": 88557,
+    "command": "/bin/bash /private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/sweep.sh",
+    "started": "Fri Sep 18 23:24:45 2026"
+  },
+  {
+    "pid": 88573,
+    "ppid": 88560,
+    "pgid": 88557,
+    "command": "/bin/bash /private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/sweep.sh",
+    "started": "Fri Sep 18 23:24:45 2026"
+  },
+  {
+    "pid": 88576,
+    "ppid": 88560,
+    "pgid": 88557,
+    "command": "/bin/bash /private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/sweep.sh",
+    "started": "Fri Sep 18 23:24:45 2026"
+  },
+  {
+    "pid": 88577,
+    "ppid": 88560,
+    "pgid": 88557,
+    "command": "/bin/bash /private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/sweep.sh",
+    "started": "Fri Sep 18 23:24:45 2026"
+  },
+  {
+    "pid": 88580,
+    "ppid": 88560,
+    "pgid": 88557,
+    "command": "/bin/bash /private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/sweep.sh",
+    "started": "Fri Sep 18 23:24:45 2026"
+  },
+  {
+    "pid": 97658,
+    "ppid": 88568,
+    "pgid": 88557,
+    "command": "/private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/.venv-mtg/bin/python scripts/run_trial.py --experiment EXP-25 --shard 2/9 --results results --force",
+    "started": "Sat Sep 19 00:39:40 2026"
+  },
+  {
+    "pid": 98149,
+    "ppid": 88580,
+    "pgid": 88557,
+    "command": "/private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/.venv-mtg/bin/python scripts/run_trial.py --experiment EXP-25 --shard 8/9 --results results --force",
+    "started": "Sat Sep 19 00:45:00 2026"
+  },
+  {
+    "pid": 98838,
+    "ppid": 88577,
+    "pgid": 88557,
+    "command": "/private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/.venv-mtg/bin/python scripts/run_trial.py --experiment EXP-25 --shard 7/9 --results results --force",
+    "started": "Sat Sep 19 00:52:42 2026"
+  },
+  {
+    "pid": 98895,
+    "ppid": 88566,
+    "pgid": 88557,
+    "command": "/private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/.venv-mtg/bin/python scripts/run_trial.py --experiment EXP-21 --shard 1/9 --results results --force",
+    "started": "Sat Sep 19 00:53:08 2026"
+  },
+  {
+    "pid": 98950,
+    "ppid": 88572,
+    "pgid": 88557,
+    "command": "/private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/.venv-mtg/bin/python scripts/run_trial.py --experiment EXP-24 --shard 4/9 --results results --force",
+    "started": "Sat Sep 19 00:53:39 2026"
+  },
+  {
+    "pid": 99253,
+    "ppid": 88573,
+    "pgid": 88557,
+    "command": "/private/tmp/claude-501/-Users-aditrajaram-Desktop-ISEF26-27/ae4289cd-2076-4db6-a6da-3c5693ead610/scratchpad/.venv-mtg/bin/python scripts/run_trial.py --experiment EXP-21 --shard 5/9 --results results --force",
+    "started": "Sat Sep 19 00:56:50 2026"
+  }
+]

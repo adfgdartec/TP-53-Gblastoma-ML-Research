@@ -1,0 +1,49 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-10T03:56:30Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "reports/cpu-evidence/v2/week3_validator_outcomes.jsonl",
+      "data/external/cbioportal_gbm/patient_gene_mutation_join.csv",
+      "data/external/cbioportal_gbm/data_cna.txt"
+    ],
+    "cnv_coding": "GISTIC 2 = amplification, -2 = deep deletion. Shallow 1/-1 EXCLUDED from the main funnel because single-copy changes are low-confidence and commonly germline or ploidy artifacts; a sensitivity row quantifies their effect.",
+    "partition_asserted": true
+  },
+  "terminal_buckets": {
+    "abstain_amplification": 753,
+    "abstain_deletion": 221,
+    "abstain_no_variant_call": 264,
+    "abstain_non_coding": 44,
+    "abstain_other_coding": 30,
+    "abstain_silencing": 14,
+    "confirmed": 282,
+    "data_deficient_no_stability_evidence": 800,
+    "data_deficient_no_variant_effect_score": 95
+  },
+  "total": 2503,
+  "candidates": 2503,
+  "model_eligible_sub_funnel": {
+    "abstain_amplification": 357,
+    "abstain_deletion": 106,
+    "abstain_no_variant_call": 74,
+    "abstain_non_coding": 26,
+    "abstain_other_coding": 26,
+    "abstain_silencing": 12,
+    "confirmed": 250,
+    "data_deficient_no_stability_evidence": 657,
+    "data_deficient_no_variant_effect_score": 58
+  },
+  "model_eligible_total": 1566,
+  "sensitivity_including_shallow_cnv": {
+    "genes_moving_out_of_no_variant_call": 181,
+    "abstain_no_variant_call_main": 264,
+    "abstain_no_variant_call_with_shallow": 83,
+    "note": "including GISTIC 1/-1 reclassifies these from 'no variant call' to a CNV abstention; it does not change the confirmed count, which requires a missense variant"
+  },
+  "biological_vs_linkage": {
+    "untestable_for_biological_reasons": 1062,
+    "untestable_because_no_call_exists": 264,
+    "note": "in the broken join 2,016 of 2,372 abstentions were linkage failures. With the real join this split is finally measurable."
+  }
+}

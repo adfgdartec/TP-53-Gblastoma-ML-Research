@@ -1,0 +1,34 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-10T03:56:54Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "reports/cpu-evidence/v2/week3_validator_outcomes.jsonl",
+      "reports/cpu-run/audit/variant_selection_sensitivity.json"
+    ],
+    "supersedes": "the 4.87x ratio in v2_confirmed.json, computed at 298 confirmed before the string-sort fix reduced the count to 282"
+  },
+  "eligible_universe": 1566,
+  "pipeline_R1": {
+    "confirmed": 282,
+    "model_eligible": 250,
+    "pool": 1316,
+    "pool_to_panel_ratio": 5.264
+  },
+  "per_rule": {
+    "R1_most_recurrent": {
+      "nominal_confirmed": 282,
+      "model_eligible_panel": 250,
+      "pool": 1316,
+      "pool_to_panel_ratio": 5.264,
+      "clears_3x": true
+    },
+    "R3_lowest_pathogenicity": {
+      "nominal_confirmed": 169,
+      "model_eligible_panel": 152,
+      "pool": 1414,
+      "pool_to_panel_ratio": 9.303,
+      "clears_3x": true
+    }
+  }
+}

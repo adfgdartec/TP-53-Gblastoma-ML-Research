@@ -1,0 +1,58 @@
+{
+  "experiment": "EXP-12",
+  "trial_id": "5ce16c777495",
+  "config_digest": "da9a0d3105408d776fbf5cfae87939cdc2810e532c9ed65973c3b6b47405d702",
+  "seeds": {
+    "data": 1831715055,
+    "model": 2479970136,
+    "eval": 1607752439
+  },
+  "split": "sim",
+  "variant": "B3_nolatent",
+  "commit": "5ff64031eb3e245c20ee8930ea59f4fc40902153",
+  "dirty": true,
+  "diff_hash": "a146e24032467ca6f08fdde967a5e2aa7f72dbdb9dd424fe826ae4a15df3f4a0",
+  "data_manifest_hash": null,
+  "env": {
+    "python": "3.11.9",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "numpy": "2.4.6",
+    "env": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "CUBLAS_WORKSPACE_CONFIG": null,
+      "PYTHONHASHSEED": null
+    },
+    "torch": {
+      "version": "2.9.1",
+      "cuda_available": false,
+      "mps_available": true,
+      "device_name": null
+    }
+  },
+  "inputs": {},
+  "started_utc": "2026-09-19T02:32:24Z",
+  "completed_utc": "2026-09-19T02:33:02Z",
+  "wall_clock_s": 37.44138962519355,
+  "peak_rss_mb": 742.09375,
+  "extra": {
+    "trial": {
+      "experiment_id": "EXP-12",
+      "variant": "B3_nolatent",
+      "config_digest": "da9a0d3105408d776fbf5cfae87939cdc2810e532c9ed65973c3b6b47405d702",
+      "seed": 3,
+      "split": "sim",
+      "n": 1900,
+      "gamma_or_real": 0.0,
+      "repeat_index": 4,
+      "params": {
+        "data_seed": 3,
+        "model_seed": 4
+      },
+      "trial_id": "5ce16c777495"
+    }
+  },
+  "traceable": false
+}

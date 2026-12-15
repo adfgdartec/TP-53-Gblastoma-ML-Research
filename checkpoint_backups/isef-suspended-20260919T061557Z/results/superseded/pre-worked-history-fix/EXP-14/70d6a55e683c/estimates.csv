@@ -1,0 +1,3 @@
+estimator,estimand,point,truth,error,sign_error,policy_version
+WM_bet2_no_anchor_E1,E1,0.0067594945430755615,-0.027654999999999985,0.03441449454307555,True,soft
+WM_bet2_no_anchor_E2,E2,0.011374175548553467,-0.048875,0.06024917554855347,True,soft

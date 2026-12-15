@@ -1,0 +1,542 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-20T15:30:01Z"
+  },
+  "tab_master_sweep": [
+    {
+      "threshold": 0.2,
+      "R1": 557,
+      "R2": 740,
+      "R3": 392,
+      "R4": 553,
+      "R5": 740,
+      "R6": 392
+    },
+    {
+      "threshold": 0.25,
+      "R1": 492,
+      "R2": 679,
+      "R3": 330,
+      "R4": 489,
+      "R5": 679,
+      "R6": 330
+    },
+    {
+      "threshold": 0.3,
+      "R1": 451,
+      "R2": 627,
+      "R3": 296,
+      "R4": 447,
+      "R5": 627,
+      "R6": 296
+    },
+    {
+      "threshold": 0.35,
+      "R1": 418,
+      "R2": 587,
+      "R3": 271,
+      "R4": 414,
+      "R5": 587,
+      "R6": 271
+    },
+    {
+      "threshold": 0.4,
+      "R1": 382,
+      "R2": 547,
+      "R3": 241,
+      "R4": 379,
+      "R5": 547,
+      "R6": 241
+    },
+    {
+      "threshold": 0.45,
+      "R1": 352,
+      "R2": 513,
+      "R3": 218,
+      "R4": 349,
+      "R5": 513,
+      "R6": 218
+    },
+    {
+      "threshold": 0.5,
+      "R1": 325,
+      "R2": 483,
+      "R3": 198,
+      "R4": 322,
+      "R5": 483,
+      "R6": 198
+    },
+    {
+      "threshold": 0.55,
+      "R1": 289,
+      "R2": 444,
+      "R3": 173,
+      "R4": 285,
+      "R5": 444,
+      "R6": 173
+    },
+    {
+      "threshold": 0.6,
+      "R1": 265,
+      "R2": 416,
+      "R3": 160,
+      "R4": 262,
+      "R5": 416,
+      "R6": 160
+    },
+    {
+      "threshold": 0.65,
+      "R1": 244,
+      "R2": 386,
+      "R3": 146,
+      "R4": 241,
+      "R5": 386,
+      "R6": 146
+    },
+    {
+      "threshold": 0.7,
+      "R1": 225,
+      "R2": 356,
+      "R3": 134,
+      "R4": 223,
+      "R5": 356,
+      "R6": 134
+    },
+    {
+      "threshold": 0.75,
+      "R1": 208,
+      "R2": 334,
+      "R3": 123,
+      "R4": 206,
+      "R5": 334,
+      "R6": 123
+    },
+    {
+      "threshold": 0.8,
+      "R1": 182,
+      "R2": 304,
+      "R3": 105,
+      "R4": 180,
+      "R5": 304,
+      "R6": 105
+    },
+    {
+      "threshold": 0.85,
+      "R1": 158,
+      "R2": 271,
+      "R3": 92,
+      "R4": 157,
+      "R5": 271,
+      "R6": 92
+    },
+    {
+      "threshold": 0.9,
+      "R1": 126,
+      "R2": 226,
+      "R3": 75,
+      "R4": 126,
+      "R5": 226,
+      "R6": 75
+    }
+  ],
+  "tab_vrs_coefficients": [
+    {
+      "coefficient": -4.9454269501554835,
+      "feature": "intercept",
+      "model": "no_straddle",
+      "p_value": 5.373664031255882e-09,
+      "standard_error": 0.8475210302737965
+    },
+    {
+      "coefficient": 1.3972224970572096,
+      "feature": "n_variants",
+      "model": "no_straddle",
+      "p_value": 0.5369899709848511,
+      "standard_error": 2.263180876625573
+    },
+    {
+      "coefficient": 6.678517110260991,
+      "feature": "score_range",
+      "model": "no_straddle",
+      "p_value": 0.01893386691578874,
+      "standard_error": 2.8457603419892465
+    },
+    {
+      "coefficient": 1.2757317960682526,
+      "feature": "score_sd",
+      "model": "no_straddle",
+      "p_value": 0.5413168782540898,
+      "standard_error": 2.0885463596497513
+    },
+    {
+      "coefficient": -1.7643559681069068,
+      "feature": "score_iqr",
+      "model": "no_straddle",
+      "p_value": 0.08678223507368539,
+      "standard_error": 1.030207895196279
+    },
+    {
+      "coefficient": -0.9034032043541605,
+      "feature": "median_distance_to_threshold",
+      "model": "no_straddle",
+      "p_value": 0.012425513577067721,
+      "standard_error": 0.361386771206988
+    },
+    {
+      "coefficient": 1.7707088697125744,
+      "feature": "fraction_above_threshold",
+      "model": "no_straddle",
+      "p_value": 6.084857432115978e-05,
+      "standard_error": 0.44162882939373177
+    },
+    {
+      "coefficient": -0.3761409055690257,
+      "feature": "cds_length",
+      "model": "no_straddle",
+      "p_value": 0.25880396950093254,
+      "standard_error": 0.33309723616926257
+    },
+    {
+      "coefficient": -1.405461370372035,
+      "feature": "mutation_count",
+      "model": "no_straddle",
+      "p_value": 0.42649466721999674,
+      "standard_error": 1.767421729471751
+    },
+    {
+      "coefficient": -4.462922635631262,
+      "feature": "intercept",
+      "model": "regularised_full",
+      "p_value": null,
+      "standard_error": null
+    },
+    {
+      "coefficient": 0.1539627649064015,
+      "feature": "n_variants",
+      "model": "regularised_full",
+      "p_value": null,
+      "standard_error": null
+    },
+    {
+      "coefficient": 0.946024964571673,
+      "feature": "score_range",
+      "model": "regularised_full",
+      "p_value": null,
+      "standard_error": null
+    },
+    {
+      "coefficient": 0.8935439855340541,
+      "feature": "score_sd",
+      "model": "regularised_full",
+      "p_value": null,
+      "standard_error": null
+    },
+    {
+      "coefficient": 0.5420134385846634,
+      "feature": "score_iqr",
+      "model": "regularised_full",
+      "p_value": null,
+      "standard_error": null
+    },
+    {
+      "coefficient": -0.2536544692821913,
+      "feature": "median_distance_to_threshold",
+      "model": "regularised_full",
+      "p_value": null,
+      "standard_error": null
+    },
+    {
+      "coefficient": 0.43262120056899,
+      "feature": "fraction_above_threshold",
+      "model": "regularised_full",
+      "p_value": null,
+      "standard_error": null
+    },
+    {
+      "coefficient": 4.781521617656913,
+      "feature": "straddles_threshold",
+      "model": "regularised_full",
+      "p_value": null,
+      "standard_error": null
+    },
+    {
+      "coefficient": 0.0020708201051473033,
+      "feature": "cds_length",
+      "model": "regularised_full",
+      "p_value": null,
+      "standard_error": null
+    },
+    {
+      "coefficient": 0.0959042148338982,
+      "feature": "mutation_count",
+      "model": "regularised_full",
+      "p_value": null,
+      "standard_error": null
+    }
+  ],
+  "tab_cross_disease": [
+    {
+      "disease": "GBM",
+      "fold_spread": 2.5857988165680474,
+      "max_confirmed": 437,
+      "median_range": 0.34229999999999994,
+      "min_confirmed": 169,
+      "multi_variant_fraction": 0.5489833641404805,
+      "r2_vs_r3_jaccard": 0.386728,
+      "scored_genes": 1082,
+      "straddle_count": 268
+    },
+    {
+      "disease": "SKCM",
+      "fold_spread": 18.645569620253166,
+      "max_confirmed": 13257,
+      "median_range": 0.8422000000000001,
+      "min_confirmed": 711,
+      "multi_variant_fraction": 0.946082353665292,
+      "r2_vs_r3_jaccard": 0.053632,
+      "scored_genes": 16247,
+      "straddle_count": 12546
+    },
+    {
+      "disease": "LUAD",
+      "fold_spread": 8.827643630308076,
+      "max_confirmed": 10602,
+      "median_range": 0.7579,
+      "min_confirmed": 1201,
+      "multi_variant_fraction": 0.8557635077045169,
+      "r2_vs_r3_jaccard": 0.113281,
+      "scored_genes": 15121,
+      "straddle_count": 9401
+    }
+  ],
+  "tab_size_controlled": [
+    {
+      "effective_set_size": 250,
+      "holm_p_vs_common_null": 2.836218404025037e-14,
+      "mean": 0.6783839321230102,
+      "median": 0.6748415193888391,
+      "n": 120,
+      "percentile_against_common_null": 79.0,
+      "q1": 0.649278989454829,
+      "q3": 0.7127520333886218,
+      "rule": "R1_most_recurrent",
+      "sd": 0.04134122411233681
+    },
+    {
+      "effective_set_size": 395,
+      "holm_p_vs_common_null": 1.585531313097186e-05,
+      "mean": 0.6634100652050502,
+      "median": 0.6656120917502781,
+      "n": 120,
+      "percentile_against_common_null": 70.0,
+      "q1": 0.6324279866868487,
+      "q3": 0.6967815055607667,
+      "rule": "R2_highest_pathogenicity",
+      "sd": 0.046884533694511316
+    },
+    {
+      "effective_set_size": 152,
+      "holm_p_vs_common_null": 3.7527100033170325e-15,
+      "mean": 0.6745443777204966,
+      "median": 0.6815477546553528,
+      "n": 120,
+      "percentile_against_common_null": 77.5,
+      "q1": 0.6623152854144855,
+      "q3": 0.6955573818033366,
+      "rule": "R3_lowest_pathogenicity",
+      "sd": 0.031133779470431822
+    },
+    {
+      "effective_set_size": 246,
+      "holm_p_vs_common_null": 5.743300180392359e-06,
+      "mean": 0.6657464335765462,
+      "median": 0.6658371660641857,
+      "n": 120,
+      "percentile_against_common_null": 71.5,
+      "q1": 0.6271727554503997,
+      "q3": 0.70438481539345,
+      "rule": "R4_lowest_integer_position",
+      "sd": 0.04803231466166278
+    },
+    {
+      "effective_set_size": 395,
+      "holm_p_vs_common_null": 2.7616652486643622e-11,
+      "mean": 0.6728703317627879,
+      "median": 0.6748461433048678,
+      "n": 120,
+      "percentile_against_common_null": 76.0,
+      "q1": 0.6468855614353276,
+      "q3": 0.7064470347702977,
+      "rule": "R5_any_variant_passes",
+      "sd": 0.04315831596105379
+    },
+    {
+      "effective_set_size": 152,
+      "holm_p_vs_common_null": 3.618325942235743e-13,
+      "mean": 0.6730294188957554,
+      "median": 0.6801888120640899,
+      "n": 120,
+      "percentile_against_common_null": 76.5,
+      "q1": 0.6503904307683556,
+      "q3": 0.6957245946886043,
+      "rule": "R6_all_variants_pass",
+      "sd": 0.03216389365025806
+    },
+    {
+      "effective_set_size": null,
+      "mean": 0.6402140025478724,
+      "median": 0.6411658976960819,
+      "n": 120,
+      "q1": 0.6100967503232344,
+      "q3": 0.6693585062891492,
+      "rule": "common_null",
+      "sd": 0.04440921447198292
+    }
+  ],
+  "tab_backbone": [
+    {
+      "AC": 0.8721804511278195,
+      "MES": 0.7529812606473595,
+      "NPC": 0.6482758620689655,
+      "OPC": 0.34285714285714286,
+      "backbone": "scGPT",
+      "ci_2_5": 0.6072714247015086,
+      "ci_97_5": 0.6970741983518537,
+      "macro_f1": 0.6540736791753219,
+      "top10_overlap_with_scgpt": 1.0
+    },
+    {
+      "AC": 0.7125645438898451,
+      "MES": 0.6967741935483871,
+      "NPC": 0.5833333333333334,
+      "OPC": 0.6464339908952959,
+      "backbone": "Geneformer-V1-10M",
+      "ci_2_5": 0.5518279979963505,
+      "ci_97_5": 0.7063000310899339,
+      "macro_f1": 0.6597765154167154,
+      "top10_overlap_with_scgpt": 0.25
+    },
+    {
+      "AC": null,
+      "MES": null,
+      "NPC": null,
+      "OPC": null,
+      "backbone": "CellFM-80M",
+      "ci_2_5": null,
+      "ci_97_5": null,
+      "macro_f1": null,
+      "status": "failed_mindspore_runtime_error",
+      "top10_overlap_with_scgpt": null
+    }
+  ],
+  "tab_all_figures_index": [
+    {
+      "figure": "fig_sweep_heatmap.pdf",
+      "section": "Results",
+      "claim": "Threshold \u00d7 rule dependence",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_sweep_spread.pdf",
+      "section": "Results",
+      "claim": "Confirmed-count spread across thresholds",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_sweep_jaccard.pdf",
+      "section": "Results",
+      "claim": "Rule-set overlap",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_vrs_roc.pdf",
+      "section": "Results",
+      "claim": "Held-out VRS discrimination",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_vrs_calibration.pdf",
+      "section": "Results",
+      "claim": "VRS calibration",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_vrs_features.pdf",
+      "section": "Results",
+      "claim": "VRS coefficient magnitude",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_cross_disease_spread.pdf",
+      "section": "Results",
+      "claim": "Cross-disease fold spread",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_cross_disease_ecdf.pdf",
+      "section": "Results",
+      "claim": "Within-gene score-range ordering",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_cross_disease_jaccard.pdf",
+      "section": "Results",
+      "claim": "Cross-disease set overlap",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_spread_predicts_instability.pdf",
+      "section": "Results",
+      "claim": "Gene-level association of variant diversity and instability",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_size_controlled.pdf",
+      "section": "Results",
+      "claim": "Constant-size rule performance",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_size_controlled_ecdf.pdf",
+      "section": "Results",
+      "claim": "Constant-size distribution ordering",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_backbone_macrof1.pdf",
+      "section": "Results",
+      "claim": "Backbone classification",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_backbone_overlap.pdf",
+      "section": "Results",
+      "claim": "Backbone nomination overlap",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_m_sweep_design.pdf",
+      "section": "Methods",
+      "claim": "Sweep methodology",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_m_vrs_pipeline.pdf",
+      "section": "Methods",
+      "claim": "VRS methodology",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_m_cross_disease.pdf",
+      "section": "Methods",
+      "claim": "Cross-disease methodology",
+      "exists": "yes"
+    },
+    {
+      "figure": "fig_m_size_control.pdf",
+      "section": "Methods",
+      "claim": "Size-control methodology",
+      "exists": "yes"
+    }
+  ]
+}

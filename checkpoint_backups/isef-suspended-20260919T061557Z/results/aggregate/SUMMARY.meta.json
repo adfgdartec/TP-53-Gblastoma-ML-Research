@@ -1,0 +1,18 @@
+{
+  "n_rows": 180,
+  "underpowered_cells": 0,
+  "estimators": [
+    "A_aligned",
+    "A_naive",
+    "B_aipw",
+    "B_ccw",
+    "C0_fqe_E1",
+    "C0_fqe_E2",
+    "C0_wis_E1",
+    "C0_wis_E2",
+    "C1_fqe_E1",
+    "C1_fqe_E2",
+    "C1_wis_E1",
+    "C1_wis_E2"
+  ]
+}

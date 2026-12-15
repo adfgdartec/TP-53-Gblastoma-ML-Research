@@ -1,0 +1,121 @@
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/model.py:21: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/scgpt/model/multiomic_model.py:19: UserWarning: flash_attn is not installed
+  warnings.warn("flash_attn is not installed")
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/vocab/__init__.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/.local/lib/python3.11/site-packages/torchtext/utils.py:4: UserWarning: 
+/!\ IMPORTANT WARNING ABOUT TORCHTEXT STATUS /!\ 
+Torchtext is deprecated and the last released version will be 0.18 (this one). You can silence this warning by calling the following at the beginnign of your scripts: `import torchtext; torchtext.disable_torchtext_deprecation_warning()`
+  warnings.warn(torchtext._TORCHTEXT_DEPRECATION_MSG)
+/Users/aditrajaram/Desktop/TP-53-Gblastoma-ML-Research/.venv-scgpt/lib/python3.11/site-packages/torch/nn/modules/transformer.py:408: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/NestedTensorImpl.cpp:180.)
+  output = torch._nested_tensor_from_mask(output, src_key_padding_mask.logical_not(), mask_check=False)
+reference (confirmed 180 genes): macro-F1 0.601099 over 3 seeds; 21.0s per seed-pass
+  draw   1/100: 0.554351
+  draw   2/100: 0.543472
+  draw   3/100: 0.585423
+  draw   4/100: 0.573079
+  draw   5/100: 0.623030
+  draw   6/100: 0.544871
+  draw   7/100: 0.618341
+  draw   8/100: 0.562001
+  draw   9/100: 0.612993
+  draw  10/100: 0.620913
+  draw  11/100: 0.624433
+  draw  12/100: 0.568119
+  draw  13/100: 0.602644
+  draw  14/100: 0.593744
+  draw  15/100: 0.610380
+  draw  16/100: 0.623695
+  draw  17/100: 0.612190
+  draw  18/100: 0.624132
+  draw  19/100: 0.563999
+  draw  20/100: 0.599753
+  draw  21/100: 0.586709
+  draw  22/100: 0.592453
+  draw  23/100: 0.606760
+  draw  24/100: 0.609139
+  draw  25/100: 0.559755
+  draw  26/100: 0.571532
+  draw  27/100: 0.527533
+  draw  28/100: 0.528279
+  draw  29/100: 0.591206
+  draw  30/100: 0.567536
+  draw  31/100: 0.587909
+  draw  32/100: 0.587761
+  draw  33/100: 0.553195
+  draw  34/100: 0.531772
+  draw  35/100: 0.581323
+  draw  36/100: 0.573090
+  draw  37/100: 0.639868
+  draw  38/100: 0.615093
+  draw  39/100: 0.603181
+  draw  40/100: 0.556360
+  draw  41/100: 0.511206
+  draw  42/100: 0.508867
+  draw  43/100: 0.569254
+  draw  44/100: 0.589812
+  draw  45/100: 0.563812
+  draw  46/100: 0.579491
+  draw  47/100: 0.560631
+  draw  48/100: 0.606494
+  draw  49/100: 0.575826
+  draw  50/100: 0.555890
+  draw  51/100: 0.612842
+  draw  52/100: 0.559969
+  draw  53/100: 0.585344
+  draw  54/100: 0.555024
+  draw  55/100: 0.561805
+  draw  56/100: 0.669141
+  draw  57/100: 0.546353
+  draw  58/100: 0.563470
+  draw  59/100: 0.560644
+  draw  60/100: 0.580314
+  draw  61/100: 0.540231
+  draw  62/100: 0.606060
+  draw  63/100: 0.542121
+  draw  64/100: 0.637582
+  draw  65/100: 0.632571
+  draw  66/100: 0.615504
+  draw  67/100: 0.517328
+  draw  68/100: 0.554065
+  draw  69/100: 0.525335
+  draw  70/100: 0.624159
+  draw  71/100: 0.549088
+  draw  72/100: 0.570589
+  draw  73/100: 0.528977
+  draw  74/100: 0.594847
+  draw  75/100: 0.576615
+  draw  76/100: 0.599187
+  draw  77/100: 0.548639
+  draw  78/100: 0.589511
+  draw  79/100: 0.616816
+  draw  80/100: 0.627165
+  draw  81/100: 0.641742
+  draw  82/100: 0.606589
+  draw  83/100: 0.600050
+  draw  84/100: 0.589681
+  draw  85/100: 0.562546
+  draw  86/100: 0.558708
+  draw  87/100: 0.587587
+  draw  88/100: 0.575697
+  draw  89/100: 0.588455
+  draw  90/100: 0.551154
+  draw  91/100: 0.589774
+  draw  92/100: 0.569084
+  draw  93/100: 0.647863
+  draw  94/100: 0.577760
+  draw  95/100: 0.559808
+  draw  96/100: 0.582249
+  draw  97/100: 0.586701
+  draw  98/100: 0.549463
+  draw  99/100: 0.588901
+  draw 100/100: 0.592378
+{
+  "draws_at_or_above_reference": 28,
+  "reference_percentile": 72.0,
+  "empirical_p_add_one": 0.2871287128712871,
+  "confirmed_beats_null": true
+}

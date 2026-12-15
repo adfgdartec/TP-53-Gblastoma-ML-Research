@@ -1,0 +1,1123 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-19T01:56:31Z",
+    "git_sha": "001cd24256f4e472230c54b9e236f42b795d9819",
+    "rule": "Every leaf claim is COMPUTED with a source or PENDING with a reason; none is ASSERTED."
+  },
+  "threshold_rule_sweep": {
+    "value": {
+      "thresholds": [
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9
+      ],
+      "rules": [
+        "R1_most_recurrent",
+        "R2_highest_pathogenicity",
+        "R3_lowest_pathogenicity",
+        "R4_lowest_integer_position",
+        "R5_any_variant_passes",
+        "R6_all_variants_pass"
+      ],
+      "fold_spread_by_threshold": [
+        {
+          "all_six_agree_count": 392,
+          "fold_spread": 1.887755,
+          "max_confirmed_count": 740,
+          "min_confirmed_count": 392,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.752703,
+              "R3_lowest_pathogenicity": 0.70377,
+              "R4_lowest_integer_position": 0.989247,
+              "R5_any_variant_passes": 0.752703,
+              "R6_all_variants_pass": 0.70377
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.752703,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.52973,
+              "R4_lowest_integer_position": 0.747297,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.52973
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.70377,
+              "R2_highest_pathogenicity": 0.52973,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.708861,
+              "R5_any_variant_passes": 0.52973,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.989247,
+              "R2_highest_pathogenicity": 0.747297,
+              "R3_lowest_pathogenicity": 0.708861,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.747297,
+              "R6_all_variants_pass": 0.708861
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.752703,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.52973,
+              "R4_lowest_integer_position": 0.747297,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.52973
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.70377,
+              "R2_highest_pathogenicity": 0.52973,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.708861,
+              "R5_any_variant_passes": 0.52973,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.2
+        },
+        {
+          "all_six_agree_count": 330,
+          "fold_spread": 2.057576,
+          "max_confirmed_count": 679,
+          "min_confirmed_count": 330,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.724595,
+              "R3_lowest_pathogenicity": 0.670732,
+              "R4_lowest_integer_position": 0.989858,
+              "R5_any_variant_passes": 0.724595,
+              "R6_all_variants_pass": 0.670732
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.724595,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.486009,
+              "R4_lowest_integer_position": 0.720177,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.486009
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.670732,
+              "R2_highest_pathogenicity": 0.486009,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.674847,
+              "R5_any_variant_passes": 0.486009,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.989858,
+              "R2_highest_pathogenicity": 0.720177,
+              "R3_lowest_pathogenicity": 0.674847,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.720177,
+              "R6_all_variants_pass": 0.674847
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.724595,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.486009,
+              "R4_lowest_integer_position": 0.720177,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.486009
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.670732,
+              "R2_highest_pathogenicity": 0.486009,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.674847,
+              "R5_any_variant_passes": 0.486009,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.25
+        },
+        {
+          "all_six_agree_count": 296,
+          "fold_spread": 2.118243,
+          "max_confirmed_count": 627,
+          "min_confirmed_count": 296,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.719298,
+              "R3_lowest_pathogenicity": 0.656319,
+              "R4_lowest_integer_position": 0.991131,
+              "R5_any_variant_passes": 0.719298,
+              "R6_all_variants_pass": 0.656319
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.719298,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.472089,
+              "R4_lowest_integer_position": 0.712919,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.472089
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.656319,
+              "R2_highest_pathogenicity": 0.472089,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.662192,
+              "R5_any_variant_passes": 0.472089,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.991131,
+              "R2_highest_pathogenicity": 0.712919,
+              "R3_lowest_pathogenicity": 0.662192,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.712919,
+              "R6_all_variants_pass": 0.662192
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.719298,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.472089,
+              "R4_lowest_integer_position": 0.712919,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.472089
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.656319,
+              "R2_highest_pathogenicity": 0.472089,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.662192,
+              "R5_any_variant_passes": 0.472089,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.3
+        },
+        {
+          "all_six_agree_count": 271,
+          "fold_spread": 2.166052,
+          "max_confirmed_count": 587,
+          "min_confirmed_count": 271,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.712095,
+              "R3_lowest_pathogenicity": 0.648325,
+              "R4_lowest_integer_position": 0.990431,
+              "R5_any_variant_passes": 0.712095,
+              "R6_all_variants_pass": 0.648325
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.712095,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.46167,
+              "R4_lowest_integer_position": 0.705281,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.46167
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.648325,
+              "R2_highest_pathogenicity": 0.46167,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.654589,
+              "R5_any_variant_passes": 0.46167,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.990431,
+              "R2_highest_pathogenicity": 0.705281,
+              "R3_lowest_pathogenicity": 0.654589,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.705281,
+              "R6_all_variants_pass": 0.654589
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.712095,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.46167,
+              "R4_lowest_integer_position": 0.705281,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.46167
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.648325,
+              "R2_highest_pathogenicity": 0.46167,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.654589,
+              "R5_any_variant_passes": 0.46167,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.35
+        },
+        {
+          "all_six_agree_count": 241,
+          "fold_spread": 2.26971,
+          "max_confirmed_count": 547,
+          "min_confirmed_count": 241,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.698355,
+              "R3_lowest_pathogenicity": 0.63089,
+              "R4_lowest_integer_position": 0.986945,
+              "R5_any_variant_passes": 0.698355,
+              "R6_all_variants_pass": 0.63089
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.698355,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.440585,
+              "R4_lowest_integer_position": 0.69287,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.440585
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.63089,
+              "R2_highest_pathogenicity": 0.440585,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.635884,
+              "R5_any_variant_passes": 0.440585,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.986945,
+              "R2_highest_pathogenicity": 0.69287,
+              "R3_lowest_pathogenicity": 0.635884,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.69287,
+              "R6_all_variants_pass": 0.635884
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.698355,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.440585,
+              "R4_lowest_integer_position": 0.69287,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.440585
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.63089,
+              "R2_highest_pathogenicity": 0.440585,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.635884,
+              "R5_any_variant_passes": 0.440585,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.4
+        },
+        {
+          "all_six_agree_count": 218,
+          "fold_spread": 2.353211,
+          "max_confirmed_count": 513,
+          "min_confirmed_count": 218,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.68616,
+              "R3_lowest_pathogenicity": 0.619318,
+              "R4_lowest_integer_position": 0.985836,
+              "R5_any_variant_passes": 0.68616,
+              "R6_all_variants_pass": 0.619318
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.68616,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.424951,
+              "R4_lowest_integer_position": 0.680312,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.424951
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.619318,
+              "R2_highest_pathogenicity": 0.424951,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.624642,
+              "R5_any_variant_passes": 0.424951,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.985836,
+              "R2_highest_pathogenicity": 0.680312,
+              "R3_lowest_pathogenicity": 0.624642,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.680312,
+              "R6_all_variants_pass": 0.624642
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.68616,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.424951,
+              "R4_lowest_integer_position": 0.680312,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.424951
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.619318,
+              "R2_highest_pathogenicity": 0.424951,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.624642,
+              "R5_any_variant_passes": 0.424951,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.45
+        },
+        {
+          "all_six_agree_count": 198,
+          "fold_spread": 2.439394,
+          "max_confirmed_count": 483,
+          "min_confirmed_count": 198,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.672878,
+              "R3_lowest_pathogenicity": 0.609231,
+              "R4_lowest_integer_position": 0.984663,
+              "R5_any_variant_passes": 0.672878,
+              "R6_all_variants_pass": 0.609231
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.672878,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.409938,
+              "R4_lowest_integer_position": 0.666667,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.409938
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.609231,
+              "R2_highest_pathogenicity": 0.409938,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.614907,
+              "R5_any_variant_passes": 0.409938,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.984663,
+              "R2_highest_pathogenicity": 0.666667,
+              "R3_lowest_pathogenicity": 0.614907,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.666667,
+              "R6_all_variants_pass": 0.614907
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.672878,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.409938,
+              "R4_lowest_integer_position": 0.666667,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.409938
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.609231,
+              "R2_highest_pathogenicity": 0.409938,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.614907,
+              "R5_any_variant_passes": 0.409938,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.5
+        },
+        {
+          "all_six_agree_count": 173,
+          "fold_spread": 2.566474,
+          "max_confirmed_count": 444,
+          "min_confirmed_count": 173,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.650901,
+              "R3_lowest_pathogenicity": 0.598616,
+              "R4_lowest_integer_position": 0.97931,
+              "R5_any_variant_passes": 0.650901,
+              "R6_all_variants_pass": 0.598616
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.650901,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.38964,
+              "R4_lowest_integer_position": 0.641892,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.38964
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.598616,
+              "R2_highest_pathogenicity": 0.38964,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.607018,
+              "R5_any_variant_passes": 0.38964,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.97931,
+              "R2_highest_pathogenicity": 0.641892,
+              "R3_lowest_pathogenicity": 0.607018,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.641892,
+              "R6_all_variants_pass": 0.607018
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.650901,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.38964,
+              "R4_lowest_integer_position": 0.641892,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.38964
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.598616,
+              "R2_highest_pathogenicity": 0.38964,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.607018,
+              "R5_any_variant_passes": 0.38964,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.55
+        },
+        {
+          "all_six_agree_count": 160,
+          "fold_spread": 2.6,
+          "max_confirmed_count": 416,
+          "min_confirmed_count": 160,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.637019,
+              "R3_lowest_pathogenicity": 0.603774,
+              "R4_lowest_integer_position": 0.981203,
+              "R5_any_variant_passes": 0.637019,
+              "R6_all_variants_pass": 0.603774
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.637019,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.384615,
+              "R4_lowest_integer_position": 0.629808,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.384615
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.603774,
+              "R2_highest_pathogenicity": 0.384615,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.610687,
+              "R5_any_variant_passes": 0.384615,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.981203,
+              "R2_highest_pathogenicity": 0.629808,
+              "R3_lowest_pathogenicity": 0.610687,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.629808,
+              "R6_all_variants_pass": 0.610687
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.637019,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.384615,
+              "R4_lowest_integer_position": 0.629808,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.384615
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.603774,
+              "R2_highest_pathogenicity": 0.384615,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.610687,
+              "R5_any_variant_passes": 0.384615,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.6
+        },
+        {
+          "all_six_agree_count": 146,
+          "fold_spread": 2.643836,
+          "max_confirmed_count": 386,
+          "min_confirmed_count": 146,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.632124,
+              "R3_lowest_pathogenicity": 0.598361,
+              "R4_lowest_integer_position": 0.979592,
+              "R5_any_variant_passes": 0.632124,
+              "R6_all_variants_pass": 0.598361
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.632124,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.378238,
+              "R4_lowest_integer_position": 0.624352,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.378238
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.598361,
+              "R2_highest_pathogenicity": 0.378238,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.605809,
+              "R5_any_variant_passes": 0.378238,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.979592,
+              "R2_highest_pathogenicity": 0.624352,
+              "R3_lowest_pathogenicity": 0.605809,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.624352,
+              "R6_all_variants_pass": 0.605809
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.632124,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.378238,
+              "R4_lowest_integer_position": 0.624352,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.378238
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.598361,
+              "R2_highest_pathogenicity": 0.378238,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.605809,
+              "R5_any_variant_passes": 0.378238,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.65
+        },
+        {
+          "all_six_agree_count": 134,
+          "fold_spread": 2.656716,
+          "max_confirmed_count": 356,
+          "min_confirmed_count": 134,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.632022,
+              "R3_lowest_pathogenicity": 0.595556,
+              "R4_lowest_integer_position": 0.973568,
+              "R5_any_variant_passes": 0.632022,
+              "R6_all_variants_pass": 0.595556
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.632022,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.376404,
+              "R4_lowest_integer_position": 0.626404,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.376404
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.595556,
+              "R2_highest_pathogenicity": 0.376404,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.600897,
+              "R5_any_variant_passes": 0.376404,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.973568,
+              "R2_highest_pathogenicity": 0.626404,
+              "R3_lowest_pathogenicity": 0.600897,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.626404,
+              "R6_all_variants_pass": 0.600897
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.632022,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.376404,
+              "R4_lowest_integer_position": 0.626404,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.376404
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.595556,
+              "R2_highest_pathogenicity": 0.376404,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.600897,
+              "R5_any_variant_passes": 0.376404,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.7
+        },
+        {
+          "all_six_agree_count": 123,
+          "fold_spread": 2.715447,
+          "max_confirmed_count": 334,
+          "min_confirmed_count": 123,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.622754,
+              "R3_lowest_pathogenicity": 0.591346,
+              "R4_lowest_integer_position": 0.971429,
+              "R5_any_variant_passes": 0.622754,
+              "R6_all_variants_pass": 0.591346
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.622754,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.368263,
+              "R4_lowest_integer_position": 0.616766,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.368263
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.591346,
+              "R2_highest_pathogenicity": 0.368263,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.597087,
+              "R5_any_variant_passes": 0.368263,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.971429,
+              "R2_highest_pathogenicity": 0.616766,
+              "R3_lowest_pathogenicity": 0.597087,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.616766,
+              "R6_all_variants_pass": 0.597087
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.622754,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.368263,
+              "R4_lowest_integer_position": 0.616766,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.368263
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.591346,
+              "R2_highest_pathogenicity": 0.368263,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.597087,
+              "R5_any_variant_passes": 0.368263,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.75
+        },
+        {
+          "all_six_agree_count": 105,
+          "fold_spread": 2.895238,
+          "max_confirmed_count": 304,
+          "min_confirmed_count": 105,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.598684,
+              "R3_lowest_pathogenicity": 0.576923,
+              "R4_lowest_integer_position": 0.978142,
+              "R5_any_variant_passes": 0.598684,
+              "R6_all_variants_pass": 0.576923
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.598684,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.345395,
+              "R4_lowest_integer_position": 0.592105,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.345395
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.576923,
+              "R2_highest_pathogenicity": 0.345395,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.583333,
+              "R5_any_variant_passes": 0.345395,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.978142,
+              "R2_highest_pathogenicity": 0.592105,
+              "R3_lowest_pathogenicity": 0.583333,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.592105,
+              "R6_all_variants_pass": 0.583333
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.598684,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.345395,
+              "R4_lowest_integer_position": 0.592105,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.345395
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.576923,
+              "R2_highest_pathogenicity": 0.345395,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.583333,
+              "R5_any_variant_passes": 0.345395,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.8
+        },
+        {
+          "all_six_agree_count": 92,
+          "fold_spread": 2.945652,
+          "max_confirmed_count": 271,
+          "min_confirmed_count": 92,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.583026,
+              "R3_lowest_pathogenicity": 0.582278,
+              "R4_lowest_integer_position": 0.981132,
+              "R5_any_variant_passes": 0.583026,
+              "R6_all_variants_pass": 0.582278
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.583026,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.339483,
+              "R4_lowest_integer_position": 0.579336,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.339483
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.582278,
+              "R2_highest_pathogenicity": 0.339483,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.585987,
+              "R5_any_variant_passes": 0.339483,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.981132,
+              "R2_highest_pathogenicity": 0.579336,
+              "R3_lowest_pathogenicity": 0.585987,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.579336,
+              "R6_all_variants_pass": 0.585987
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.583026,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.339483,
+              "R4_lowest_integer_position": 0.579336,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.339483
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.582278,
+              "R2_highest_pathogenicity": 0.339483,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.585987,
+              "R5_any_variant_passes": 0.339483,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.85
+        },
+        {
+          "all_six_agree_count": 75,
+          "fold_spread": 3.013333,
+          "max_confirmed_count": 226,
+          "min_confirmed_count": 75,
+          "pairwise_jaccard": {
+            "R1_most_recurrent": {
+              "R1_most_recurrent": 1.0,
+              "R2_highest_pathogenicity": 0.557522,
+              "R3_lowest_pathogenicity": 0.595238,
+              "R4_lowest_integer_position": 0.96875,
+              "R5_any_variant_passes": 0.557522,
+              "R6_all_variants_pass": 0.595238
+            },
+            "R2_highest_pathogenicity": {
+              "R1_most_recurrent": 0.557522,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.331858,
+              "R4_lowest_integer_position": 0.557522,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.331858
+            },
+            "R3_lowest_pathogenicity": {
+              "R1_most_recurrent": 0.595238,
+              "R2_highest_pathogenicity": 0.331858,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.595238,
+              "R5_any_variant_passes": 0.331858,
+              "R6_all_variants_pass": 1.0
+            },
+            "R4_lowest_integer_position": {
+              "R1_most_recurrent": 0.96875,
+              "R2_highest_pathogenicity": 0.557522,
+              "R3_lowest_pathogenicity": 0.595238,
+              "R4_lowest_integer_position": 1.0,
+              "R5_any_variant_passes": 0.557522,
+              "R6_all_variants_pass": 0.595238
+            },
+            "R5_any_variant_passes": {
+              "R1_most_recurrent": 0.557522,
+              "R2_highest_pathogenicity": 1.0,
+              "R3_lowest_pathogenicity": 0.331858,
+              "R4_lowest_integer_position": 0.557522,
+              "R5_any_variant_passes": 1.0,
+              "R6_all_variants_pass": 0.331858
+            },
+            "R6_all_variants_pass": {
+              "R1_most_recurrent": 0.595238,
+              "R2_highest_pathogenicity": 0.331858,
+              "R3_lowest_pathogenicity": 1.0,
+              "R4_lowest_integer_position": 0.595238,
+              "R5_any_variant_passes": 0.331858,
+              "R6_all_variants_pass": 1.0
+            }
+          },
+          "threshold": 0.9
+        }
+      ],
+      "claims": {
+        "fold_spread_above_2x_full_range": false,
+        "thresholds_below_1_5x": []
+      }
+    },
+    "status": "COMPUTED",
+    "source": "reports/cpu-run/audit/threshold_rule_sweep.json",
+    "key": "cells/threshold_summary/claims"
+  },
+  "vrs_metric": {
+    "value": {
+      "pool_size": 1082,
+      "seed": 1729,
+      "aurocs": {
+        "full": 1.0,
+        "no_straddle": 0.9980792385757697,
+        "straddle_univariate": 1.0
+      }
+    },
+    "status": "COMPUTED",
+    "source": "reports/cpu-run/audit/vrs_metric.json",
+    "key": "pool_size/seed/models.*.auroc"
+  },
+  "cross_disease": {
+    "value": {
+      "table": [
+        {
+          "disease": "GBM",
+          "fold_spread": 2.5857988165680474,
+          "max_confirmed": 437,
+          "median_range": 0.34229999999999994,
+          "min_confirmed": 169,
+          "multi_variant_fraction": 0.5489833641404805,
+          "r2_vs_r3_jaccard": 0.386728,
+          "scored_genes": 1082,
+          "straddle_count": 268
+        },
+        {
+          "disease": "SKCM",
+          "fold_spread": 18.645569620253166,
+          "max_confirmed": 13257,
+          "median_range": 0.8422000000000001,
+          "min_confirmed": 711,
+          "multi_variant_fraction": 0.946082353665292,
+          "r2_vs_r3_jaccard": 0.053632,
+          "scored_genes": 16247,
+          "straddle_count": 12546
+        },
+        {
+          "disease": "LUAD",
+          "fold_spread": 8.827643630308076,
+          "max_confirmed": 10602,
+          "median_range": 0.7579,
+          "min_confirmed": 1201,
+          "multi_variant_fraction": 0.8557635077045169,
+          "r2_vs_r3_jaccard": 0.113281,
+          "scored_genes": 15121,
+          "straddle_count": 9401
+        }
+      ],
+      "claims": {
+        "disease_summary_is_descriptive_only": true,
+        "fold_spread_order_low_to_high": [
+          "GBM",
+          "LUAD",
+          "SKCM"
+        ],
+        "gbm_2_59x_replicates": true,
+        "gbm_fold_spread": 2.5857988165680474,
+        "ordering_matches_spread_hypothesis": true,
+        "score_spread_order_low_to_high": [
+          "GBM",
+          "LUAD",
+          "SKCM"
+        ]
+      }
+    },
+    "status": "COMPUTED",
+    "source": "reports/cpu-run/audit/cross_disease_multiverse.json",
+    "key": "tab_cross_disease/claims"
+  },
+  "size_controlled": {
+    "value": {
+      "common_n": 152,
+      "pool_size": 1171,
+      "summary": {
+        "R1_most_recurrent": {
+          "holm_p_vs_common_null": 8.742321901785734e-18,
+          "mean": 0.7079550554191334,
+          "median": 0.7084504963083307,
+          "n": 152,
+          "percentile_against_common_null": 80.0,
+          "q1": 0.6828983792182797,
+          "q3": 0.7385358284497903,
+          "rule": "R1_most_recurrent",
+          "sd": 0.034804259646335614
+        },
+        "R2_highest_pathogenicity": {
+          "holm_p_vs_common_null": 2.474951112101534e-07,
+          "mean": 0.6928577079009233,
+          "median": 0.6938640915763744,
+          "n": 152,
+          "percentile_against_common_null": 68.5,
+          "q1": 0.670701056435712,
+          "q3": 0.7177128449420239,
+          "rule": "R2_highest_pathogenicity",
+          "sd": 0.03601733092592916
+        },
+        "R3_lowest_pathogenicity": {
+          "holm_p_vs_common_null": 5.619470824585675e-23,
+          "mean": 0.7017730947912252,
+          "median": 0.7017730947912253,
+          "n": 152,
+          "percentile_against_common_null": 77.5,
+          "q1": 0.7017730947912253,
+          "q3": 0.7017730947912253,
+          "rule": "R3_lowest_pathogenicity",
+          "sd": 1.1130090340862554e-16
+        },
+        "R4_lowest_integer_position": {
+          "holm_p_vs_common_null": 1.8095909577930848e-07,
+          "mean": 0.6936413301398613,
+          "median": 0.6940467184196771,
+          "n": 152,
+          "percentile_against_common_null": 69.5,
+          "q1": 0.6639277806904469,
+          "q3": 0.725723994461933,
+          "rule": "R4_lowest_integer_position",
+          "sd": 0.04052296568522637
+        },
+        "R5_any_variant_passes": {
+          "holm_p_vs_common_null": 3.459900835768851e-05,
+          "mean": 0.6873809717458604,
+          "median": 0.6922835646124663,
+          "n": 152,
+          "percentile_against_common_null": 64.0,
+          "q1": 0.6658618964260812,
+          "q3": 0.7120681585892528,
+          "rule": "R5_any_variant_passes",
+          "sd": 0.035984369964742136
+        },
+        "R6_all_variants_pass": {
+          "holm_p_vs_common_null": 5.619470824585675e-23,
+          "mean": 0.7017730947912252,
+          "median": 0.7017730947912253,
+          "n": 152,
+          "percentile_against_common_null": 77.5,
+          "q1": 0.7017730947912253,
+          "q3": 0.7017730947912253,
+          "rule": "R6_all_variants_pass",
+          "sd": 1.1130090340862554e-16
+        },
+        "common_null": {
+          "mean": 0.6682680470596847,
+          "median": 0.6686865613566753,
+          "n": 152,
+          "q1": 0.6418421482074677,
+          "q3": 0.6990674017814318,
+          "rule": "common_null",
+          "sd": 0.04328133001647538
+        }
+      },
+      "kruskal_wallis": {
+        "p_value": 2.9126298071948166e-09,
+        "statistic": 48.42206314664081
+      },
+      "rule_effect_survives": true
+    },
+    "status": "COMPUTED",
+    "source": "reports/cpu-run/audit/size_controlled_classification.json",
+    "key": "common_n/pool_size/summary/kruskal_wallis/rule_effect_survives"
+  },
+  "backbone": {
+    "value": [
+      {
+        "backbone": "scGPT",
+        "ci_2_5": 0.41221174782062203,
+        "ci_97_5": 0.5318794716639833,
+        "macro_f1": 0.4764344514270859,
+        "per_state_f1": {
+          "AC": 0.72,
+          "MES": 0.5714285714285714,
+          "NPC": 0.5244215938303342,
+          "OPC": 0.0898876404494382
+        },
+        "top10_overlap_with_scgpt": 1.0
+      },
+      {
+        "backbone": "Geneformer-V1-10M",
+        "ci_2_5": 0.36549018264840116,
+        "ci_97_5": 0.5292562716288574,
+        "macro_f1": 0.4651856616003271,
+        "per_state_f1": {
+          "AC": 0.4504854368932039,
+          "MES": 0.43100189035916825,
+          "NPC": 0.5292553191489361,
+          "OPC": 0.45
+        },
+        "top10_overlap_with_scgpt": 0.375
+      },
+      {
+        "backbone": "CellFM-80M",
+        "ci_2_5": null,
+        "ci_97_5": null,
+        "macro_f1": null,
+        "per_state_f1": null,
+        "status": "not_attempted_environment",
+        "top10_overlap_with_scgpt": null
+      }
+    ],
+    "status": "COMPUTED",
+    "source": "reports/cpu-run/audit/backbone_comparison.json",
+    "key": "tab_backbone"
+  },
+  "cellfm": {
+    "value": null,
+    "status": "PENDING",
+    "reason": "The official MindSpore 2.2.10 pin is unavailable for Python 3.11/macOS arm64. In an isolated venv, MindSpore 2.10.0 imported, the authors' 85,081,140-parameter CellFM-80M model instantiated, and the official checkpoint loaded; however the first real CPU encoder forward failed inside MindSpore with `bad err=11 in Xbyak::Error` / `RuntimeError: internal error` at the ValueEncoder MatMul. NumPy was pinned from 2.4.6 to 1.26.4 and the failure repeated, so the environment is not inference-capable within the setup timebox.",
+    "source": "reports/cpu-run/audit/backbone_comparison.json"
+  },
+  "superseded_previous_saturation_analysis": {
+    "value": "SUPERSEDED",
+    "status": "SUPERSEDED",
+    "replacement": "reports/cpu-run/audit/size_controlled_classification.json",
+    "reason": "Panel size is constant by construction across the six rules and common null."
+  },
+  "withdrawn_synthetic_external_validation": {
+    "value": null,
+    "status": "PENDING",
+    "reason": "Prior external cohort failed integrity and remains withdrawn.",
+    "source": "reports/cpu-run/audit/cross_disease_integrity.json"
+  }
+}

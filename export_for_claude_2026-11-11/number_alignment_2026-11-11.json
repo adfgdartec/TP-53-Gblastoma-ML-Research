@@ -1,0 +1,1085 @@
+{
+  "A10_OPC_share": {
+    "OPC_cells": {
+      "key_path": "E2/OPC_ranking_cells",
+      "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+      "value": 555
+    },
+    "expression_file": {
+      "key_path": "E2/expression_file",
+      "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+      "value": "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad"
+    },
+    "paper_values": {
+      "current": "14.6%",
+      "earlier_draft": "555 of 3,791"
+    },
+    "percent_1dp": 14.6,
+    "ranking_split": {
+      "key_path": "E2/ranking_split",
+      "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+      "value": "train"
+    },
+    "share": 0.14639936692165656,
+    "split_file": {
+      "key_path": "E2/split_file",
+      "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+      "value": "splits/combined_full_cohort_neftel_patient_splits.json"
+    },
+    "total_cells": {
+      "key_path": "E2/total_ranking_cells",
+      "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+      "value": 3791
+    }
+  },
+  "A11_nonfm_nominators": {
+    "all_inside_random_95_fold": true,
+    "all_inside_random_95_share": true,
+    "fold_range": [
+      1.7692307692307692,
+      2.577639751552795
+    ],
+    "lists": {
+      "PCA_logistic_100": {
+        "fold_inside_random_95": true,
+        "fold_spread": {
+          "key_path": "C3/PCA_logistic/results/100/fold_spread",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 1.7692307692307692
+        },
+        "random_band_key_path": "C3/random_lists/results_by_scored_size/49/summary",
+        "random_fold_p2_5_p97_5": [
+          1.6363636363636365,
+          5.341666666666659
+        ],
+        "random_share_p2_5_p97_5": [
+          0.125,
+          0.6666666666666666
+        ],
+        "rule_dependent_fraction_R1": {
+          "key_path": "C3/PCA_logistic/results/100/rule_dependent_fraction_R1",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 0.23529411764705882
+        },
+        "scored_genes": 49,
+        "share_inside_random_95": true
+      },
+      "PCA_logistic_250": {
+        "fold_inside_random_95": true,
+        "fold_spread": {
+          "key_path": "C3/PCA_logistic/results/250/fold_spread",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 2.3846153846153846
+        },
+        "random_band_key_path": "C3/random_lists/results_by_scored_size/126/summary",
+        "random_fold_p2_5_p97_5": [
+          1.930972906403941,
+          3.8
+        ],
+        "random_share_p2_5_p97_5": [
+          0.23333333333333334,
+          0.5625
+        ],
+        "rule_dependent_fraction_R1": {
+          "key_path": "C3/PCA_logistic/results/250/rule_dependent_fraction_R1",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 0.36585365853658536
+        },
+        "scored_genes": 126,
+        "share_inside_random_95": true
+      },
+      "PCA_logistic_500": {
+        "fold_inside_random_95": true,
+        "fold_spread": {
+          "key_path": "C3/PCA_logistic/results/500/fold_spread",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 2.509433962264151
+        },
+        "random_band_key_path": "C3/random_lists/results_by_scored_size/273/summary",
+        "random_fold_p2_5_p97_5": [
+          2.1,
+          3.2285714285714286
+        ],
+        "random_share_p2_5_p97_5": [
+          0.3,
+          0.4939814814814813
+        ],
+        "rule_dependent_fraction_R1": {
+          "key_path": "C3/PCA_logistic/results/500/rule_dependent_fraction_R1",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 0.36904761904761907
+        },
+        "scored_genes": 273,
+        "share_inside_random_95": true
+      },
+      "PCA_logistic_full": {
+        "fold_inside_random_95": true,
+        "fold_spread": {
+          "key_path": "C3/PCA_logistic/results/full/fold_spread",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 2.577639751552795
+        },
+        "random_band_key_path": "C3/random_lists/results_by_scored_size/965/summary",
+        "random_fold_p2_5_p97_5": [
+          2.467938311688312,
+          2.690195016251354
+        ],
+        "random_share_p2_5_p97_5": [
+          0.3775912779749704,
+          0.4190907277369933
+        ],
+        "rule_dependent_fraction_R1": {
+          "key_path": "C3/PCA_logistic/results/full/rule_dependent_fraction_R1",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 0.39245283018867927
+        },
+        "scored_genes": 965,
+        "share_inside_random_95": true
+      },
+      "Wilcoxon_100": {
+        "fold_inside_random_95": true,
+        "fold_spread": {
+          "key_path": "C3/Wilcoxon/results/100/fold_spread",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 2.0
+        },
+        "random_band_key_path": "C3/random_lists/results_by_scored_size/57/summary",
+        "random_fold_p2_5_p97_5": [
+          1.75,
+          5.0049999999999955
+        ],
+        "random_share_p2_5_p97_5": [
+          0.16666666666666666,
+          0.6475490196078427
+        ],
+        "rule_dependent_fraction_R1": {
+          "key_path": "C3/Wilcoxon/results/100/rule_dependent_fraction_R1",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 0.3181818181818182
+        },
+        "scored_genes": 57,
+        "share_inside_random_95": true
+      },
+      "Wilcoxon_250": {
+        "fold_inside_random_95": true,
+        "fold_spread": {
+          "key_path": "C3/Wilcoxon/results/250/fold_spread",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 2.44
+        },
+        "random_band_key_path": "C3/random_lists/results_by_scored_size/143/summary",
+        "random_fold_p2_5_p97_5": [
+          1.9713852813852815,
+          3.7238095238095226
+        ],
+        "random_share_p2_5_p97_5": [
+          0.26306042884990255,
+          0.5609756097560976
+        ],
+        "rule_dependent_fraction_R1": {
+          "key_path": "C3/Wilcoxon/results/250/rule_dependent_fraction_R1",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 0.375
+        },
+        "scored_genes": 143,
+        "share_inside_random_95": true
+      },
+      "Wilcoxon_500": {
+        "fold_inside_random_95": true,
+        "fold_spread": {
+          "key_path": "C3/Wilcoxon/results/500/fold_spread",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 2.4313725490196076
+        },
+        "random_band_key_path": "C3/random_lists/results_by_scored_size/269/summary",
+        "random_fold_p2_5_p97_5": [
+          2.14561887254902,
+          3.2762235817575083
+        ],
+        "random_share_p2_5_p97_5": [
+          0.2984391423165861,
+          0.5
+        ],
+        "rule_dependent_fraction_R1": {
+          "key_path": "C3/Wilcoxon/results/500/rule_dependent_fraction_R1",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 0.3780487804878049
+        },
+        "scored_genes": 269,
+        "share_inside_random_95": true
+      },
+      "Wilcoxon_full": {
+        "fold_inside_random_95": true,
+        "fold_spread": {
+          "key_path": "C3/Wilcoxon/results/full/fold_spread",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 2.577639751552795
+        },
+        "random_band_key_path": "C3/random_lists/results_by_scored_size/965/summary",
+        "random_fold_p2_5_p97_5": [
+          2.467938311688312,
+          2.690195016251354
+        ],
+        "random_share_p2_5_p97_5": [
+          0.3775912779749704,
+          0.4190907277369933
+        ],
+        "rule_dependent_fraction_R1": {
+          "key_path": "C3/Wilcoxon/results/full/rule_dependent_fraction_R1",
+          "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+          "value": 0.39245283018867927
+        },
+        "scored_genes": 965,
+        "share_inside_random_95": true
+      }
+    },
+    "paper_values": {
+      "fold": "1.77 to 2.58",
+      "inside_band": "yes",
+      "share": "24% to 39%"
+    },
+    "random_settings": {
+      "draws_per_size": {
+        "key_path": "C3/random_lists/draws_per_size",
+        "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+        "value": 1000
+      },
+      "seed": {
+        "key_path": "C3/random_lists/seed",
+        "source_file": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+        "value": 1729
+      }
+    },
+    "rule_dependent_share_range": [
+      0.23529411764705882,
+      0.39245283018867927
+    ]
+  },
+  "A1_SKCM_fold_961": {
+    "R2": 787,
+    "R3": 24,
+    "fold_2dp": 32.79,
+    "fold_4dp": 32.7917,
+    "fold_exact": 32.791666666666664,
+    "key_path": "results/0.564/SKCM_common/fold_spread_R2_over_R3",
+    "paper_values": [
+      32.72,
+      32.79
+    ],
+    "search_for_32.72": {
+      "hits": [],
+      "range_searched": "[32.715, 32.725) over every numeric value in reports/**/*.json and export_for_claude_*/*.json (excluding this task's folder)",
+      "result": "NOT_FOUND_IN_ANY_JSON_ARTIFACT"
+    },
+    "second_source": {
+      "key_path": "common_scored_candidate_intersection/cohorts/SKCM/fold_spread",
+      "source_file": "reports/mentor_revision_2026-11-11/reviewer_revision_2026-09-30_2026-11-11.json",
+      "value": 32.791666666666664
+    },
+    "source_file": "reports/mentor_revision_2026-11-11/reproduction_gate_2026-11-11.json"
+  },
+  "A2_folds": {
+    "GBM_1082_list": {
+      "R2": 437,
+      "R3": 169,
+      "fold_2dp": 2.59,
+      "fold_4dp": 2.5858,
+      "fold_exact": 2.5857988165680474,
+      "key_path": "candidate_restricted_cohorts/GBM/fold_spread",
+      "scored_genes": 1082,
+      "source_file": "reports/mentor_revision_2026-11-11/reviewer_revision_2026-09-30_2026-11-11.json"
+    },
+    "GBM_961": {
+      "R2": 394,
+      "R3": 141,
+      "fold_2dp": 2.79,
+      "fold_4dp": 2.7943,
+      "fold_exact": 2.7943262411347516,
+      "key_path": "results/0.564/GBM_common/fold_spread_R2_over_R3",
+      "second_source": {
+        "key_path": "common_scored_candidate_intersection/cohorts/GBM/fold_spread",
+        "source_file": "reports/mentor_revision_2026-11-11/reviewer_revision_2026-09-30_2026-11-11.json",
+        "value": 2.7943262411347516
+      },
+      "source_file": "reports/mentor_revision_2026-11-11/reproduction_gate_2026-11-11.json"
+    },
+    "LUAD_1082_list": {
+      "R2": 680,
+      "R3": 78,
+      "fold_2dp": 8.72,
+      "fold_4dp": 8.7179,
+      "fold_exact": 8.717948717948717,
+      "key_path": "candidate_restricted_cohorts/LUAD/fold_spread",
+      "scored_genes": 982,
+      "source_file": "reports/mentor_revision_2026-11-11/reviewer_revision_2026-09-30_2026-11-11.json"
+    },
+    "LUAD_961": {
+      "R2": 671,
+      "R3": 73,
+      "fold_2dp": 9.19,
+      "fold_4dp": 9.1918,
+      "fold_exact": 9.191780821917808,
+      "key_path": "results/0.564/LUAD_common/fold_spread_R2_over_R3",
+      "second_source": {
+        "key_path": "common_scored_candidate_intersection/cohorts/LUAD/fold_spread",
+        "source_file": "reports/mentor_revision_2026-11-11/reviewer_revision_2026-09-30_2026-11-11.json",
+        "value": 9.191780821917808
+      },
+      "source_file": "reports/mentor_revision_2026-11-11/reproduction_gate_2026-11-11.json"
+    },
+    "SKCM_1082_list": {
+      "R2": 840,
+      "R3": 30,
+      "fold_2dp": 28.0,
+      "fold_4dp": 28.0,
+      "fold_exact": 28.0,
+      "key_path": "candidate_restricted_cohorts/SKCM/fold_spread",
+      "scored_genes": 1049,
+      "source_file": "reports/mentor_revision_2026-11-11/reviewer_revision_2026-09-30_2026-11-11.json"
+    }
+  },
+  "A3_rule_dependent_share_961": {
+    "GBM": {
+      "definition": "R1 genes not in R3 (equals R1 \u2229 (R2 \u2212 R3) because R3 \u2286 R1 \u2286 R2 with zero envelope violations)",
+      "denominator_R1": 248,
+      "key_path": "results/0.564/GBM_common/rule_dependent_R1",
+      "numerator_rule_dependent_R1": 107,
+      "percent_1dp": 43.1,
+      "second_source_block_keys": [
+        "of_R1",
+        "of_R2",
+        "of_model_eligible_R1",
+        "of_model_eligible_multi_variant",
+        "of_multi_variant"
+      ],
+      "share": 0.4314516129032258,
+      "source_file": "reports/mentor_revision_2026-11-11/reproduction_gate_2026-11-11.json"
+    },
+    "LUAD": {
+      "definition": "R1 genes not in R3 (equals R1 \u2229 (R2 \u2212 R3) because R3 \u2286 R1 \u2286 R2 with zero envelope violations)",
+      "denominator_R1": 260,
+      "key_path": "results/0.564/LUAD_common/rule_dependent_R1",
+      "numerator_rule_dependent_R1": 187,
+      "percent_1dp": 71.9,
+      "second_source_block_keys": [
+        "of_R1",
+        "of_R2",
+        "of_model_eligible_R1",
+        "of_model_eligible_multi_variant",
+        "of_multi_variant"
+      ],
+      "share": 0.7192307692307692,
+      "source_file": "reports/mentor_revision_2026-11-11/reproduction_gate_2026-11-11.json"
+    },
+    "SKCM": {
+      "definition": "R1 genes not in R3 (equals R1 \u2229 (R2 \u2212 R3) because R3 \u2286 R1 \u2286 R2 with zero envelope violations)",
+      "denominator_R1": 249,
+      "key_path": "results/0.564/SKCM_common/rule_dependent_R1",
+      "numerator_rule_dependent_R1": 225,
+      "percent_1dp": 90.4,
+      "second_source_block_keys": [
+        "of_R1",
+        "of_R2",
+        "of_model_eligible_R1",
+        "of_model_eligible_multi_variant",
+        "of_multi_variant"
+      ],
+      "share": 0.9036144578313253,
+      "source_file": "reports/mentor_revision_2026-11-11/reproduction_gate_2026-11-11.json"
+    },
+    "paper_values_percent": [
+      43.1,
+      71.9,
+      90.4
+    ],
+    "rule_dependent_fractions_2026-10-16_cohorts": [
+      "GBM_common_961",
+      "GBM_frozen_1082",
+      "LUAD_common_961",
+      "SKCM_common_961"
+    ]
+  },
+  "A4_base_rates": {
+    "also_on_disk_loader_selected_pool": {
+      "denominator": {
+        "key_path": "E1_primary_selected_distinct_proteins/rate/denominator",
+        "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_verified_2026-10-16.json",
+        "value": 11263447
+      },
+      "fraction": {
+        "key_path": "E1_primary_selected_distinct_proteins/rate/fraction",
+        "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_verified_2026-10-16.json",
+        "value": 0.43781757041161556
+      },
+      "numerator": {
+        "key_path": "E1_primary_selected_distinct_proteins/rate/numerator",
+        "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_verified_2026-10-16.json",
+        "value": 4931335
+      },
+      "percent": {
+        "key_path": "E1_primary_selected_distinct_proteins/rate/percent",
+        "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_verified_2026-10-16.json",
+        "value": 43.781757041161555
+      }
+    },
+    "also_on_disk_loader_selected_pool_accessions": {
+      "key_path": "E1_primary_selected_distinct_proteins/protein_accessions",
+      "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_verified_2026-10-16.json",
+      "value": 1714
+    },
+    "note": "The task names provenance_followups_distinct_proteins_2026-10-16.json; START_HERE/READ_FIRST of 16 October name provenance_followups_verified_2026-10-16.json (loader-selected accessions, 1,714 proteins) as final. Both are reported.",
+    "observed_variants": {
+      "denominator": {
+        "key_path": "E1_observed_distinct_gene_variant_pairs/denominator",
+        "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+        "value": 2519
+      },
+      "fraction": {
+        "key_path": "E1_observed_distinct_gene_variant_pairs/fraction",
+        "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+        "value": 0.2846367606192934
+      },
+      "numerator": {
+        "key_path": "E1_observed_distinct_gene_variant_pairs/numerator",
+        "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+        "value": 717
+      },
+      "percent": {
+        "key_path": "E1_observed_distinct_gene_variant_pairs/percent",
+        "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+        "value": 28.463676061929338
+      }
+    },
+    "paper_values": {
+      "observed": "28.6%",
+      "random_substitutions": "about 43%"
+    },
+    "quoted_older_percentages": {
+      "key_path": "quoted_older_percentages",
+      "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+      "value": {
+        "all_substitutions": 43.3,
+        "observed": 28.6
+      }
+    },
+    "random_substitutions_distinct_accessions_count": {
+      "key_path": "distinct_protein_accessions",
+      "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+      "value": 1722
+    },
+    "random_substitutions_distinct_proteins": {
+      "denominator": {
+        "key_path": "E1_all_substitutions_distinct_proteins/denominator",
+        "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+        "value": 11334450
+      },
+      "fraction": {
+        "key_path": "E1_all_substitutions_distinct_proteins/fraction",
+        "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+        "value": 0.4377407814230069
+      },
+      "numerator": {
+        "key_path": "E1_all_substitutions_distinct_proteins/numerator",
+        "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+        "value": 4961551
+      },
+      "percent": {
+        "key_path": "E1_all_substitutions_distinct_proteins/percent",
+        "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+        "value": 43.77407814230069
+      }
+    },
+    "superseded_prior_sum": {
+      "key_path": "prior_gene_labeled_table_sum",
+      "source_file": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+      "value": {
+        "denominator": 11269698,
+        "fraction": 0.4378587607227807,
+        "numerator": 4934536,
+        "percent": 43.78587607227807
+      }
+    }
+  },
+  "A5_threshold_sweep": {
+    "cells_key_path": "cells[threshold, rule].confirmed_gene_count",
+    "paper_values": {
+      "R2": "226 of 740",
+      "R3": "75 of 392",
+      "fold_0.20": 1.89,
+      "fold_0.90": 3.01
+    },
+    "reproduced_copy": "reports/mentor_revision_2026-10-16/reproduced_threshold_rule_sweep_2026-10-16.json",
+    "reproduced_copy_tab_equal": true,
+    "retained_R2_0.90_of_0.20": {
+      "denominator": 740,
+      "fraction": 0.3054054054054054,
+      "numerator": 226
+    },
+    "retained_R3_0.90_of_0.20": {
+      "denominator": 392,
+      "fraction": 0.1913265306122449,
+      "numerator": 75
+    },
+    "source_file": "reports/cpu-run/audit/threshold_rule_sweep.json",
+    "t_0.2": {
+      "R2_count": 740,
+      "R3_count": 392,
+      "fold_definition": "max/min over the six rules (stored); equals R2/R3 at this threshold: True",
+      "fold_spread": {
+        "key_path": "tab_sweep_summary/0/fold_spread",
+        "source_file": "reports/cpu-run/audit/threshold_rule_sweep.json",
+        "value": 1.887755
+      },
+      "max_confirmed_count": {
+        "key_path": "tab_sweep_summary/0/max_confirmed_count",
+        "source_file": "reports/cpu-run/audit/threshold_rule_sweep.json",
+        "value": 740
+      },
+      "min_confirmed_count": {
+        "key_path": "tab_sweep_summary/0/min_confirmed_count",
+        "source_file": "reports/cpu-run/audit/threshold_rule_sweep.json",
+        "value": 392
+      }
+    },
+    "t_0.9": {
+      "R2_count": 226,
+      "R3_count": 75,
+      "fold_definition": "max/min over the six rules (stored); equals R2/R3 at this threshold: True",
+      "fold_spread": {
+        "key_path": "tab_sweep_summary/14/fold_spread",
+        "source_file": "reports/cpu-run/audit/threshold_rule_sweep.json",
+        "value": 3.013333
+      },
+      "max_confirmed_count": {
+        "key_path": "tab_sweep_summary/14/max_confirmed_count",
+        "source_file": "reports/cpu-run/audit/threshold_rule_sweep.json",
+        "value": 226
+      },
+      "min_confirmed_count": {
+        "key_path": "tab_sweep_summary/14/min_confirmed_count",
+        "source_file": "reports/cpu-run/audit/threshold_rule_sweep.json",
+        "value": 75
+      }
+    }
+  },
+  "A6_random_single_variant_rule": {
+    "GBM_common_961": {
+      "R1_count": {
+        "key_path": "cohorts/GBM_common_961/random_single_variant/R1_count",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 248
+      },
+      "R1_empirical_percentile": {
+        "key_path": "cohorts/GBM_common_961/random_single_variant/R1_empirical_percentile",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 35.9
+      },
+      "R1_inside_95_range": true,
+      "R4_count": {
+        "key_path": "cohorts/GBM_common_961/random_single_variant/R4_count",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 244
+      },
+      "R4_empirical_percentile": {
+        "key_path": "cohorts/GBM_common_961/random_single_variant/R4_empirical_percentile",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 19.400000000000002
+      },
+      "mean": {
+        "key_path": "cohorts/GBM_common_961/random_single_variant/mean",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 251.24
+      },
+      "p2_5": {
+        "key_path": "cohorts/GBM_common_961/random_single_variant/p2_5",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 237.0
+      },
+      "p50": {
+        "key_path": "cohorts/GBM_common_961/random_single_variant/p50",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 251.0
+      },
+      "p97_5": {
+        "key_path": "cohorts/GBM_common_961/random_single_variant/p97_5",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 265.025
+      }
+    },
+    "GBM_frozen_1082": {
+      "R1_count": {
+        "key_path": "cohorts/GBM_frozen_1082/random_single_variant/R1_count",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 282
+      },
+      "R1_empirical_percentile": {
+        "key_path": "cohorts/GBM_frozen_1082/random_single_variant/R1_empirical_percentile",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 28.499999999999996
+      },
+      "R1_inside_95_range": true,
+      "R4_count": {
+        "key_path": "cohorts/GBM_frozen_1082/random_single_variant/R4_count",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 278
+      },
+      "R4_empirical_percentile": {
+        "key_path": "cohorts/GBM_frozen_1082/random_single_variant/R4_empirical_percentile",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 15.6
+      },
+      "mean": {
+        "key_path": "cohorts/GBM_frozen_1082/random_single_variant/mean",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 286.847
+      },
+      "p2_5": {
+        "key_path": "cohorts/GBM_frozen_1082/random_single_variant/p2_5",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 272.0
+      },
+      "p50": {
+        "key_path": "cohorts/GBM_frozen_1082/random_single_variant/p50",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 287.0
+      },
+      "p97_5": {
+        "key_path": "cohorts/GBM_frozen_1082/random_single_variant/p97_5",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 301.025
+      }
+    },
+    "LUAD_common_961": {
+      "R1_count": {
+        "key_path": "cohorts/LUAD_common_961/random_single_variant/R1_count",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 260
+      },
+      "R1_empirical_percentile": {
+        "key_path": "cohorts/LUAD_common_961/random_single_variant/R1_empirical_percentile",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 0.1
+      },
+      "R1_inside_95_range": false,
+      "R4_count": {
+        "key_path": "cohorts/LUAD_common_961/random_single_variant/R4_count",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 259
+      },
+      "R4_empirical_percentile": {
+        "key_path": "cohorts/LUAD_common_961/random_single_variant/R4_empirical_percentile",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 0.1
+      },
+      "mean": {
+        "key_path": "cohorts/LUAD_common_961/random_single_variant/mean",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 292.452
+      },
+      "p2_5": {
+        "key_path": "cohorts/LUAD_common_961/random_single_variant/p2_5",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 270.0
+      },
+      "p50": {
+        "key_path": "cohorts/LUAD_common_961/random_single_variant/p50",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 293.0
+      },
+      "p97_5": {
+        "key_path": "cohorts/LUAD_common_961/random_single_variant/p97_5",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 313.0
+      }
+    },
+    "SKCM_common_961": {
+      "R1_count": {
+        "key_path": "cohorts/SKCM_common_961/random_single_variant/R1_count",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 249
+      },
+      "R1_empirical_percentile": {
+        "key_path": "cohorts/SKCM_common_961/random_single_variant/R1_empirical_percentile",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 0.0
+      },
+      "R1_inside_95_range": false,
+      "R4_count": {
+        "key_path": "cohorts/SKCM_common_961/random_single_variant/R4_count",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 209
+      },
+      "R4_empirical_percentile": {
+        "key_path": "cohorts/SKCM_common_961/random_single_variant/R4_empirical_percentile",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 0.0
+      },
+      "mean": {
+        "key_path": "cohorts/SKCM_common_961/random_single_variant/mean",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 288.847
+      },
+      "p2_5": {
+        "key_path": "cohorts/SKCM_common_961/random_single_variant/p2_5",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 266.0
+      },
+      "p50": {
+        "key_path": "cohorts/SKCM_common_961/random_single_variant/p50",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 289.0
+      },
+      "p97_5": {
+        "key_path": "cohorts/SKCM_common_961/random_single_variant/p97_5",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 311.025
+      }
+    },
+    "paper_values": {
+      "GBM": "mean 287, 95% range 272 to 301",
+      "LUAD": "270 to 313",
+      "SKCM": "266 to 311"
+    },
+    "settings": {
+      "draws": {
+        "key_path": "draws",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 1000
+      },
+      "empirical_percentile_definition": {
+        "key_path": "empirical_percentile_definition",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": "100 * mean(random_count <= observed_count); upper empirical CDF, including ties"
+      },
+      "seed": {
+        "key_path": "seed",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 1729
+      },
+      "threshold": {
+        "key_path": "threshold",
+        "source_file": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json",
+        "value": 0.564
+      }
+    }
+  },
+  "A7_32_gene_check": {
+    "expression_statistics_split": {
+      "key_path": "provenance/expression_statistics_split",
+      "source_file": "reports/cpu-run/audit/validator_on_32_expression_variance_null.json",
+      "value": "TRAINING cells only - test cells never touch panel construction"
+    },
+    "matched_null_mean_macro_f1": {
+      "key_path": "null_distribution/mean",
+      "source_file": "reports/cpu-run/audit/validator_on_32_expression_variance_null.json",
+      "value": 0.480768854687338
+    },
+    "matching_method": {
+      "key_path": "provenance/matching_method",
+      "source_file": "reports/cpu-run/audit/validator_on_32_expression_variance_null.json",
+      "value": "nearest neighbour in standardised (mean, variance) space, without replacement, targets visited in random order"
+    },
+    "n_matched_panels": {
+      "key_path": "null_distribution/n_draws",
+      "source_file": "reports/cpu-run/audit/validator_on_32_expression_variance_null.json",
+      "value": 20
+    },
+    "panel_macro_f1": {
+      "key_path": "panel/macro_f1_mean",
+      "source_file": "reports/cpu-run/audit/validator_on_32_expression_variance_null.json",
+      "value": 0.46137915494697074
+    },
+    "panel_mean_expression": {
+      "key_path": "balance/panel_mean_expression",
+      "source_file": "reports/cpu-run/audit/validator_on_32_expression_variance_null.json",
+      "value": 0.5600229821437599
+    },
+    "panel_percentile": {
+      "key_path": "verdict/panel_percentile",
+      "source_file": "reports/cpu-run/audit/validator_on_32_expression_variance_null.json",
+      "value": 0.0
+    },
+    "paper_values": {
+      "n_panels": 20,
+      "null_mean": 0.481,
+      "panel_expression": 0.56,
+      "panel_f1": "about 0.461",
+      "pool_expression": 0.267
+    },
+    "pool_mean_expression": {
+      "key_path": "balance/pool_mean_expression",
+      "source_file": "reports/cpu-run/audit/validator_on_32_expression_variance_null.json",
+      "value": 0.26692958669790445
+    },
+    "pool_size": {
+      "key_path": "pool_size",
+      "source_file": "reports/cpu-run/audit/validator_on_32_expression_variance_null.json",
+      "value": 1534
+    },
+    "producer_script": "scripts/run_matched_null.py (named in CLAUDE_RESEARCH_HANDOFF_2026-09-20.txt lines 138-143; working-tree copy has uncommitted edits)",
+    "producer_script_git_status": "M scripts/run_matched_null.py",
+    "recomputed_in_part_B": "reports/mentor_revision_2026-11-11/gene_expression_covariates_2026-11-11.json:definition_check_against_32_gene_artifact",
+    "split_file": {
+      "key_path": "provenance/sources/4",
+      "source_file": "reports/cpu-run/audit/validator_on_32_expression_variance_null.json",
+      "value": "splits/combined_full_cohort_neftel_patient_splits.json"
+    }
+  },
+  "A8_prespecification": {
+    "a_gate_genes_and_expected_outcomes": {
+      "author_date": "2026-08-10T16:20:04-05:00",
+      "author_date_utc": "2026-08-10T21:20:04Z",
+      "command": "git log --reverse -S RPRM -- gate.py",
+      "commit": "ae1fd3a5fdf4752c8748133f1ff912908e89ee14",
+      "committer_date": "2026-08-10T16:20:04-05:00",
+      "file_added_commit": "ae1fd3a5fdf4752c8748133f1ff912908e89ee14",
+      "path": "gate.py",
+      "subject": "Added code changes for my tasks: needs team review for week 2",
+      "timeline_row": {
+        "key_path": "rows/2/definition/commit",
+        "source_file": "reports/mentor_revision_2026-10-16/prespecification_timeline_2026-10-16.json",
+        "value": "ae1fd3a5fdf4752c8748133f1ff912908e89ee14"
+      }
+    },
+    "b_threshold_0.564": {
+      "author_date": "2026-09-10T15:42:52-05:00",
+      "author_date_utc": "2026-09-10T20:42:52Z",
+      "command": "git log --reverse -S 0.564 -- config/validator_alphamissense.yaml",
+      "commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+      "committer_date": "2026-09-10T15:42:52-05:00",
+      "path": "config/validator_alphamissense.yaml",
+      "subject": "Audit and correction of the Week 3/4 analysis; restore transfer on real data",
+      "timeline_row": {
+        "key_path": "rows/1/definition/commit",
+        "source_file": "reports/mentor_revision_2026-10-16/prespecification_timeline_2026-10-16.json",
+        "value": "0d58326e1c036f0a39732369fc6885cf3d29210f"
+      }
+    },
+    "c_R1_validator_default": {
+      "author_date": "2026-09-10T15:42:52-05:00",
+      "author_date_utc": "2026-09-10T20:42:52Z",
+      "command": "git log --reverse -S 'most recurrent' -- scripts/build_protein_evidence.py",
+      "commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+      "committer_date": "2026-09-10T15:42:52-05:00",
+      "path": "scripts/build_protein_evidence.py",
+      "subject": "Audit and correction of the Week 3/4 analysis; restore transfer on real data",
+      "timeline_row": {
+        "key_path": "rows/0/definition/commit",
+        "source_file": "reports/mentor_revision_2026-10-16/prespecification_timeline_2026-10-16.json",
+        "value": "0d58326e1c036f0a39732369fc6885cf3d29210f"
+      }
+    },
+    "c_and_d_same_commit": true,
+    "d_first_all_rule_comparison": {
+      "author_date": "2026-09-10T15:42:52-05:00",
+      "author_date_utc": "2026-09-10T20:42:52Z",
+      "command": "git log --diff-filter=A -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+      "commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+      "committer_date": "2026-09-10T15:42:52-05:00",
+      "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+      "subject": "Audit and correction of the Week 3/4 analysis; restore transfer on real data",
+      "timeline_first_result": {
+        "key_path": "rows/0/first_result/path",
+        "source_file": "reports/mentor_revision_2026-10-16/prespecification_timeline_2026-10-16.json",
+        "value": "reports/cpu-run/audit/variant_selection_sensitivity.json"
+      }
+    },
+    "external_registration": {
+      "key_path": "external_registration",
+      "source_file": "reports/mentor_revision_2026-10-16/prespecification_timeline_2026-10-16.json",
+      "value": "NONE_FOUND"
+    },
+    "paper_values": {
+      "R1_default": "9/10/2026, same commit",
+      "gate_genes": "8/10/2026"
+    },
+    "registration_recheck_2026_11_11": {
+      "commands": [
+        "git log --all -i --grep='prereg\\|osf\\|registration'",
+        "grep -rli 'osf.io|aspredicted|clinicaltrials.gov|preregist' (md/txt/yaml, excluding venvs, data, checkpoint_backups)"
+      ],
+      "file_matches": [
+        "CLAUDE_PAPER_REWRITE_BRIEF_2026-09-22.txt:164 (wording instruction)",
+        "reports/poster/poster_text.md:16 (poster wording)",
+        "export_for_claude_2026-10-16/task_specification_2026-10-16.txt:10,50 (task wording)",
+        "reports/mentor_revision_2026-10-16/task_specification_2026-10-16.txt (same file)"
+      ],
+      "git_log_matches": [],
+      "result": "EXTERNAL_REGISTRATION: NONE_FOUND (matches are wording in briefs, poster text and task specifications, not registration records)"
+    },
+    "registration_search_matches_16_october": {
+      "key_path": "registration_search_matches",
+      "source_file": "reports/mentor_revision_2026-10-16/prespecification_timeline_2026-10-16.json",
+      "value": [
+        {
+          "line": 137,
+          "path": "docs/PAPER_TEMPLATE_UNFINISHED_SECTIONS.md",
+          "text": "> **[EDIT]** State explicitly that R1 was the pre-registered default and that R2\u2013R6 were"
+        }
+      ]
+    }
+  },
+  "A9_instability_model": {
+    "full_model_score_range_coefficient": {
+      "key_path": "models/full/coefficients/2/coefficient",
+      "source_file": "reports/cpu-run/audit/vrs_metric.json",
+      "value": 0.8803288221489994
+    },
+    "full_model_score_range_p": {
+      "key_path": "models/full/coefficients/2/p_value",
+      "source_file": "reports/cpu-run/audit/vrs_metric.json",
+      "value": 0.9758140906604859
+    },
+    "full_status": {
+      "key_path": "models/full/status",
+      "source_file": "reports/cpu-run/audit/vrs_metric.json",
+      "value": "degenerate_complete_separation"
+    },
+    "no_straddle_auroc": {
+      "key_path": "models/no_straddle/auroc",
+      "source_file": "reports/cpu-run/audit/vrs_metric.json",
+      "value": 0.9980219024138524
+    },
+    "no_straddle_score_range_coefficient": {
+      "key_path": "models/no_straddle/coefficients/2/coefficient",
+      "source_file": "reports/cpu-run/audit/vrs_metric.json",
+      "value": 6.678517110260991
+    },
+    "no_straddle_score_range_p": {
+      "key_path": "models/no_straddle/coefficients/2/p_value",
+      "source_file": "reports/cpu-run/audit/vrs_metric.json",
+      "value": 0.01893386691578874
+    },
+    "no_straddle_status": {
+      "key_path": "models/no_straddle/status",
+      "source_file": "reports/cpu-run/audit/vrs_metric.json",
+      "value": "completed_primary"
+    },
+    "paper_values": {
+      "accuracy": "426 of 433",
+      "auroc": 0.998,
+      "coefficient": 7.1,
+      "p": 0.14
+    },
+    "primary_model": {
+      "key_path": "primary_model",
+      "source_file": "reports/cpu-run/audit/vrs_metric.json",
+      "value": "no_straddle"
+    },
+    "search_for_7.10": {
+      "coefficient_hits": [],
+      "non_coefficient_hit_key_paths": [
+        "C3/Wilcoxon/ranking/402/score",
+        "C3/Wilcoxon/ranking/403/score",
+        "mentor_revision_numeric_registry/6849/value",
+        "mentor_revision_numeric_registry/6850/value"
+      ],
+      "non_coefficient_numeric_hits": 20,
+      "range_searched": "[7.095, 7.105) over every numeric value in reports/**/*.json and export_for_claude_*/*.json; a hit counts only if its key path contains 'coef'",
+      "result": "NOT_FOUND_AS_A_COEFFICIENT_IN_ANY_JSON_ARTIFACT"
+    },
+    "separation_diagnosis": {
+      "key_path": "separation_diagnosis",
+      "source_file": "reports/cpu-run/audit/vrs_metric.json",
+      "value": {
+        "column_values": [
+          0,
+          1
+        ],
+        "column_variable": "verdict_unstable",
+        "complete_separation": true,
+        "counts": [
+          [
+            814,
+            0
+          ],
+          [
+            0,
+            268
+          ]
+        ],
+        "row_values": [
+          0,
+          1
+        ],
+        "row_variable": "straddles_threshold"
+      }
+    },
+    "test_accuracy": {
+      "key_path": "held_out_gbm_instability/accuracy",
+      "source_file": "reports/mentor_revision_2026-11-11/reviewer_revision_2026-09-30_2026-11-11.json",
+      "value": 0.9838337182448037
+    },
+    "test_confusion": {
+      "key_path": "held_out_gbm_instability/confusion",
+      "source_file": "reports/mentor_revision_2026-11-11/reviewer_revision_2026-09-30_2026-11-11.json",
+      "value": {
+        "FN": 2,
+        "FP": 5,
+        "TN": 321,
+        "TP": 105
+      }
+    },
+    "test_n": {
+      "key_path": "split/test_n",
+      "source_file": "reports/cpu-run/audit/vrs_metric.json",
+      "value": 433
+    }
+  },
+  "export_copy_identity": {
+    "nonfm_nomination_controls_2026-10-16.json": {
+      "export": "export_for_claude_2026-10-16/nonfm_nomination_controls_2026-10-16.json",
+      "identical_bytes": true,
+      "repo": "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json"
+    },
+    "prespecification_timeline_2026-10-16.json": {
+      "export": "export_for_claude_2026-10-16/prespecification_timeline_2026-10-16.json",
+      "identical_bytes": true,
+      "repo": "reports/mentor_revision_2026-10-16/prespecification_timeline_2026-10-16.json"
+    },
+    "provenance_followups_distinct_proteins_2026-10-16.json": {
+      "export": "export_for_claude_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json",
+      "identical_bytes": true,
+      "repo": "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json"
+    },
+    "provenance_followups_verified_2026-10-16.json": {
+      "export": "export_for_claude_2026-10-16/provenance_followups_verified_2026-10-16.json",
+      "identical_bytes": true,
+      "repo": "reports/mentor_revision_2026-10-16/provenance_followups_verified_2026-10-16.json"
+    },
+    "reproduced_threshold_rule_sweep_2026-10-16.json": {
+      "export": "export_for_claude_2026-10-16/reproduced_threshold_rule_sweep_2026-10-16.json",
+      "identical_bytes": true,
+      "repo": "reports/mentor_revision_2026-10-16/reproduced_threshold_rule_sweep_2026-10-16.json"
+    },
+    "rule_dependent_fractions_2026-10-16.json": {
+      "export": "export_for_claude_2026-10-16/rule_dependent_fractions_2026-10-16.json",
+      "identical_bytes": true,
+      "repo": "reports/mentor_revision_2026-10-16/rule_dependent_fractions_2026-10-16.json"
+    },
+    "rule_envelope_2026-10-16.json": {
+      "export": "export_for_claude_2026-10-16/rule_envelope_2026-10-16.json",
+      "identical_bytes": true,
+      "repo": "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json"
+    }
+  },
+  "provenance": {
+    "generated_utc": "2026-11-11T06:01:03Z",
+    "git_sha": "2d5ce84bc5e88f20959a7a8a96be24d13d0eca84",
+    "script": "scripts/number_alignment_2026-11-11.py",
+    "sources_sha256": {
+      "reports/cpu-run/audit/threshold_rule_sweep.json": "2dc4a45c9e897dcb14926782ac2a3e8066e6a7032927713be29d161c3c60e714",
+      "reports/cpu-run/audit/validator_on_32_expression_variance_null.json": "871b539ad7673fc09a958845c9254a48cefd1c3a7b55fa8e970fbf6f8c92ae00",
+      "reports/cpu-run/audit/vrs_metric.json": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20",
+      "reports/mentor_revision_2026-10-16/nonfm_nomination_controls_2026-10-16.json": "fc9b868d83d2ef3c665584b80d221c0ae62534deb9eaa1b3946603c0b67a822c",
+      "reports/mentor_revision_2026-10-16/prespecification_timeline_2026-10-16.json": "2bddcdbdb02f952926ac521a9fe5568d962adf8e02e909c85562fa19c4729c0a",
+      "reports/mentor_revision_2026-10-16/provenance_followups_distinct_proteins_2026-10-16.json": "c0e062310862077c47574272084325899185a79999c17a6ee42a4385a4e526a8",
+      "reports/mentor_revision_2026-10-16/provenance_followups_verified_2026-10-16.json": "02b90ea03be664b4bd3b81db66a24924ecc0e8b92085fec9dffc5a15ce7feddc",
+      "reports/mentor_revision_2026-10-16/reproduced_threshold_rule_sweep_2026-10-16.json": "507a53b7bfd8d52262c9f04cad69919bf8e37b0468e3847a04379cb9701bd680",
+      "reports/mentor_revision_2026-10-16/rule_dependent_fractions_2026-10-16.json": "3031bc88df2d06b580716d5a230a82afac49e2aa544a145db463d39beae612ef",
+      "reports/mentor_revision_2026-10-16/rule_envelope_2026-10-16.json": "c881dadbb1b7cee19b985c2a6ac4804d7e7d53d7d4a90941b10c5ec1c79eaac4",
+      "reports/mentor_revision_2026-11-11/reproduction_gate_2026-11-11.json": "caec2e69c79c34dd9785f022d60f155da53e3e3fcaa4c8fcd039d57438598658",
+      "reports/mentor_revision_2026-11-11/reviewer_revision_2026-09-30_2026-11-11.json": "03b9bbc448c8b2886f26719887ec132f27e8554df454f845ffaff21e377f32df"
+    }
+  }
+}

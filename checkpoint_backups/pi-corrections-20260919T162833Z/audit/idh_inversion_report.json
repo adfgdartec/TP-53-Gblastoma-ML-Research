@@ -1,0 +1,26 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-09T22:39:30Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "reports/cpu-run/paper-pipeline/cross_cohort/results.json",
+      "data/import_20260820/TP53 Dataset(preprocessed)/pilot/tcga_pilot_subsample.h5ad",
+      "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad",
+      "reports/cpu-run/audit/barcode_recovery.json"
+    ]
+  },
+  "status": "CLOSED - no investigation warranted",
+  "observed": {
+    "external_idh_auroc_unconfirmed": 0.2061,
+    "external_idh_auroc_all_genes": 0.2069,
+    "note": "both far below the 0.5 chance line"
+  },
+  "original_hypotheses": [
+    "IDH label encoding differs between internal and external",
+    "roc_auc_score positive-class assignment",
+    "predict_proba column order vs classes_"
+  ],
+  "resolution": "None of these can be tested, because no real internal IDH label exists anywhere in the project. Neftel IDH_status is NA for all 6,576 cells. The TCGA H5AD's IDH_status is synthetic (zero NAs where the real TCGA-06 records carry 22). The AUROC was computed against fabricated labels, so its value carries no information about encoding, orientation, or model behaviour.",
+  "verdict": "not an encoding bug and not a finding; an artifact of synthetic labels",
+  "action": "the transfer analysis is withdrawn from the paper; this item requires no fix"
+}

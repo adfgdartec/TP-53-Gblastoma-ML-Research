@@ -1,0 +1,88 @@
+cohort:
+  block_hours: 24
+  exclude_comfort_care_before_t0: true
+  exclude_dementia: true
+  first_eligible_stay_only: true
+  grace_blocks: 1
+  horizon_blocks: 5
+  min_age: 18
+  outcome_days: 30
+  primary_outcome: death_or_hospice_30d
+  t0_definition: first_cam_icu_positive
+  workup_tier: 1
+compare:
+  alpha: 0.05
+  delta: 0.05
+  n_boot: 500
+  refit_belief_in_bootstrap: true
+feasibility_gate:
+  min_early: 150
+  min_events: 200
+  min_never: 150
+partA:
+  corrected:
+    model: xgboost
+    smote: false
+    split: temporal
+  faithful_replication:
+    model: catboost
+    smote: true
+    split: random_70_30
+  model: xgboost
+partB:
+  n_folds: 5
+  ps_trim:
+  - 0.01
+  - 0.99
+  smd_threshold: 0.1
+  weight_truncation_quantile: 1.0
+partC:
+  K: 4
+  behavior_prob_floor: 0.01
+  elicited_confusion: null
+  elicited_sensitivity: 0.8
+  eps: 0.05
+  is_clip: 20
+  min_ess_fraction: 0.05
+  rssm:
+    K: 4
+    batch_size: 64
+    deter_dim: 64
+    epochs: 200
+    hidden: 128
+    imagine_samples: 256
+    kl_balance: 0.8
+    kl_free_nats: 1.0
+    latent_etiology: true
+    lr: 0.0003
+    stoch_dim: 16
+paths:
+  itemid_map: configs/itemids.yaml
+  mimic_root: /data/physionet/mimiciv/3.1
+  note_root: /data/physionet/mimic-iv-note/2.2
+  parquet_root: /data/work/parquet
+  work_dir: /data/work/mindthegap
+seed: 20260915
+sim_benchmark:
+  eps: 0.05
+  gammas:
+  - 0.0
+  - 0.5
+  - 1.0
+  - 2.0
+  include_randomized: true
+  n_truth: 200000
+  ns:
+  - 1000
+  - 1900
+  - 5000
+  seeds: 20
+split:
+  group_by: subject_id
+  test_year_groups:
+  - 2017 - 2019
+  - 2020 - 2022
+  train_year_groups:
+  - 2008 - 2010
+  - 2011 - 2013
+  - 2014 - 2016

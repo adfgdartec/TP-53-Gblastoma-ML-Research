@@ -1,0 +1,457 @@
+ALL MEASURED RESULTS - ARTIFACT INVENTORY
+=========================================
+generated_utc: 2026-09-19T01:56:31Z
+Every entry below is read from an artifact on disk; table rows include their source path.
+
+ARTIFACT reports/cpu-run/audit/a2_panels.json | bytes=5749 | sha256=b89b2071889b9f0e1a46fc906d47349b05a97d8f0109c2eec73e41b569b2823b
+ARTIFACT reports/cpu-run/audit/a2_percentiles.json | bytes=719 | sha256=2094f82928436159ae0bfbc089e0a5e09cb3abfa6aba2994d11ff2eccc1e5932
+ARTIFACT reports/cpu-run/audit/abstain_breakdown.json | bytes=1987 | sha256=1b6d54e936ca09c09f95306fd8de7820cf7ab6e398c4276a523ed87c3343bffe
+ARTIFACT reports/cpu-run/audit/accession_unresolved.json | bytes=524 | sha256=890480381a5b5b7574806d3ef9cd0d9fc780e30a376c387b2939e66da43610bb
+ARTIFACT reports/cpu-run/audit/all_results_numeric_diff.json | bytes=58665 | sha256=0f9cb1b76e25a37c5212cfd5dc1f29d8a4f724e12a1dc4141a98c035d9414dcb
+ARTIFACT reports/cpu-run/audit/alphamissense_contrast_fetch.json | bytes=336590 | sha256=934ec388878460ce7b9b12c08610d53e329a7df337bf91d371c745cd8c5f52de
+ARTIFACT reports/cpu-run/audit/backbone_comparison.json | bytes=5872323 | sha256=f021c7fcee28dcdbbb31a0108609637e2f9807df9d350145fd103506c5038c42
+ARTIFACT reports/cpu-run/audit/barcode_blast_radius.json | bytes=8725 | sha256=9e6d157bc3db8a458c06e17cdd482c38fc80bb4efeb2e22dab3a47da89ae87bc
+ARTIFACT reports/cpu-run/audit/barcode_recovery.json | bytes=3079 | sha256=d9c2bf5824be0790636c3895f84767b47afaba1c189f150b37b53b33dd44a947
+ARTIFACT reports/cpu-run/audit/baseline_reconciliation.json | bytes=1256 | sha256=009011b4c9e2f9808924f247acae93996bb05a8225ef79d003eed61f6b0f69dd
+ARTIFACT reports/cpu-run/audit/cbioportal_integrity.json | bytes=3783 | sha256=eff579dc13ddd265be39bc72b4b6fa6c9a8fc98d292e5287997a09a2508f60a0
+ARTIFACT reports/cpu-run/audit/confirmation_base_rate.json | bytes=1312 | sha256=47811ab1fb5fd5fd8143b11a06770bd77b02c0f76d83be9906e95d03bbe61b10
+ARTIFACT reports/cpu-run/audit/confirmation_base_rate_v2.json | bytes=1235 | sha256=fdc003ff5d69425e513ba434ba420791692ae8b25e24bfe57bf377a04f9642e9
+ARTIFACT reports/cpu-run/audit/consolidated_tables.json | bytes=12732 | sha256=32f383881c51d2abd1e4427f8fd789c3683b0a6cd4b6a6db37c60ea15cddf6d2
+ARTIFACT reports/cpu-run/audit/coverage_funnel.json | bytes=2120 | sha256=97c9bec5147e2e3a5bde1818b529fdc7a8773ecdff92377598826df550733734
+ARTIFACT reports/cpu-run/audit/coverage_progression.json | bytes=2822 | sha256=8c32c7169517ccf46742113af2b4c8623cf7bc195ee8264a127463afad56d16d
+ARTIFACT reports/cpu-run/audit/cross_disease_integrity.json | bytes=9281 | sha256=cfdeff1357468344405c2024599c12f242eca20e5767ca036f3b5adcbde2c129
+ARTIFACT reports/cpu-run/audit/cross_disease_multiverse.json | bytes=2040898 | sha256=8697e1069441fb3864ac99e832ce0dbe3da93dbbfd9cf20d1c7ef6cfad5c560b
+ARTIFACT reports/cpu-run/audit/discrepancies.json | bytes=2162 | sha256=06640c64d0729639ba958fef48597454c1a4a8033719f5fe811fc6a861f92c1b
+ARTIFACT reports/cpu-run/audit/env_and_speed.json | bytes=3584 | sha256=2437ffd27a85eaa9da171fa2e927ea56f613449d7e069d5b5a913005bb280d2c
+ARTIFACT reports/cpu-run/audit/gate0_environment_and_coverage.json | bytes=194743 | sha256=5932042ed8c2e7c4c25a526bc1268ea25342404c66587136a0570677a147e5a4
+ARTIFACT reports/cpu-run/audit/idh_inversion_report.json | bytes=1420 | sha256=1dc4be773ad3c8d0a8888b8a0100718c1d95036f891b6a2d2df33344733b534d
+ARTIFACT reports/cpu-run/audit/join_integrity.json | bytes=4300 | sha256=2a705315bf06b4a13a2a7bb3546bbc100900e200c9a1f9ba38b5513b3b12a0d4
+ARTIFACT reports/cpu-run/audit/join_v2.json | bytes=1627 | sha256=be01936d53f25a270b696ac22016bee92de863269c1f0da2388bc8059fc4f861
+ARTIFACT reports/cpu-run/audit/marker_recovery_unscreened.json | bytes=2189 | sha256=3e7e97b94eee0bccb266ec6112914377a99481b4c628997ae297a7ac9a17fe9d
+ARTIFACT reports/cpu-run/audit/null_balance_retires_matched_null.json | bytes=1836 | sha256=840848cb68b81176d1c2a61dcf4075226f3502d8008518f34e2dc2f4a0a1b556
+ARTIFACT reports/cpu-run/audit/null_n100_R1.json | bytes=477072 | sha256=2199b13e083d30b8b3bf04c3968c4adfe9e36a5440432932e2f300ffdd0b2e89
+ARTIFACT reports/cpu-run/audit/null_n100_R2.json | bytes=737448 | sha256=6ebab14606262b19ab9f4d5fd75f12620965a5716c281f3a7f7a3255566498c9
+ARTIFACT reports/cpu-run/audit/null_n100_R3.json | bytes=297497 | sha256=eeddd7f06667c7e7f49b12691f4fcb1573a066541e1628cff16d890138014750
+ARTIFACT reports/cpu-run/audit/panel_R1.json | bytes=2595 | sha256=8e69cb5ecf641623b480fd476c9fde4b38143c652313130ec0990520740ad885
+ARTIFACT reports/cpu-run/audit/panel_R2.json | bytes=4023 | sha256=73ba05ee115a8932542d02a9202d07c2b56d0b2d326aedc4471374b2a773a617
+ARTIFACT reports/cpu-run/audit/panel_R3.json | bytes=1565 | sha256=2860a7fa3a4d25301d7bb03b78122bc806b0c147dd42848d82c024994f7b43f4
+ARTIFACT reports/cpu-run/audit/panel_vs_confirmed_overlap.json | bytes=833 | sha256=305f4cf8c57bd9b3a4570c64a2cf79704182db96b5f8900e78c6848fafe0846a
+ARTIFACT reports/cpu-run/audit/paper_ready_numbers.json | bytes=43189 | sha256=a2d18e2e2d570d51f3ed7595d9bc8787ac7e92ecd842ce54ccceb274f2198a4d
+ARTIFACT reports/cpu-run/audit/pathogenicity_dose_response.json | bytes=5092 | sha256=b7b99531f8c2f3198e266f3c3fc687cce0fcbfc4da3d797f328c55ec7934eedc
+ARTIFACT reports/cpu-run/audit/plddt_binding.json | bytes=1658 | sha256=7fd022855afd5264241aa27e594691c8600cb662f53f7a25f3dcf09cc33f3c45
+ARTIFACT reports/cpu-run/audit/pool_provenance.json | bytes=6730 | sha256=db6fcd7288463f7c4e4e580511c780c482275438d210fbe48fc71b9d14f08e0d
+ARTIFACT reports/cpu-run/audit/pool_ratio_v2.json | bytes=960 | sha256=ff206100d5cea19d180c3aa6ecdb495c2c7818d8335394b07294b2ccd9347862
+ARTIFACT reports/cpu-run/audit/qc_filter_audit.json | bytes=1802 | sha256=5d5f660147e376b0d5026cb8617001984efd94003f690135c3c76f57076bd474
+ARTIFACT reports/cpu-run/audit/r0_ranking/manifest.json | bytes=12337 | sha256=5a17b01c239c6bba9bda03ab5293a23081c81de3adac891a1972b69e5a11e8f0
+ARTIFACT reports/cpu-run/audit/r0_ranking/week3-scgpt-seed17-mc_dropout_off/checkpoint_status.json | bytes=1139 | sha256=ccdb359cd24cc7907852892649b34266444083d19fa61a5b07b6154e6db7f612
+ARTIFACT reports/cpu-run/audit/r0_ranking/week3-scgpt-seed17-mc_dropout_off/run.json | bytes=5447 | sha256=6e3441b3d85b95e1966a12ac6532f4941ba86e0670d4892b292ebdad4efc475b
+ARTIFACT reports/cpu-run/audit/shuffled_control_180.json | bytes=339583 | sha256=6e9503f4de3448fdf153871ce1fcfbb3dced02e68d95018a8873ed9bfb10abbe
+ARTIFACT reports/cpu-run/audit/shuffled_control_full.json | bytes=78546 | sha256=e8e1f8dd5b2a67a1d61e79fc3af031e364434ceb6a148a344ff4dc247e607db4
+ARTIFACT reports/cpu-run/audit/shuffled_control_v2_R1.json | bytes=77343 | sha256=8a2d0da6c29ef5863a421f888774a765bf6739476eb072086e3859712fc73c9e
+ARTIFACT reports/cpu-run/audit/size_controlled_classification.json | bytes=4430146 | sha256=b301b6e77c44727a774767d9ae98c2c1cd8a4334b90a05837a631dcfe9d9a78d
+ARTIFACT reports/cpu-run/audit/size_controlled_profile.json | bytes=688 | sha256=38b1583f1c6a14f35f75a7f9343e525afa4c0fa0c165dc8aaf4b1c7556ed8c1b
+ARTIFACT reports/cpu-run/audit/threshold_rule_sweep.json | bytes=554032 | sha256=421c584c0620b53c30f2cd7b4ff644723af0dfe2fcb007cfabcdde1effee35b2
+ARTIFACT reports/cpu-run/audit/transfer_real.json | bytes=3471 | sha256=665ce4ab960d296386065fd7c2bf34fe9b00b58f44b0df27ec6885205a155163
+ARTIFACT reports/cpu-run/audit/transfer_real_clinical_label.json | bytes=3469 | sha256=f25463964979ba73bbf4dd4cfae5f76f861a4671e4cb77bb69e56f151a09f8d9
+ARTIFACT reports/cpu-run/audit/v2_confirmed.json | bytes=7694 | sha256=ad0a50b23a2eb7260d90ede9fc5e193342f35692cc58a96ca334763a60efd3de
+ARTIFACT reports/cpu-run/audit/v2_matrix/manifest.json | bytes=1854682 | sha256=72ef56bd7e951d74aaf83afe4bdbf9d8b924af2756cdc6730797960828a2af71
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-all_on/checkpoint_status.json | bytes=1137 | sha256=88eff621d5b6bca68ac558868bfa5193b15fd6089f10f414ad32b68e73b52ce2
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-all_on/run.json | bytes=130922 | sha256=7b3f19aa7b42a3f237ec06ca8e1841bb3f908662e4a8cc726ba9e12c1e4d7cb7
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-grn_off/checkpoint_status.json | bytes=1137 | sha256=ec31676a3b8cc36658120be3c050e7819e2f7b9d9faef6d7a21d9ee0e381ecda
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-grn_off/run.json | bytes=130927 | sha256=6933ae3dd5feaf2fe0e0f1cc107b0f8e1fba2e4993153eedaedd3ed95c53fc6b
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-mc_dropout_off/checkpoint_status.json | bytes=1137 | sha256=fbdfa29085ef79ef13ce40e2f9c2838e048381a68a68bafcc8a51d7a58a16413
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-mc_dropout_off/run.json | bytes=130950 | sha256=c253ef46cdb4a56084973dc7a5730279ad3b27f87b2753ea0d1e61bcdce7ea0a
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-validator_off/checkpoint_status.json | bytes=1139 | sha256=040c9699057889bafea633493d2733e642e4d7f07144fe0c42391ba8705a202f
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-validator_off/run.json | bytes=130960 | sha256=9bdabc68d7d1fbe11c8ec0fae0156bf398f7af77179e9a312f8161e2053d0477
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-all_on/checkpoint_status.json | bytes=1137 | sha256=8d993a5a5743e27f9ce0b87c468b7c034d027f55cbca0a0735c0076ea465c407
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-all_on/run.json | bytes=130916 | sha256=625b0a5ed42f97914d9b136114e9da85c7903c1eeb824ef842efc101749140fb
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-grn_off/checkpoint_status.json | bytes=1137 | sha256=2a5a219067adeebecce7eb154a3d01bd053d294caaf8cc1c4f0e478fa2a77dcc
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-grn_off/run.json | bytes=130922 | sha256=5ab692d02b5c0aa5116f44199a5f65e0f7e80b5d551325fb1a365ea4bddb2a47
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-mc_dropout_off/checkpoint_status.json | bytes=1137 | sha256=d0ec6d9d1cac4a8c3978839ea732230ec48ade1fcf3f768d467ea7ddda9dde72
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-mc_dropout_off/run.json | bytes=130945 | sha256=2b60b1f007461b165509dd1b1bdf53866e280e9af71beb2cdfcd429ef7844434
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-validator_off/checkpoint_status.json | bytes=1139 | sha256=d0382f23d15bb784b74240311ceaa4d4583ed17af014fcb015443537e69f0a22
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-validator_off/run.json | bytes=130956 | sha256=000f4cb07e7dbc3179d455c5e5114e47e7cb1abf7549d76067e9c08449e5493e
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-all_on/checkpoint_status.json | bytes=1137 | sha256=c2cb63a59fb15912d1fbb01260948633354ada52ae89dced2b278b960e9c7899
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-all_on/run.json | bytes=130917 | sha256=46a71901bb175daebd54a69c4b99082a46c12ac66cdd4a7b8a7df1efa2e4a545
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-grn_off/checkpoint_status.json | bytes=1137 | sha256=e8566bf4239346d16f24e3bd702ef29b1144bed872cf28a775d48cbbbe656aa9
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-grn_off/run.json | bytes=130923 | sha256=b9883f25f28160ea5d53cb0506b48430ea48203e497d1f449ce760528e159c73
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-mc_dropout_off/checkpoint_status.json | bytes=1137 | sha256=4c43f01d0aca569e23e45f589835cd4dd9835c9bd795daf1751668ce5ca4bad0
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-mc_dropout_off/run.json | bytes=130944 | sha256=4545eaea8f43062eee92f0b4ac46d659a8e8b199f2054f79f27169236fcce085
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-validator_off/checkpoint_status.json | bytes=1139 | sha256=fe3deec747c07aabac7a8049051f82c7914c6d20b2390facd72fe8c8f99c7a09
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-validator_off/run.json | bytes=130956 | sha256=1ac36c4fd09cfa0360e61fde466b78b9828879fa39bc322f65a72d91e8a190cb
+ARTIFACT reports/cpu-run/audit/v2_matrix_result.json | bytes=6033 | sha256=9c84d9846e172688ffcccd82c693f718404db9cfc14e28fc2ade6639d3400177
+ARTIFACT reports/cpu-run/audit/variant_selection_sensitivity.json | bytes=33019 | sha256=77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a
+ARTIFACT reports/cpu-run/audit/vrs_metric.json | bytes=501666 | sha256=54ee03bb289f12d3544a3d1a28c3d399551295d4cc95376af298ec518c6ade6d
+ARTIFACT reports/cpu-run/audit/within_gene_spread.json | bytes=1401 | sha256=077d9efb10b081b351ee60bee6ce05fddd593035647133d7024c6889ed032d8e
+ARTIFACT reports/cpu-run/audit/within_gene_spread_addendum.json | bytes=1444 | sha256=37e4bbef04c3264874db58505ac1aeccf2bd28a04803c8ab9ae4fb9cc85f7bc4
+ARTIFACT reports/cpu-run/baselines/eval/harmony_knn_seed101/evaluation_manifest.json | bytes=776 | sha256=a87aec827d48f0d46797973464e9c16707e919098e8256e3bc0e9aebfd09a41c
+ARTIFACT reports/cpu-run/baselines/eval/harmony_knn_seed101/metrics.json | bytes=1936 | sha256=f47dc37e0c1d7f5cc87c8d76b743edda74eae56d5aa8875f9d1f9a04f77e7d38
+ARTIFACT reports/cpu-run/baselines/eval/harmony_knn_seed101/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/baselines/eval/harmony_knn_seed17/evaluation_manifest.json | bytes=776 | sha256=1b01e7e92cbbe6fa0ae56c14da88e366c3ea0bc2ff138b452d47b46413c6fd8c
+ARTIFACT reports/cpu-run/baselines/eval/harmony_knn_seed17/metrics.json | bytes=1946 | sha256=6fabc9d575992fa6ab375db761913f760210da5df0efcd5755dbf16f58b5360b
+ARTIFACT reports/cpu-run/baselines/eval/harmony_knn_seed17/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/baselines/eval/harmony_knn_seed42/evaluation_manifest.json | bytes=776 | sha256=2892016054a45b8db823969d48f69e402e7830ca038251fc17ea5df77ad81d60
+ARTIFACT reports/cpu-run/baselines/eval/harmony_knn_seed42/metrics.json | bytes=1946 | sha256=2c17da5ce6fd1ed7e7d537dfbb73c63988801f4a60826d0414aff5d187099c64
+ARTIFACT reports/cpu-run/baselines/eval/harmony_knn_seed42/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/baselines/eval/pca_logreg_seed101/evaluation_manifest.json | bytes=776 | sha256=6ad31bb784b6cbdd0fd4f754ffe7446421bc1c2c86aeb1fd188ab2aff097f0b9
+ARTIFACT reports/cpu-run/baselines/eval/pca_logreg_seed101/metrics.json | bytes=1942 | sha256=0b02795174357690310db5e9c7486dfef27a2805339905f3c57845c221b276d9
+ARTIFACT reports/cpu-run/baselines/eval/pca_logreg_seed101/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/baselines/eval/pca_logreg_seed17/evaluation_manifest.json | bytes=776 | sha256=8865ecda3718e009ce70881a1780ab34737b92e6a7eab9d7e029c20086222283
+ARTIFACT reports/cpu-run/baselines/eval/pca_logreg_seed17/metrics.json | bytes=1941 | sha256=b4fc9ab8d3b37f20a46b0635d5fdb623a5ce90eb2ca0590cf421b66eb749e204
+ARTIFACT reports/cpu-run/baselines/eval/pca_logreg_seed17/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/baselines/eval/pca_logreg_seed42/evaluation_manifest.json | bytes=776 | sha256=92d250b4f8f5ae4e485af5ce2a1072d2945dd590d2002835e4f88fe848893bb2
+ARTIFACT reports/cpu-run/baselines/eval/pca_logreg_seed42/metrics.json | bytes=1942 | sha256=6e0a689e9090ac2973c9cd25cb9a334d64e3bff49ccaf718a92452cf47653f84
+ARTIFACT reports/cpu-run/baselines/eval/pca_logreg_seed42/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/baselines/harmony_knn_seed101/patient_summary.json | bytes=13391 | sha256=25fd37b57fb9edc5ea9268ad2cba424c60750ad1b6f3c49a6cc1d349c448ec8e
+ARTIFACT reports/cpu-run/baselines/harmony_knn_seed101/run_metadata.json | bytes=986 | sha256=ff121c45e8f0752750eef8b768bef3aac232fada0d90c28e0a224c276f72eb31
+ARTIFACT reports/cpu-run/baselines/harmony_knn_seed17/patient_summary.json | bytes=13338 | sha256=46dd4f336c0be4d91e1a9f5d4592e9386919eae980a28bb0e3b0ff26dd387e4d
+ARTIFACT reports/cpu-run/baselines/harmony_knn_seed17/run_metadata.json | bytes=983 | sha256=799a26469a287880603a9cd16a8976fe0d576766169f9c011dd4b904f65c3507
+ARTIFACT reports/cpu-run/baselines/harmony_knn_seed42/patient_summary.json | bytes=13338 | sha256=d8dfa444ba229ce96b7bf064d2762456c4e7a85c8123780c41ee8b234db0263c
+ARTIFACT reports/cpu-run/baselines/harmony_knn_seed42/run_metadata.json | bytes=983 | sha256=681b05ab87ea32301aaf9b76a4cd966bb8855fc4be6fbb1bb93a54cc0bb6e79e
+ARTIFACT reports/cpu-run/baselines/pca_logreg_seed101/patient_summary.json | bytes=13529 | sha256=5d8765ec0e489233ca8c2de802116edd13be5dc8bebe044d9369bd44eb153666
+ARTIFACT reports/cpu-run/baselines/pca_logreg_seed101/run_metadata.json | bytes=1125 | sha256=4e61a6c67f21173f8319105a8212b291093887ab5d644abd4c46e2b7305695f1
+ARTIFACT reports/cpu-run/baselines/pca_logreg_seed17/patient_summary.json | bytes=13475 | sha256=953d1458776566e8bd74538917574abdfa6bdaa9869b9c66f4d2fa1af5f95cca
+ARTIFACT reports/cpu-run/baselines/pca_logreg_seed17/run_metadata.json | bytes=1122 | sha256=4d0372bfea2671beb082f18f51de2131826efb6fd88adb34033b81155a0ff9b5
+ARTIFACT reports/cpu-run/baselines/pca_logreg_seed42/patient_summary.json | bytes=13475 | sha256=b99e1371f723a5186249af655128d237eb129d9c59a52a72b64ef70564715716
+ARTIFACT reports/cpu-run/baselines/pca_logreg_seed42/run_metadata.json | bytes=1121 | sha256=cee5fac33ee568249f6f6bc8d2baf511c24ccfcbc2c4d7ca4469c758cf76c0b8
+ARTIFACT reports/cpu-run/baselines/scvi_probe_seed101/run_error.json | bytes=470 | sha256=f68f275894d9b34ddd0c07c834e89ef2dfd61f0cbb0ae2e6a58ed4a15956d57d
+ARTIFACT reports/cpu-run/baselines/scvi_probe_seed17/run_error.json | bytes=469 | sha256=61a00ee7d2a35bfafb92aa9f901a339b9811adffa5b5a5357201bab4a56f527b
+ARTIFACT reports/cpu-run/baselines/scvi_probe_seed42/run_error.json | bytes=469 | sha256=1f5d6a3527df32302ae2fd1f0c4b1aefb9a31e70b0f6b263a3f14e6ff263ad91
+ARTIFACT reports/cpu-run/bootstrap_interval_diagnosis.json | bytes=2289 | sha256=441bba39f0d9c72a39f32ae9920696b5cf7cd2e8b9f19dc3ec5f79591f05f445
+ARTIFACT reports/cpu-run/cache/matplotlib/fontlist-v390.json | bytes=125096 | sha256=d07c70514d798d7a6c7c768646f2193a3384be6417889e83613871d8cd84a8c4
+ARTIFACT reports/cpu-run/cpu/scgpt_benchmark.json | bytes=1968 | sha256=086be04dc6089af6a542d8ad5046cfb884b73cabb37a770b3172139490decf7d
+ARTIFACT reports/cpu-run/execution_readiness.json | bytes=4627 | sha256=e597f8ae694527b61bc4571840ea2ff503b1c8f399d4e484b4eb7661b0cd1cde
+ARTIFACT reports/cpu-run/matrix-seed101/environment.json | bytes=14410 | sha256=e841b206c58dc43408b9949efd9d0874562a2f4e0efb721658661311655d4800
+ARTIFACT reports/cpu-run/matrix-seed101/environment_export.json | bytes=14412 | sha256=62623ec0c0da67e59715cc3359453acb26c90b3b427cbb57825c0ab90c64fd97
+ARTIFACT reports/cpu-run/matrix-seed101/preflight.json | bytes=4353 | sha256=98f4259e8c64bfeb5b3d6281a9c7589e897be25f3326e82a11dc1b3896a92cca
+ARTIFACT reports/cpu-run/matrix-seed101/run_manifest.json | bytes=5233 | sha256=b42f46d9697b8539433fab4783a756e205d63589fa7b6ffe32ffa408875ece9f
+ARTIFACT reports/cpu-run/matrix-seed101/runtime_projection.json | bytes=3524 | sha256=919771bfb0983475550108ec5de7ad59f5aab6f1371f9a5c94108f57514e7949
+ARTIFACT reports/cpu-run/matrix-seed101/scgpt_benchmark.json | bytes=1968 | sha256=0615bc2d3a07b668a8abc39f07d46206cdf319083a45d9f59f9cda40103e59a7
+ARTIFACT reports/cpu-run/matrix-seed17/environment.json | bytes=14409 | sha256=baf1f11124680b59c730a671854770a72e1a6a6d5a2b7152228677a7d5f1147d
+ARTIFACT reports/cpu-run/matrix-seed17/environment_export.json | bytes=14412 | sha256=62623ec0c0da67e59715cc3359453acb26c90b3b427cbb57825c0ab90c64fd97
+ARTIFACT reports/cpu-run/matrix-seed17/preflight.json | bytes=4353 | sha256=da393032bb208696de581dd39642bae2f8983e014dfcd76f55e800bf4074ed4d
+ARTIFACT reports/cpu-run/matrix-seed17/run_manifest.json | bytes=5213 | sha256=f533f4bc8f749fdedef9df679c59ad359317074f45f7dbe893cf5a02419a69d0
+ARTIFACT reports/cpu-run/matrix-seed17/runtime_projection.json | bytes=3527 | sha256=fb16d7c15464b85787dbf7f6e567c354563d8d9bf0786dfcc1d83d151d7dcac9
+ARTIFACT reports/cpu-run/matrix-seed17/scgpt_benchmark.json | bytes=1961 | sha256=c1a51373bdb9da2565de4a3bdbea2ceb4a552b5fb8ed6500b83d123adb04d377
+ARTIFACT reports/cpu-run/matrix-seed42/environment.json | bytes=14409 | sha256=6b762f0110aabef16577c7f5b535866ff7c2047106c76001d5be86e5125c986f
+ARTIFACT reports/cpu-run/matrix-seed42/environment_export.json | bytes=14412 | sha256=62623ec0c0da67e59715cc3359453acb26c90b3b427cbb57825c0ab90c64fd97
+ARTIFACT reports/cpu-run/matrix-seed42/preflight.json | bytes=4352 | sha256=a4b07cbbd9e1ebdf6181caa63d74f28f0ae5db2ac689e703762daf8c40b6946f
+ARTIFACT reports/cpu-run/matrix-seed42/run_manifest.json | bytes=5213 | sha256=a61856fcaba2520b4a102fa44662cb36d636cc839f0428a049e597ce13bcdfdf
+ARTIFACT reports/cpu-run/matrix-seed42/runtime_projection.json | bytes=3525 | sha256=bc6704a8ce7cc8f0fe0134c0a0a35fbde0fc6a50837405c3061dbf3df2fccd13
+ARTIFACT reports/cpu-run/matrix-seed42/scgpt_benchmark.json | bytes=1964 | sha256=59080922ee443700cb298c33e1eea384dfae1c5c51567760a983034c1acff813
+ARTIFACT reports/cpu-run/panel_decision.json | bytes=181 | sha256=432d2db78bd3edd68867b6a581731e5f18829b5159b0d4d1a66d76431d9b6d58
+ARTIFACT reports/cpu-run/paper-pipeline/cohort_characteristics/manifest.json | bytes=2115 | sha256=76ba8a46c85118bc397032513e67812ad126b21656843722610bb222c65fe0bf
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/checkpoint.json | bytes=264 | sha256=3ee6e272ba05bf8d63b51afd06d8524931a66cbdd3309a44b810e0a9098b8e2d
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/results.json | bytes=8351 | sha256=7effad85f930ca3d27ab7ec41f5dc66504df0758b4aefce54a8a9fc14a08b5f6
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/significance.json | bytes=8953 | sha256=2a339c2db5ba47d60e071b955118eca42b06b86d292bd6840d581f72e27067d1
+ARTIFACT reports/cpu-run/paper-pipeline/donor_batch_audit/donor_batch_audit.json | bytes=739 | sha256=d3928f126ebc63acbda5b3705650611b534759fdc5f063b3816357f62f090758
+ARTIFACT reports/cpu-run/paper-pipeline/paper_results.json | bytes=10778 | sha256=4a97c90505455781899a9679e03f53e28aeef17d1465900d20f6378547b0988e
+ARTIFACT reports/cpu-run/paper-pipeline/pipeline_manifest.json | bytes=17528 | sha256=25aacde4866e0189121fe50e4d46f6124cf1d59eaa7141cdb4f28166653b4216
+ARTIFACT reports/cpu-run/paper-pipeline/raw_tcga/extraction_manifest.json | bytes=1052 | sha256=36052f2349226651ceca42fbd23a2c1d7b4047dcf4352f161c8ade3a16768b2f
+ARTIFACT reports/cpu-run/paper-pipeline/stage34/coverage.json | bytes=614 | sha256=88d59fb06b6fddcd806c2ee1b35587292e12faee1843d580f05f1304a040a7e4
+ARTIFACT reports/cpu-run/paper-pipeline/stage34/evidence_ablations.json | bytes=5635077 | sha256=aa04a74fa0eb6a20c41e33d16e9a6c0ca5670d4d7d072e6c2b28d509f32cc952
+ARTIFACT reports/cpu-run/paper-pipeline/stage34/mutation_join_coverage.json | bytes=6497 | sha256=fce143f58e3183b8d08886566dfda7b641c24f6aabb3a88ed850d6f60ecf71f7
+ARTIFACT reports/cpu-run/paper-pipeline/stage34/patient_gene_mutation_join.json | bytes=1763 | sha256=65c726c413cd306ff25644ddd8d8647b0ec9619ccb088123b90f0b5923f31234
+ARTIFACT reports/cpu-run/paper-pipeline/stage34/results.json | bytes=1089829 | sha256=7852d2a7b7ce7731edf06c77d443733e20e559915c2a7455cda178b001000d1f
+ARTIFACT reports/cpu-run/paper-pipeline/week3_evaluation/summary.json | bytes=239 | sha256=bdb6507a4dc40ba6c097d2b15028c8b2e7983366ab69a29daac3b010e3e2838a
+ARTIFACT reports/cpu-run/paper_figures/figure_manifest.json | bytes=1272 | sha256=acaf03dd9872b801a3b9a5518ead7c653f4aad70e4e7e3c6ea2a73030f358c6a
+ARTIFACT reports/cpu-run/paper_results.json | bytes=14476 | sha256=17e4e3011ef842bc614dde8c818df061800a8bd1fbadef2903d14de0a5bee837
+ARTIFACT reports/cpu-run/preflight.json | bytes=14218 | sha256=3dc2007080b207b55b6809352c4f7b5218aa28167c5f168cf14e619ca0208479
+ARTIFACT reports/cpu-run/snapshots/snapshot_20260906T033746Z_phase2-start.manifest.json | bytes=667 | sha256=224e6882745ce41a894090f15be831baf1c078350cecb785f473796946f1012d
+ARTIFACT reports/cpu-run/snapshots/snapshot_20260906T035019Z_matrix-complete.manifest.json | bytes=682 | sha256=6a64a6ac325e450e355746b476f9b7e92667e8e1e5b87b5647a5f29315d9e558
+ARTIFACT reports/cpu-run/snapshots/snapshot_20260906T042451Z_final.manifest.json | bytes=659 | sha256=962472e2f80c6da098ec1196021bdef298bb850bf4143fadd3fb147e717c11df
+ARTIFACT reports/cpu-run/snapshots/snapshot_20260906T145803Z_finished.manifest.json | bytes=1245 | sha256=3f7f1a221ea7726efc2b139a42eb9985e6120378c3bc35f3b8d41aab720949e3
+ARTIFACT reports/cpu-run/snapshots/snapshot_20260908T042049Z_finished.manifest.json | bytes=1978 | sha256=89d7fdbd2d31c056b3302280f307e5e7f6526d7fcdab2af0d47eb9c88e3e3fe1
+ARTIFACT reports/cpu-run/summary/summary.json | bytes=28290 | sha256=38de872d94a1dd9f68d70b071626732b48df8ae1081cd4ad55d73f0ee0c45570
+ARTIFACT reports/cpu-run/week3-seed101/environment.json | bytes=14409 | sha256=148f570de1cdb425e317748f795af1a1b893fe1564f0a523f5029742cacb8a8c
+ARTIFACT reports/cpu-run/week3-seed101/environment_export.json | bytes=14412 | sha256=62623ec0c0da67e59715cc3359453acb26c90b3b427cbb57825c0ab90c64fd97
+ARTIFACT reports/cpu-run/week3-seed101/preflight.json | bytes=4199 | sha256=c3bec352eece1f5f305d6aef8eb345bc4b0fb7f2105609477007bedae8ea6d75
+ARTIFACT reports/cpu-run/week3-seed101/run_manifest.json | bytes=4205 | sha256=2f7246200e120e50e36b39af33ac24dd7d7ce357c17c83369c96a957b469f89f
+ARTIFACT reports/cpu-run/week3-seed101/runtime_projection.json | bytes=3522 | sha256=a2394ecaba153969fb4b9f0fb57c027ae0bbfdc00e61e8a67e853fdccfe786f5
+ARTIFACT reports/cpu-run/week3-seed101/scgpt_benchmark.json | bytes=1969 | sha256=e0644a9bc4c580441ed0d34b33d9c6c9be7816ede6fc1869340e130044a0aba2
+ARTIFACT reports/cpu-run/week3-seed17/environment.json | bytes=14408 | sha256=4c4cebc5bac102d4246c724eaaff832c5a422687df6567aaf47da28e5fb935e5
+ARTIFACT reports/cpu-run/week3-seed17/environment_export.json | bytes=14412 | sha256=62623ec0c0da67e59715cc3359453acb26c90b3b427cbb57825c0ab90c64fd97
+ARTIFACT reports/cpu-run/week3-seed17/preflight.json | bytes=4199 | sha256=87246c96a1d135e5dbc17c9b03cf6869fb23ea155938b320f9d1b1447754688f
+ARTIFACT reports/cpu-run/week3-seed17/run_manifest.json | bytes=4189 | sha256=853d3ebd4eca1f12406e5917266e527613557b5bddd726bed6cc9881362161b1
+ARTIFACT reports/cpu-run/week3-seed17/runtime_projection.json | bytes=3526 | sha256=236c5423588471b691f0672a9e75dedb866ca22f6ba586de50bff2aeb631de07
+ARTIFACT reports/cpu-run/week3-seed17/scgpt_benchmark.json | bytes=1963 | sha256=44e88cd9ce1c9bf21d76d94d50166b6cb8b811800417e0b431526113b093c480
+ARTIFACT reports/cpu-run/week3-seed42/environment.json | bytes=14408 | sha256=fc9809162d9e821f5e8f51d72e9e723b1a486f424a9b44ad3f3f20c1fa3e2242
+ARTIFACT reports/cpu-run/week3-seed42/environment_export.json | bytes=14412 | sha256=62623ec0c0da67e59715cc3359453acb26c90b3b427cbb57825c0ab90c64fd97
+ARTIFACT reports/cpu-run/week3-seed42/preflight.json | bytes=4199 | sha256=0207a1f28f282ef0e85ead417564ddbd2ee30f45534037b925e582496aa57de3
+ARTIFACT reports/cpu-run/week3-seed42/run_manifest.json | bytes=4189 | sha256=cd64805e3d3b28493f5d5aad03212a4db3824c68b310a21cf4e181c93394a0ec
+ARTIFACT reports/cpu-run/week3-seed42/runtime_projection.json | bytes=3524 | sha256=0c50e9bed9b0d5eea73693eb57818f6b208f2755e1768e9123d12e6b78f1c880
+ARTIFACT reports/cpu-run/week3-seed42/scgpt_benchmark.json | bytes=1968 | sha256=7cfe2524e0fe6fcc9f5d22d58a0b88427d13ede5f2339b9e3ac8ef77ccc77c45
+ARTIFACT reports/cpu-run/week3_evaluation/summary.json | bytes=43751 | sha256=cebf89a78c4afdd655bd45d8c19799c3b4c2f14fb53f557df18195ff433c7666
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed101-all_on/evaluation_manifest.json | bytes=776 | sha256=5b1b63205f38b4025695e597367b1666aa359e5f2c3830b4b87479c764dec914
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed101-all_on/metrics.json | bytes=1915 | sha256=72f6afa7fe58760e600bf5e4ec57cab780b0090c5680e11b3032e5e7a2b8b6a7
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed101-all_on/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed101-grn_off/evaluation_manifest.json | bytes=776 | sha256=a3d66334a241672518094627431d8dd4bf389aadcf9d1f80746878c321d3002d
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed101-grn_off/metrics.json | bytes=1942 | sha256=00ca3821dd6c8d6bf30cba885128fda11ae8f5792059eedcd54a285ec3b4abb1
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed101-grn_off/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed101-mc_dropout_off/evaluation_manifest.json | bytes=776 | sha256=b899c0ebdf120b4059bc7d5c7048ba33948de5e04425f209ec78f74593824ac9
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed101-mc_dropout_off/metrics.json | bytes=1947 | sha256=a0ca6f5e41d1dcfc8c03b9cc0497c6a199d035a48b5fd9276bd3cdfd86e0b191
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed101-mc_dropout_off/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed101-validator_off/evaluation_manifest.json | bytes=776 | sha256=82f3c892c7cd652235da2b0a3b773cb8a64e203cc6ae5562efb74e76198f64b1
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed101-validator_off/metrics.json | bytes=1924 | sha256=3ca595d10c5f3bda64bd13a71884418965592e2172f190d1bab9a4219d48e941
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed101-validator_off/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed17-all_on/evaluation_manifest.json | bytes=776 | sha256=9070c6aeee153a5417872767372dee0fc929f096a5ec59e802ad9c79201de12f
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed17-all_on/metrics.json | bytes=1928 | sha256=96d785a7d371d261f44d600c3cea55ea41832aede4add5e41b9d1ce6ada47729
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed17-all_on/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed17-grn_off/evaluation_manifest.json | bytes=776 | sha256=eafa3bd20ef738724b0807addc44e5fdbda7838ee57ffd40fc4d41986ee68b6d
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed17-grn_off/metrics.json | bytes=1929 | sha256=bf082b1fbef43557e034444b1d6d2611309a93408ba23543462d1ea382d73a86
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed17-grn_off/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed17-mc_dropout_off/evaluation_manifest.json | bytes=776 | sha256=8f904bcc3dd13b8e5b821a68a1e26b029a18d661517750a705cf90d30d589863
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed17-mc_dropout_off/metrics.json | bytes=1947 | sha256=a0ca6f5e41d1dcfc8c03b9cc0497c6a199d035a48b5fd9276bd3cdfd86e0b191
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed17-mc_dropout_off/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed17-validator_off/evaluation_manifest.json | bytes=776 | sha256=35acb0f3992fc810850b76367930997ba2dbd1d7bf630df67e69c5a4af8fd02c
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed17-validator_off/metrics.json | bytes=1941 | sha256=be84dd224fef3df86a2836d5ebec4aac69900cd7a46d5f7238bc502011adeb36
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed17-validator_off/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed42-all_on/evaluation_manifest.json | bytes=776 | sha256=08707fbe80e80725992d005bd377f0f27188f9c47ee5508b7c93432e972c4cfd
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed42-all_on/metrics.json | bytes=1943 | sha256=614d1282e949431eb2d76fda1f3e4d8a8695d2921bcce198eaaee9cb7656965d
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed42-all_on/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed42-grn_off/evaluation_manifest.json | bytes=776 | sha256=d462973068020403b7948711eb9d167a0c76b1a9c4f20b249096e41355e9b36b
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed42-grn_off/metrics.json | bytes=1931 | sha256=e8acda9c0721d287a6ce20f47e5eb2b4e0d6a85cebf7c829c81573b87b2369d9
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed42-grn_off/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed42-mc_dropout_off/evaluation_manifest.json | bytes=776 | sha256=07a1b0f7931963bbecad93b988a8393d608012eac25d7d170980e5f797a9f49c
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed42-mc_dropout_off/metrics.json | bytes=1947 | sha256=a0ca6f5e41d1dcfc8c03b9cc0497c6a199d035a48b5fd9276bd3cdfd86e0b191
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed42-mc_dropout_off/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed42-validator_off/evaluation_manifest.json | bytes=776 | sha256=72029021115794ae68035e70ba799ef3fe34b9c9dd31c81e51861452abd9ef75
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed42-validator_off/metrics.json | bytes=1925 | sha256=2d0eaa5b3670f7f06ddd902e0edd79980b156f594563448f93b39a1416b3011b
+ARTIFACT reports/cpu-run/week3_evaluation/week3-scgpt-seed42-validator_off/warnings.json | bytes=46 | sha256=db3016760d537838251906a6def62bbc19fb04b874e0f0c1500327f6a480eb78
+ARTIFACT reports/cpu-run/week3_experiments/manifest.json | bytes=318499 | sha256=329531866ef316a03cb19be55f675e26c4991c2cbd32fc35113dd0e95bfa8884
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-all_on/checkpoint_status.json | bytes=1137 | sha256=fd76e4d1d870071ecd94678bb991b65b1214c302ab747851599be457b6435ac5
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-all_on/run.json | bytes=55278 | sha256=eaf5397bcb34e94d2437e4a9a669bbca2d3c4c6c740fd160b00f4ae8542bf062
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-grn_off/checkpoint_status.json | bytes=1137 | sha256=57bacacf98402eafc4706460a96e896b7dc54f6517113906cb9048d5251ac3e5
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-grn_off/run.json | bytes=55285 | sha256=fff1576a9228de7e98dc264a1d792ea14837c8fac19fa37aa1bcec87db34cd4a
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-mc_dropout_off/checkpoint_status.json | bytes=1137 | sha256=c9b950d93e7c2cad5bf92a1f9b9f00ee21a00dc70520d4485c6bea99bc79c3f6
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-mc_dropout_off/run.json | bytes=55308 | sha256=5c682ed48471cffc57b3ca473b66f58f8c5a3ce91bead095b8112a6264e62bc2
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-validator_off/checkpoint_status.json | bytes=1137 | sha256=d46b514e0957175c87a184cbbf7a7a696fe3630948f26b10ecb193bfc9ba5f04
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-validator_off/run.json | bytes=55316 | sha256=c84c2fe464fa25ce8ff2ddc9010c0dde258c5f28d43cb9ad0c575308ab8339c5
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-all_on/checkpoint_status.json | bytes=1137 | sha256=83ed9425dcecbc7674ebefe598a1bf38c5845ec4ab587375622ded797b7bd605
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-all_on/run.json | bytes=55274 | sha256=7d6803166540af42f2d2dda129486b5f07fb9514bc8f549153bf490327ac04cf
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-grn_off/checkpoint_status.json | bytes=1137 | sha256=a4835858e58989a313cc195c27a065b44b734b09799c571556535f7df225dd05
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-grn_off/run.json | bytes=55282 | sha256=6ae4a0420f2f6d6c4c6c23cc9102c4f6c125889eb151d0d8a03e59f0db8be4a7
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-mc_dropout_off/checkpoint_status.json | bytes=1137 | sha256=63c66d2dc898e1bf1815294c524826056c75239843ab5009838afe29450b5c5b
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-mc_dropout_off/run.json | bytes=55304 | sha256=d393311cc8b4d479624198a43f294bfad34ce3c06faa6c6ebc7b2b448d53aaf2
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-validator_off/checkpoint_status.json | bytes=1137 | sha256=7a06b0e329ec225c44e3f8c761eee64107b6d1295b1633a3b411ad2b545b3a67
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-validator_off/run.json | bytes=55312 | sha256=d3d3592673dada07ea47d6d5adc107b1aa12d86998874efba6c894018102ecc5
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-all_on/checkpoint_status.json | bytes=1137 | sha256=efae3d97855bd7d8b1ba78633a5e191ccfc4150b0a4460ff7f6352582afc8da7
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-all_on/run.json | bytes=55274 | sha256=0ed0c894bcba888f533c2b0d447159ce4251dc8471c3a2dea59449f769c25963
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-grn_off/checkpoint_status.json | bytes=1137 | sha256=34e7c018ec7e9929f7680056d34f505bafaed34b5b5e8c5ad10d8d17e28173e8
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-grn_off/run.json | bytes=55281 | sha256=ca3a01a134bdbcf81558daeb041302d5d965c4ad455948dbf7b3b4e5e8cdb2bb
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-mc_dropout_off/checkpoint_status.json | bytes=1137 | sha256=fc57d1ded067b965ce1c187c4660bc04af40ec7b3ee59516a28ac12cc3b3ea54
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-mc_dropout_off/run.json | bytes=55304 | sha256=0a9a19bb2b30a1b6d4b31f3202d8876efa881e22a5fb91fe17b7e08a394fa05d
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-validator_off/checkpoint_status.json | bytes=1137 | sha256=7b39f82ab891fc0ec5f709036d13820e6122d1305eba9395b72e521781396781
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-validator_off/run.json | bytes=55309 | sha256=f8bbe5be3ea48b2dea432b7a28e750b6ae23e1b29e7de679ca6883ecb8d2203d
+ARTIFACT reports/cpu-run/audit/geneformer_ranking_checkpoint.jsonl | bytes=21439 | sha256=0bc1b0d22721e369a7fbbbab41f27f30313d338fa05f067481d7dad7d2bfbffd
+ARTIFACT reports/cpu-run/audit/geneformer_size_control_checkpoint.jsonl | bytes=230822 | sha256=d9ce3666d4ac78b059e42de351e7b575b4f466fdee59695a7650b84c302ba04b
+ARTIFACT reports/cpu-run/audit/panel_v2_rebuild.jsonl | bytes=7988 | sha256=e07e2282829e97fa45bc4d953bcd49837c5ce47e0fda46267604839005da74e8
+ARTIFACT reports/cpu-run/audit/r0_outcomes_ALL_CONFIRMED_control_only.jsonl | bytes=46440 | sha256=9205a27870758be809c5843e6dbb83d94d14236e98351ff913ff0ce57882d4eb
+ARTIFACT reports/cpu-run/audit/r0_panel.jsonl | bytes=17184 | sha256=eeb0dd553ba08626ec02ed143c4f42961687091baed009fb8cfae0b3d607e092
+ARTIFACT reports/cpu-run/audit/r0_ranking/week3-scgpt-seed17-mc_dropout_off/predictions.jsonl | bytes=813072 | sha256=7d42749eb20f18fc814a40b03d34d50aa5534957be2276e6ac792b28048a44e8
+ARTIFACT reports/cpu-run/audit/r0_ranking/week3-scgpt-seed17-mc_dropout_off/ranking_checkpoint.jsonl | bytes=185260 | sha256=131e7552490416bacaa835cf2327bbcf6e96cd320e6b3e5296a01bc17a81dcf2
+ARTIFACT reports/cpu-run/audit/r0_ranking/week3-scgpt-seed17-mc_dropout_off/rankings.jsonl | bytes=195228 | sha256=3b13adadc6421f03da38a0a57084bd7520b61eacc95b4cd0bca79f7b3b4fab4c
+ARTIFACT reports/cpu-run/audit/size_controlled_classification_checkpoint.jsonl | bytes=250145 | sha256=c6fcf407ecbd8388e67cf394c0a557acb3f8d03953d86b69185fdccfd18e4464
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-all_on/predictions.jsonl | bytes=792912 | sha256=130652f0740f0d40eb4079ddb6a0221c49b4a017f058dea18674c5f072d8a8df
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-all_on/ranking_checkpoint.jsonl | bytes=68313 | sha256=fdaafb0f1dd173147af012fecc0ee2da5029442f7a4407700e3222d29caa314d
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-all_on/rankings.jsonl | bytes=71349 | sha256=a4a11340f7702de5c347de050e3a06e93664bea8a31ca9e1994817ac5a7cdb9b
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-grn_off/predictions.jsonl | bytes=795480 | sha256=de2dab0ccc3370820f3a63baeb0a123c4d9224633fba4450e9e06a09ecd806cc
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-grn_off/ranking_checkpoint.jsonl | bytes=68282 | sha256=26f0b51f195404b851e1d7ddc253659b41086501de6dac1335b2502c035a8c09
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-grn_off/rankings.jsonl | bytes=71318 | sha256=81d7c48e25c3c66d1788c7c04a3c9e600c7628271e1b16d41420bd5da15b1a4d
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-mc_dropout_off/predictions.jsonl | bytes=813625 | sha256=203f9066f61f466560fd4ae7a7b69b0b0eaed552152e759adc7ecc4b2f7d454a
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-mc_dropout_off/ranking_checkpoint.jsonl | bytes=59586 | sha256=ee271b10f77582f7a895be9f6ac65f95cf9ca84761dd468592f5a810bf0c96ce
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-mc_dropout_off/rankings.jsonl | bytes=62622 | sha256=5e0dcbb08e0af4e5bf875d988718b32b409d2b5bf740e48275cadd039d6f3bcd
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-validator_off/predictions.jsonl | bytes=812784 | sha256=502cf456de2dca3b0972177e070d8503a7e3abb7b4b739e40c25e395f8f874ca
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl | bytes=106732 | sha256=16c10fa8cda39c7e50705c8909492c03e5e5cbc2cab1c24a8742bb5b64796786
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed101-validator_off/rankings.jsonl | bytes=111500 | sha256=f71eef61ceefbe20b4c348aa9739b79087dcdd369ed8fa34a0eea2d013eef90e
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-all_on/predictions.jsonl | bytes=790261 | sha256=e304da0181baabf16c2c9b2e709fd401a123d0bc11ac2c0bb688c4eda0ec70ee
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-all_on/ranking_checkpoint.jsonl | bytes=68045 | sha256=8cd6ebafb920a54e15e9560b9b06c49a18783f40e56342420465701b272f417e
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-all_on/rankings.jsonl | bytes=71081 | sha256=435c440163e4de665bed0160c74c9f28c089404f08333852ed98fcbe59299d99
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-grn_off/predictions.jsonl | bytes=792895 | sha256=74414a9276bcc9815d25aa1d11a0cb0998c6f1168ac587e5bb16785abd40f817
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-grn_off/ranking_checkpoint.jsonl | bytes=68038 | sha256=69b0e972b0e2b45d149a404abad3824fff9e6086fe4a3c06b00af427084ed281
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-grn_off/rankings.jsonl | bytes=71074 | sha256=45ef0029f39f04f4f5c080eb9fb6fa120f14ca15cadc61cc450792fdda6794b5
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-mc_dropout_off/predictions.jsonl | bytes=811047 | sha256=6bb48de6fc8a2c1bfb2ec37a46b477107f0badcf9863ef4c1b672d67f27c4b70
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-mc_dropout_off/ranking_checkpoint.jsonl | bytes=59330 | sha256=7534281660a4927ca35a7d6363d1e42f7e082448f146075828040e09592a9bb5
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-mc_dropout_off/rankings.jsonl | bytes=62366 | sha256=b6342084c4c27583dfe7c88cc5e8b55532598450b46d5b43d1f88550b7e2f544
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-validator_off/predictions.jsonl | bytes=810276 | sha256=8aebc73132f8e3d51a23ca2bd2081623fef8f8bbd16edc975bad2c236d3a86b1
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl | bytes=106327 | sha256=f7af981fa3076e6ca3461e324e73b48c5b6f5f49a181201188e5c806e8d8dba3
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed17-validator_off/rankings.jsonl | bytes=111095 | sha256=bdda2b4df9a921b1b9ac8d191c52e0a27a5de5a1506f248d82e4e33895c064a3
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-all_on/predictions.jsonl | bytes=790360 | sha256=edda8e8ffc93e77565fd1fb4f8b1eb017cbb95b0aed9e036c453d7a0f2df7cca
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-all_on/ranking_checkpoint.jsonl | bytes=68082 | sha256=0c4a2273bc71403e5394e39784503832f1c2a9e60deda146a507ea2bf7576e93
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-all_on/rankings.jsonl | bytes=71118 | sha256=e220a4aee1b1a3b2fcf7dbe47e5c00d351a515a72d861d75b4a30fc2e35cfe19
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-grn_off/predictions.jsonl | bytes=792933 | sha256=027a3e3f03935e1825d8f880569b9fbb2653ef95ef19dc0d5e4af9a39856d182
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-grn_off/ranking_checkpoint.jsonl | bytes=68039 | sha256=9db803cbbeb0bc2631a3d2d2d8a9447fa317a45590ef7101ec5a76bf17624e92
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-grn_off/rankings.jsonl | bytes=71075 | sha256=91345f5ac4b03ceab2385778a4dc50dd36d3b15adef0859f9702eb1f2c6fc695
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-mc_dropout_off/predictions.jsonl | bytes=811047 | sha256=55f88b6fb7e6ef46631d5254ce2e06a216947cd913a22dc0bae002e12b84ef6e
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-mc_dropout_off/ranking_checkpoint.jsonl | bytes=59330 | sha256=31a08984c9482a45925386bdda520f0089851837d6cc549eab8578ad4a725e07
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-mc_dropout_off/rankings.jsonl | bytes=62366 | sha256=0e37552400b52205a7b0ca95657d761b0af10a0b69cb1dc296fa2e4bd7a59d3c
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-validator_off/predictions.jsonl | bytes=810245 | sha256=8430a71619d71556708de1c2542fc57ce58a6db35cf570129ef4bfa6f4fde3e4
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl | bytes=106286 | sha256=d639f2b91c4547faf38096cab7eeaa6a4222080364a24d0fcf50809ea2117c59
+ARTIFACT reports/cpu-run/audit/v2_matrix/week3-scgpt-seed42-validator_off/rankings.jsonl | bytes=111054 | sha256=82f40b1b3c2047049ce248934050551e1c96a0dd812e65dc8a635f350ee1ad72
+ARTIFACT reports/cpu-run/baselines/harmony_knn_seed101/predictions.jsonl | bytes=3948241 | sha256=213f2b77fb2de4d09dfe3540f2dae202656b197ecf90b370262f5dc41688fe4b
+ARTIFACT reports/cpu-run/baselines/harmony_knn_seed17/predictions.jsonl | bytes=3935076 | sha256=5c3db0e273391a0e3cac8e4cd7a0746e5d46140447374855f2e64aebc6020db0
+ARTIFACT reports/cpu-run/baselines/harmony_knn_seed42/predictions.jsonl | bytes=3935061 | sha256=e127269e486d945f180d9f4d2f681cb804835dbbb456f52134544b87cc907435
+ARTIFACT reports/cpu-run/baselines/pca_logreg_seed101/predictions.jsonl | bytes=4255764 | sha256=e50f7d59d2a770375c2af405148ec53ad93d4abed3407c2dc5c515a7017d4f4e
+ARTIFACT reports/cpu-run/baselines/pca_logreg_seed17/predictions.jsonl | bytes=4242800 | sha256=5bb90124ece2425287e605b5447a07ad89eeaadecba3351de70dd110894c221a
+ARTIFACT reports/cpu-run/baselines/pca_logreg_seed42/predictions.jsonl | bytes=4236275 | sha256=40b8c92319e782518ccb226faf291ed7ba0a0ef9198fd39946dc6ef667977f2a
+ARTIFACT reports/cpu-run/candidate_panel.jsonl | bytes=35431 | sha256=6362d9e16dd63183ed6031af38b3437a473a018c1a976275c0e450db3aa05911
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/predictions/all_genes_seed101.jsonl | bytes=163645 | sha256=7d987d7290e03134fcf90aced3703e90e183a8e4f1e6b6bfb1ac75a1ec51cd2a
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/predictions/all_genes_seed17.jsonl | bytes=162878 | sha256=e81c96534478ac5bb452d702fa9162e7176c8424186974481150e329a818e76f
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/predictions/all_genes_seed42.jsonl | bytes=162594 | sha256=9a5472ec7b9519afb41e19dd7884434fd20a1505748d1c96093411307d56c35d
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/predictions/confirmed_genes_seed101.jsonl | bytes=163047 | sha256=3c0776adf5575643547b0671c7fbf61d5522c636b83caa25142ec2078fedaa6e
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/predictions/confirmed_genes_seed17.jsonl | bytes=161358 | sha256=28fef4392a6bf8b6e214994a49fe79e367f66cf71587a48da9f47cd224dcd016
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/predictions/confirmed_genes_seed42.jsonl | bytes=161080 | sha256=303f3370209c8d68eb5d5e6b51cf7ec85298f75848ff14534cf9500546b13e2b
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/predictions/shuffled_size_matched_control_seed101.jsonl | bytes=163151 | sha256=dc861613d453911fbb2632e4de6ebf90b5cb242caa4aa29d2f18982f9d5d0c7c
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/predictions/shuffled_size_matched_control_seed17.jsonl | bytes=162553 | sha256=245f44a66a1640ba21105df5bc55546bdbf6383ff0f2f40411d80b22cbc5118d
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/predictions/shuffled_size_matched_control_seed42.jsonl | bytes=162897 | sha256=ea54c113b372c59b7b9e68d5d3211b07b18db99f398974b4a0ef1367ab27d876
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/predictions/unconfirmed_genes_seed101.jsonl | bytes=163619 | sha256=00a0ff025b34d7601933e0d648425863fecc9a341f3d4b223c51badf3aeb6e16
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/predictions/unconfirmed_genes_seed17.jsonl | bytes=162853 | sha256=c5b3172487664f6861ba0ea3d51a5036704d0207139015069a3488fd95c16759
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/predictions/unconfirmed_genes_seed42.jsonl | bytes=162673 | sha256=e7cf9983261d2d4b449c6e0d1406dc42cc8fb42b86702d6a9d22099d4b490456
+ARTIFACT reports/cpu-run/paper-pipeline/cross_cohort/runs.jsonl | bytes=102675 | sha256=2d8c988aa51306bae4d9805a2c88ebca68de9c6b1ae2881a095c0cbf942019e9
+ARTIFACT reports/cpu-run/paper-pipeline/stage34/records.jsonl | bytes=1205517 | sha256=027b0a0b7b3b94c0648565d834ff57fc2e859e0f856f6c7442f30158652bcfab
+ARTIFACT reports/cpu-run/paper-pipeline/stage34/week3_validator_outcomes.jsonl | bytes=1121314 | sha256=a6df5d8cbf987a947d090f7928e8c704cea15387a30791177147a1d09b7f937f
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-all_on/predictions.jsonl | bytes=792901 | sha256=4e01df7ffe8f5be9a1175e9403e7bb26fad755a7930fe650941c44d6fbfc2763
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-all_on/ranking_checkpoint.jsonl | bytes=34028 | sha256=f26319a75f4cde4634217c72644be542913d6b9c8e4352d9778ee39b0c1383e8
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-all_on/rankings.jsonl | bytes=35528 | sha256=12cb43bffbff79a076a5a5d739ce382bd029e496f4b3a6a57fec1c47b245f0b8
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-grn_off/predictions.jsonl | bytes=795458 | sha256=7e43fd3386077a84f01ff2958c2a7702181f05a2d98d0762d66e31bb515f5713
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-grn_off/ranking_checkpoint.jsonl | bytes=34003 | sha256=35e46a2d4cbc38f8821330ebce4c55bfa93a0e1b6e7f11dfcfa02f68acf78ea2
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-grn_off/rankings.jsonl | bytes=35503 | sha256=8a7749a651526f6d6ab0b87daa6ed3996a3484e8c88d489ebbead66f14e41c94
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-mc_dropout_off/predictions.jsonl | bytes=813548 | sha256=d1164005a6b748be2185aec0366987212b9fb000db200e2dffd936b385b1a096
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-mc_dropout_off/ranking_checkpoint.jsonl | bytes=29672 | sha256=33baeee377d70406938d9e69edabf0674f464bdefa200fe266c4fbda331270c9
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-mc_dropout_off/rankings.jsonl | bytes=31172 | sha256=2c08caeed100271d52c8585ec407bd1f17b5deeeacd48f6235d3c0193ad84eb7
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-validator_off/predictions.jsonl | bytes=813327 | sha256=8c28cb3c450e7fb43e9bc73ac8cb0e8cf084d183a8fc15d1158079f61e52795a
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-validator_off/ranking_checkpoint.jsonl | bytes=97078 | sha256=09054f2548f32f5cbe45aaca48a33d8e9328e73bb43dd49fac3793a221a15eee
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed101-validator_off/rankings.jsonl | bytes=101410 | sha256=067dc272a944332cfd1eff8164427cb9e31e75d4fd91b60803843416b9891db9
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-all_on/predictions.jsonl | bytes=790274 | sha256=429be217ad8bb0243b7016c0eb8527e7f578fdbc53a7ebca0aa83b8cee601176
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-all_on/ranking_checkpoint.jsonl | bytes=33902 | sha256=b7b45b09e928b3ee8c603e12cffe1489511e75a6399806e2b6fdf6a47b191f21
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-all_on/rankings.jsonl | bytes=35402 | sha256=207dbcd526185a5603b4950d6fcb93c07458e8589ec4333216052513b46aab62
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-grn_off/predictions.jsonl | bytes=792826 | sha256=0ed75615cda488c218ffb126473f02a27b1148869a7309101c90d6013d65696a
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-grn_off/ranking_checkpoint.jsonl | bytes=33870 | sha256=e8a1f6ea1a9400c4572dd458d2fbbd0ad7c72a0154f8f520fa1fad9f568327f0
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-grn_off/rankings.jsonl | bytes=35370 | sha256=d5944ed63c402aa5e82e3c7eba55e62d940921c5d963a25891ebda88dc62de19
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-mc_dropout_off/predictions.jsonl | bytes=810970 | sha256=79364d9068867b975388ce6a2130cc187b41f30b18ee654ef5abf0a2a93fafa2
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-mc_dropout_off/ranking_checkpoint.jsonl | bytes=29544 | sha256=76fb94553d4d6206b0ed866d61b1f4fd5e1ff33ef6d321e75e1ab89c6fcfbe71
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-mc_dropout_off/rankings.jsonl | bytes=31044 | sha256=56b9d272404e01bdf79fbb3f1ddff4ba4908ceab474be93b2ffa1ede104b4efe
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-validator_off/predictions.jsonl | bytes=810737 | sha256=d94c43452c036ad62056ab32e7791d8998947663f6d6bf35a0ae36b1416f6e5a
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-validator_off/ranking_checkpoint.jsonl | bytes=96713 | sha256=97e8fd2593bd21914837252a9805319c4343f425cac659c0cea51209e1cd5a8e
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed17-validator_off/rankings.jsonl | bytes=101045 | sha256=a44932ad3d0617ec879bbd82c99da2d285a0ea0b1a1af275f61354e453896ac7
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-all_on/predictions.jsonl | bytes=790282 | sha256=0bf3a4fb00dfb89e75500862289b447b4f406becdf989bf39112a0b964e0bd09
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-all_on/ranking_checkpoint.jsonl | bytes=33910 | sha256=6d26a9145a7c0a28785263b5f1bff3931439ce27df1c0c5bfac1145ab0f16a73
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-all_on/rankings.jsonl | bytes=35410 | sha256=b74e25d32728b19d74492c6e158b14ae456527c7bddbe06f033cddbdf16b3ab3
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-grn_off/predictions.jsonl | bytes=792791 | sha256=b4c85dfe3b2c0afdec38d74ef5284596a419a203a4ded267468dbe043edd42cd
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-grn_off/ranking_checkpoint.jsonl | bytes=33872 | sha256=286b86633e3f2d2c03d981ac006aca5ac343474c16df0c469be136c50118424f
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-grn_off/rankings.jsonl | bytes=35372 | sha256=4ccd778775e7d641a53cfdd66e2b88b3e94fc7f771ff16ef74d2cc3a17d13502
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-mc_dropout_off/predictions.jsonl | bytes=810970 | sha256=59beb2a84ef7aa27ead46c6cbd9d14accd10e9aad6da3db3feaccd64a7a29ead
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-mc_dropout_off/ranking_checkpoint.jsonl | bytes=29544 | sha256=837db34f0834e0982520df82fe920f87aaa93ddf813e78138a57300af7717505
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-mc_dropout_off/rankings.jsonl | bytes=31044 | sha256=4fb3bfe43370d9c9be94784d765133cd45561ee554883f49299652b7dd517be7
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-validator_off/predictions.jsonl | bytes=810794 | sha256=1731bc2842807829393e923472fa8a61c7835dc29099397c2f24d9ce00dfb8ca
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-validator_off/ranking_checkpoint.jsonl | bytes=96699 | sha256=744cc4ef79271b0ca262ba932a250e04f92ebd94187ec2e6b2cf24fb8959e155
+ARTIFACT reports/cpu-run/week3_experiments/week3-scgpt-seed42-validator_off/rankings.jsonl | bytes=101031 | sha256=e1c5a1cf35cffd20dad96e1fc1377b96225472c9e342b697e86b05902813f724
+
+TAB_MASTER_SWEEP
+----------------
+source: reports/cpu-run/audit/tab_master_sweep.tex
+{"R1": 557, "R2": 740, "R3": 392, "R4": 553, "R5": 740, "R6": 392, "threshold": 0.2}
+{"R1": 492, "R2": 679, "R3": 330, "R4": 489, "R5": 679, "R6": 330, "threshold": 0.25}
+{"R1": 451, "R2": 627, "R3": 296, "R4": 447, "R5": 627, "R6": 296, "threshold": 0.3}
+{"R1": 418, "R2": 587, "R3": 271, "R4": 414, "R5": 587, "R6": 271, "threshold": 0.35}
+{"R1": 382, "R2": 547, "R3": 241, "R4": 379, "R5": 547, "R6": 241, "threshold": 0.4}
+{"R1": 352, "R2": 513, "R3": 218, "R4": 349, "R5": 513, "R6": 218, "threshold": 0.45}
+{"R1": 325, "R2": 483, "R3": 198, "R4": 322, "R5": 483, "R6": 198, "threshold": 0.5}
+{"R1": 289, "R2": 444, "R3": 173, "R4": 285, "R5": 444, "R6": 173, "threshold": 0.55}
+{"R1": 265, "R2": 416, "R3": 160, "R4": 262, "R5": 416, "R6": 160, "threshold": 0.6}
+{"R1": 244, "R2": 386, "R3": 146, "R4": 241, "R5": 386, "R6": 146, "threshold": 0.65}
+{"R1": 225, "R2": 356, "R3": 134, "R4": 223, "R5": 356, "R6": 134, "threshold": 0.7}
+{"R1": 208, "R2": 334, "R3": 123, "R4": 206, "R5": 334, "R6": 123, "threshold": 0.75}
+{"R1": 182, "R2": 304, "R3": 105, "R4": 180, "R5": 304, "R6": 105, "threshold": 0.8}
+{"R1": 158, "R2": 271, "R3": 92, "R4": 157, "R5": 271, "R6": 92, "threshold": 0.85}
+{"R1": 126, "R2": 226, "R3": 75, "R4": 126, "R5": 226, "R6": 75, "threshold": 0.9}
+
+TAB_VRS_COEFFICIENTS
+--------------------
+source: reports/cpu-run/audit/tab_vrs_coefficients.tex
+{"coefficient": -8.044329216096793, "feature": "intercept", "model": "full", "p_value": 0.9547445100644305, "standard_error": 141.75081551089735}
+{"coefficient": 0.004268561050467697, "feature": "n_variants", "model": "full", "p_value": 0.9999950366565563, "standard_error": 686.1944972378923}
+{"coefficient": 1.0384247731673812, "feature": "score_range", "model": "full", "p_value": 0.9991626949448545, "standard_error": 989.5353394812497}
+{"coefficient": 0.7696124073743728, "feature": "score_sd", "model": "full", "p_value": 0.9992183527376803, "standard_error": 785.59957800336}
+{"coefficient": 0.33455142969691204, "feature": "score_iqr", "model": "full", "p_value": 0.999486076681713, "standard_error": 519.4031727965372}
+{"coefficient": 0.03320668129238264, "feature": "median_distance_to_threshold", "model": "full", "p_value": 0.9997865378585202, "standard_error": 124.12082919694154}
+{"coefficient": 0.35704448256040566, "feature": "fraction_above_threshold", "model": "full", "p_value": 0.9975617952142324, "standard_error": 116.83999573857393}
+{"coefficient": 12.616167441014058, "feature": "straddles_threshold", "model": "full", "p_value": 0.9355785190405541, "standard_error": 156.08605987391738}
+{"coefficient": -0.028375481278221103, "feature": "cds_length", "model": "full", "p_value": 0.9998511054586888, "standard_error": 152.05633521867415}
+{"coefficient": 0.11083512116874929, "feature": "mutation_count", "model": "full", "p_value": 0.999870138924951, "standard_error": 680.9864430233603}
+{"coefficient": -4.90868052603578, "feature": "intercept", "model": "no_straddle", "p_value": 5.224072280596797e-09, "standard_error": 0.8405458089195971}
+{"coefficient": 0.9853756945073316, "feature": "n_variants", "model": "no_straddle", "p_value": 0.6636986427532744, "standard_error": 2.2662090982177547}
+{"coefficient": 7.095228747648956, "feature": "score_range", "model": "no_straddle", "p_value": 0.01358882932484323, "standard_error": 2.8749452495962213}
+{"coefficient": 0.9261066493280652, "feature": "score_sd", "model": "no_straddle", "p_value": 0.657631880336506, "standard_error": 2.089661231017928}
+{"coefficient": -1.7805330091559615, "feature": "score_iqr", "model": "no_straddle", "p_value": 0.08442454988289254, "standard_error": 1.0318512570006373}
+{"coefficient": -0.9086342368974106, "feature": "median_distance_to_threshold", "model": "no_straddle", "p_value": 0.012231753943303336, "standard_error": 0.3626722351285451}
+{"coefficient": 1.7679062645587513, "feature": "fraction_above_threshold", "model": "no_straddle", "p_value": 6.144447907823036e-05, "standard_error": 0.4411831353748856}
+{"coefficient": -0.36776040322355363, "feature": "cds_length", "model": "no_straddle", "p_value": 0.26705620996135393, "standard_error": 0.3313552896476755}
+{"coefficient": -1.098514571572975, "feature": "mutation_count", "model": "no_straddle", "p_value": 0.5411024650748183, "standard_error": 1.797464618841845}
+
+TAB_CROSS_DISEASE
+-----------------
+source: reports/cpu-run/audit/tab_cross_disease.tex
+{"disease": "GBM", "fold_spread": 2.5857988165680474, "max_confirmed": 437, "median_range": 0.34229999999999994, "min_confirmed": 169, "multi_variant_fraction": 0.5489833641404805, "r2_vs_r3_jaccard": 0.386728, "scored_genes": 1082, "straddle_count": 268}
+{"disease": "SKCM", "fold_spread": 18.645569620253166, "max_confirmed": 13257, "median_range": 0.8422000000000001, "min_confirmed": 711, "multi_variant_fraction": 0.946082353665292, "r2_vs_r3_jaccard": 0.053632, "scored_genes": 16247, "straddle_count": 12546}
+{"disease": "LUAD", "fold_spread": 8.827643630308076, "max_confirmed": 10602, "median_range": 0.7579, "min_confirmed": 1201, "multi_variant_fraction": 0.8557635077045169, "r2_vs_r3_jaccard": 0.113281, "scored_genes": 15121, "straddle_count": 9401}
+
+TAB_SIZE_CONTROLLED
+-------------------
+source: reports/cpu-run/audit/tab_size_controlled.tex
+{"holm_p_vs_common_null": 8.742321901785734e-18, "mean": 0.7079550554191334, "median": 0.7084504963083307, "n": 152, "percentile_against_common_null": 80.0, "q1": 0.6828983792182797, "q3": 0.7385358284497903, "rule": "R1_most_recurrent", "sd": 0.034804259646335614}
+{"holm_p_vs_common_null": 2.474951112101534e-07, "mean": 0.6928577079009233, "median": 0.6938640915763744, "n": 152, "percentile_against_common_null": 68.5, "q1": 0.670701056435712, "q3": 0.7177128449420239, "rule": "R2_highest_pathogenicity", "sd": 0.03601733092592916}
+{"holm_p_vs_common_null": 5.619470824585675e-23, "mean": 0.7017730947912252, "median": 0.7017730947912253, "n": 152, "percentile_against_common_null": 77.5, "q1": 0.7017730947912253, "q3": 0.7017730947912253, "rule": "R3_lowest_pathogenicity", "sd": 1.1130090340862554e-16}
+{"holm_p_vs_common_null": 1.8095909577930848e-07, "mean": 0.6936413301398613, "median": 0.6940467184196771, "n": 152, "percentile_against_common_null": 69.5, "q1": 0.6639277806904469, "q3": 0.725723994461933, "rule": "R4_lowest_integer_position", "sd": 0.04052296568522637}
+{"holm_p_vs_common_null": 3.459900835768851e-05, "mean": 0.6873809717458604, "median": 0.6922835646124663, "n": 152, "percentile_against_common_null": 64.0, "q1": 0.6658618964260812, "q3": 0.7120681585892528, "rule": "R5_any_variant_passes", "sd": 0.035984369964742136}
+{"holm_p_vs_common_null": 5.619470824585675e-23, "mean": 0.7017730947912252, "median": 0.7017730947912253, "n": 152, "percentile_against_common_null": 77.5, "q1": 0.7017730947912253, "q3": 0.7017730947912253, "rule": "R6_all_variants_pass", "sd": 1.1130090340862554e-16}
+{"mean": 0.6682680470596847, "median": 0.6686865613566753, "n": 152, "q1": 0.6418421482074677, "q3": 0.6990674017814318, "rule": "common_null", "sd": 0.04328133001647538}
+
+TAB_BACKBONE
+------------
+source: reports/cpu-run/audit/tab_backbone.tex
+{"backbone": "scGPT", "ci_2_5": 0.41221174782062203, "ci_97_5": 0.5318794716639833, "macro_f1": 0.4764344514270859, "per_state_f1": {"AC": 0.72, "MES": 0.5714285714285714, "NPC": 0.5244215938303342, "OPC": 0.0898876404494382}, "top10_overlap_with_scgpt": 1.0}
+{"backbone": "Geneformer-V1-10M", "ci_2_5": 0.36549018264840116, "ci_97_5": 0.5292562716288574, "macro_f1": 0.4651856616003271, "per_state_f1": {"AC": 0.4504854368932039, "MES": 0.43100189035916825, "NPC": 0.5292553191489361, "OPC": 0.45}, "top10_overlap_with_scgpt": 0.375}
+{"backbone": "CellFM-80M", "ci_2_5": null, "ci_97_5": null, "macro_f1": null, "per_state_f1": null, "status": "not_attempted_environment", "top10_overlap_with_scgpt": null}
+
+TAB_ALL_FIGURES_INDEX
+---------------------
+source: reports/cpu-run/audit/tab_all_figures_index.tex
+{"claim": "Threshold \u00d7 rule dependence", "exists": "yes", "figure": "fig_sweep_heatmap.pdf", "section": "Results"}
+{"claim": "Confirmed-count spread across thresholds", "exists": "yes", "figure": "fig_sweep_spread.pdf", "section": "Results"}
+{"claim": "Rule-set overlap", "exists": "yes", "figure": "fig_sweep_jaccard.pdf", "section": "Results"}
+{"claim": "Held-out VRS discrimination", "exists": "yes", "figure": "fig_vrs_roc.pdf", "section": "Results"}
+{"claim": "VRS calibration", "exists": "yes", "figure": "fig_vrs_calibration.pdf", "section": "Results"}
+{"claim": "VRS coefficient magnitude", "exists": "yes", "figure": "fig_vrs_features.pdf", "section": "Results"}
+{"claim": "Cross-disease fold spread", "exists": "yes", "figure": "fig_cross_disease_spread.pdf", "section": "Results"}
+{"claim": "Within-gene score-range ordering", "exists": "yes", "figure": "fig_cross_disease_ecdf.pdf", "section": "Results"}
+{"claim": "Cross-disease set overlap", "exists": "yes", "figure": "fig_cross_disease_jaccard.pdf", "section": "Results"}
+{"claim": "Constant-size rule performance", "exists": "yes", "figure": "fig_size_controlled.pdf", "section": "Results"}
+{"claim": "Constant-size distribution ordering", "exists": "yes", "figure": "fig_size_controlled_ecdf.pdf", "section": "Results"}
+{"claim": "Backbone classification", "exists": "yes", "figure": "fig_backbone_macrof1.pdf", "section": "Results"}
+{"claim": "Backbone nomination overlap", "exists": "yes", "figure": "fig_backbone_overlap.pdf", "section": "Results"}
+{"claim": "Sweep methodology", "exists": "yes", "figure": "fig_m_sweep_design.pdf", "section": "Methods"}
+{"claim": "VRS methodology", "exists": "yes", "figure": "fig_m_vrs_pipeline.pdf", "section": "Methods"}
+{"claim": "Cross-disease methodology", "exists": "yes", "figure": "fig_m_cross_disease.pdf", "section": "Methods"}
+{"claim": "Size-control methodology", "exists": "yes", "figure": "fig_m_size_control.pdf", "section": "Methods"}
+
+TAB_ALL_FIGURES_INDEX
+---------------------
+source: reports/cpu-run/audit/tab_all_figures_index.tex
+{"claim": "Threshold \u00d7 rule dependence", "exists": "yes", "figure": "fig_sweep_heatmap.pdf", "section": "Results"}
+{"claim": "Confirmed-count spread across thresholds", "exists": "yes", "figure": "fig_sweep_spread.pdf", "section": "Results"}
+{"claim": "Rule-set overlap", "exists": "yes", "figure": "fig_sweep_jaccard.pdf", "section": "Results"}
+{"claim": "Held-out VRS discrimination", "exists": "yes", "figure": "fig_vrs_roc.pdf", "section": "Results"}
+{"claim": "VRS calibration", "exists": "yes", "figure": "fig_vrs_calibration.pdf", "section": "Results"}
+{"claim": "VRS coefficient magnitude", "exists": "yes", "figure": "fig_vrs_features.pdf", "section": "Results"}
+{"claim": "Cross-disease fold spread", "exists": "yes", "figure": "fig_cross_disease_spread.pdf", "section": "Results"}
+{"claim": "Within-gene score-range ordering", "exists": "yes", "figure": "fig_cross_disease_ecdf.pdf", "section": "Results"}
+{"claim": "Cross-disease set overlap", "exists": "yes", "figure": "fig_cross_disease_jaccard.pdf", "section": "Results"}
+{"claim": "Constant-size rule performance", "exists": "yes", "figure": "fig_size_controlled.pdf", "section": "Results"}
+{"claim": "Constant-size distribution ordering", "exists": "yes", "figure": "fig_size_controlled_ecdf.pdf", "section": "Results"}
+{"claim": "Backbone classification", "exists": "yes", "figure": "fig_backbone_macrof1.pdf", "section": "Results"}
+{"claim": "Backbone nomination overlap", "exists": "yes", "figure": "fig_backbone_overlap.pdf", "section": "Results"}
+{"claim": "Sweep methodology", "exists": "yes", "figure": "fig_m_sweep_design.pdf", "section": "Methods"}
+{"claim": "VRS methodology", "exists": "yes", "figure": "fig_m_vrs_pipeline.pdf", "section": "Methods"}
+{"claim": "Cross-disease methodology", "exists": "yes", "figure": "fig_m_cross_disease.pdf", "section": "Methods"}
+{"claim": "Size-control methodology", "exists": "yes", "figure": "fig_m_size_control.pdf", "section": "Methods"}

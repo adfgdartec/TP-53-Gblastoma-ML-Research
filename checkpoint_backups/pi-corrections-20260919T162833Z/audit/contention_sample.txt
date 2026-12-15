@@ -1,0 +1,17 @@
+06:13:29Z draws=14 p3_files=0
+06:14:29Z draws=14 p3_files=9
+06:15:29Z draws=14 p3_files=9
+06:16:29Z draws=15 p3_files=15
+06:17:29Z draws=15 p3_files=15
+06:18:29Z draws=16 p3_files=15
+06:19:29Z draws=17 p3_files=15
+06:20:29Z draws=18 p3_files=15
+06:21:29Z draws=19 p3_files=15
+06:22:29Z draws=20 p3_files=15
+06:23:29Z draws=21 p3_files=15
+06:24:29Z draws=22 p3_files=15
+06:25:29Z draws=22 p3_files=15
+06:26:29Z draws=23 p3_files=15
+06:27:29Z draws=24 p3_files=15
+06:28:29Z draws=25 p3_files=15
+DONE

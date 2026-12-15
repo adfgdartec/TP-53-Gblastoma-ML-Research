@@ -1,0 +1,205 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-10T22:36:59Z",
+    "git_sha": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+    "sources": [
+      "reports/cpu-run/audit/v2_matrix/*/run.json",
+      "reports/cpu-run/audit/v2_matrix/manifest.json"
+    ],
+    "question": "does the validator on-vs-off difference survive a reduced panel-size gap?"
+  },
+  "runs_completed": 12,
+  "arms": {
+    "all_on": {
+      "n_seeds": 3,
+      "mask_genes": 64,
+      "macro_f1_mean": 0.5124920861522728,
+      "macro_f1_sd": 0.006334365517331261,
+      "per_seed": [
+        {
+          "seed": 17,
+          "macro_f1": 0.5158173377733113,
+          "balanced_accuracy": 0.5214220509499619,
+          "mask_genes": 64,
+          "input_genes": 69
+        },
+        {
+          "seed": 42,
+          "macro_f1": 0.5164713760403209,
+          "balanced_accuracy": 0.5222312868103882,
+          "mask_genes": 64,
+          "input_genes": 69
+        },
+        {
+          "seed": 101,
+          "macro_f1": 0.5051875446431862,
+          "balanced_accuracy": 0.5108828075493388,
+          "mask_genes": 64,
+          "input_genes": 69
+        }
+      ]
+    },
+    "grn_off": {
+      "n_seeds": 3,
+      "mask_genes": 64,
+      "macro_f1_mean": 0.5175813730166959,
+      "macro_f1_sd": 0.0022500031857820156,
+      "per_seed": [
+        {
+          "seed": 17,
+          "macro_f1": 0.5174474485930068,
+          "balanced_accuracy": 0.5302460700283078,
+          "mask_genes": 64,
+          "input_genes": 64
+        },
+        {
+          "seed": 42,
+          "macro_f1": 0.5154013233187849,
+          "balanced_accuracy": 0.5288161400577099,
+          "mask_genes": 64,
+          "input_genes": 64
+        },
+        {
+          "seed": 101,
+          "macro_f1": 0.5198953471382962,
+          "balanced_accuracy": 0.5317147832200241,
+          "mask_genes": 64,
+          "input_genes": 64
+        }
+      ]
+    },
+    "mc_dropout_off": {
+      "n_seeds": 3,
+      "mask_genes": 64,
+      "macro_f1_mean": 0.5007345693626368,
+      "macro_f1_sd": 0.0,
+      "per_seed": [
+        {
+          "seed": 17,
+          "macro_f1": 0.5007345693626368,
+          "balanced_accuracy": 0.5055144005680285,
+          "mask_genes": 64,
+          "input_genes": 69
+        },
+        {
+          "seed": 42,
+          "macro_f1": 0.5007345693626368,
+          "balanced_accuracy": 0.5055144005680285,
+          "mask_genes": 64,
+          "input_genes": 69
+        },
+        {
+          "seed": 101,
+          "macro_f1": 0.5007345693626368,
+          "balanced_accuracy": 0.5055144005680285,
+          "mask_genes": 64,
+          "input_genes": 69
+        }
+      ]
+    },
+    "validator_off": {
+      "n_seeds": 3,
+      "mask_genes": 100,
+      "macro_f1_mean": 0.6287221812149655,
+      "macro_f1_sd": 0.0031758763993255516,
+      "per_seed": [
+        {
+          "seed": 17,
+          "macro_f1": 0.6272390211500412,
+          "balanced_accuracy": 0.6354868267316467,
+          "mask_genes": 100,
+          "input_genes": 105
+        },
+        {
+          "seed": 42,
+          "macro_f1": 0.6265592185863271,
+          "balanced_accuracy": 0.6331407146492057,
+          "mask_genes": 100,
+          "input_genes": 105
+        },
+        {
+          "seed": 101,
+          "macro_f1": 0.6323683039085283,
+          "balanced_accuracy": 0.6370225381154121,
+          "mask_genes": 100,
+          "input_genes": 105
+        }
+      ]
+    }
+  },
+  "paired_differences": {
+    "validator_on_minus_off": {
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "differences": [
+        -0.11142168337672986,
+        -0.11008784254600623,
+        -0.1271807592653421
+      ],
+      "mean_difference": -0.11623009506269273,
+      "sd": 0.009506974687029322,
+      "mask_genes_a": 64,
+      "mask_genes_b": 100,
+      "size_matched": false
+    },
+    "grn_on_minus_off": {
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "differences": [
+        -0.0016301108196955516,
+        0.0010700527215360411,
+        -0.014707802495110056
+      ],
+      "mean_difference": -0.005089286864423189,
+      "sd": 0.008438578256476311,
+      "mask_genes_a": 64,
+      "mask_genes_b": 64,
+      "size_matched": true
+    },
+    "mc_dropout_on_minus_off": {
+      "seeds": [
+        17,
+        42,
+        101
+      ],
+      "differences": [
+        0.015082768410674463,
+        0.015736806677684068,
+        0.004452975280549332
+      ],
+      "mean_difference": 0.011757516789635955,
+      "sd": 0.006334365517331261,
+      "mask_genes_a": 64,
+      "mask_genes_b": 64,
+      "size_matched": true
+    }
+  },
+  "panel_size_confound": {
+    "verdict": "NOT RESOLVED - the arms are still not size-matched",
+    "v2_sizes": {
+      "validator_on": 64,
+      "validator_off": 100
+    },
+    "v2_size_ratio": 1.562,
+    "original_sizes": {
+      "validator_on": 32,
+      "validator_off": 91
+    },
+    "original_size_ratio": 2.844,
+    "original_difference": -0.1843,
+    "v2_difference": -0.11623009506269273,
+    "reading": "the size gap narrowed from 2.844x to 1.562x and the apparent validator penalty shrank from -0.1843 to -0.1162. Two points are not a trend and no extrapolation to a matched panel is made here, but the direction is what a size artifact predicts and it is not what a genuine validator penalty of fixed magnitude would predict.",
+    "consequence": "the validator on-vs-off difference stays WITHDRAWN as a validator effect. Report the v2 matrix as a sensitivity showing the sign is reproducible under a different panel construction while the magnitude tracks the size gap. A size-matched arm was never run and remains future work."
+  },
+  "incidental": {
+    "mc_dropout_off_sd": 0.0,
+    "mc_dropout_off_note": "exactly zero across three seeds - without dropout the path is fully deterministic, so the seed does not enter the computation",
+    "grn_effect": "GRN enabled scored slightly lower than GRN disabled (0.5125 vs 0.5176), consistent with the earlier finding that the GRN prior's effect is within noise"
+  }
+}

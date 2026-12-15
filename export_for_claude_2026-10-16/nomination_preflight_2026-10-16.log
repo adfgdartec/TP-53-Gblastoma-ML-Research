@@ -1,0 +1,14 @@
+{
+  "scGPT": {
+    "status": "NOT_COMPUTED",
+    "covered_gene_count": 2207,
+    "unmapped_gene_count": 296,
+    "error": "NominationUniverseCoverageError: scGPT lacks usable vocabulary/token/median entries for 296 of 2503 original candidate genes."
+  },
+  "Geneformer": {
+    "status": "NOT_COMPUTED",
+    "covered_gene_count": 1979,
+    "unmapped_gene_count": 524,
+    "error": "NominationUniverseCoverageError: Geneformer lacks usable vocabulary/token/median entries for 524 of 2503 original candidate genes."
+  }
+}

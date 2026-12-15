@@ -1,0 +1,246 @@
+{
+  "common_universe": {
+    "cohorts": {
+      "GBM": {
+        "confirmed_count_by_rule": {
+          "R1_most_recurrent": 248,
+          "R2_highest_pathogenicity": 394,
+          "R3_lowest_pathogenicity": 141,
+          "R4_lowest_integer_position": 244,
+          "R5_any_variant_passes": 394,
+          "R6_all_variants_pass": 141
+        },
+        "fold_spread": 2.7943262411347516,
+        "max_minus_min": 253,
+        "max_minus_min_equals_straddle_count": true,
+        "max_rule_count": 394,
+        "median_within_gene_range_among_multi_variant_genes": 0.34429999999999994,
+        "min_rule_count": 141,
+        "multi_variant_fraction": 0.5858480749219563,
+        "r2_vs_r3_jaccard": 0.35786802030456855,
+        "scored_gene_count": 961,
+        "straddle_count": 253
+      },
+      "LUAD": {
+        "confirmed_count_by_rule": {
+          "R1_most_recurrent": 260,
+          "R2_highest_pathogenicity": 671,
+          "R3_lowest_pathogenicity": 73,
+          "R4_lowest_integer_position": 259,
+          "R5_any_variant_passes": 671,
+          "R6_all_variants_pass": 73
+        },
+        "fold_spread": 9.191780821917808,
+        "max_minus_min": 598,
+        "max_minus_min_equals_straddle_count": true,
+        "max_rule_count": 671,
+        "median_within_gene_range_among_multi_variant_genes": 0.7216,
+        "min_rule_count": 73,
+        "multi_variant_fraction": 0.850156087408949,
+        "r2_vs_r3_jaccard": 0.10879284649776454,
+        "scored_gene_count": 961,
+        "straddle_count": 598
+      },
+      "SKCM": {
+        "confirmed_count_by_rule": {
+          "R1_most_recurrent": 249,
+          "R2_highest_pathogenicity": 787,
+          "R3_lowest_pathogenicity": 24,
+          "R4_lowest_integer_position": 209,
+          "R5_any_variant_passes": 787,
+          "R6_all_variants_pass": 24
+        },
+        "fold_spread": 32.791666666666664,
+        "max_minus_min": 763,
+        "max_minus_min_equals_straddle_count": true,
+        "max_rule_count": 787,
+        "median_within_gene_range_among_multi_variant_genes": 0.8182,
+        "min_rule_count": 24,
+        "multi_variant_fraction": 0.9667013527575442,
+        "r2_vs_r3_jaccard": 0.030495552731893267,
+        "scored_gene_count": 961,
+        "straddle_count": 763
+      }
+    },
+    "universe_size": 961
+  },
+  "date": "2026-10-01",
+  "frozen_1082_symbol_restriction": {
+    "cohorts": {
+      "GBM": {
+        "confirmed_count_by_rule": {
+          "R1_most_recurrent": 282,
+          "R2_highest_pathogenicity": 437,
+          "R3_lowest_pathogenicity": 169,
+          "R4_lowest_integer_position": 278,
+          "R5_any_variant_passes": 437,
+          "R6_all_variants_pass": 169
+        },
+        "fold_spread": 2.5857988165680474,
+        "max_minus_min": 268,
+        "max_minus_min_equals_straddle_count": true,
+        "max_rule_count": 437,
+        "median_within_gene_range_among_multi_variant_genes": 0.34229999999999994,
+        "min_rule_count": 169,
+        "multi_variant_fraction": 0.5489833641404805,
+        "r2_vs_r3_jaccard": 0.38672768878718533,
+        "scored_gene_count": 1082,
+        "straddle_count": 268
+      },
+      "LUAD": {
+        "confirmed_count_by_rule": {
+          "R1_most_recurrent": 267,
+          "R2_highest_pathogenicity": 680,
+          "R3_lowest_pathogenicity": 78,
+          "R4_lowest_integer_position": 266,
+          "R5_any_variant_passes": 680,
+          "R6_all_variants_pass": 78
+        },
+        "fold_spread": 8.717948717948717,
+        "max_minus_min": 602,
+        "max_minus_min_equals_straddle_count": true,
+        "max_rule_count": 680,
+        "median_within_gene_range_among_multi_variant_genes": 0.7204999999999999,
+        "min_rule_count": 78,
+        "multi_variant_fraction": 0.8411405295315683,
+        "r2_vs_r3_jaccard": 0.11470588235294117,
+        "scored_gene_count": 982,
+        "straddle_count": 602
+      },
+      "SKCM": {
+        "confirmed_count_by_rule": {
+          "R1_most_recurrent": 273,
+          "R2_highest_pathogenicity": 840,
+          "R3_lowest_pathogenicity": 30,
+          "R4_lowest_integer_position": 234,
+          "R5_any_variant_passes": 840,
+          "R6_all_variants_pass": 30
+        },
+        "fold_spread": 28.0,
+        "max_minus_min": 810,
+        "max_minus_min_equals_straddle_count": true,
+        "max_rule_count": 840,
+        "median_within_gene_range_among_multi_variant_genes": 0.8054,
+        "min_rule_count": 30,
+        "multi_variant_fraction": 0.9561487130600572,
+        "r2_vs_r3_jaccard": 0.03571428571428571,
+        "scored_gene_count": 1049,
+        "straddle_count": 810
+      }
+    },
+    "universe_size": 1082
+  },
+  "geneformer_four_gate": {
+    "RPRM": {
+      "geneformer_ranked": false,
+      "in_geneformer_comparison_panel": true,
+      "reason": "No RPRM row occurs in backbone_comparison.json geneformer.classification_and_ranking.rankings; the filtering mechanism is NOT_COMPUTED.",
+      "status": "no_saved_ranking_row"
+    },
+    "unique_panels": [
+      {
+        "genes": [
+          "EGFR",
+          "IDH1",
+          "TP53"
+        ],
+        "macro_f1": 0.3437054808809943,
+        "panel_size": 3,
+        "rules": [
+          "R1_most_recurrent",
+          "R2_highest_pathogenicity",
+          "R5_any_variant_passes"
+        ]
+      },
+      {
+        "genes": [
+          "IDH1"
+        ],
+        "macro_f1": 0.17296437659033076,
+        "panel_size": 1,
+        "rules": [
+          "R3_lowest_pathogenicity",
+          "R6_all_variants_pass"
+        ]
+      },
+      {
+        "genes": [
+          "IDH1",
+          "TP53"
+        ],
+        "macro_f1": 0.17296437659033076,
+        "panel_size": 2,
+        "rules": [
+          "R4_lowest_integer_position"
+        ]
+      }
+    ]
+  },
+  "held_out_vrs": {
+    "FN": 2,
+    "FP": 5,
+    "TN": 321,
+    "TP": 105,
+    "accuracy": 0.9838337182448037,
+    "auprc": 0.9939126801617152,
+    "auroc": 0.9980219024138524,
+    "balanced_accuracy": 0.982985493951035,
+    "features": [
+      "n_variants",
+      "score_range",
+      "score_sd",
+      "score_iqr",
+      "median_distance_to_threshold",
+      "fraction_above_threshold",
+      "cds_length",
+      "mutation_count"
+    ],
+    "label_definition": "verdict_unstable = 1 iff the six named rule verdicts are not all equal at threshold 0.564; equivalently min scored variant < 0.564 <= max scored variant",
+    "source": "reports/cpu-run/audit/vrs_metric.json",
+    "test_n": 433,
+    "test_negative": 326,
+    "test_positive": 107,
+    "train_n": 649,
+    "train_negative": 488,
+    "train_positive": 161
+  },
+  "jaccard_definition": "intersection/union of R2 and R3 confirmed gene sets",
+  "median_range_denominator": "genes with at least two scored variants",
+  "rule_denominators": {
+    "R1_most_recurrent": {
+      "model_eligible_confirmed_count": 250,
+      "nominal_confirmed_count": 282
+    },
+    "R2_highest_pathogenicity": {
+      "model_eligible_confirmed_count": 395,
+      "nominal_confirmed_count": 437
+    },
+    "R3_lowest_pathogenicity": {
+      "model_eligible_confirmed_count": 152,
+      "nominal_confirmed_count": 169
+    },
+    "R4_lowest_integer_position": {
+      "model_eligible_confirmed_count": 246,
+      "nominal_confirmed_count": 278
+    },
+    "R5_any_variant_passes": {
+      "model_eligible_confirmed_count": 395,
+      "nominal_confirmed_count": 437
+    },
+    "R6_all_variants_pass": {
+      "model_eligible_confirmed_count": 152,
+      "nominal_confirmed_count": 169
+    }
+  },
+  "source_paths": [
+    "reports/cpu-run/audit/reviewer_revision_2026-09-30.json",
+    "reports/cpu-run/audit/geneformer_four_gate_rules_2026-09-30.json",
+    "reports/cpu-run/audit/vrs_metric.json",
+    "reports/cpu-run/audit/variant_selection_sensitivity.json",
+    "reports/cpu-run/audit/size_controlled_classification.json",
+    "reports/cpu-run/audit/backbone_comparison.json",
+    "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad",
+    "artifacts/models/scGPT_pancancer/vocab.json"
+  ],
+  "threshold": 0.5643
+}

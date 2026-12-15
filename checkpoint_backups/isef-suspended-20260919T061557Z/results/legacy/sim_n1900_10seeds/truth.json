@@ -1,0 +1,87 @@
+{
+  "{\"gamma\": 0.0, \"randomized\": true}": {
+    "det": {
+      "risk_early": 0.30981,
+      "risk_never": 0.369845,
+      "risk_delay_usual": 0.346575,
+      "E1_RD_early_vs_usual": -0.03676500000000005,
+      "E2_RD_early_vs_never": -0.060035000000000005
+    },
+    "soft": {
+      "risk_early": 0.312745,
+      "risk_never": 0.362515,
+      "risk_delay_usual": 0.344815,
+      "E1_RD_early_vs_usual": -0.03206999999999999,
+      "E2_RD_early_vs_never": -0.04976999999999998
+    },
+    "risk_behavior": 0.335575
+  },
+  "{\"gamma\": 0.0, \"randomized\": false}": {
+    "det": {
+      "risk_early": 0.30981,
+      "risk_never": 0.369845,
+      "risk_delay_usual": 0.342365,
+      "E1_RD_early_vs_usual": -0.032555,
+      "E2_RD_early_vs_never": -0.060035000000000005
+    },
+    "soft": {
+      "risk_early": 0.312745,
+      "risk_never": 0.362515,
+      "risk_delay_usual": 0.34078,
+      "E1_RD_early_vs_usual": -0.028035000000000032,
+      "E2_RD_early_vs_never": -0.04976999999999998
+    },
+    "risk_behavior": 0.331335
+  },
+  "{\"gamma\": 0.5, \"randomized\": false}": {
+    "det": {
+      "risk_early": 0.30981,
+      "risk_never": 0.369845,
+      "risk_delay_usual": 0.337505,
+      "E1_RD_early_vs_usual": -0.027695000000000025,
+      "E2_RD_early_vs_never": -0.060035000000000005
+    },
+    "soft": {
+      "risk_early": 0.312745,
+      "risk_never": 0.362515,
+      "risk_delay_usual": 0.33607,
+      "E1_RD_early_vs_usual": -0.023324999999999985,
+      "E2_RD_early_vs_never": -0.04976999999999998
+    },
+    "risk_behavior": 0.3256
+  },
+  "{\"gamma\": 1.0, \"randomized\": false}": {
+    "det": {
+      "risk_early": 0.30981,
+      "risk_never": 0.369845,
+      "risk_delay_usual": 0.333885,
+      "E1_RD_early_vs_usual": -0.024075000000000013,
+      "E2_RD_early_vs_never": -0.060035000000000005
+    },
+    "soft": {
+      "risk_early": 0.312745,
+      "risk_never": 0.362515,
+      "risk_delay_usual": 0.33273,
+      "E1_RD_early_vs_usual": -0.01998500000000003,
+      "E2_RD_early_vs_never": -0.04976999999999998
+    },
+    "risk_behavior": 0.3216
+  },
+  "{\"gamma\": 2.0, \"randomized\": false}": {
+    "det": {
+      "risk_early": 0.30981,
+      "risk_never": 0.369845,
+      "risk_delay_usual": 0.330025,
+      "E1_RD_early_vs_usual": -0.02021500000000004,
+      "E2_RD_early_vs_never": -0.060035000000000005
+    },
+    "soft": {
+      "risk_early": 0.312745,
+      "risk_never": 0.362515,
+      "risk_delay_usual": 0.32901,
+      "E1_RD_early_vs_usual": -0.01626500000000003,
+      "E2_RD_early_vs_never": -0.04976999999999998
+    },
+    "risk_behavior": 0.31738
+  }
+}

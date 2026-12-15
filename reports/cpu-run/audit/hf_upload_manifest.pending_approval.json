@@ -1,0 +1,82 @@
+{
+  "destination": "Hugging Face private jobs-artifacts bucket mounted only into named jobs",
+  "budget_cap_usd": 45,
+  "rows": [
+    {
+      "path": "scripts/run_backbone_comparison.py",
+      "bytes": 24324,
+      "sha256": "def93aad9280b88db22f6561e04b7b596b12aad8af01eedbe7d743e1ccc7c177"
+    },
+    {
+      "path": "scripts/run_cross_disease_controlled.py",
+      "bytes": 9207,
+      "sha256": "f611456d55bfcd75cbadaaae10af8b9c5c5797f265782c73d07bc314d5aff3fb"
+    },
+    {
+      "path": "scripts/run_pi_revision_analyses.py",
+      "bytes": 42514,
+      "sha256": "d1e63af09a60702263be9802e5d6840637b56aff15f5f64fac975db525f505c2"
+    },
+    {
+      "path": "scripts/finish_round2_package.py",
+      "bytes": 6931,
+      "sha256": "044f1509883d51d0c475fadd8f096809c951693137bb2a7e576d84ba5696106d"
+    },
+    {
+      "path": "reports/cpu-run/runtime_week3.yaml",
+      "bytes": 1348,
+      "sha256": "ebf097a78cec35f4ab295fc41dc374f61b41b3fa13805e3999272efa8ad55e6a"
+    },
+    {
+      "path": "reports/cpu-run/candidate_panel.jsonl",
+      "bytes": 35431,
+      "sha256": "6362d9e16dd63183ed6031af38b3437a473a018c1a976275c0e450db3aa05911"
+    },
+    {
+      "path": "splits/patient_splits.json",
+      "bytes": 15490,
+      "sha256": "808916c2fe86a936071ffa69cc138de7f60283646b198cd2ddaaab2a67a0b591"
+    },
+    {
+      "path": "splits/combined_full_cohort_neftel_patient_splits.json",
+      "bytes": 342,
+      "sha256": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1"
+    },
+    {
+      "path": "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad",
+      "bytes": 1818686988,
+      "sha256": "f8c8c3cfba50fb7172cd92b8ee8e57c861eee95fcc6ad4ae222e2f903c02a3eb"
+    },
+    {
+      "path": "artifacts/models/scGPT_pancancer/vocab.json",
+      "bytes": 1317639,
+      "sha256": "ee2b2c90158eedb97c2318e49abaaed0a02c6fdf7e3f7ca6a821906413c4d2a4"
+    },
+    {
+      "path": "artifacts/models/scGPT_pancancer/args.json",
+      "bytes": 1086,
+      "sha256": "2e2e0fe15132ab16dde73d3b688ce48e18b14cacb125991d12863e281ad8c304"
+    },
+    {
+      "path": "artifacts/models/Geneformer/Geneformer-V1-10M/config.json",
+      "bytes": 565,
+      "sha256": "9cf69ca3bdb0215c4188b54c451b6f02adfe68b8f66011a57d0f32845133fd4b"
+    },
+    {
+      "path": "reports/cpu-run/audit/backbone_comparison.json",
+      "bytes": 612599,
+      "sha256": "67bc119ca8be3d5a815c0638a59011330dec68db05cbd8ac985030606dd2c89a"
+    },
+    {
+      "path": "reports/cpu-run/audit/cross_disease_controlled.json",
+      "bytes": 2354177,
+      "sha256": "adb43eb6229205a507c3a5ec666b7544aa68a2dfd538273aea5d5a6272d67e3d"
+    }
+  ],
+  "excluded": [
+    "raw MAF/clinical files not needed for CellFM preflight",
+    "all private credentials",
+    "local browser files",
+    "unrelated project files"
+  ]
+}

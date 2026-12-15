@@ -1,0 +1,473 @@
+{
+  "checks": [
+    {
+      "expected": 1082,
+      "name": "frozen_GBM_genes",
+      "observed": 1082,
+      "passed": true
+    },
+    {
+      "expected": [
+        282,
+        437,
+        169,
+        278
+      ],
+      "name": "frozen_GBM_counts_R1_R2_R3_R4_at_0.564",
+      "observed": [
+        282,
+        437,
+        169,
+        278
+      ],
+      "passed": true
+    },
+    {
+      "expected": 113,
+      "name": "GBM_rule_dependent_R1_at_0.564",
+      "observed": 113,
+      "passed": true
+    },
+    {
+      "expected": "40.1",
+      "name": "GBM_rule_dependent_R1_percent_at_0.564",
+      "observed": "40.1",
+      "passed": true
+    },
+    {
+      "expected": 961,
+      "name": "common_universe_genes",
+      "observed": 961,
+      "passed": true
+    },
+    {
+      "expected": "2.79",
+      "name": "GBM_common_fold_R2_over_R3_at_0.564",
+      "observed": "2.79",
+      "passed": true
+    },
+    {
+      "expected": "9.19",
+      "name": "LUAD_common_fold_R2_over_R3_at_0.564",
+      "observed": "9.19",
+      "passed": true
+    },
+    {
+      "expected": "32.79",
+      "name": "SKCM_common_fold_R2_over_R3_at_0.564",
+      "observed": "32.79",
+      "passed": true
+    },
+    {
+      "expected": 1566,
+      "name": "eligible_universe_size",
+      "observed": 1566,
+      "passed": true
+    },
+    {
+      "expected": [
+        250,
+        395,
+        152,
+        246
+      ],
+      "name": "model_eligible_R1_R2_R3_R4_fresh_engine",
+      "observed": [
+        250,
+        395,
+        152,
+        246
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        250,
+        395,
+        152,
+        246
+      ],
+      "name": "model_eligible_R1_R2_R3_R4_stored_sets",
+      "observed": [
+        250,
+        395,
+        152,
+        246
+      ],
+      "passed": true
+    },
+    {
+      "expected": true,
+      "name": "model_eligible_sets_fresh_equal_stored",
+      "observed": true,
+      "passed": true
+    },
+    {
+      "expected": 1171,
+      "name": "baseline_pool_size",
+      "observed": 1171,
+      "passed": true
+    },
+    {
+      "expected": [
+        "A2M",
+        "ABCC6P2",
+        "ABHD14A",
+        "ABHD3",
+        "ABI3",
+        "ABRACL",
+        "ABT1",
+        "ACAA2",
+        "ACOT7",
+        "ACSBG1",
+        "ACYP1",
+        "ADA",
+        "ADAM29",
+        "ADARB2-AS1",
+        "ADM",
+        "ADPRM",
+        "ADRB1",
+        "AGPAT2",
+        "AGT",
+        "AGTRAP"
+      ],
+      "name": "baseline_pool_equals_stored_first_20",
+      "observed": [
+        "A2M",
+        "ABCC6P2",
+        "ABHD14A",
+        "ABHD3",
+        "ABI3",
+        "ABRACL",
+        "ABT1",
+        "ACAA2",
+        "ACOT7",
+        "ACSBG1",
+        "ACYP1",
+        "ADA",
+        "ADAM29",
+        "ADARB2-AS1",
+        "ADM",
+        "ADPRM",
+        "ADRB1",
+        "AGPAT2",
+        "AGT",
+        "AGTRAP"
+      ],
+      "passed": true
+    },
+    {
+      "expected": true,
+      "name": "stored_draws_regenerate_from_seed_260918",
+      "observed": true,
+      "passed": true
+    },
+    {
+      "expected": 0.016014664365613218,
+      "name": "size_controlled_kruskal_p_recomputed_equals_stored",
+      "observed": 0.016014664365613218,
+      "passed": true
+    },
+    {
+      "expected": {
+        "R1_most_recurrent__vs__R2_highest_pathogenicity": 0.0437042242047343,
+        "R1_most_recurrent__vs__R3_lowest_pathogenicity": 1.0,
+        "R1_most_recurrent__vs__R4_lowest_integer_position": 0.14202023482370482,
+        "R1_most_recurrent__vs__R5_any_variant_passes": 1.0,
+        "R1_most_recurrent__vs__R6_all_variants_pass": 1.0,
+        "R1_most_recurrent__vs__common_null": 2.836218404025037e-14,
+        "R2_highest_pathogenicity__vs__R3_lowest_pathogenicity": 0.11897919738200055,
+        "R2_highest_pathogenicity__vs__R4_lowest_integer_position": 1.0,
+        "R2_highest_pathogenicity__vs__R5_any_variant_passes": 0.47417486645582935,
+        "R2_highest_pathogenicity__vs__R6_all_variants_pass": 0.33369351316802653,
+        "R2_highest_pathogenicity__vs__common_null": 1.585531313097186e-05,
+        "R3_lowest_pathogenicity__vs__R4_lowest_integer_position": 0.6023182446062291,
+        "R3_lowest_pathogenicity__vs__R5_any_variant_passes": 1.0,
+        "R3_lowest_pathogenicity__vs__R6_all_variants_pass": 1.0,
+        "R3_lowest_pathogenicity__vs__common_null": 3.7527100033170325e-15,
+        "R4_lowest_integer_position__vs__R5_any_variant_passes": 1.0,
+        "R4_lowest_integer_position__vs__R6_all_variants_pass": 1.0,
+        "R4_lowest_integer_position__vs__common_null": 5.743300180392359e-06,
+        "R5_any_variant_passes__vs__R6_all_variants_pass": 1.0,
+        "R5_any_variant_passes__vs__common_null": 2.7616652486643622e-11,
+        "R6_all_variants_pass__vs__common_null": 3.618325942235743e-13
+      },
+      "name": "size_controlled_holm_recomputed_equals_stored",
+      "observed": {
+        "R1_most_recurrent__vs__R2_highest_pathogenicity": 0.0437042242047343,
+        "R1_most_recurrent__vs__R3_lowest_pathogenicity": 1.0,
+        "R1_most_recurrent__vs__R4_lowest_integer_position": 0.14202023482370482,
+        "R1_most_recurrent__vs__R5_any_variant_passes": 1.0,
+        "R1_most_recurrent__vs__R6_all_variants_pass": 1.0,
+        "R1_most_recurrent__vs__common_null": 2.836218404025037e-14,
+        "R2_highest_pathogenicity__vs__R3_lowest_pathogenicity": 0.11897919738200055,
+        "R2_highest_pathogenicity__vs__R4_lowest_integer_position": 1.0,
+        "R2_highest_pathogenicity__vs__R5_any_variant_passes": 0.47417486645582935,
+        "R2_highest_pathogenicity__vs__R6_all_variants_pass": 0.33369351316802653,
+        "R2_highest_pathogenicity__vs__common_null": 1.585531313097186e-05,
+        "R3_lowest_pathogenicity__vs__R4_lowest_integer_position": 0.6023182446062291,
+        "R3_lowest_pathogenicity__vs__R5_any_variant_passes": 1.0,
+        "R3_lowest_pathogenicity__vs__R6_all_variants_pass": 1.0,
+        "R3_lowest_pathogenicity__vs__common_null": 3.7527100033170325e-15,
+        "R4_lowest_integer_position__vs__R5_any_variant_passes": 1.0,
+        "R4_lowest_integer_position__vs__R6_all_variants_pass": 1.0,
+        "R4_lowest_integer_position__vs__common_null": 5.743300180392359e-06,
+        "R5_any_variant_passes__vs__R6_all_variants_pass": 1.0,
+        "R5_any_variant_passes__vs__common_null": 2.7616652486643622e-11,
+        "R6_all_variants_pass__vs__common_null": 3.618325942235743e-13
+      },
+      "passed": true
+    },
+    {
+      "expected": {
+        "R1_most_recurrent": 0.678383932123,
+        "R2_highest_pathogenicity": 0.663410065205,
+        "R3_lowest_pathogenicity": 0.67454437772,
+        "R4_lowest_integer_position": 0.665746433577,
+        "R5_any_variant_passes": 0.672870331763,
+        "R6_all_variants_pass": 0.673029418896,
+        "common_null": 0.640214002548
+      },
+      "name": "size_controlled_means_recomputed_equal_stored",
+      "observed": {
+        "R1_most_recurrent": 0.678383932123,
+        "R2_highest_pathogenicity": 0.663410065205,
+        "R3_lowest_pathogenicity": 0.67454437772,
+        "R4_lowest_integer_position": 0.665746433577,
+        "R5_any_variant_passes": 0.672870331763,
+        "R6_all_variants_pass": 0.673029418896,
+        "common_null": 0.640214002548
+      },
+      "passed": true
+    },
+    {
+      "expected": {
+        "config/qc.yaml": "eac60bcbc53d34f6f13804f75a60dfc8cfbc70b8b9936e840361ab5ba0c5fc0a",
+        "config/validator_alphamissense.yaml": "741939b3ca3b615fc907ac9f4e095ac978e5a9dfec7d5d00c6b30fe78d2c7e29",
+        "reports/cpu-run/audit/size_controlled_classification.json": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c",
+        "reports/cpu-run/audit/variant_selection_sensitivity.json": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a",
+        "reports/cpu-run/audit/vrs_metric.json": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20",
+        "splits/combined_full_cohort_neftel_patient_splits.json": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
+        "splits/patient_splits.json": "808916c2fe86a936071ffa69cc138de7f60283646b198cd2ddaaab2a67a0b591"
+      },
+      "name": "protected_inputs_unchanged",
+      "observed": {
+        "config/qc.yaml": "eac60bcbc53d34f6f13804f75a60dfc8cfbc70b8b9936e840361ab5ba0c5fc0a",
+        "config/validator_alphamissense.yaml": "741939b3ca3b615fc907ac9f4e095ac978e5a9dfec7d5d00c6b30fe78d2c7e29",
+        "reports/cpu-run/audit/size_controlled_classification.json": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c",
+        "reports/cpu-run/audit/variant_selection_sensitivity.json": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a",
+        "reports/cpu-run/audit/vrs_metric.json": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20",
+        "splits/combined_full_cohort_neftel_patient_splits.json": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
+        "splits/patient_splits.json": "808916c2fe86a936071ffa69cc138de7f60283646b198cd2ddaaab2a67a0b591"
+      },
+      "passed": true
+    }
+  ],
+  "configured_threshold": 0.5643,
+  "fail_count": 0,
+  "generated_utc": "2026-12-08T00:22:59.257458+00:00",
+  "git_sha": "bc11007960982d62e59822c415a661d235a28a76",
+  "label": "end",
+  "model_eligible": {
+    "baseline_pool_first_20": [
+      "A2M",
+      "ABCC6P2",
+      "ABHD14A",
+      "ABHD3",
+      "ABI3",
+      "ABRACL",
+      "ABT1",
+      "ACAA2",
+      "ACOT7",
+      "ACSBG1",
+      "ACYP1",
+      "ADA",
+      "ADAM29",
+      "ADARB2-AS1",
+      "ADM",
+      "ADPRM",
+      "ADRB1",
+      "AGPAT2",
+      "AGT",
+      "AGTRAP"
+    ],
+    "baseline_pool_size": 1171,
+    "counts_by_rule_fresh_engine_0.564": {
+      "R1_most_recurrent": 250,
+      "R2_highest_pathogenicity": 395,
+      "R3_lowest_pathogenicity": 152,
+      "R4_lowest_integer_position": 246,
+      "R5_any_variant_passes": 395,
+      "R6_all_variants_pass": 152
+    },
+    "counts_by_rule_stored_sets": {
+      "R1_most_recurrent": 250,
+      "R2_highest_pathogenicity": 395,
+      "R3_lowest_pathogenicity": 152,
+      "R4_lowest_integer_position": 246,
+      "R5_any_variant_passes": 395,
+      "R6_all_variants_pass": 152
+    },
+    "eligible_universe_size": 1566,
+    "stored_sets_source": "reports/cpu-run/audit/variant_selection_sensitivity.json:confirmed_sets"
+  },
+  "pass_count": 19,
+  "pipeline": "scripts.run_reviewer_revision.main (existing code; output writer redirected only)",
+  "pipeline_output": [
+    "reports/mentor_revision_2026-12-07/reviewer_revision_2026-09-30_rules_2026-12-07_end.json"
+  ],
+  "protected_input_sha256": {
+    "config/qc.yaml": "eac60bcbc53d34f6f13804f75a60dfc8cfbc70b8b9936e840361ab5ba0c5fc0a",
+    "config/validator_alphamissense.yaml": "741939b3ca3b615fc907ac9f4e095ac978e5a9dfec7d5d00c6b30fe78d2c7e29",
+    "reports/cpu-run/audit/size_controlled_classification.json": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c",
+    "reports/cpu-run/audit/variant_selection_sensitivity.json": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a",
+    "reports/cpu-run/audit/vrs_metric.json": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20",
+    "splits/combined_full_cohort_neftel_patient_splits.json": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
+    "splits/patient_splits.json": "808916c2fe86a936071ffa69cc138de7f60283646b198cd2ddaaab2a67a0b591"
+  },
+  "requested_threshold": 0.564,
+  "results": {
+    "0.564": {
+      "GBM_common": {
+        "counts_R1_R2_R3_R4": [
+          248,
+          394,
+          141,
+          244
+        ],
+        "fold_spread_R2_over_R3": 2.7943262411347516,
+        "rule_dependent_R1": 107,
+        "rule_dependent_R1_share": 0.4314516129032258,
+        "scored_genes": 961
+      },
+      "GBM_frozen": {
+        "counts_R1_R2_R3_R4": [
+          282,
+          437,
+          169,
+          278
+        ],
+        "fold_spread_R2_over_R3": 2.5857988165680474,
+        "rule_dependent_R1": 113,
+        "rule_dependent_R1_share": 0.40070921985815605,
+        "scored_genes": 1082
+      },
+      "LUAD_common": {
+        "counts_R1_R2_R3_R4": [
+          260,
+          671,
+          73,
+          259
+        ],
+        "fold_spread_R2_over_R3": 9.191780821917808,
+        "rule_dependent_R1": 187,
+        "rule_dependent_R1_share": 0.7192307692307692,
+        "scored_genes": 961
+      },
+      "SKCM_common": {
+        "counts_R1_R2_R3_R4": [
+          249,
+          787,
+          24,
+          209
+        ],
+        "fold_spread_R2_over_R3": 32.791666666666664,
+        "rule_dependent_R1": 225,
+        "rule_dependent_R1_share": 0.9036144578313253,
+        "scored_genes": 961
+      }
+    },
+    "0.5643": {
+      "GBM_common": {
+        "counts_R1_R2_R3_R4": [
+          248,
+          394,
+          141,
+          244
+        ],
+        "fold_spread_R2_over_R3": 2.7943262411347516,
+        "rule_dependent_R1": 107,
+        "rule_dependent_R1_share": 0.4314516129032258,
+        "scored_genes": 961
+      },
+      "GBM_frozen": {
+        "counts_R1_R2_R3_R4": [
+          282,
+          437,
+          169,
+          278
+        ],
+        "fold_spread_R2_over_R3": 2.5857988165680474,
+        "rule_dependent_R1": 113,
+        "rule_dependent_R1_share": 0.40070921985815605,
+        "scored_genes": 1082
+      },
+      "LUAD_common": {
+        "counts_R1_R2_R3_R4": [
+          260,
+          671,
+          73,
+          259
+        ],
+        "fold_spread_R2_over_R3": 9.191780821917808,
+        "rule_dependent_R1": 187,
+        "rule_dependent_R1_share": 0.7192307692307692,
+        "scored_genes": 961
+      },
+      "SKCM_common": {
+        "counts_R1_R2_R3_R4": [
+          249,
+          787,
+          24,
+          209
+        ],
+        "fold_spread_R2_over_R3": 32.791666666666664,
+        "rule_dependent_R1": 225,
+        "rule_dependent_R1_share": 0.9036144578313253,
+        "scored_genes": 961
+      }
+    }
+  },
+  "scope": "Rule pipeline from source tables plus stored 120-gene scores; no encoder rerun in this gate.",
+  "size_controlled_120": {
+    "holm_p_stored": {
+      "R1_most_recurrent__vs__R2_highest_pathogenicity": 0.0437042242047343,
+      "R1_most_recurrent__vs__R3_lowest_pathogenicity": 1.0,
+      "R1_most_recurrent__vs__R4_lowest_integer_position": 0.14202023482370482,
+      "R1_most_recurrent__vs__R5_any_variant_passes": 1.0,
+      "R1_most_recurrent__vs__R6_all_variants_pass": 1.0,
+      "R1_most_recurrent__vs__common_null": 2.836218404025037e-14,
+      "R2_highest_pathogenicity__vs__R3_lowest_pathogenicity": 0.11897919738200055,
+      "R2_highest_pathogenicity__vs__R4_lowest_integer_position": 1.0,
+      "R2_highest_pathogenicity__vs__R5_any_variant_passes": 0.47417486645582935,
+      "R2_highest_pathogenicity__vs__R6_all_variants_pass": 0.33369351316802653,
+      "R2_highest_pathogenicity__vs__common_null": 1.585531313097186e-05,
+      "R3_lowest_pathogenicity__vs__R4_lowest_integer_position": 0.6023182446062291,
+      "R3_lowest_pathogenicity__vs__R5_any_variant_passes": 1.0,
+      "R3_lowest_pathogenicity__vs__R6_all_variants_pass": 1.0,
+      "R3_lowest_pathogenicity__vs__common_null": 3.7527100033170325e-15,
+      "R4_lowest_integer_position__vs__R5_any_variant_passes": 1.0,
+      "R4_lowest_integer_position__vs__R6_all_variants_pass": 1.0,
+      "R4_lowest_integer_position__vs__common_null": 5.743300180392359e-06,
+      "R5_any_variant_passes__vs__R6_all_variants_pass": 1.0,
+      "R5_any_variant_passes__vs__common_null": 2.7616652486643622e-11,
+      "R6_all_variants_pass__vs__common_null": 3.618325942235743e-13
+    },
+    "kruskal_wallis_p_recomputed": 0.016014664365613218,
+    "kruskal_wallis_p_stored": 0.016014664365613218,
+    "kruskal_wallis_statistic_stored": 13.936988842630853,
+    "mean_macro_f1": {
+      "R1_most_recurrent": 0.6783839321230102,
+      "R2_highest_pathogenicity": 0.6634100652050502,
+      "R3_lowest_pathogenicity": 0.6745443777204966,
+      "R4_lowest_integer_position": 0.6657464335765462,
+      "R5_any_variant_passes": 0.6728703317627879,
+      "R6_all_variants_pass": 0.6730294188957554,
+      "common_null": 0.6402140025478724
+    },
+    "source": "reports/cpu-run/audit/size_controlled_classification.json",
+    "source_sha256": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c",
+    "unique_panels_scored_stored": 1400
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,122 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-10T01:27:41Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "study": "gbm_tcga_pan_can_atlas_2018",
+    "source": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/gbm_tcga_pan_can_atlas_2018",
+    "note": "the S3 endpoint cbioportal-datahub.s3.amazonaws.com returned HTTP 403; the git-LFS GitHub mirror of the same datahub was used",
+    "files": {
+      "data_clinical_patient.txt": {
+        "bytes": 118229,
+        "sha256": "04fd051047ef223ec36889f1ef5edfaeee5eea81172601b403879a113f72770e"
+      },
+      "data_clinical_sample.txt": {
+        "bytes": 106982,
+        "sha256": "d63bd951527a84616328ce3a71838f4d3815055e6db8bb7f0d1673932c780168"
+      },
+      "data_cna.txt": {
+        "bytes": 31508920,
+        "sha256": "a4bbd213f3fc53d484e4cf1a636a33055b7e3b826ce57c1a712259f77e51a11a"
+      },
+      "data_mutations.txt": {
+        "bytes": 75433073,
+        "sha256": "da880391ed9f5d1d68138ee3d1e6563d14ae2b198c4a08eb59f06bf2e0d69f11"
+      }
+    }
+  },
+  "verdict": "REAL - all four checks pass",
+  "check_1_barcodes": {
+    "result": "PASS",
+    "distinct": 395,
+    "tissue_source_sites": 20,
+    "site_distribution_top8": {
+      "06": 125,
+      "12": 44,
+      "14": 38,
+      "19": 36,
+      "28": 30,
+      "76": 24,
+      "32": 23,
+      "27": 17
+    },
+    "non_numeric_suffixes": 17,
+    "numeric_suffix_min": 3,
+    "numeric_suffix_max": 6701,
+    "contiguous_from_1": false,
+    "detail": "sparse, 20 sites, 17 non-numeric suffixes - the opposite of the synthetic file's contiguous single-site TCGA-06-0001..0160"
+  },
+  "check_2_missingness": {
+    "result": "PASS",
+    "SUBTYPE_na_like": 459,
+    "clinical_patients": 585,
+    "detail": "real records carry missing values; the synthetic file carried none"
+  },
+  "check_3_counts": {
+    "result": "PASS",
+    "clinical_patients": 585,
+    "patients_with_mutation_data": 395,
+    "mutation_rows": 68802
+  },
+  "check_4_driver_anchors": {
+    "result": "PASS",
+    "anchors": {
+      "TP53": {
+        "all_rows": 149,
+        "missense_rows": 111,
+        "distinct_patients_missense": 100
+      },
+      "IDH1": {
+        "all_rows": 25,
+        "missense_rows": 25,
+        "distinct_patients_missense": 25
+      },
+      "EGFR": {
+        "all_rows": 131,
+        "missense_rows": 115,
+        "distinct_patients_missense": 93
+      },
+      "PTEN": {
+        "all_rows": 139,
+        "missense_rows": 73,
+        "distinct_patients_missense": 70
+      },
+      "NF1": {
+        "all_rows": 67,
+        "missense_rows": 21,
+        "distinct_patients_missense": 15
+      },
+      "RB1": {
+        "all_rows": 40,
+        "missense_rows": 4,
+        "distinct_patients_missense": 4
+      },
+      "ATRX": {
+        "all_rows": 53,
+        "missense_rows": 22,
+        "distinct_patients_missense": 15
+      },
+      "PIK3CA": {
+        "all_rows": 42,
+        "missense_rows": 32,
+        "distinct_patients_missense": 29
+      }
+    },
+    "tp53_rate": 0.253,
+    "note": "TP53 111 missense across 100 of 395 patients = a 25% rate, the accepted GBM figure. The 314 seen in the older raw MAF came from a PAN-GLIOMA file (812 patients including LGG, where TP53 runs ~50%) and was the wrong comparator.",
+    "rb1_note": "RB1 has 4 missense rows but 40 total - RB1 loss in GBM is predominantly deletion and truncating, so a low missense count is expected, not truncation"
+  },
+  "variant_classification_distribution": {
+    "Missense_Mutation": 39846,
+    "Silent": 14923,
+    "3'UTR": 3293,
+    "Nonsense_Mutation": 3195,
+    "Intron": 1443,
+    "5'UTR": 1383,
+    "RNA": 1187,
+    "Splice_Site": 1064,
+    "Frame_Shift_Del": 716,
+    "Splice_Region": 632,
+    "Frame_Shift_Ins": 376,
+    "3'Flank": 253
+  }
+}

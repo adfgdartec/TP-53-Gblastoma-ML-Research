@@ -1,0 +1,42 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-10T03:55:21Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "data/external/cbioportal_gbm/patient_gene_mutation_join.csv",
+      "data/external/alphamissense/*_aa_substitutions.csv",
+      "config/validator_alphamissense.yaml"
+    ],
+    "supersedes": "reports/cpu-run/audit/confirmation_base_rate.json (1,293 variants, gene-level MAF rebuild)"
+  },
+  "threshold": {
+    "am_pathogenicity_cutoff": 0.5643,
+    "frozen": true
+  },
+  "observed": {
+    "distinct_scored_missense_variants": 2489,
+    "clearing_cutoff": 711,
+    "fraction": 0.2857
+  },
+  "base_rate_all_substitutions": {
+    "n": 9001155,
+    "clearing": 3899154,
+    "fraction": 0.4332,
+    "proteins": 1205
+  },
+  "size_matched_random_draw": {
+    "n_draws": 1000,
+    "draw_size": 2489,
+    "mean_fraction": 0.433,
+    "ci_2_5": 0.413,
+    "ci_97_5": 0.4524
+  },
+  "verdict": {
+    "observed": 0.2857,
+    "expected": 0.433,
+    "enrichment_ratio": 0.66,
+    "above_random_95ci": false,
+    "below_random_95ci": true,
+    "interpretation": "observed above the random 95% CI = enrichment for damaging variants; below = depletion; inside = indistinguishable from a random draw"
+  }
+}

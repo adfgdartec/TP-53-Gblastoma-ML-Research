@@ -1,0 +1,1951 @@
+{
+  "R2_R3_R4_timestamp_comparisons": {
+    "R2": {
+      "first_R1_confirmed_set": {
+        "comparison": "NOT_COMPUTED",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked."
+      },
+      "own_first_count_artifact": {
+        "comparison": "NOT_COMPUTED",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked."
+      }
+    },
+    "R3": {
+      "first_R1_confirmed_set": {
+        "comparison": "NOT_COMPUTED",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked."
+      },
+      "own_first_count_artifact": {
+        "comparison": "NOT_COMPUTED",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked."
+      }
+    },
+    "R4": {
+      "first_R1_confirmed_set": {
+        "comparison": "NOT_COMPUTED",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked."
+      },
+      "own_first_count_artifact": {
+        "comparison": "NOT_COMPUTED",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked."
+      }
+    }
+  },
+  "date_limits": "Author dates and filesystem mtimes are not independent registration records. UNTRACKED definitions have no definition commit or author date. Working-tree code has been hashed, not backdated.",
+  "external_registration": "NONE_FOUND",
+  "first_result_search_limit": "First among the explicit result_candidates_examined for each item. Deleted historical result artifacts are not exhaustively reconstructed. First textual-mention git searches are retained separately.",
+  "history_scope": "all commits reachable from HEAD; no remotes fetched",
+  "registration_search_matches": [
+    {
+      "line": 137,
+      "path": "docs/PAPER_TEMPLATE_UNFINISHED_SECTIONS.md",
+      "text": "> **[EDIT]** State explicitly that R1 was the pre-registered default and that R2\u2013R6 were"
+    }
+  ],
+  "registration_search_scope": "Repository README, docs, and files named protocol/prereg/plan/README. No external account or private email searched.",
+  "rows": [
+    {
+      "definition": {
+        "author_date_utc": "2026-09-10T20:42:52Z",
+        "commands": [
+          "git log --reverse --format=%H -G 'Most recurrent|most recurrent' -- scripts/build_protein_evidence.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- scripts/build_protein_evidence.py",
+          "git log --reverse '--format=%H %aI' -S 'most recurrent' -- scripts/build_protein_evidence.py"
+        ],
+        "commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+        "path": "scripts/build_protein_evidence.py",
+        "supporting_command_outputs": [
+          "0d58326e1c036f0a39732369fc6885cf3d29210f\n",
+          "0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n",
+          "0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n"
+        ],
+        "verbatim_lines": [
+          {
+            "line": 98,
+            "text": ""
+          },
+          {
+            "line": 99,
+            "text": "def cohort_variants(maf: Path, genes: set[str]) -> dict[str, dict[str, Any]]:"
+          },
+          {
+            "line": 100,
+            "text": "    \"\"\"The most recurrent missense variant per gene, with its join keys.\"\"\""
+          },
+          {
+            "line": 101,
+            "text": "    counts: dict[str, Counter[tuple[str, str, int]]] = {}"
+          },
+          {
+            "line": 102,
+            "text": "    with maf.open(newline=\"\", encoding=\"utf-8\", errors=\"replace\") as stream:"
+          },
+          {
+            "line": 103,
+            "text": "        reader = csv.DictReader("
+          },
+          {
+            "line": 104,
+            "text": "            (line for line in stream if not line.startswith(\"#\")), delimiter=\"\\t\""
+          },
+          {
+            "line": 118,
+            "text": "    chosen: dict[str, dict[str, Any]] = {}"
+          },
+          {
+            "line": 119,
+            "text": "    for gene, tally in counts.items():"
+          },
+          {
+            "line": 120,
+            "text": "        # Most recurrent first; ties by position then HGVSp_Short, both stable."
+          },
+          {
+            "line": 121,
+            "text": "        accession, hgvsp, position = min(tally, key=lambda key: (-tally[key], key[2], key[1]))"
+          },
+          {
+            "line": 122,
+            "text": "        chosen[gene] = {"
+          },
+          {
+            "line": 123,
+            "text": "            \"accession\": accession,"
+          },
+          {
+            "line": 124,
+            "text": "            \"hgvsp_short\": hgvsp,"
+          },
+          {
+            "line": 205,
+            "text": "        \"evidence_partial\": len(rows) - complete,"
+          },
+          {
+            "line": 206,
+            "text": "        \"variant_selection_rule\": ("
+          },
+          {
+            "line": 207,
+            "text": "            \"most recurrent missense variant per gene in the cohort; ties by \""
+          },
+          {
+            "line": 208,
+            "text": "            \"protein position then HGVSp_Short\""
+          },
+          {
+            "line": 209,
+            "text": "        ),"
+          },
+          {
+            "line": 210,
+            "text": "        \"variant_effect_transformation\": ("
+          },
+          {
+            "line": 211,
+            "text": "            \"score = -am_pathogenicity so that lower is more damaging, matching \""
+          }
+        ]
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S 'most recurrent' -- . ':!examples' ':!checkpoint_backups'",
+        "output": "0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n001cd24256f4e472230c54b9e236f42b795d9819 2026-09-10T17:39:38-05:00\n"
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/variant_selection_sensitivity.json"
+        ],
+        "date_basis": "first-add commit author date",
+        "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+        "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+        "first_result_date_utc": "2026-09-10T20:42:52Z",
+        "generated_utc_fields": {},
+        "mtime_utc": "2026-09-10T02:26:00.365611Z",
+        "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+        "sha256": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a"
+      },
+      "item": "R1 default",
+      "order": "SAME_COMMIT",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/variant_selection_sensitivity.json"
+          ],
+          "date_basis": "first-add commit author date",
+          "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+          "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+          "first_result_date_utc": "2026-09-10T20:42:52Z",
+          "generated_utc_fields": {},
+          "mtime_utc": "2026-09-10T02:26:00.365611Z",
+          "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+          "sha256": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "2026-09-10T20:42:52Z",
+        "commands": [
+          "git log --reverse --format=%H -G '0\\.564' -- config/validator_alphamissense.yaml",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- config/validator_alphamissense.yaml",
+          "git log --reverse '--format=%H %aI' -S 0.564 -- config/validator_alphamissense.yaml"
+        ],
+        "commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+        "path": "config/validator_alphamissense.yaml",
+        "supporting_command_outputs": [
+          "0d58326e1c036f0a39732369fc6885cf3d29210f\n",
+          "0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n",
+          "0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n"
+        ],
+        "verbatim_lines": [
+          {
+            "line": 8,
+            "text": "require_complete_evidence_provenance: true"
+          },
+          {
+            "line": 9,
+            "text": "plddt_floor: 70.0"
+          },
+          {
+            "line": 10,
+            "text": "# AlphaMissense's own published likely-pathogenic boundary is 0.564. Evidence"
+          },
+          {
+            "line": 11,
+            "text": "# rows carry -am_pathogenicity so that lower is more damaging, matching the"
+          },
+          {
+            "line": 12,
+            "text": "# comparison direction, hence -0.5643 here. This number is the source's"
+          },
+          {
+            "line": 13,
+            "text": "# calibration, not ours, and was fixed before any verdict was inspected."
+          },
+          {
+            "line": 14,
+            "text": "esm1b_cutoff: -0.5643"
+          },
+          {
+            "line": 15,
+            "text": "ddg_cutoff: 1.0"
+          },
+          {
+            "line": 16,
+            "text": "threshold_change_log:"
+          },
+          {
+            "line": 17,
+            "text": "  - date: \"2026-08-10\""
+          },
+          {
+            "line": 18,
+            "text": "    change: \"initial configuration\""
+          },
+          {
+            "line": 19,
+            "text": "    reason: \"Frozen before the gate run; not tuned after observing verdicts.\""
+          },
+          {
+            "line": 20,
+            "text": "  - date: \"2026-09-06\""
+          },
+          {
+            "line": 21,
+            "text": "    change: \"esm1b_cutoff -10.0 -> -0.5643 for the AlphaMissense-sourced run\""
+          },
+          {
+            "line": 22,
+            "text": "    reason: >-"
+          },
+          {
+            "line": 23,
+            "text": "      The project could not obtain ESM1b scores, so AlphaMissense per-substitution"
+          },
+          {
+            "line": 24,
+            "text": "      pathogenicity was downloaded instead (CC-BY-4.0, AlphaFold DB). ESM1b's -10.0"
+          },
+          {
+            "line": 25,
+            "text": "      cutoff is meaningless on AlphaMissense's 0-1 scale. The replacement is"
+          },
+          {
+            "line": 26,
+            "text": "      AlphaMissense's published likely-pathogenic boundary (0.564), negated to match"
+          },
+          {
+            "line": 27,
+            "text": "      the low-is-damaging comparison. It was taken from the source publication before"
+          },
+          {
+            "line": 28,
+            "text": "      any candidate verdict was inspected, and no value was tried and discarded. The"
+          },
+          {
+            "line": 29,
+            "text": "      substitution is declared in every evidence row's esm1b_source column."
+          }
+        ]
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S 0.564 -- . ':!examples' ':!checkpoint_backups'",
+        "output": "581643426ba06d34dbf893e37af16b5f4c87fdb1 2026-08-15T11:21:44-05:00\n6a82d5064e1ba2241e0df063bebcd4ad9c5e9871 2026-08-16T23:07:10-05:00\n88f4e4dc7c1f2ab058564619085be758aeb687c3 2026-08-19T01:59:15-04:00\nb865075c81552f91f903a66d7bf9a445782eb299 2026-08-20T00:37:42-05:00\n8de4beb1d2b3fe81f21ce5e8055450789cf2dd92 2026-08-21T22:12:35-05:00\n8436138aa4728ba082212b2f99660b787ef2ee3f 2026-09-04T00:47:30-05:00\n0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n001cd24256f4e472230c54b9e236f42b795d9819 2026-09-10T17:39:38-05:00\n"
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/confirmation_base_rate.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/confirmation_base_rate.json"
+        ],
+        "date_basis": "generated_utc field",
+        "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+        "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+        "first_result_date_utc": "2026-09-09T23:25:18Z",
+        "generated_utc_fields": {
+          "provenance.generated_utc": "2026-09-09T23:25:18Z"
+        },
+        "mtime_utc": "2026-09-09T23:25:18.521961Z",
+        "path": "reports/cpu-run/audit/confirmation_base_rate.json",
+        "sha256": "47811ab1fb5fd5fd8143b11a06770bd77b02c0f76d83be9906e95d03bbe61b10"
+      },
+      "item": "AlphaMissense threshold",
+      "order": "SAME_COMMIT",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/confirmation_base_rate.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/confirmation_base_rate.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+          "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+          "first_result_date_utc": "2026-09-09T23:25:18Z",
+          "generated_utc_fields": {
+            "provenance.generated_utc": "2026-09-09T23:25:18Z"
+          },
+          "mtime_utc": "2026-09-09T23:25:18.521961Z",
+          "path": "reports/cpu-run/audit/confirmation_base_rate.json",
+          "sha256": "47811ab1fb5fd5fd8143b11a06770bd77b02c0f76d83be9906e95d03bbe61b10"
+        },
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/confirmation_base_rate_v2.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/confirmation_base_rate_v2.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+          "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+          "first_result_date_utc": "2026-09-10T03:55:21Z",
+          "generated_utc_fields": {
+            "provenance.generated_utc": "2026-09-10T03:55:21Z"
+          },
+          "mtime_utc": "2026-09-10T03:55:21.994336Z",
+          "path": "reports/cpu-run/audit/confirmation_base_rate_v2.json",
+          "sha256": "fdc003ff5d69425e513ba434ba420791692ae8b25e24bfe57bf377a04f9642e9"
+        },
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/variant_selection_sensitivity.json"
+          ],
+          "date_basis": "first-add commit author date",
+          "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+          "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+          "first_result_date_utc": "2026-09-10T20:42:52Z",
+          "generated_utc_fields": {},
+          "mtime_utc": "2026-09-10T02:26:00.365611Z",
+          "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+          "sha256": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "2026-08-10T21:20:04Z",
+        "commands": [
+          "git log --reverse --format=%H -G '\"TP53\": Outcome|\"IDH1\": Outcome|\"EGFR\": Outcome|\"RPRM\": Outcome' -- gate.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- gate.py",
+          "git log --reverse '--format=%H %aI' -S EXPECTED -- gate.py"
+        ],
+        "commit": "ae1fd3a5fdf4752c8748133f1ff912908e89ee14",
+        "path": "gate.py",
+        "supporting_command_outputs": [
+          "ae1fd3a5fdf4752c8748133f1ff912908e89ee14\n",
+          "ae1fd3a5fdf4752c8748133f1ff912908e89ee14 2026-08-10T16:20:04-05:00\n",
+          "ae1fd3a5fdf4752c8748133f1ff912908e89ee14 2026-08-10T16:20:04-05:00\n"
+        ],
+        "verbatim_lines": [
+          {
+            "line": 21,
+            "text": "SCHEMA = ROOT / \"schemas/validator_gate_record.schema.json\""
+          },
+          {
+            "line": 22,
+            "text": "EXPECTED = {"
+          },
+          {
+            "line": 23,
+            "text": "    \"TP53\": Outcome.DESTABILIZING_DRIVER,"
+          },
+          {
+            "line": 24,
+            "text": "    \"IDH1\": Outcome.FUNCTIONAL_DRIVER,"
+          },
+          {
+            "line": 25,
+            "text": "    \"EGFR\": Outcome.ABSTAIN,"
+          },
+          {
+            "line": 26,
+            "text": "    \"RPRM\": Outcome.ABSTAIN,"
+          },
+          {
+            "line": 27,
+            "text": "}"
+          },
+          {
+            "line": 28,
+            "text": ""
+          },
+          {
+            "line": 29,
+            "text": ""
+          },
+          {
+            "line": 30,
+            "text": "def _read_records(path: Path) -> list[dict[str, Any]]:"
+          }
+        ]
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S EXPECTED -- . ':!examples' ':!checkpoint_backups'",
+        "output": "ae1fd3a5fdf4752c8748133f1ff912908e89ee14 2026-08-10T16:20:04-05:00\n"
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/stage34/combined_full_candidate_run.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/stage34/combined_full_candidate_run.json"
+        ],
+        "date_basis": "first-add commit author date",
+        "first_added_author_date_utc": "2026-08-20T05:37:42Z",
+        "first_added_commit": "b865075c81552f91f903a66d7bf9a445782eb299",
+        "first_result_date_utc": "2026-08-20T05:37:42Z",
+        "generated_utc_fields": {},
+        "mtime_utc": "2026-08-24T22:16:39.282446Z",
+        "path": "reports/stage34/combined_full_candidate_run.json",
+        "sha256": "3a787ae5a09e7256630062cc9f9a84a8f04ac4ece62f450e391990859df9317d"
+      },
+      "item": "gate genes and expected outcomes",
+      "order": "BEFORE",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/stage34/combined_full_candidate_run.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/stage34/combined_full_candidate_run.json"
+          ],
+          "date_basis": "first-add commit author date",
+          "first_added_author_date_utc": "2026-08-20T05:37:42Z",
+          "first_added_commit": "b865075c81552f91f903a66d7bf9a445782eb299",
+          "first_result_date_utc": "2026-08-20T05:37:42Z",
+          "generated_utc_fields": {},
+          "mtime_utc": "2026-08-24T22:16:39.282446Z",
+          "path": "reports/stage34/combined_full_candidate_run.json",
+          "sha256": "3a787ae5a09e7256630062cc9f9a84a8f04ac4ece62f450e391990859df9317d"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "NOT_COMPUTED",
+        "commands": [
+          "git log --reverse --format=%H -G R2_highest_pathogenicity -- scripts/run_pi_revision_analyses.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- scripts/run_pi_revision_analyses.py",
+          "git log --reverse '--format=%H %aI' -S R2_highest_pathogenicity -- scripts/run_pi_revision_analyses.py"
+        ],
+        "commit": "NOT_COMPUTED",
+        "path": "scripts/run_pi_revision_analyses.py",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked.",
+        "supporting_command_outputs": [
+          "",
+          "",
+          ""
+        ],
+        "verbatim_lines": [
+          {
+            "line": 44,
+            "text": "RULES = ("
+          },
+          {
+            "line": 45,
+            "text": "    \"R1_most_recurrent\","
+          },
+          {
+            "line": 46,
+            "text": "    \"R2_highest_pathogenicity\","
+          },
+          {
+            "line": 47,
+            "text": "    \"R3_lowest_pathogenicity\","
+          },
+          {
+            "line": 48,
+            "text": "    \"R4_lowest_integer_position\","
+          },
+          {
+            "line": 49,
+            "text": "    \"R5_any_variant_passes\","
+          },
+          {
+            "line": 50,
+            "text": "    \"R6_all_variants_pass\","
+          }
+        ],
+        "working_tree_sha256": "d1e63af09a60702263be9802e5d6840637b56aff15f5f64fac975db525f505c2"
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S R2_highest_pathogenicity -- . ':!examples' ':!checkpoint_backups'",
+        "output": "0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n001cd24256f4e472230c54b9e236f42b795d9819 2026-09-10T17:39:38-05:00\n"
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/variant_selection_sensitivity.json"
+        ],
+        "date_basis": "first-add commit author date",
+        "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+        "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+        "first_result_date_utc": "2026-09-10T20:42:52Z",
+        "generated_utc_fields": {},
+        "mtime_utc": "2026-09-10T02:26:00.365611Z",
+        "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+        "sha256": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a"
+      },
+      "item": "R2",
+      "order": "NOT_COMPUTED",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/variant_selection_sensitivity.json"
+          ],
+          "date_basis": "first-add commit author date",
+          "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+          "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+          "first_result_date_utc": "2026-09-10T20:42:52Z",
+          "generated_utc_fields": {},
+          "mtime_utc": "2026-09-10T02:26:00.365611Z",
+          "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+          "sha256": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a"
+        },
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/threshold_rule_sweep.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/threshold_rule_sweep.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-20T15:28:15Z",
+          "generated_utc_fields": {
+            "provenance.generated_utc": "2026-09-20T15:28:15Z"
+          },
+          "mtime_utc": "2026-09-20T15:28:15.397416Z",
+          "path": "reports/cpu-run/audit/threshold_rule_sweep.json",
+          "sha256": "2dc4a45c9e897dcb14926782ac2a3e8066e6a7032927713be29d161c3c60e714"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "NOT_COMPUTED",
+        "commands": [
+          "git log --reverse --format=%H -G R3_lowest_pathogenicity -- scripts/run_pi_revision_analyses.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- scripts/run_pi_revision_analyses.py",
+          "git log --reverse '--format=%H %aI' -S R3_lowest_pathogenicity -- scripts/run_pi_revision_analyses.py"
+        ],
+        "commit": "NOT_COMPUTED",
+        "path": "scripts/run_pi_revision_analyses.py",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked.",
+        "supporting_command_outputs": [
+          "",
+          "",
+          ""
+        ],
+        "verbatim_lines": [
+          {
+            "line": 45,
+            "text": "    \"R1_most_recurrent\","
+          },
+          {
+            "line": 46,
+            "text": "    \"R2_highest_pathogenicity\","
+          },
+          {
+            "line": 47,
+            "text": "    \"R3_lowest_pathogenicity\","
+          },
+          {
+            "line": 48,
+            "text": "    \"R4_lowest_integer_position\","
+          },
+          {
+            "line": 49,
+            "text": "    \"R5_any_variant_passes\","
+          },
+          {
+            "line": 50,
+            "text": "    \"R6_all_variants_pass\","
+          },
+          {
+            "line": 51,
+            "text": ")"
+          }
+        ],
+        "working_tree_sha256": "d1e63af09a60702263be9802e5d6840637b56aff15f5f64fac975db525f505c2"
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S R3_lowest_pathogenicity -- . ':!examples' ':!checkpoint_backups'",
+        "output": "0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n001cd24256f4e472230c54b9e236f42b795d9819 2026-09-10T17:39:38-05:00\n"
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/variant_selection_sensitivity.json"
+        ],
+        "date_basis": "first-add commit author date",
+        "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+        "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+        "first_result_date_utc": "2026-09-10T20:42:52Z",
+        "generated_utc_fields": {},
+        "mtime_utc": "2026-09-10T02:26:00.365611Z",
+        "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+        "sha256": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a"
+      },
+      "item": "R3",
+      "order": "NOT_COMPUTED",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/variant_selection_sensitivity.json"
+          ],
+          "date_basis": "first-add commit author date",
+          "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+          "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+          "first_result_date_utc": "2026-09-10T20:42:52Z",
+          "generated_utc_fields": {},
+          "mtime_utc": "2026-09-10T02:26:00.365611Z",
+          "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+          "sha256": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a"
+        },
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/threshold_rule_sweep.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/threshold_rule_sweep.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-20T15:28:15Z",
+          "generated_utc_fields": {
+            "provenance.generated_utc": "2026-09-20T15:28:15Z"
+          },
+          "mtime_utc": "2026-09-20T15:28:15.397416Z",
+          "path": "reports/cpu-run/audit/threshold_rule_sweep.json",
+          "sha256": "2dc4a45c9e897dcb14926782ac2a3e8066e6a7032927713be29d161c3c60e714"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "NOT_COMPUTED",
+        "commands": [
+          "git log --reverse --format=%H -G R4_lowest_integer_position -- scripts/run_pi_revision_analyses.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- scripts/run_pi_revision_analyses.py",
+          "git log --reverse '--format=%H %aI' -S R4_lowest_integer_position -- scripts/run_pi_revision_analyses.py"
+        ],
+        "commit": "NOT_COMPUTED",
+        "path": "scripts/run_pi_revision_analyses.py",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked.",
+        "supporting_command_outputs": [
+          "",
+          "",
+          ""
+        ],
+        "verbatim_lines": [
+          {
+            "line": 46,
+            "text": "    \"R2_highest_pathogenicity\","
+          },
+          {
+            "line": 47,
+            "text": "    \"R3_lowest_pathogenicity\","
+          },
+          {
+            "line": 48,
+            "text": "    \"R4_lowest_integer_position\","
+          },
+          {
+            "line": 49,
+            "text": "    \"R5_any_variant_passes\","
+          },
+          {
+            "line": 50,
+            "text": "    \"R6_all_variants_pass\","
+          },
+          {
+            "line": 51,
+            "text": ")"
+          },
+          {
+            "line": 52,
+            "text": "PALETTE = {"
+          }
+        ],
+        "working_tree_sha256": "d1e63af09a60702263be9802e5d6840637b56aff15f5f64fac975db525f505c2"
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S R4_lowest_integer_position -- . ':!examples' ':!checkpoint_backups'",
+        "output": ""
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/variant_selection_sensitivity.json"
+        ],
+        "date_basis": "first-add commit author date",
+        "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+        "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+        "first_result_date_utc": "2026-09-10T20:42:52Z",
+        "generated_utc_fields": {},
+        "mtime_utc": "2026-09-10T02:26:00.365611Z",
+        "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+        "sha256": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a"
+      },
+      "item": "R4",
+      "order": "NOT_COMPUTED",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/variant_selection_sensitivity.json"
+          ],
+          "date_basis": "first-add commit author date",
+          "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+          "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+          "first_result_date_utc": "2026-09-10T20:42:52Z",
+          "generated_utc_fields": {},
+          "mtime_utc": "2026-09-10T02:26:00.365611Z",
+          "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+          "sha256": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a"
+        },
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/threshold_rule_sweep.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/threshold_rule_sweep.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-20T15:28:15Z",
+          "generated_utc_fields": {
+            "provenance.generated_utc": "2026-09-20T15:28:15Z"
+          },
+          "mtime_utc": "2026-09-20T15:28:15.397416Z",
+          "path": "reports/cpu-run/audit/threshold_rule_sweep.json",
+          "sha256": "2dc4a45c9e897dcb14926782ac2a3e8066e6a7032927713be29d161c3c60e714"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "NOT_COMPUTED",
+        "commands": [
+          "git log --reverse --format=%H -G R5_any_variant_passes -- scripts/run_pi_revision_analyses.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- scripts/run_pi_revision_analyses.py",
+          "git log --reverse '--format=%H %aI' -S R5_any_variant_passes -- scripts/run_pi_revision_analyses.py"
+        ],
+        "commit": "NOT_COMPUTED",
+        "path": "scripts/run_pi_revision_analyses.py",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked.",
+        "supporting_command_outputs": [
+          "",
+          "",
+          ""
+        ],
+        "verbatim_lines": [
+          {
+            "line": 47,
+            "text": "    \"R3_lowest_pathogenicity\","
+          },
+          {
+            "line": 48,
+            "text": "    \"R4_lowest_integer_position\","
+          },
+          {
+            "line": 49,
+            "text": "    \"R5_any_variant_passes\","
+          },
+          {
+            "line": 50,
+            "text": "    \"R6_all_variants_pass\","
+          },
+          {
+            "line": 51,
+            "text": ")"
+          },
+          {
+            "line": 52,
+            "text": "PALETTE = {"
+          },
+          {
+            "line": 53,
+            "text": "    \"dark_green\": \"#4b6d60\","
+          }
+        ],
+        "working_tree_sha256": "d1e63af09a60702263be9802e5d6840637b56aff15f5f64fac975db525f505c2"
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S R5_any_variant_passes -- . ':!examples' ':!checkpoint_backups'",
+        "output": "0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n001cd24256f4e472230c54b9e236f42b795d9819 2026-09-10T17:39:38-05:00\n"
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/variant_selection_sensitivity.json"
+        ],
+        "date_basis": "first-add commit author date",
+        "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+        "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+        "first_result_date_utc": "2026-09-10T20:42:52Z",
+        "generated_utc_fields": {},
+        "mtime_utc": "2026-09-10T02:26:00.365611Z",
+        "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+        "sha256": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a"
+      },
+      "item": "R5",
+      "order": "NOT_COMPUTED",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/variant_selection_sensitivity.json"
+          ],
+          "date_basis": "first-add commit author date",
+          "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+          "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+          "first_result_date_utc": "2026-09-10T20:42:52Z",
+          "generated_utc_fields": {},
+          "mtime_utc": "2026-09-10T02:26:00.365611Z",
+          "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+          "sha256": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a"
+        },
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/threshold_rule_sweep.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/threshold_rule_sweep.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-20T15:28:15Z",
+          "generated_utc_fields": {
+            "provenance.generated_utc": "2026-09-20T15:28:15Z"
+          },
+          "mtime_utc": "2026-09-20T15:28:15.397416Z",
+          "path": "reports/cpu-run/audit/threshold_rule_sweep.json",
+          "sha256": "2dc4a45c9e897dcb14926782ac2a3e8066e6a7032927713be29d161c3c60e714"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "NOT_COMPUTED",
+        "commands": [
+          "git log --reverse --format=%H -G R6_all_variants_pass -- scripts/run_pi_revision_analyses.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- scripts/run_pi_revision_analyses.py",
+          "git log --reverse '--format=%H %aI' -S R6_all_variants_pass -- scripts/run_pi_revision_analyses.py"
+        ],
+        "commit": "NOT_COMPUTED",
+        "path": "scripts/run_pi_revision_analyses.py",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked.",
+        "supporting_command_outputs": [
+          "",
+          "",
+          ""
+        ],
+        "verbatim_lines": [
+          {
+            "line": 48,
+            "text": "    \"R4_lowest_integer_position\","
+          },
+          {
+            "line": 49,
+            "text": "    \"R5_any_variant_passes\","
+          },
+          {
+            "line": 50,
+            "text": "    \"R6_all_variants_pass\","
+          },
+          {
+            "line": 51,
+            "text": ")"
+          },
+          {
+            "line": 52,
+            "text": "PALETTE = {"
+          },
+          {
+            "line": 53,
+            "text": "    \"dark_green\": \"#4b6d60\","
+          },
+          {
+            "line": 54,
+            "text": "    \"mid_green\": \"#88a5a2\","
+          }
+        ],
+        "working_tree_sha256": "d1e63af09a60702263be9802e5d6840637b56aff15f5f64fac975db525f505c2"
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S R6_all_variants_pass -- . ':!examples' ':!checkpoint_backups'",
+        "output": "0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n001cd24256f4e472230c54b9e236f42b795d9819 2026-09-10T17:39:38-05:00\n"
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/variant_selection_sensitivity.json"
+        ],
+        "date_basis": "first-add commit author date",
+        "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+        "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+        "first_result_date_utc": "2026-09-10T20:42:52Z",
+        "generated_utc_fields": {},
+        "mtime_utc": "2026-09-10T02:26:00.365611Z",
+        "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+        "sha256": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a"
+      },
+      "item": "R6",
+      "order": "NOT_COMPUTED",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/variant_selection_sensitivity.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/variant_selection_sensitivity.json"
+          ],
+          "date_basis": "first-add commit author date",
+          "first_added_author_date_utc": "2026-09-10T20:42:52Z",
+          "first_added_commit": "0d58326e1c036f0a39732369fc6885cf3d29210f",
+          "first_result_date_utc": "2026-09-10T20:42:52Z",
+          "generated_utc_fields": {},
+          "mtime_utc": "2026-09-10T02:26:00.365611Z",
+          "path": "reports/cpu-run/audit/variant_selection_sensitivity.json",
+          "sha256": "77c57b4476f5b0241987805f47c1d61522c84f79aed6a2737e93216bc732fd3a"
+        },
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/threshold_rule_sweep.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/threshold_rule_sweep.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-20T15:28:15Z",
+          "generated_utc_fields": {
+            "provenance.generated_utc": "2026-09-20T15:28:15Z"
+          },
+          "mtime_utc": "2026-09-20T15:28:15.397416Z",
+          "path": "reports/cpu-run/audit/threshold_rule_sweep.json",
+          "sha256": "2dc4a45c9e897dcb14926782ac2a3e8066e6a7032927713be29d161c3c60e714"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "NOT_COMPUTED",
+        "commands": [
+          "git log --reverse --format=%H -G 'np.arange\\(0.20, 0.901, 0.05\\)' -- scripts/run_pi_revision_analyses.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- scripts/run_pi_revision_analyses.py",
+          "git log --reverse '--format=%H %aI' -S 0.901 -- scripts/run_pi_revision_analyses.py"
+        ],
+        "commit": "NOT_COMPUTED",
+        "path": "scripts/run_pi_revision_analyses.py",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked.",
+        "supporting_command_outputs": [
+          "",
+          "",
+          ""
+        ],
+        "verbatim_lines": [
+          {
+            "line": 312,
+            "text": "            f\"GATE 1 STOP: R1 at 0.564 produced {len(checkpoint[RULES[0]])}, expected exactly 282\""
+          },
+          {
+            "line": 313,
+            "text": "        )"
+          },
+          {
+            "line": 314,
+            "text": "    thresholds = [round(value, 2) for value in np.arange(0.20, 0.901, 0.05)]"
+          },
+          {
+            "line": 315,
+            "text": "    cells: list[dict[str, Any]] = []"
+          },
+          {
+            "line": 316,
+            "text": "    summaries: list[dict[str, Any]] = []"
+          },
+          {
+            "line": 317,
+            "text": "    sets_by_threshold: dict[float, dict[str, set[str]]] = {}"
+          },
+          {
+            "line": 318,
+            "text": "    for threshold in thresholds:"
+          }
+        ],
+        "working_tree_sha256": "d1e63af09a60702263be9802e5d6840637b56aff15f5f64fac975db525f505c2"
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S 0.901 -- . ':!examples' ':!checkpoint_backups'",
+        "output": "581643426ba06d34dbf893e37af16b5f4c87fdb1 2026-08-15T11:21:44-05:00\n6a82d5064e1ba2241e0df063bebcd4ad9c5e9871 2026-08-16T23:07:10-05:00\n88f4e4dc7c1f2ab058564619085be758aeb687c3 2026-08-19T01:59:15-04:00\nb865075c81552f91f903a66d7bf9a445782eb299 2026-08-20T00:37:42-05:00\n8de4beb1d2b3fe81f21ce5e8055450789cf2dd92 2026-08-21T22:12:35-05:00\n0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n"
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/threshold_rule_sweep.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/threshold_rule_sweep.json"
+        ],
+        "date_basis": "generated_utc field",
+        "first_added_author_date_utc": "NOT_COMPUTED",
+        "first_added_commit": "NOT_COMPUTED",
+        "first_result_date_utc": "2026-09-20T15:28:15Z",
+        "generated_utc_fields": {
+          "provenance.generated_utc": "2026-09-20T15:28:15Z"
+        },
+        "mtime_utc": "2026-09-20T15:28:15.397416Z",
+        "path": "reports/cpu-run/audit/threshold_rule_sweep.json",
+        "sha256": "2dc4a45c9e897dcb14926782ac2a3e8066e6a7032927713be29d161c3c60e714"
+      },
+      "item": "threshold sweep",
+      "order": "NOT_COMPUTED",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/threshold_rule_sweep.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/threshold_rule_sweep.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-20T15:28:15Z",
+          "generated_utc_fields": {
+            "provenance.generated_utc": "2026-09-20T15:28:15Z"
+          },
+          "mtime_utc": "2026-09-20T15:28:15.397416Z",
+          "path": "reports/cpu-run/audit/threshold_rule_sweep.json",
+          "sha256": "2dc4a45c9e897dcb14926782ac2a3e8066e6a7032927713be29d161c3c60e714"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "NOT_COMPUTED",
+        "commands": [
+          "git log --reverse --format=%H -G 'luad_tcga|skcm_tcga' -- scripts/run_pi_revision_analyses.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- scripts/run_pi_revision_analyses.py",
+          "git log --reverse '--format=%H %aI' -S luad_tcga -- scripts/run_pi_revision_analyses.py"
+        ],
+        "commit": "NOT_COMPUTED",
+        "path": "scripts/run_pi_revision_analyses.py",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked.",
+        "supporting_command_outputs": [
+          "",
+          "",
+          ""
+        ],
+        "verbatim_lines": [
+          {
+            "line": 708,
+            "text": "        raise RuntimeError(f\"frozen GBM scored universe is incomplete: {missing[:20]}\")"
+          },
+          {
+            "line": 709,
+            "text": "    cohort_paths = {"
+          },
+          {
+            "line": 710,
+            "text": "        \"SKCM\": ROOT / \"data/external/cbioportal/skcm_tcga_pan_can_atlas_2018/data_mutations.txt\","
+          },
+          {
+            "line": 711,
+            "text": "        \"LUAD\": ROOT / \"data/external/cbioportal/luad_tcga_pan_can_atlas_2018/data_mutations.txt\","
+          },
+          {
+            "line": 712,
+            "text": "    }"
+          },
+          {
+            "line": 713,
+            "text": "    grouped_by_disease = {\"GBM\": gbm_grouped}"
+          },
+          {
+            "line": 714,
+            "text": "    deficient_by_disease = {\"GBM\": gbm_deficient}"
+          },
+          {
+            "line": 715,
+            "text": "    for disease, path in cohort_paths.items():"
+          }
+        ],
+        "working_tree_sha256": "d1e63af09a60702263be9802e5d6840637b56aff15f5f64fac975db525f505c2"
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S luad_tcga -- . ':!examples' ':!checkpoint_backups'",
+        "output": ""
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/cross_disease_multiverse.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/cross_disease_multiverse.json"
+        ],
+        "date_basis": "generated_utc field",
+        "first_added_author_date_utc": "NOT_COMPUTED",
+        "first_added_commit": "NOT_COMPUTED",
+        "first_result_date_utc": "2026-09-19T16:39:32Z",
+        "generated_utc_fields": {
+          "provenance.generated_utc": "2026-09-19T16:39:32Z"
+        },
+        "mtime_utc": "2026-09-19T16:39:33.561230Z",
+        "path": "reports/cpu-run/audit/cross_disease_multiverse.json",
+        "sha256": "0fd24b2631573ca31f82f329d53993ae63184348e3b7123dd818faa4bbb77c62"
+      },
+      "item": "cross-cancer LUAD/SKCM",
+      "order": "NOT_COMPUTED",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/cross_disease_multiverse.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/cross_disease_multiverse.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-19T16:39:32Z",
+          "generated_utc_fields": {
+            "provenance.generated_utc": "2026-09-19T16:39:32Z"
+          },
+          "mtime_utc": "2026-09-19T16:39:33.561230Z",
+          "path": "reports/cpu-run/audit/cross_disease_multiverse.json",
+          "sha256": "0fd24b2631573ca31f82f329d53993ae63184348e3b7123dd818faa4bbb77c62"
+        },
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/cross_disease_controlled.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/cross_disease_controlled.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-21T03:54:26Z",
+          "generated_utc_fields": {
+            "provenance.generated_utc": "2026-09-21T03:54:26Z"
+          },
+          "mtime_utc": "2026-09-21T03:54:35.372493Z",
+          "path": "reports/cpu-run/audit/cross_disease_controlled.json",
+          "sha256": "adb43eb6229205a507c3a5ec666b7544aa68a2dfd538273aea5d5a6272d67e3d"
+        },
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/reviewer_revision_2026-09-30.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/reviewer_revision_2026-09-30.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-30T22:41:12Z",
+          "generated_utc_fields": {
+            "generated_utc": "2026-09-30T22:41:12Z"
+          },
+          "mtime_utc": "2026-09-30T22:41:12.527406Z",
+          "path": "reports/cpu-run/audit/reviewer_revision_2026-09-30.json",
+          "sha256": "f9aa10a6de74a036f526097f3d4ae1f808fc7095354b937d8eb0a730050ebbcd"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "NOT_COMPUTED",
+        "commands": [
+          "git log --reverse --format=%H -G 'len\\(candidates\\) == 1082' -- scripts/run_reviewer_revision.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- scripts/run_reviewer_revision.py",
+          "git log --reverse '--format=%H %aI' -S 1082 -- scripts/run_reviewer_revision.py"
+        ],
+        "commit": "NOT_COMPUTED",
+        "path": "scripts/run_reviewer_revision.py",
+        "reason": "No matching definition in reachable git history for scripts/run_reviewer_revision.py; current file is untracked.",
+        "supporting_command_outputs": [
+          "",
+          "",
+          ""
+        ],
+        "verbatim_lines": [
+          {
+            "line": 74,
+            "text": "    backbone = json.loads(BACKBONE.read_text())"
+          },
+          {
+            "line": 75,
+            "text": "    candidates = {row[\"gene\"] for row in vrs[\"feature_rows\"]}"
+          },
+          {
+            "line": 76,
+            "text": "    assert len(candidates) == 1082"
+          },
+          {
+            "line": 77,
+            "text": "    am, _, _ = load_am_by_gene(candidates)"
+          },
+          {
+            "line": 78,
+            "text": "    # The same frozen GBM candidate symbols are requested in each cohort."
+          },
+          {
+            "line": 79,
+            "text": "    # Missing scored variants remain missing; they are never called negative."
+          },
+          {
+            "line": 80,
+            "text": "    cohorts = {}"
+          }
+        ],
+        "working_tree_sha256": "6f742f9588b65eaecf9405b3b438d0a72c662af1679ed4015be585fcc9bf119f"
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S 1082 -- . ':!examples' ':!checkpoint_backups'",
+        "output": "17b76de5b091dae17f82c5d7c4f866ae299a5458 2026-08-09T05:47:17-04:00\n581643426ba06d34dbf893e37af16b5f4c87fdb1 2026-08-15T11:21:44-05:00\na675c28fb26a4f3e5d9f4a4226cf5f2787f0fc9a 2026-08-16T22:55:12-04:00\n6a82d5064e1ba2241e0df063bebcd4ad9c5e9871 2026-08-16T23:07:10-05:00\n88f4e4dc7c1f2ab058564619085be758aeb687c3 2026-08-19T01:59:15-04:00\nb865075c81552f91f903a66d7bf9a445782eb299 2026-08-20T00:37:42-05:00\n8de4beb1d2b3fe81f21ce5e8055450789cf2dd92 2026-08-21T22:12:35-05:00\n8436138aa4728ba082212b2f99660b787ef2ee3f 2026-09-04T00:47:30-05:00\n0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n001cd24256f4e472230c54b9e236f42b795d9819 2026-09-10T17:39:38-05:00\n"
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/reviewer_revision_2026-09-30.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/reviewer_revision_2026-09-30.json"
+        ],
+        "date_basis": "generated_utc field",
+        "first_added_author_date_utc": "NOT_COMPUTED",
+        "first_added_commit": "NOT_COMPUTED",
+        "first_result_date_utc": "2026-09-30T22:41:12Z",
+        "generated_utc_fields": {
+          "generated_utc": "2026-09-30T22:41:12Z"
+        },
+        "mtime_utc": "2026-09-30T22:41:12.527406Z",
+        "path": "reports/cpu-run/audit/reviewer_revision_2026-09-30.json",
+        "sha256": "f9aa10a6de74a036f526097f3d4ae1f808fc7095354b937d8eb0a730050ebbcd"
+      },
+      "item": "frozen 1082 list",
+      "order": "NOT_COMPUTED",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/reviewer_revision_2026-09-30.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/reviewer_revision_2026-09-30.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-30T22:41:12Z",
+          "generated_utc_fields": {
+            "generated_utc": "2026-09-30T22:41:12Z"
+          },
+          "mtime_utc": "2026-09-30T22:41:12.527406Z",
+          "path": "reports/cpu-run/audit/reviewer_revision_2026-09-30.json",
+          "sha256": "f9aa10a6de74a036f526097f3d4ae1f808fc7095354b937d8eb0a730050ebbcd"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "NOT_COMPUTED",
+        "commands": [
+          "git log --reverse --format=%H -G 'common = set.intersection' -- scripts/run_reviewer_revision.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- scripts/run_reviewer_revision.py",
+          "git log --reverse '--format=%H %aI' -S 'common = set.intersection' -- scripts/run_reviewer_revision.py"
+        ],
+        "commit": "NOT_COMPUTED",
+        "path": "scripts/run_reviewer_revision.py",
+        "reason": "No matching definition in reachable git history for scripts/run_reviewer_revision.py; current file is untracked.",
+        "supporting_command_outputs": [
+          "",
+          "",
+          ""
+        ],
+        "verbatim_lines": [
+          {
+            "line": 104,
+            "text": "        }"
+          },
+          {
+            "line": 105,
+            "text": ""
+          },
+          {
+            "line": 106,
+            "text": "    common = set.intersection(*(set(grouped) for grouped in grouped_by_disease.values()))"
+          },
+          {
+            "line": 107,
+            "text": "    common_cohorts = {}"
+          },
+          {
+            "line": 108,
+            "text": "    for disease, grouped in grouped_by_disease.items():"
+          },
+          {
+            "line": 109,
+            "text": "        sets = confirmed_sets({gene: grouped[gene] for gene in sorted(common)}, threshold)"
+          },
+          {
+            "line": 110,
+            "text": "        counts = {rule: len(sets[rule]) for rule in RULES[:4]}"
+          }
+        ],
+        "working_tree_sha256": "6f742f9588b65eaecf9405b3b438d0a72c662af1679ed4015be585fcc9bf119f"
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S 'common = set.intersection' -- . ':!examples' ':!checkpoint_backups'",
+        "output": ""
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/reviewer_revision_2026-09-30.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/reviewer_revision_2026-09-30.json"
+        ],
+        "date_basis": "generated_utc field",
+        "first_added_author_date_utc": "NOT_COMPUTED",
+        "first_added_commit": "NOT_COMPUTED",
+        "first_result_date_utc": "2026-09-30T22:41:12Z",
+        "generated_utc_fields": {
+          "generated_utc": "2026-09-30T22:41:12Z"
+        },
+        "mtime_utc": "2026-09-30T22:41:12.527406Z",
+        "path": "reports/cpu-run/audit/reviewer_revision_2026-09-30.json",
+        "sha256": "f9aa10a6de74a036f526097f3d4ae1f808fc7095354b937d8eb0a730050ebbcd"
+      },
+      "item": "common 961 universe",
+      "order": "NOT_COMPUTED",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/reviewer_revision_2026-09-30.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/reviewer_revision_2026-09-30.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-30T22:41:12Z",
+          "generated_utc_fields": {
+            "generated_utc": "2026-09-30T22:41:12Z"
+          },
+          "mtime_utc": "2026-09-30T22:41:12.527406Z",
+          "path": "reports/cpu-run/audit/reviewer_revision_2026-09-30.json",
+          "sha256": "f9aa10a6de74a036f526097f3d4ae1f808fc7095354b937d8eb0a730050ebbcd"
+        },
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/part_a_key_numbers_2026-10-01.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/part_a_key_numbers_2026-10-01.json"
+          ],
+          "date_basis": "filesystem mtime only; no verifiable historical date",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-10-01T07:06:41.664620Z",
+          "generated_utc_fields": {},
+          "mtime_utc": "2026-10-01T07:06:41.664620Z",
+          "path": "reports/cpu-run/audit/part_a_key_numbers_2026-10-01.json",
+          "sha256": "fbdc46e3b91eda4b99a0ecede119c15eeb1319f19a859583b614fcb2394d8a3c"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "NOT_COMPUTED",
+        "commands": [
+          "git log --reverse --format=%H -G 'COMMON_N = 120' -- scripts/run_size_controlled_classification.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- scripts/run_size_controlled_classification.py",
+          "git log --reverse '--format=%H %aI' -S 120 -- scripts/run_size_controlled_classification.py"
+        ],
+        "commit": "NOT_COMPUTED",
+        "path": "scripts/run_size_controlled_classification.py",
+        "reason": "No matching definition in reachable git history for scripts/run_size_controlled_classification.py; current file is untracked.",
+        "supporting_command_outputs": [
+          "",
+          "",
+          ""
+        ],
+        "verbatim_lines": [
+          {
+            "line": 44,
+            "text": "PROBE_SEED = 1729"
+          },
+          {
+            "line": 45,
+            "text": "N_DRAWS = 200"
+          },
+          {
+            "line": 46,
+            "text": "COMMON_N = 120"
+          },
+          {
+            "line": 47,
+            "text": "RULE_ORDER = ("
+          },
+          {
+            "line": 48,
+            "text": "    \"R5_any_variant_passes\","
+          },
+          {
+            "line": 49,
+            "text": "    \"R2_highest_pathogenicity\","
+          },
+          {
+            "line": 50,
+            "text": "    \"R1_most_recurrent\","
+          }
+        ],
+        "working_tree_sha256": "4337bb7d9b31fde9d7ceaafcfde1619386e6b77c3b519eb0ae71693b61de7ba5"
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S 120 -- . ':!examples' ':!checkpoint_backups'",
+        "output": "f968e4a73e012472032f60f7bb8c271351c89373 2026-08-02T20:33:07-05:00\n1d6610f5366b57efacb226fefb7fa2a8a75cd52a 2026-08-09T05:01:09-04:00\n17b76de5b091dae17f82c5d7c4f866ae299a5458 2026-08-09T05:47:17-04:00\n9bd9ebbb45737b194390cc27cd087386be21ec38 2026-08-15T03:36:17-04:00\n581643426ba06d34dbf893e37af16b5f4c87fdb1 2026-08-15T11:21:44-05:00\n797fb1ab2ed961864d9eb866c8abc485cc34c599 2026-08-15T14:52:58-05:00\na675c28fb26a4f3e5d9f4a4226cf5f2787f0fc9a 2026-08-16T22:55:12-04:00\n6a82d5064e1ba2241e0df063bebcd4ad9c5e9871 2026-08-16T23:07:10-05:00\nab10fdb54f73531e1ff9fd42afe52328bbd9d9d4 2026-08-17T05:18:34-04:00\n88f4e4dc7c1f2ab058564619085be758aeb687c3 2026-08-19T01:59:15-04:00\nbbc9b0dec04d0d82069979a427cf842cc0b0890a 2026-08-19T02:30:04-04:00\nb865075c81552f91f903a66d7bf9a445782eb299 2026-08-20T00:37:42-05:00\n8de4beb1d2b3fe81f21ce5e8055450789cf2dd92 2026-08-21T22:12:35-05:00\n60623ca1aea9191120d23ed0229a968d0d034f11 2026-08-22T10:01:53-05:00\n78686761e5a2468d4e2ece6d4b5c1af0d3b4c593 2026-08-22T10:14:22-05:00\n6d1842d2fcca397f97e10b84eece19c0c6fd7abb 2026-08-22T11:18:16-04:00\ne24f09d30cb24ee784b624c9467b6e6d95c4ae56 2026-08-22T10:34:46-05:00\nec6a712c69a2c6f43a69ce8f85a293d1479259f6 2026-08-25T22:09:26-04:00\n9f7ca378a334141e20d685e8dbb430e8a77ee59d 2026-08-28T02:07:15Z\n8436138aa4728ba082212b2f99660b787ef2ee3f 2026-09-04T00:47:30-05:00\n0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n001cd24256f4e472230c54b9e236f42b795d9819 2026-09-10T17:39:38-05:00\n"
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/size_controlled_classification.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/size_controlled_classification.json"
+        ],
+        "date_basis": "generated_utc field",
+        "first_added_author_date_utc": "NOT_COMPUTED",
+        "first_added_commit": "NOT_COMPUTED",
+        "first_result_date_utc": "2026-09-19T22:47:52Z",
+        "generated_utc_fields": {
+          "provenance.generated_utc": "2026-09-19T22:47:52Z"
+        },
+        "mtime_utc": "2026-09-19T22:47:52.883605Z",
+        "path": "reports/cpu-run/audit/size_controlled_classification.json",
+        "sha256": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c"
+      },
+      "item": "size control 120 genes",
+      "order": "NOT_COMPUTED",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/size_controlled_classification.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/size_controlled_classification.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-19T22:47:52Z",
+          "generated_utc_fields": {
+            "provenance.generated_utc": "2026-09-19T22:47:52Z"
+          },
+          "mtime_utc": "2026-09-19T22:47:52.883605Z",
+          "path": "reports/cpu-run/audit/size_controlled_classification.json",
+          "sha256": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "NOT_COMPUTED",
+        "commands": [
+          "git log --reverse --format=%H -G 'common_null|eligible_universe|common_null_pool' -- scripts/run_size_controlled_classification.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- scripts/run_size_controlled_classification.py",
+          "git log --reverse '--format=%H %aI' -S common_null -- scripts/run_size_controlled_classification.py"
+        ],
+        "commit": "NOT_COMPUTED",
+        "path": "scripts/run_size_controlled_classification.py",
+        "reason": "No matching definition in reachable git history for scripts/run_size_controlled_classification.py; current file is untracked.",
+        "supporting_command_outputs": [
+          "",
+          "",
+          ""
+        ],
+        "verbatim_lines": [
+          {
+            "line": 80,
+            "text": ""
+          },
+          {
+            "line": 81,
+            "text": ""
+          },
+          {
+            "line": 82,
+            "text": "def eligible_universe(cfg: dict[str, Any]) -> list[str]:"
+          },
+          {
+            "line": 83,
+            "text": "    candidates = {"
+          },
+          {
+            "line": 84,
+            "text": "        json.loads(line)[\"gene\"].upper()"
+          },
+          {
+            "line": 85,
+            "text": "        for line in (ROOT / \"data/pilot/internal_candidate_universe.jsonl\").read_text().splitlines()"
+          },
+          {
+            "line": 86,
+            "text": "        if line.strip()"
+          },
+          {
+            "line": 158,
+            "text": "    args = parser.parse_args()"
+          },
+          {
+            "line": 159,
+            "text": "    cfg = config()"
+          },
+          {
+            "line": 160,
+            "text": "    eligible = eligible_universe(cfg)"
+          },
+          {
+            "line": 161,
+            "text": "    eligible_set = set(eligible)"
+          },
+          {
+            "line": 162,
+            "text": "    pi = load_pi()"
+          },
+          {
+            "line": 163,
+            "text": "    frozen_sensitivity = json.loads("
+          },
+          {
+            "line": 164,
+            "text": "        (AUDIT / \"variant_selection_sensitivity.json\").read_text()"
+          },
+          {
+            "line": 191,
+            "text": "            genes = sorted(rng.sample(rule_panels[rule], n))"
+          },
+          {
+            "line": 192,
+            "text": "            draws[rule].append({\"draw\": index, \"genes\": genes, \"panel_hash\": panel_hash(genes)})"
+          },
+          {
+            "line": 193,
+            "text": "    draws[\"common_null\"] = []"
+          },
+          {
+            "line": 194,
+            "text": "    for index in range(1, N_DRAWS + 1):"
+          },
+          {
+            "line": 195,
+            "text": "        genes = sorted(rng.sample(null_pool, n))"
+          },
+          {
+            "line": 196,
+            "text": "        draws[\"common_null\"].append({\"draw\": index, \"genes\": genes, \"panel_hash\": panel_hash(genes)})"
+          },
+          {
+            "line": 197,
+            "text": "    unique = {"
+          },
+          {
+            "line": 198,
+            "text": "        row[\"panel_hash\"]: row[\"genes\"]"
+          },
+          {
+            "line": 199,
+            "text": "        for group in draws.values()"
+          },
+          {
+            "line": 200,
+            "text": "        for row in group"
+          },
+          {
+            "line": 264,
+            "text": "                stats.mannwhitneyu(distributions[left], distributions[right], alternative=\"two-sided\").pvalue"
+          },
+          {
+            "line": 265,
+            "text": "            )"
+          },
+          {
+            "line": 266,
+            "text": "        pairwise_raw[f\"{left}__vs__common_null\"] = float("
+          },
+          {
+            "line": 267,
+            "text": "            stats.mannwhitneyu(distributions[left], distributions[\"common_null\"], alternative=\"two-sided\").pvalue"
+          },
+          {
+            "line": 268,
+            "text": "        )"
+          },
+          {
+            "line": 269,
+            "text": "    pairwise_holm = holm(pairwise_raw)"
+          },
+          {
+            "line": 270,
+            "text": "    summary: dict[str, Any] = {}"
+          },
+          {
+            "line": 271,
+            "text": "    table = []"
+          },
+          {
+            "line": 282,
+            "text": "            \"q3\": float(np.quantile(values, 0.75)),"
+          },
+          {
+            "line": 283,
+            "text": "        }"
+          },
+          {
+            "line": 284,
+            "text": "        if label != \"common_null\":"
+          },
+          {
+            "line": 285,
+            "text": "            row[\"percentile_against_common_null\"] = float("
+          },
+          {
+            "line": 286,
+            "text": "                np.mean(np.asarray(distributions[\"common_null\"]) < values.mean()) * 100"
+          },
+          {
+            "line": 287,
+            "text": "            )"
+          },
+          {
+            "line": 288,
+            "text": "            row[\"holm_p_vs_common_null\"] = pairwise_holm[f\"{label}__vs__common_null\"]"
+          },
+          {
+            "line": 289,
+            "text": "        summary[label] = row"
+          },
+          {
+            "line": 290,
+            "text": "        table.append(row)"
+          },
+          {
+            "line": 291,
+            "text": "    rule_pair_keys = [key for key in pairwise_holm if \"common_null\" not in key]"
+          },
+          {
+            "line": 292,
+            "text": "    effect_survives = float(kw.pvalue) < 0.05 and any(pairwise_holm[key] < 0.05 for key in rule_pair_keys)"
+          },
+          {
+            "line": 293,
+            "text": "    artifact = {"
+          },
+          {
+            "line": 294,
+            "text": "        \"provenance\": {"
+          },
+          {
+            "line": 295,
+            "text": "            \"generated_utc\": now(),"
+          },
+          {
+            "line": 303,
+            "text": "        \"pool_source_path\": \"1,566-gene model-eligible universe minus the union of all six confirmed sets\","
+          },
+          {
+            "line": 304,
+            "text": "        \"pool_first_20\": null_pool[:20],"
+          },
+          {
+            "line": 305,
+            "text": "        \"eligible_universe_size\": len(eligible),"
+          },
+          {
+            "line": 306,
+            "text": "        \"effective_sizes_by_rule\": sizes,"
+          },
+          {
+            "line": 307,
+            "text": "        \"common_n\": n,"
+          },
+          {
+            "line": 308,
+            "text": "        \"common_n_check\": {\"n\": n, \"minimum_effective_size\": min_size, \"strictly_less_than_all_rules\": n < min_size},"
+          },
+          {
+            "line": 309,
+            "text": "        \"draws_per_rule\": N_DRAWS,"
+          },
+          {
+            "line": 310,
+            "text": "        \"common_null_draws\": N_DRAWS,"
+          },
+          {
+            "line": 311,
+            "text": "        \"unique_panels_scored\": len(unique),"
+          },
+          {
+            "line": 312,
+            "text": "        \"profile\": profile_artifact,"
+          },
+          {
+            "line": 313,
+            "text": "        \"draws\": draws,"
+          },
+          {
+            "line": 314,
+            "text": "        \"summary\": summary,"
+          },
+          {
+            "line": 323,
+            "text": "    OUTPUT.write_text(json.dumps(artifact, indent=2, sort_keys=True) + \"\\n\")"
+          },
+          {
+            "line": 324,
+            "text": "    style()"
+          },
+          {
+            "line": 325,
+            "text": "    display = [*RULE_ORDER, \"common_null\"]"
+          },
+          {
+            "line": 326,
+            "text": "    fig, ax = plt.subplots(figsize=(7.2, 3.8))"
+          },
+          {
+            "line": 327,
+            "text": "    violin = ax.violinplot([distributions[label] for label in display], showmedians=True, showextrema=False)"
+          },
+          {
+            "line": 328,
+            "text": "    for body, color in zip(violin[\"bodies\"], [*PALETTE, \"#d1dfe6\"]):"
+          },
+          {
+            "line": 329,
+            "text": "        body.set_facecolor(color); body.set_edgecolor(\"#495362\"); body.set_alpha(1)"
+          },
+          {
+            "line": 330,
+            "text": "    violin[\"cmedians\"].set_color(\"#495362\")"
+          },
+          {
+            "line": 331,
+            "text": "    ax.set_xticks(range(1, len(display) + 1), [label.split(\"_\", 1)[0] if label != \"common_null\" else \"Null\" for label in display])"
+          },
+          {
+            "line": 332,
+            "text": "    ax.set_ylabel(\"Macro-F1\")"
+          },
+          {
+            "line": 333,
+            "text": "    fig.savefig(AUDIT / \"fig_size_controlled.pdf\", dpi=300, bbox_inches=\"tight\")"
+          },
+          {
+            "line": 334,
+            "text": "    plt.close(fig)"
+          },
+          {
+            "line": 335,
+            "text": "    fig, ax = plt.subplots(figsize=(5.6, 3.7))"
+          }
+        ],
+        "working_tree_sha256": "4337bb7d9b31fde9d7ceaafcfde1619386e6b77c3b519eb0ae71693b61de7ba5"
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S common_null -- . ':!examples' ':!checkpoint_backups'",
+        "output": ""
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/size_controlled_classification.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/size_controlled_classification.json"
+        ],
+        "date_basis": "generated_utc field",
+        "first_added_author_date_utc": "NOT_COMPUTED",
+        "first_added_commit": "NOT_COMPUTED",
+        "first_result_date_utc": "2026-09-19T22:47:52Z",
+        "generated_utc_fields": {
+          "provenance.generated_utc": "2026-09-19T22:47:52Z"
+        },
+        "mtime_utc": "2026-09-19T22:47:52.883605Z",
+        "path": "reports/cpu-run/audit/size_controlled_classification.json",
+        "sha256": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c"
+      },
+      "item": "size-control null pool",
+      "order": "NOT_COMPUTED",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/size_controlled_classification.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/size_controlled_classification.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-19T22:47:52Z",
+          "generated_utc_fields": {
+            "provenance.generated_utc": "2026-09-19T22:47:52Z"
+          },
+          "mtime_utc": "2026-09-19T22:47:52.883605Z",
+          "path": "reports/cpu-run/audit/size_controlled_classification.json",
+          "sha256": "eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c"
+        }
+      ]
+    },
+    {
+      "definition": {
+        "author_date_utc": "NOT_COMPUTED",
+        "commands": [
+          "git log --reverse --format=%H -G 'train_test_split|SEED = 1729' -- scripts/run_pi_revision_analyses.py",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- scripts/run_pi_revision_analyses.py",
+          "git log --reverse '--format=%H %aI' -S 1729 -- scripts/run_pi_revision_analyses.py"
+        ],
+        "commit": "NOT_COMPUTED",
+        "path": "scripts/run_pi_revision_analyses.py",
+        "reason": "No matching definition in reachable git history for scripts/run_pi_revision_analyses.py; current file is untracked.",
+        "supporting_command_outputs": [
+          "",
+          "",
+          ""
+        ],
+        "verbatim_lines": [
+          {
+            "line": 32,
+            "text": "from sklearn.linear_model import LogisticRegression"
+          },
+          {
+            "line": 33,
+            "text": "from sklearn.metrics import average_precision_score, roc_auc_score, roc_curve, brier_score_loss, log_loss"
+          },
+          {
+            "line": 34,
+            "text": "from sklearn.model_selection import train_test_split, GridSearchCV, StratifiedKFold"
+          },
+          {
+            "line": 35,
+            "text": "from sklearn.pipeline import make_pipeline"
+          },
+          {
+            "line": 36,
+            "text": "from sklearn.preprocessing import StandardScaler"
+          },
+          {
+            "line": 37,
+            "text": ""
+          },
+          {
+            "line": 38,
+            "text": ""
+          },
+          {
+            "line": 69,
+            "text": "    \"mutation_count\","
+          },
+          {
+            "line": 70,
+            "text": ")"
+          },
+          {
+            "line": 71,
+            "text": "SEED = 1729"
+          },
+          {
+            "line": 72,
+            "text": ""
+          },
+          {
+            "line": 73,
+            "text": ""
+          },
+          {
+            "line": 74,
+            "text": "def now() -> str:"
+          },
+          {
+            "line": 75,
+            "text": "    return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace(\"+00:00\", \"Z\")"
+          },
+          {
+            "line": 489,
+            "text": "    genes = np.array([row[\"gene\"] for row in rows])"
+          },
+          {
+            "line": 490,
+            "text": "    y = np.array([row[\"verdict_unstable\"] for row in rows], dtype=int)"
+          },
+          {
+            "line": 491,
+            "text": "    train_index, test_index = train_test_split("
+          },
+          {
+            "line": 492,
+            "text": "        np.arange(len(rows)), test_size=0.40, random_state=SEED, stratify=y"
+          },
+          {
+            "line": 493,
+            "text": "    )"
+          },
+          {
+            "line": 494,
+            "text": "    model_specs = {"
+          },
+          {
+            "line": 495,
+            "text": "        \"full\": list(FEATURES),"
+          }
+        ],
+        "working_tree_sha256": "d1e63af09a60702263be9802e5d6840637b56aff15f5f64fac975db525f505c2"
+      },
+      "earliest_textual_mention_search": {
+        "command": "git log --reverse '--format=%H %aI' -S 1729 -- . ':!examples' ':!checkpoint_backups'",
+        "output": "17b76de5b091dae17f82c5d7c4f866ae299a5458 2026-08-09T05:47:17-04:00\n581643426ba06d34dbf893e37af16b5f4c87fdb1 2026-08-15T11:21:44-05:00\na675c28fb26a4f3e5d9f4a4226cf5f2787f0fc9a 2026-08-16T22:55:12-04:00\n6a82d5064e1ba2241e0df063bebcd4ad9c5e9871 2026-08-16T23:07:10-05:00\n88f4e4dc7c1f2ab058564619085be758aeb687c3 2026-08-19T01:59:15-04:00\nb865075c81552f91f903a66d7bf9a445782eb299 2026-08-20T00:37:42-05:00\n8de4beb1d2b3fe81f21ce5e8055450789cf2dd92 2026-08-21T22:12:35-05:00\n8436138aa4728ba082212b2f99660b787ef2ee3f 2026-09-04T00:47:30-05:00\n0d58326e1c036f0a39732369fc6885cf3d29210f 2026-09-10T15:42:52-05:00\n"
+      },
+      "first_result": {
+        "commands": [
+          "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/vrs_metric.json",
+          "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/vrs_metric.json"
+        ],
+        "date_basis": "generated_utc field",
+        "first_added_author_date_utc": "NOT_COMPUTED",
+        "first_added_commit": "NOT_COMPUTED",
+        "first_result_date_utc": "2026-09-20T15:28:16Z",
+        "generated_utc_fields": {
+          "provenance.generated_utc": "2026-09-20T15:28:16Z"
+        },
+        "mtime_utc": "2026-09-20T15:28:16.082936Z",
+        "path": "reports/cpu-run/audit/vrs_metric.json",
+        "sha256": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20"
+      },
+      "item": "held-out instability model",
+      "order": "NOT_COMPUTED",
+      "result_candidates_examined": [
+        {
+          "commands": [
+            "git log --reverse --diff-filter=A --format=%H -- reports/cpu-run/audit/vrs_metric.json",
+            "git log --diff-filter=A --follow '--format=%H %aI' -- reports/cpu-run/audit/vrs_metric.json"
+          ],
+          "date_basis": "generated_utc field",
+          "first_added_author_date_utc": "NOT_COMPUTED",
+          "first_added_commit": "NOT_COMPUTED",
+          "first_result_date_utc": "2026-09-20T15:28:16Z",
+          "generated_utc_fields": {
+            "provenance.generated_utc": "2026-09-20T15:28:16Z"
+          },
+          "mtime_utc": "2026-09-20T15:28:16.082936Z",
+          "path": "reports/cpu-run/audit/vrs_metric.json",
+          "sha256": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20"
+        }
+      ]
+    }
+  ],
+  "status": "NOT_COMPUTED",
+  "wording_decision": "prespecified"
+}

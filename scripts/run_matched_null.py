@@ -112,6 +112,15 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--draw-seed", type=int, default=20260910)
     parser.add_argument("--match", choices=("expression_variance", "uniform"), required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument(
+        "--checkpoint",
+        type=Path,
+        default=None,
+        help=(
+            "JSONL progress file. Completed draws are appended immediately and are "
+            "reused on restart, so an interrupted multi-day null is resumable."
+        ),
+    )
     args = parser.parse_args(argv)
 
     from scripts.build_internal_candidate_panel import eligible_genes
@@ -144,6 +153,18 @@ def main(argv: list[str] | None = None) -> int:
     reference_mean = float(np.mean([r["macro_f1"] for r in reference]))
     print(f"REFERENCE   : macro-F1 {reference_mean:.6f}")
 
+    checkpoint = args.checkpoint or args.output.with_suffix(".checkpoint.jsonl")
+    checkpoint.parent.mkdir(parents=True, exist_ok=True)
+    completed: dict[int, dict[str, Any]] = {}
+    if checkpoint.exists():
+        for record in _jsonl(checkpoint):
+            draw = record.get("draw")
+            if isinstance(draw, int) and 1 <= draw <= args.draws:
+                completed[draw] = record
+        print(f"CHECKPOINT  : {checkpoint} ({len(completed)} completed draws)")
+    else:
+        print(f"CHECKPOINT  : {checkpoint} (new)")
+
     draws: list[dict[str, Any]] = []
     for index in range(1, args.draws + 1):
         match_distances: list[float] = []
@@ -151,6 +172,10 @@ def main(argv: list[str] | None = None) -> int:
             genes = sorted(rng.choice(pool, size=len(panel), replace=False).tolist())
         else:
             genes, match_distances = matched_draw(pool, stats, targets, rng)
+        if index in completed:
+            draws.append(completed[index])
+            print(f"  draw {index:>3}/{args.draws}: checkpoint {completed[index]['macro_f1_mean']:.6f}")
+            continue
         runs = [cohort.macro_f1(genes, s) for s in args.seeds]
         mean = float(np.mean([r["macro_f1"] for r in runs]))
         drawn = np.array([stats[g] for g in genes if g in stats], dtype=float)
@@ -170,6 +195,12 @@ def main(argv: list[str] | None = None) -> int:
                 "second_half_median": float(np.median(match_distances[half:])),
             }
         draws.append(record)
+        # Each draw is durable before starting the next expensive three-seed run.
+        # The RNG is advanced for checkpointed draws above, preserving the exact
+        # draw sequence after an interruption.
+        with checkpoint.open("a", encoding="utf-8") as stream:
+            stream.write(json.dumps(record, sort_keys=True) + "\n")
+            stream.flush()
         print(f"  draw {index:>3}/{args.draws}: {mean:.6f}")
 
     values = np.array([d["macro_f1_mean"] for d in draws], dtype=float)
@@ -191,6 +222,8 @@ def main(argv: list[str] | None = None) -> int:
                 str(config["split_file"]),
             ],
             "matching": args.match,
+            "checkpoint": str(checkpoint),
+            "resumed_completed_draws": len(completed),
             "matching_method": (
                 "nearest neighbour in standardised (mean, variance) space, without "
                 "replacement, targets visited in random order"

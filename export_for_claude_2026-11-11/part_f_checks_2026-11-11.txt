@@ -1,0 +1,41 @@
+Part F checks, generated 2026-11-12T01:35:39Z at HEAD 47d336a53b3b934d3a77436da870a2329bd9e218
+
+End reproduction gate: reports/mentor_revision_2026-11-11/reproduction_gate_end_2026-11-11.json
+status PASS pass_count 19 fail_count 0
+
+git diff --stat 045e445a8aad17f61bab9e958eacb6eb9842039c..HEAD
+ config/validator_esm1b_2026-11-11.yaml             |     50 +
+ .../diag_covariate_balance_2026-11-11.png          |    Bin 0 -> 49634 bytes
+ .../diag_matched_null_distributions_2026-11-11.png |    Bin 0 -> 54943 bytes
+ .../expression_matched_checkpoint_2026-11-11.jsonl |   6207 +
+ ...pression_matched_classification_2026-11-11.json |   1824 +
+ ...expression_matched_panels_2026-11-11.sha256.txt |      3 +
+ .../expression_matched_score_2026-11-11.log        |    336 +
+ .../expression_matched_score_resume_2026-11-11.log |    127 +
+ .../gene_expression_covariates_2026-11-11.json     |  18844 +++
+ .../number_alignment_2026-11-11.json               |   1085 +
+ .../paper_ready_numbers_2026-11-11.json            | 125494 ++++++++++++++++++
+ .../reproduction_gate_2026-11-11.json              |    473 +
+ .../reviewer_revision_2026-09-30_2026-11-11.json   |   1167 +
+ .../second_validator_2026-11-11.json               |   1648 +
+ .../second_validator_2026-11-11.log                |     23 +
+ .../threshold_free_instability_2026-11-11.json     |   7117 +
+ .../threshold_free_instability_2026-11-11.log      |      7 +
+ .../verification_results_2026-11-11.json           |    274 +
+ scripts/build_paper_ready_numbers_2026-11-11.py    |     83 +
+ scripts/number_alignment_2026-11-11.py             |    318 +
+ scripts/reproduction_gate_2026-11-11.py            |    229 +
+ ...expression_matched_classification_2026-11-11.py |    671 +
+ scripts/run_second_validator_2026-11-11.py         |    540 +
+ .../run_threshold_free_instability_2026-11-11.py   |    516 +
+ scripts/verify_mentor_numbers_2026-11-11.py        |    200 +
+ 25 files changed, 167236 insertions(+)
+
+Files modified or deleted relative to the start commit (status other than A):
+none
+
+tex/bib/sty/checklist paths in git diff --name-only 045e445a8aad17f61bab9e958eacb6eb9842039c..HEAD:
+none
+
+tex/bib/sty/checklist files on disk newer than scripts/reproduction_gate_2026-11-11.py (excluding virtual environments):
+none

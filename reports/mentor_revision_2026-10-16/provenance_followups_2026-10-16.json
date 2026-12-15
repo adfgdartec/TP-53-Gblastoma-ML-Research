@@ -1,0 +1,111 @@
+{
+  "E1": {
+    "all_substitutions_current_candidate_proteins": {
+      "denominator": 11269698,
+      "fraction": 0.4378587607227807,
+      "numerator": 4934536,
+      "percent": 43.78587607227807
+    },
+    "current_candidate_genes": 2503,
+    "current_scored_proteins": 1715,
+    "observed_distinct_gene_variant_pairs": {
+      "denominator": 2519,
+      "fraction": 0.2846367606192934,
+      "numerator": 717,
+      "percent": 28.463676061929338
+    },
+    "older_all_substitutions": {
+      "clearing": 3899154,
+      "fraction": 0.4332,
+      "n": 9001155,
+      "proteins": 1205
+    },
+    "older_artifact": "reports/cpu-run/audit/confirmation_base_rate_v2.json",
+    "older_observed": {
+      "clearing_cutoff": 711,
+      "distinct_scored_missense_variants": 2489,
+      "fraction": 0.2857
+    },
+    "older_threshold": {
+      "am_pathogenicity_cutoff": 0.5643,
+      "frozen": true
+    },
+    "policy": "Current candidate universe and current available AlphaMissense inputs. Unique gene/variant pairs for observed variants; no recurrence weighting. Older protein membership is not present in the older aggregate artifact.",
+    "quoted_percentages": {
+      "all_substitutions": 43.3,
+      "observed": 28.6
+    }
+  },
+  "E2": {
+    "OPC_ranking_cells": 555,
+    "expression_file": "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad",
+    "ranking_split": "train",
+    "split_counts": {
+      "test": {
+        "cells": 1289,
+        "patients": [
+          "MGH104",
+          "MGH106",
+          "MGH113",
+          "MGH129",
+          "MGH143",
+          "MGH151"
+        ],
+        "per_state": {
+          "AC": 794,
+          "MES": 286,
+          "NPC": 155,
+          "OPC": 54
+        }
+      },
+      "train": {
+        "cells": 3791,
+        "patients": [
+          "BT1187",
+          "BT771",
+          "BT786",
+          "BT830",
+          "BT920",
+          "MGH100",
+          "MGH101",
+          "MGH102",
+          "MGH105",
+          "MGH110",
+          "MGH121",
+          "MGH125",
+          "MGH136",
+          "MGH152",
+          "MGH66"
+        ],
+        "per_state": {
+          "AC": 1019,
+          "MES": 1137,
+          "NPC": 1080,
+          "OPC": 555
+        }
+      },
+      "validation": {
+        "cells": 1496,
+        "patients": [
+          "BT1160",
+          "BT749",
+          "MGH115",
+          "MGH122",
+          "MGH124",
+          "MGH128"
+        ],
+        "per_state": {
+          "AC": 116,
+          "MES": 191,
+          "NPC": 751,
+          "OPC": 438
+        }
+      }
+    },
+    "split_file": "splits/combined_full_cohort_neftel_patient_splits.json",
+    "split_sha256": "bdc5fc757544b2e1153fba26e6b1d675eb3371311949c0caf9ca44772bc2a4c1",
+    "total_ranking_cells": 3791
+  },
+  "status": "DONE",
+  "threshold": 0.564
+}

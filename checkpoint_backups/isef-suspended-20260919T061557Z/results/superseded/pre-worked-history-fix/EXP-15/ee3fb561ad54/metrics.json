@@ -1,0 +1,21 @@
+{
+  "variant": "voi",
+  "train_fraction": 1.0,
+  "E1_rd": 0.005873650312423706,
+  "E2_rd": 0.0069245994091033936,
+  "E1_err": 0.03386365031242372,
+  "E2_err": 0.05672959940910338,
+  "matched_accuracy": 0.7110526315789474,
+  "action_probe_auroc": 0.8128779756474052,
+  "trustworthy": true,
+  "epochs_run": 87,
+  "val_loss_first": 7.279081344604492,
+  "val_loss_best": 2.7647759914398193,
+  "val_loss_decreased": true,
+  "observed_risk": 0.32136222910216716,
+  "imagined_risk_behavior": 0.3020612299442291,
+  "behavior_check_abs_gap": 0.019300999157938037,
+  "behavior_check_within_2pp": true,
+  "n_train_stays": 1615,
+  "n_val_stays": 285
+}

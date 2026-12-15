@@ -1,5 +1,11 @@
 # Results, Discussion, Conclusion and Abstract — from the measured run
 
+> **Historical working draft.** Its cross-disease and instability-model sections
+> predate the reviewer controls and contain superseded claims. Use
+> [REVIEWER_REVISION_RESULTS_2026-09-30.md](REVIEWER_REVISION_RESULTS_2026-09-30.md)
+> for the current manuscript text, four-rule definition, matched-universe
+> results, held-out accuracy, and Geneformer gate-gene check.
+
 Every number is read from `reports/cpu-run/ALL_RESULTS.txt` or the artifact named
 beside it. Nothing here is estimated or rounded from memory.
 
@@ -7,6 +13,45 @@ beside it. Nothing here is estimated or rounded from memory.
 split 15 / 6 / 6. 91-gene candidate panel (32 validator-confirmed genes plus the
 59 highest-variance others, screened on training patients only). Three seeds
 (17, 42, 101), four ablation arms, 12 of 12 runs completed 2026-09-08T04:20Z.
+
+---
+
+## PI revision: variant-rule sensitivity and cross-disease framing
+
+The variant-rule sensitivity analysis now treats the definitional threshold-straddle
+indicator correctly. Its 2×2 table against unstable verdict is `[[814, 0], [0,
+268]]`, which is complete separation; the unregularised full logistic model has
+no finite maximum and is not interpreted. The primary held-out result is the
+no-straddle model, which asks whether continuous variant properties predict
+instability without that definitional indicator (AUROC 0.9980; AUPRC 0.9939).
+The L2-regularised full model is reported separately only as a finite descriptive
+fit, selected by five-fold training-set cross-validation.
+
+CellFM-80M was attempted in an isolated MindSpore environment: the package
+imported, the official checkpoint loaded, and the first real CPU encoder forward
+then repeatedly failed at the ValueEncoder MatMul with `bad err=11 in
+Xbyak::Error` / `RuntimeError: internal error`, including after pinning NumPy
+from 2.4.6 to 1.26.4. It is therefore recorded as
+`failed_mindspore_runtime_error`, not as an unattempted baseline or a missing
+weight download.
+
+The preliminary backbone table was also reconciled before interpretation. Its
+0.4764 scGPT macro-F1 is the earlier 32-gene, `all_on` arm; the manuscript’s
+0.6541 value is the 91-gene, `validator_off` arm. They are not interchangeable.
+The Geneformer comparison uses the latter 91-gene, validator-off panel with
+seed 17, GRN on, and MC dropout on. The completed matched refresh reaches macro-F1
+0.6598 (95% bootstrap CI 0.5518–0.7063), with per-state F1 AC 0.7126, MES 0.6968,
+NPC 0.5833, and OPC 0.6464; the OPC label mapping was independently verified.
+
+The scope of the representative-variant result is also broader than the original
+single-cohort framing. Across the same six rules, fold-spread is 2.5858× in GBM,
+8.8276× in LUAD, and 18.6456× in SKCM. The corresponding fractions of genes
+with multiple scored variants are 0.549, 0.856, and 0.946; R2-versus-R3 Jaccard
+overlap is 0.387, 0.113, and 0.054. These disease summaries are descriptive.
+The associated pooled gene-level L2 analysis uses disease fixed effects and does
+not fit a three-point disease-level trend. The appropriate headline is therefore
+“2.59× to 18.65× across three cancers,” with multi-variant fraction as the
+measured driver examined at gene level.
 
 ---
 

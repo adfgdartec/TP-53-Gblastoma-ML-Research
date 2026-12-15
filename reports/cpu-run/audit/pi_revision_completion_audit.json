@@ -1,0 +1,60 @@
+{
+  "generated_utc": "2026-09-20T02:59:42Z",
+  "overall_status": "COMPLETE",
+  "items": [
+    {
+      "requirement": "VRS separation diagnosis",
+      "status": "VERIFIED",
+      "evidence": "vrs_metric.json",
+      "detail": "counts=[[814, 0], [0, 268]]; full=degenerate_complete_separation"
+    },
+    {
+      "requirement": "VRS L2 full model and no-straddle primary",
+      "status": "VERIFIED",
+      "evidence": "vrs_metric.json",
+      "detail": "primary AUROC=0.9980219024138524; AUPRC=0.9939126801617152"
+    },
+    {
+      "requirement": "VRS figures and three-significant-figure table",
+      "status": "VERIFIED",
+      "evidence": "fig_vrs_*.pdf; tab_vrs_coefficients.tex",
+      "detail": "all figures exist=True"
+    },
+    {
+      "requirement": "Size control n=120; 200 draws every rule and null",
+      "status": "VERIFIED",
+      "evidence": "size_controlled_classification.json",
+      "detail": "n=120; draw lengths=[200]; common=200"
+    },
+    {
+      "requirement": "Size control R3/R6 variance and full-size point estimates",
+      "status": "VERIFIED",
+      "evidence": "size_controlled_classification.json",
+      "detail": "R3 SD=0.031133779470431822; R6 SD=0.03216389365025806"
+    },
+    {
+      "requirement": "Cross-disease figures and values",
+      "status": "VERIFIED",
+      "evidence": "cross_disease_multiverse.json; fig_cross_disease_*.pdf; fig_spread_predicts_instability.pdf",
+      "detail": "GBM/LUAD/SKCM=[2.5857988165680474, 8.827643630308076, 18.645569620253166]"
+    },
+    {
+      "requirement": "CellFM reason and numeric backbone columns",
+      "status": "VERIFIED",
+      "evidence": "backbone_comparison.json; tab_backbone.tex",
+      "detail": "CellFM=failed_mindspore_runtime_error; numeric per-state columns normalized"
+    },
+    {
+      "requirement": "Matched Geneformer backbone comparison and CLAIM_10",
+      "status": "VERIFIED",
+      "evidence": "backbone_comparison.json; geneformer_ranking_91_gene_validator_off_checkpoint.jsonl",
+      "detail": "Matched 91-gene validator-off Geneformer refresh completed; macro-F1=0.6597765154167154; OPC mapping verified."
+    },
+    {
+      "requirement": "Reconciliation outputs and claims",
+      "status": "VERIFIED",
+      "evidence": "ALL_RESULTS.txt; ALL_RESULTS.diff; paper_ready_numbers.json; CHANGES.md",
+      "detail": "CLAIM_6-10=COMPUTED,COMPUTED,COMPUTED,COMPUTED,COMPUTED"
+    }
+  ]
+}

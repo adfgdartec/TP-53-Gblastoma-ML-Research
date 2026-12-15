@@ -1,0 +1,98 @@
+CLAUDE REPORT — TP53 glioblastoma PI revision
+==============================================
+
+STATUS
+All requested subsequent analyses have completed and their numerical results are present in the linked JSON, LaTeX tables, and PDF figures. No further dataset fetch is required to read, report, or audit the completed results in this workspace.
+
+If Claude must RE-RUN the analyses from scratch, the locally acquired inputs/checkpoints must remain available:
+  - cBioPortal SKCM and LUAD PanCancer Atlas 2018 source tables:
+    data/external/cbioportal/skcm_tcga_pan_can_atlas_2018/
+    data/external/cbioportal/luad_tcga_pan_can_atlas_2018/
+  - AlphaMissense per-accession files:
+    data/external/alphamissense/
+    Fetch provenance/failures: reports/cpu-run/audit/alphamissense_contrast_fetch.json
+  - Geneformer V1-10M official checkpoint:
+    artifacts/models/Geneformer/Geneformer-V1-10M/
+  - CellFM official checkpoint/source (only for reproducing the documented failure):
+    artifacts/models/CellFM/ and artifacts/models/CellFM-code/
+
+Do not report CellFM as a completed result. The official checkpoint loaded, but its first encoder forward failed at a MindSpore ARM runtime MatMul; this is recorded as NOT_ATTEMPTED_ENVIRONMENT, not silently omitted.
+
+BEFORE / AFTER / WHAT HAPPENED / EXACT CHANGE
+
+0. Environment and contrast acquisition
+Before: SKCM/LUAD contrast files and AlphaMissense coverage were absent; hardware/integrity status was stale.
+After: Official cBioPortal archives and AlphaMissense inputs are local and provenance tracked; GBM, SKCM, and LUAD pass barcode, missingness, TSS, and anchor gates.
+What happened: Input completeness and cohort quality are now auditable rather than assumed.
+Exact change: Downloaded official archives, retained only requested source tables, SHA-tracked inputs, accession-resolved AlphaMissense files, and recorded every failed/unresolved fetch.
+
+1. Threshold × rule sweep
+Before: Only the frozen-threshold six-rule result existed.
+After: A 15-threshold × 6-rule grid (90 cells) reports counts, fold spread, Jaccard, and gene-level transitions; the R1 frozen checkpoint reproduces at 282 genes.
+What happened: Rule sensitivity is now measured throughout a threshold range.
+Exact change: Used one shared integer-coordinate six-rule implementation, aligned the counting convention to mutation-observation rows, then validated the frozen R1 cell before sweeping.
+
+2. Variant Rule Sensitivity (VRS)
+Before: Rule instability had descriptive correlates but no held-out predictive metric.
+After: Held-out AUROC is 1.000000 (full), 0.998079 (no-straddle), and 1.000000 (straddle-only).
+What happened: The relationship is now modeled, held out, and coefficient-level auditable.
+Exact change: Constructed gene-level VRS features; fixed seed 1729; used a stratified 60/40 split; stored predictions, coefficients, standard errors, p-values, ROC, and calibration.
+
+3. Cross-disease multiverse
+Before: The 2.59× GBM result had no disease contrast.
+After: Fold spreads are GBM 2.585799×, LUAD 8.827644×, and SKCM 18.645570×; the expected GBM < LUAD < SKCM ordering holds.
+What happened: GBM is contextualized with two independent cancer cohorts.
+Exact change: Applied the same threshold/rule engine across cohorts, while freezing the original 1,082-gene GBM universe so post-acquisition AlphaMissense files could not rewrite baseline GBM.
+
+4. Constant-size classification
+Before: Prior saturation/null analysis confounded rule with panel size and used a 59-gene screened null pool.
+After: All six rules and common null have n=152; each has 200 draws from a 1,171-gene null pool. Kruskal–Wallis p=2.912630e-09 and the rule effect survives.
+What happened: The rule comparison is now panel-size controlled.
+Exact change: Ran exact frozen scGPT forwards for unique panels, deterministic probe, identical split, one thread/worker, checkpoints, Kruskal–Wallis, and Holm-adjusted pairwise tests.
+
+5. Backbone comparison
+Before: scGPT was the only completed backbone; Geneformer and CellFM were future work.
+After: Geneformer V1-10M completed at macro-F1 0.465186 (95% bootstrap CI 0.365490–0.529256); scGPT macro-F1 is 0.476434 (95% CI 0.412212–0.531879). CellFM is explicitly not attempted after its reproduced runtime failure.
+What happened: The conclusion is evaluated with a second completed pretrained backbone, and CellFM is transparently classified rather than fabricated.
+Exact change: Used official Geneformer V1 rank-value tokenizer/checkpoint and the same patient split; loaded/tested official CellFM in an isolated MindSpore environment through a real encoder forward.
+
+6. Paper package
+Before: No consolidated tables, method diagrams, figure index, comprehensive results inventory, or Claude handoff existed.
+After: Four method PDFs, 13 result PDFs, six LaTeX tables, a figure index, all-results inventory, paper-ready values, numeric change ledger, and audit package exist.
+What happened: Every claim is now linked to source artifacts and status states (COMPUTED, PENDING, or SUPERSEDED).
+Exact change: Generated source-linked publication artifacts using serif typography, the team palette, and 300-dpi PDF output. All 240 JSON files parse and all 17 PDFs are present.
+
+STATEMENTS TO WITHDRAW OR REPLACE
+  - Withdraw the prior unequal-size saturation analysis as evidence for a rule effect.
+  - Do not use the 59-gene shuffled-null percentiles/dose response, including the panel-32 first-percentile / 0.0 narrative or the five-strata Spearman rho=-0.20, p=.952 pilot result.
+  - Do not state that the six-rule multiverse is backbone-dependent; it is variant-evidence-only.
+  - Do not say Geneformer or CellFM are merely planned. Geneformer completed; CellFM did not complete inference for the documented runtime reason.
+
+AUTHORITATIVE MACHINE-READABLE RESULTS
+  reports/cpu-run/audit/threshold_rule_sweep.json
+  reports/cpu-run/audit/vrs_metric.json
+  reports/cpu-run/audit/cross_disease_multiverse.json
+  reports/cpu-run/audit/size_controlled_classification.json
+  reports/cpu-run/audit/backbone_comparison.json
+  reports/cpu-run/audit/paper_ready_numbers.json
+  reports/cpu-run/audit/consolidated_tables.json
+  reports/cpu-run/ALL_RESULTS.txt
+  reports/cpu-run/audit/all_results_numeric_diff.json
+  reports/cpu-run/audit/CHANGES.md
+
+TABLES TO GIVE CLAUDE
+  reports/cpu-run/audit/tab_master_sweep.tex
+  reports/cpu-run/audit/tab_vrs_coefficients.tex
+  reports/cpu-run/audit/tab_cross_disease.tex
+  reports/cpu-run/audit/tab_size_controlled.tex
+  reports/cpu-run/audit/tab_backbone.tex
+  reports/cpu-run/audit/tab_all_figures_index.tex
+
+PDF FIGURES TO GIVE CLAUDE
+  Methods: fig_m_sweep_design.pdf, fig_m_vrs_pipeline.pdf, fig_m_cross_disease.pdf, fig_m_size_control.pdf
+  Sweep: fig_sweep_heatmap.pdf, fig_sweep_spread.pdf, fig_sweep_jaccard.pdf
+  VRS: fig_vrs_roc.pdf, fig_vrs_calibration.pdf, fig_vrs_features.pdf
+  Cross-disease: fig_cross_disease_spread.pdf, fig_cross_disease_ecdf.pdf, fig_cross_disease_jaccard.pdf
+  Size control: fig_size_controlled.pdf, fig_size_controlled_ecdf.pdf
+  Backbone: fig_backbone_macrof1.pdf, fig_backbone_overlap.pdf
+  All PDFs are in reports/cpu-run/audit/.

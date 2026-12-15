@@ -1,0 +1,68 @@
+{
+  "archive_policy": "Earlier archive, reports and MANIFEST.txt remain unchanged. MANIFEST_FINAL_2026-10-16.txt covers the supplemented export. Use the FINAL ZIP for handoff.",
+  "clarifies": [
+    "analysis_status_2026-10-16.json/mandatory_reproduction",
+    "CLAUDE_HANDOFF_2026-10-16.md"
+  ],
+  "completed_scope": "Existing rule threshold sweep, held-out instability-model fit, and reviewer cross-cancer rule pipeline; required numerical checkpoints reproduce. No new full encoder matrix or same-universe backbone nomination was completed.",
+  "evidence": [
+    {
+      "line": 48,
+      "path": "scripts/reproduce_all.sh",
+      "source_sha256": "e0c4729f00fd0c091945d5b8c8e3bcb4c8034bc5a28b3157ec571c722996bcc4",
+      "verbatim": "run python -m pytest -q"
+    },
+    {
+      "line": 53,
+      "path": "scripts/reproduce_all.sh",
+      "source_sha256": "e0c4729f00fd0c091945d5b8c8e3bcb4c8034bc5a28b3157ec571c722996bcc4",
+      "verbatim": "run python scripts/verify_pilot_inputs.py --output \"$ROOT/input_verification.json\""
+    },
+    {
+      "line": 90,
+      "path": "scripts/verify_pilot_inputs.py",
+      "source_sha256": "722cab80142edf04c0f862c03aeeae62c0dcd9c9f83e32d56681652749ce6a03",
+      "verbatim": "            \"scripts/build_three_day_neftel_pilot.py\","
+    },
+    {
+      "line": 407,
+      "path": "scripts/build_three_day_neftel_pilot.py",
+      "source_sha256": "5701fe7238ca3e5bf703407a06bce7aeef360d936ef3abd8f4322cca36aa41d6",
+      "verbatim": "        \"--gate-input\", type=Path, default=Path(\"examples/validator_gate_input.jsonl\")"
+    },
+    {
+      "line": 17,
+      "path": "tests/test_week2.py",
+      "source_sha256": "fe0c56c345d36f4f28062c47c660f25f1bf50740a74261b821c693ddb4907792",
+      "verbatim": "    fixture = Path(__file__).parents[1] / \"examples/grn_edge.synthetic.jsonl\""
+    },
+    {
+      "line": 27,
+      "path": "tests/test_validator.py",
+      "source_sha256": "24eb0e7389667eec1556de9663eabccb683355d72c9f2a2a8020e4fc95115106",
+      "verbatim": "        Path(\"examples/validator_gate_input.jsonl\"),"
+    },
+    {
+      "line": 76,
+      "path": "tests/test_validator.py",
+      "source_sha256": "24eb0e7389667eec1556de9663eabccb683355d72c9f2a2a8020e4fc95115106",
+      "verbatim": "        Path(\"examples/validator_gate_input.jsonl\"),"
+    },
+    {
+      "line": 80,
+      "path": "tests/test_validator.py",
+      "source_sha256": "24eb0e7389667eec1556de9663eabccb683355d72c9f2a2a8020e4fc95115106",
+      "verbatim": "        gold_outcomes_path=Path(\"examples/validator_gold.synthetic.jsonl\"),"
+    },
+    {
+      "line": 113,
+      "path": "tests/test_validator.py",
+      "source_sha256": "24eb0e7389667eec1556de9663eabccb683355d72c9f2a2a8020e4fc95115106",
+      "verbatim": "        Path(\"examples/validator_gate_input.jsonl\"),"
+    }
+  ],
+  "exact_reason": "The script invokes tests that read examples/ synthetic fixtures. Its frozen-input rebuild invokes build_three_day_neftel_pilot.py with a default gate input under examples/. Task Rule 5 forbids synthetic data and anything under examples/. The unchanged full reproduction pipeline cannot be executed under that constraint.",
+  "item": "Unchanged full scripts/reproduce_all.sh execution",
+  "prohibited_fixture_execution": "NOT_RUN",
+  "status": "NOT_COMPUTED"
+}

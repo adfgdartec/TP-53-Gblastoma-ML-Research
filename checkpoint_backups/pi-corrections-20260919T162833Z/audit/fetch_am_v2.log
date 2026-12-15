@@ -1,0 +1,158 @@
+  Q8NI60     ADCK3        ok
+  P35318     ADM          ok
+curl: (56) The requested URL returned error: 404
+  P01019     AGT          FAILED
+curl: (56) The requested URL returned error: 404
+  Q5T2L2     AKR1CL1      FAILED
+  P04075     ALDOA        ok
+  P06727     APOA4        ok
+  Q13508     ART3         ok
+  Q6UW56     ATRAID       ok
+  P61769     B2M          ok
+  Q8NDB2     BANK1        ok
+  Q8N1M1     BEST3        ok
+  Q9NP55     BPIFA1       ok
+  P32247     BRS3         ok
+  A6NE02     BTBD17       ok
+  Q8WWB7     C1ORF85      ok
+  Q96LT7     C9ORF72      ok
+  P35219     CA8          ok
+curl: (56) The requested URL returned error: 404
+  P06881     CALCA        FAILED
+  P49662     CASP4        ok
+  O14958     CASQ2        ok
+  Q9Y3C0     CCDC53       ok
+  P29017     CD1C         ok
+  P06729     CD2          ok
+  P11049     CD37         ok
+  Q12834     CDC20        ok
+curl: (56) The requested URL returned error: 404
+  P02708     CHRNA1       FAILED
+  O75596     CLEC3A       ok
+  Q9HAZ1     CLK4         ok
+  P10909     CLU          ok
+curl: (56) The requested URL returned error: 404
+  P02452     COL1A1       FAILED
+curl: (56) The requested URL returned error: 404
+  P00450     CP           FAILED
+  Q9Y646     CPQ          ok
+  Q9H3G5     CPVL         ok
+  Q16527     CSRP2        ok
+  Q96CG8     CTHRC1       ok
+  P43235     CTSO         ok
+  Q96QD5     DEPDC7       ok
+  O60443     DFNA5        ok
+curl: (56) The requested URL returned error: 404
+  P55073     DIO3         FAILED
+  O00548     DLL1         ok
+  Q9P104     DOK5         ok
+  Q6UX65     DRAM2        ok
+curl: (56) The requested URL returned error: 404
+  O75319     DUSP11       FAILED
+  Q56P03     EAPP         ok
+  Q16610     ECM1         ok
+curl: (56) The requested URL returned error: 404
+  P00488     F13A1        FAILED
+  Q9NVQ4     FAIM         ok
+  Q96LR4     FAM19A4      ok
+  Q7L8L6     FASTKD5      ok
+  Q9BYJ0     FGFBP2       ok
+  Q08830     FGL1         ok
+  P32456     GBP2         ok
+  P55040     GEM          ok
+  Q9P2T1     GMPR2        ok
+  Q14956     GPNMB        ok
+  Q8NFJ5     GPRC5A       ok
+curl: (56) The requested URL returned error: 404
+  Q99871     HAUS7        FAILED
+  Q9H0R4     HDHD2        ok
+  P20036     HLA-DPA1     ok
+  P00739     HPR          ok
+  Q8NHY5     HUS1B        ok
+  Q2TAA2     IAH1         ok
+  Q14197     ICT1         ok
+  P08833     IGFBP1       ok
+  P17936     IGFBP3       ok
+  P27930     IL1R2        ok
+  P24001     IL32         ok
+curl: (56) The requested URL returned error: 404
+  P05107     ITGB2        FAILED
+  Q12840     KIF5A        ok
+curl: (56) The requested URL returned error: 404
+  P26718     KLRK1        FAILED
+  Q8N1A0     KRT222       ok
+  Q9BYQ8     KRTAP4-9     ok
+  P13796     LCP1         ok
+  Q68G75     LEMD1        ok
+  Q08380     LGALS3BP     ok
+  Q96JB6     LOXL4        ok
+curl: (56) The requested URL returned error: 404
+  Q9HBW0     LPAR2        FAILED
+curl: (56) The requested URL returned error: 404
+  Q99705     MCHR1        FAILED
+  P33992     MCM5         ok
+curl: (56) The requested URL returned error: 404
+  Q685J3     MUC17        FAILED
+  Q9NPD7     NRN1         ok
+  Q96G61     NUDT11       ok
+  Q96R47     OR2A14       ok
+  Q8NGK6     OR52I1       ok
+curl: (56) The requested URL returned error: 404
+  Q8NGH7     OR52L1       FAILED
+  O76099     OR7C1        ok
+  Q92882     OSTF1        ok
+  O15460     P4HA2        ok
+  Q9Y2J8     PADI2        ok
+  O75914     PAK3         ok
+  Q9Y6F1     PARP3        ok
+  P29120     PCSK1        ok
+  O00625     PIR          ok
+  P01298     PNP          ok
+  P35030     PRSS3        ok
+  Q14914     PTGR1        ok
+  Q96E17     RAB3C        ok
+  O43502     RAD51C       ok
+  Q9H2B4     SAT1         ok
+curl: (56) The requested URL returned error: 404
+  O00255     SCG2         FAILED
+  O43236     SEPT4        ok
+  O00141     SGK1         ok
+  Q13239     SLA          ok
+  P43003     SLC1A3       ok
+  Q504Y0     SLC39A12     ok
+  Q7Z3Q1     SLC46A3      ok
+  P52788     SMS          ok
+  Q9NRG4     SMYD2        ok
+  O14508     SOCS2        ok
+  Q9Y6N5     SQRDL        ok
+  P78539     SRPX         ok
+  O75897     SULT1C4      ok
+  Q8IYJ3     SYTL1        ok
+  Q5QJ38     TCHHL1       ok
+  Q96PL2     TECTB        ok
+  P21980     TGM2         ok
+curl: (56) The requested URL returned error: 404
+  Q9UNG2     TNFSF18      FAILED
+  Q16890     TPD52L1      ok
+  Q15650     TRIP4        ok
+  Q13509     TUBB3        ok
+  Q8TBC4     UBA3         ok
+  P15374     UCHL3        ok
+  P19320     VCAM1        ok
+  Q8TCF1     ZFAND1       ok
+  Q9Y6Q3     ZFP37        ok
+  P17023     ZNF19        ok
+  Q9UL59     ZNF214       ok
+  Q9Y2P7     ZNF256       ok
+curl: (56) The requested URL returned error: 404
+  P59817     ZNF280A      FAILED
+  Q9Y3M9     ZNF337       ok
+  Q8N7K0     ZNF433       ok
+source: https://alphafold.ebi.ac.uk/files/AF-<accession>-F1-aa-substitutions.csv
+licence: CC-BY-4.0 (AlphaMissense, Cheng et al. 2023, via AlphaFold DB)
+columns: protein_variant,am_pathogenicity,am_class
+fetched_utc: 2026-09-10T01:24:59Z
+downloaded: 112
+already_present: 0
+failed: 19
+caution: am_pathogenicity is 0-1, NOT the ESM1b scale the validator cutoff assumes.

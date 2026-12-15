@@ -1,0 +1,44 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-09T22:39:30Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "config/qc.yaml",
+      "data/raw/neftel/neftel_qc.h5ad",
+      "data/neftel_qc-002.h5ad",
+      "data/import_20260820/TP53 Dataset(preprocessed)/processed/neftel_analysis_cohort.h5ad"
+    ]
+  },
+  "finding": "the mitochondrial-percentage threshold was inert on the Neftel chain",
+  "configured_thresholds": {
+    "min_genes_per_cell": 200,
+    "max_pct_mito": 20.0,
+    "min_cells_expressing": 3
+  },
+  "evidence": {
+    "analysis_cohort": {
+      "cells": 6576,
+      "genes": 17268,
+      "genes_matching_MT-": 0,
+      "var_mito_true_count": 0,
+      "obs_total_counts_mito": "0.0 for every cell",
+      "obs_pct_counts_mito": "0.0 for every cell"
+    },
+    "upstream_neftel_qc_002": {
+      "cells": 6576,
+      "genes": 22197,
+      "genes_matching_MT-": 0
+    },
+    "rawest_available_neftel_qc": {
+      "cells": 7930,
+      "genes": 22197,
+      "genes_matching_MT-": 0
+    },
+    "interpretation": "no mitochondrial gene is present at any stage available in this repo, including the rawest file. MT- genes were removed before import, consistent with the published Neftel matrices."
+  },
+  "methods_language": {
+    "currently_false": "we applied a 20% mitochondrial-content threshold",
+    "accurate_replacement": "The source Neftel matrices contain no mitochondrial genes, so the configured 20% mitochondrial threshold was inert and excluded no cell. The cell filters that actually operated were the minimum-genes-per-cell and minimum-cells-expressing criteria; cell count went from 7,930 in the rawest available file to 6,576 in the analysis cohort."
+  },
+  "scope": "affects the Methods QC sentence only; no computed result depends on it"
+}

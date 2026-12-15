@@ -1,0 +1,89 @@
+{
+  "B_aipw": {
+    "rd_lo": -0.004975993249785874,
+    "rd_hi": 0.05580375128075915,
+    "rr": 1.0785245605330034,
+    "evalue": {
+      "rr": 1.0785245605330034,
+      "e_point": 1.369541170264999,
+      "e_ci": 1.0
+    },
+    "overlap": {
+      "ps_treated_q": [
+        0.0876,
+        0.1614,
+        0.4585,
+        0.7967,
+        0.8798
+      ],
+      "ps_control_q": [
+        0.0442,
+        0.0804,
+        0.2699,
+        0.6288,
+        0.7606
+      ],
+      "frac_outside_trim": 0.0,
+      "n_treated": 1800,
+      "n_control": 3200
+    }
+  },
+  "B_aipw_max_abs_smd": 0.02257417735059098,
+  "B_ccw": {
+    "risk_early": 0.35858159769522596,
+    "risk_never": 0.3295176732818731,
+    "rr": 1.088201413065002,
+    "ess_early": 1250.3476173705221,
+    "ess_never": 884.0600814038029,
+    "n_early_uncensored": 1800,
+    "n_never_uncensored": 2138,
+    "max_w_early": 25.126028531041598,
+    "max_w_never": 77.29298802598979
+  },
+  "C0_ess_early": 1391.3569978852527,
+  "C0_behavior_check": {
+    "observed_risk": 0.3234,
+    "fqe_risk": 0.3253149016347173,
+    "abs_gap": 0.0019149016347173031,
+    "within_tolerance": true
+  },
+  "C0_flags": [],
+  "C1_ess_early": 1421.612009583762,
+  "C1_behavior_check": {
+    "observed_risk": 0.3234,
+    "fqe_risk": 0.325188636344648,
+    "abs_gap": 0.001788636344647987,
+    "within_tolerance": true
+  },
+  "C1_flags": [],
+  "belief_bic": 289922.77153891325,
+  "belief_alignment": {
+    "matched_acc": 0.559,
+    "nmi": 0.5485611639051221,
+    "mapping": {
+      "0": 0,
+      "1": 2,
+      "2": 3,
+      "3": 1
+    },
+    "n_labelled": 5000
+  },
+  "truth": {
+    "det": {
+      "risk_early": 0.308555,
+      "risk_never": 0.367595,
+      "risk_delay_usual": 0.32784,
+      "E1_RD_early_vs_usual": -0.019284999999999997,
+      "E2_RD_early_vs_never": -0.05903999999999998
+    },
+    "soft": {
+      "risk_early": 0.31129,
+      "risk_never": 0.359955,
+      "risk_delay_usual": 0.32678,
+      "E1_RD_early_vs_usual": -0.015490000000000004,
+      "E2_RD_early_vs_never": -0.048665000000000014
+    },
+    "risk_behavior": 0.315915
+  },
+  "flags": []
+}

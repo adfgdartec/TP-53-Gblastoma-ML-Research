@@ -48,3 +48,6 @@ artifacts/models/
 # the (already ignored) data/ tree and one exceeds GitHub's 100 MB hard limit, which
 # would reject the push outright. Extraction manifests are kept for provenance.
 reports/**/raw_tcga/*.txt
+export_for_claude_2026-11-11/expression_matched_panels_2026-11-11.json
+reports/mentor_revision_2026-11-11/expression_matched_panels_2026-11-11.json
+reports/mentor_revision_2026-12-12/refcds_hg19_cds_2026-12-12.tsv

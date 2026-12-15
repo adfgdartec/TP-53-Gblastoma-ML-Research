@@ -1,0 +1,14 @@
+% source: reports/cpu-run/audit/size_controlled_classification.json
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Rule & Effective set & n & Mean & SD & Q1 & Median & Q3 & Null percentile & Holm p \\
+\midrule
+R1\_most\_recurrent & 250 & 120 & 0.678 & 0.0413 & 0.649 & 0.675 & 0.713 & 79 & 2.84e-14 \\
+R2\_highest\_pathogenicity & 395 & 120 & 0.663 & 0.0469 & 0.632 & 0.666 & 0.697 & 70 & 1.59e-05 \\
+R3\_lowest\_pathogenicity & 152 & 120 & 0.675 & 0.0311 & 0.662 & 0.682 & 0.696 & 77.5 & 3.75e-15 \\
+R4\_lowest\_integer\_position & 246 & 120 & 0.666 & 0.048 & 0.627 & 0.666 & 0.704 & 71.5 & 5.74e-06 \\
+R5\_any\_variant\_passes & 395 & 120 & 0.673 & 0.0432 & 0.647 & 0.675 & 0.706 & 76 & 2.76e-11 \\
+R6\_all\_variants\_pass & 152 & 120 & 0.673 & 0.0322 & 0.65 & 0.68 & 0.696 & 76.5 & 3.62e-13 \\
+common\_null & -- & 120 & 0.64 & 0.0444 & 0.61 & 0.641 & 0.669 & -- & -- \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,188 @@
+{
+  "B_aipw": {
+    "rd_lo": -0.05567214523154387,
+    "rd_hi": 0.05366536985779748,
+    "rr": 0.9969248625392632,
+    "evalue": {
+      "rr": 0.9969248625392632,
+      "e_point": 1.0587095995094131,
+      "e_ci": 1.0
+    },
+    "overlap": {
+      "ps_treated_q": [
+        0.0695,
+        0.1274,
+        0.3804,
+        0.7506,
+        0.8278
+      ],
+      "ps_control_q": [
+        0.0297,
+        0.0558,
+        0.2165,
+        0.557,
+        0.7218
+      ],
+      "frac_outside_trim": 0.0,
+      "n_treated": 558,
+      "n_control": 1342
+    }
+  },
+  "B_aipw_max_abs_smd": 0.04134554541948723,
+  "B_ccw": {
+    "risk_early": 0.33488005224400863,
+    "risk_never": 0.5691685662128448,
+    "rr": 0.5883670886328914,
+    "ess_early": 338.6396970815181,
+    "ess_never": 10.150272013328012,
+    "n_early_uncensored": 558,
+    "n_never_uncensored": 858,
+    "max_w_early": 29.763553762566666,
+    "max_w_never": 868.9060068549156
+  },
+  "C0_ess_early": 345.82749955426823,
+  "C0_behavior_check": {
+    "observed_risk": 0.3231578947368421,
+    "fqe_risk": 0.3234999410587074,
+    "abs_gap": 0.00034204632186529693,
+    "within_tolerance": true
+  },
+  "C0_flags": [
+    {
+      "flag": "fqe_pooled_fallback",
+      "policy": "early",
+      "n_blocks": 1,
+      "note": "pooled regressor shrinks the action contrast toward the null"
+    },
+    {
+      "flag": "low_ess",
+      "policy": "never",
+      "ess_frac": 0.006522074175059156,
+      "threshold": 0.05
+    },
+    {
+      "flag": "fqe_pooled_fallback",
+      "policy": "never",
+      "n_blocks": 1,
+      "note": "pooled regressor shrinks the action contrast toward the null"
+    },
+    {
+      "flag": "fqe_pooled_fallback",
+      "policy": "delay_usual",
+      "n_blocks": 1,
+      "note": "pooled regressor shrinks the action contrast toward the null"
+    }
+  ],
+  "C1_ess_early": 372.0401519887327,
+  "C1_behavior_check": {
+    "observed_risk": 0.3231578947368421,
+    "fqe_risk": 0.32334119180424215,
+    "abs_gap": 0.0001832970674000567,
+    "within_tolerance": true
+  },
+  "C1_flags": [
+    {
+      "flag": "fqe_pooled_fallback",
+      "policy": "early",
+      "n_blocks": 1,
+      "note": "pooled regressor shrinks the action contrast toward the null"
+    },
+    {
+      "flag": "low_ess",
+      "policy": "never",
+      "ess_frac": 0.018424792595351392,
+      "threshold": 0.05
+    },
+    {
+      "flag": "fqe_pooled_fallback",
+      "policy": "never",
+      "n_blocks": 1,
+      "note": "pooled regressor shrinks the action contrast toward the null"
+    },
+    {
+      "flag": "fqe_pooled_fallback",
+      "policy": "delay_usual",
+      "n_blocks": 1,
+      "note": "pooled regressor shrinks the action contrast toward the null"
+    }
+  ],
+  "belief_bic": 109288.87671648801,
+  "belief_alignment": {
+    "matched_acc": 0.6489473684210526,
+    "nmi": 0.6924920207555818,
+    "mapping": {
+      "0": 2,
+      "1": 3,
+      "2": 0,
+      "3": 1
+    },
+    "n_labelled": 1900
+  },
+  "truth": {
+    "det": {
+      "risk_early": 0.30968,
+      "risk_never": 0.370115,
+      "risk_delay_usual": 0.334135,
+      "E1_RD_early_vs_usual": -0.024455000000000005,
+      "E2_RD_early_vs_never": -0.060435000000000016
+    },
+    "soft": {
+      "risk_early": 0.31247,
+      "risk_never": 0.36295,
+      "risk_delay_usual": 0.33284,
+      "E1_RD_early_vs_usual": -0.02037,
+      "E2_RD_early_vs_never": -0.05047999999999997
+    },
+    "risk_behavior": 0.32123
+  },
+  "flags": [
+    {
+      "flag": "fqe_pooled_fallback",
+      "policy": "early",
+      "n_blocks": 1,
+      "note": "pooled regressor shrinks the action contrast toward the null"
+    },
+    {
+      "flag": "low_ess",
+      "policy": "never",
+      "ess_frac": 0.006522074175059156,
+      "threshold": 0.05
+    },
+    {
+      "flag": "fqe_pooled_fallback",
+      "policy": "never",
+      "n_blocks": 1,
+      "note": "pooled regressor shrinks the action contrast toward the null"
+    },
+    {
+      "flag": "fqe_pooled_fallback",
+      "policy": "delay_usual",
+      "n_blocks": 1,
+      "note": "pooled regressor shrinks the action contrast toward the null"
+    },
+    {
+      "flag": "fqe_pooled_fallback",
+      "policy": "early",
+      "n_blocks": 1,
+      "note": "pooled regressor shrinks the action contrast toward the null"
+    },
+    {
+      "flag": "low_ess",
+      "policy": "never",
+      "ess_frac": 0.018424792595351392,
+      "threshold": 0.05
+    },
+    {
+      "flag": "fqe_pooled_fallback",
+      "policy": "never",
+      "n_blocks": 1,
+      "note": "pooled regressor shrinks the action contrast toward the null"
+    },
+    {
+      "flag": "fqe_pooled_fallback",
+      "policy": "delay_usual",
+      "n_blocks": 1,
+      "note": "pooled regressor shrinks the action contrast toward the null"
+    }
+  ]
+}

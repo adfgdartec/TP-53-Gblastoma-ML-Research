@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "generated_utc": "2026-09-09T22:41:14Z",
+    "git_sha": "8436138aa4728ba082212b2f99660b787ef2ee3f",
+    "sources": [
+      "data/external/protein_evidence.production.csv",
+      "reports/cpu-evidence/week3_validator_outcomes.jsonl",
+      "reports/cpu-run/paper-pipeline/stage34/evidence_ablations.json",
+      "config/validator_alphamissense.yaml",
+      "validator.py"
+    ]
+  },
+  "question": "did the pLDDT floor ever exclude anything, or did nothing fall below 70?",
+  "answer": "NEITHER. 18 rows fall below the floor, but the floor is never consulted for a confirming decision because the only branch that reads it is unreachable.",
+  "counts": {
+    "evidence_rows": 86,
+    "rows_with_plddt": 85,
+    "rows_below_floor_70": 18,
+    "plddt_min": 33.28,
+    "plddt_median": 93.88,
+    "plddt_max": 98.94
+  },
+  "record_level_flips_between_full_evidence_and_drop_plddt": 0,
+  "decisive_evidence": {
+    "below_floor_but_confirmed_anyway": [
+      "CCNG1",
+      "GATM",
+      "ZBTB16"
+    ],
+    "their_plddt": {
+      "CCNG1": 66.19,
+      "GATM": 43.44,
+      "ZBTB16": 43.56
+    },
+    "why": "validator.py gates pLDDT only inside the destabilizing-driver test, which requires record.ddg is not None as its first condition. No ddG was supplied, so the test short-circuits before pLDDT is read. The functional-driver test evaluates the variant-effect score alone and never looks at pLDDT."
+  },
+  "consequence": "The evidence-ablation row 'drop_plddt' is uninformative as reported: it is identical to full_evidence because pLDDT contributes nothing while ddG is absent. Do not describe pLDDT as a component of the decision."
+}

@@ -1,0 +1,2 @@
+{"ts": "2026-09-19T06:14:44Z", "level": "INFO", "event": "trial_start", "trial_id": "17941da3fbfe", "experiment": "EXP-24", "variant": "bet7_light", "seed": 3, "n": 1900, "gamma": 0.0, "seeds": {"data": 1701129583, "model": 1292796213, "eval": 3135578580}}
+{"ts": "2026-09-19T06:14:44Z", "level": "INFO", "event": "cohort_built", "trial_id": "17941da3fbfe", "experiment": "EXP-24", "n_stays": 1900, "variant": "bet7_light", "train_fraction": 1.0}

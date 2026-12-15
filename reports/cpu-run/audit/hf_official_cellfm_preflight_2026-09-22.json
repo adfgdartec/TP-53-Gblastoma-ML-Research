@@ -1,0 +1,12 @@
+{
+  "purpose": "Official CellFM GPU viability preflight before external-cohort analysis",
+  "platform": "Hugging Face Jobs",
+  "job_id": "6ab226cf51992417dfcd2874",
+  "hardware": "a10g-small",
+  "container": "pytorch/pytorch:1.13.1-cuda11.6-cudnn8-runtime",
+  "official_repository": "https://github.com/biomed-AI/CellFM",
+  "required_runtime": "mindspore-gpu==2.2.10",
+  "outcome": "failed before model execution",
+  "observed_error": "Could not find a version that satisfies the requirement mindspore-gpu==2.2.10 (from versions: none)",
+  "interpretation": "No official CellFM embedding or classification result was produced. This is environment compatibility evidence only; it must not be presented as a CellFM experiment."
+}

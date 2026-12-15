@@ -1,0 +1,12 @@
+NeurIPS full width: 5.5 in; half width: 2.7 in. All produced figures use full width and 7.5 pt serif type.
+fig_method1_2026-10-16.pdf	5.5 in	full width	New trial reconstructed from build_internal_candidate_universe and candidate_variants; original named source figure absent.
+fig_method2_2026-10-16.pdf	5.5 in	full width	New rule-definition trial from the rule engine; original named source figure absent.
+fig_m_robustness_2026-10-16.pdf	5.5 in	full width	C3 control nomination sensitivity. C2 full-universe backbone nomination is NOT_COMPUTED; no backbone result is substituted.
+fig_sweep_2026-10-16.pdf	5.5 in	full width	Threshold sweep with linear-quantile family envelope; fixed-threshold quantile curve.
+fig_cross_disease_2026-10-16.pdf	5.5 in	full width	Identical common scored-gene universe; counts, ranges and overlaps recomputed from frozen variants.
+fig_vrs_coef_2026-10-16.pdf	5.5 in	full width	Saved no-straddle model coefficients and standard errors; intervals use 1.96 times SE.
+fig_size_controlled_2026-10-16.pdf	5.5 in	full width	All saved rule and common-null draws at the original controlled panel size.
+fig_backbone_care_2026-10-16.pdf	5.5 in	full width	Saved seed-17 results only. Requested multi-seed average NOT_COMPUTED; no additional matched seed predictions are included in backbone_comparison.json.
+fig_timeline_2026-10-16.pdf	5.5 in	full width	Recorded dates only; missing historical definition dates have no plotted definition marker.
+fig_backbone_nomination_2026-10-16.pdf	5.5 in	NOT_COMPUTED: C2 coverage preflight failed.
+fig_backbone_care_seed_average_2026-10-16.pdf	5.5 in	Available-seed averages; different saved test-patient memberships. Matched seed-average comparison is NOT_COMPUTED. Replaces the single-seed trial only for descriptive placement.

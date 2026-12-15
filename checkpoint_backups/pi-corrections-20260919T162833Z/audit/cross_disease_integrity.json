@@ -1,0 +1,290 @@
+{
+  "all_studies_passed": true,
+  "checks": {
+    "barcode": "TCGA format >=95%, >=10 TSS prefixes, base36 identifier adjacency <95% (reject near-contiguous synthetic series)",
+    "driver_anchors": "observed missense-patient rates lie in predeclared broad biological plausibility intervals",
+    "missingness": "at least one non-ID clinical annotation column contains a source missing value",
+    "tss_diversity": ">=10 distinct TCGA tissue-source-site prefixes"
+  },
+  "provenance": {
+    "generated_utc": "2026-09-18T20:52:52Z",
+    "git_sha": "001cd24256f4e472230c54b9e236f42b795d9819",
+    "source_files": [
+      "data/external/cbioportal_gbm/data_mutations.txt",
+      "data/external/cbioportal_gbm/data_clinical_patient.txt",
+      "data/external/cbioportal_gbm/data_clinical_sample.txt",
+      "data/external/cbioportal/skcm_tcga_pan_can_atlas_2018/data_mutations.txt",
+      "data/external/cbioportal/skcm_tcga_pan_can_atlas_2018/data_clinical_patient.txt",
+      "data/external/cbioportal/skcm_tcga_pan_can_atlas_2018/data_clinical_sample.txt",
+      "data/external/cbioportal/luad_tcga_pan_can_atlas_2018/data_mutations.txt",
+      "data/external/cbioportal/luad_tcga_pan_can_atlas_2018/data_clinical_patient.txt",
+      "data/external/cbioportal/luad_tcga_pan_can_atlas_2018/data_clinical_sample.txt"
+    ]
+  },
+  "studies": {
+    "GBM": {
+      "barcode_format_and_sparsity": {
+        "distinct_tissue_source_sites": 20,
+        "non_contiguous_adjacency_fraction": 0.44565217391304346,
+        "passed": true,
+        "sample_barcode_count": 68802,
+        "tissue_source_sites_first_20": [
+          "TCGA-02",
+          "TCGA-06",
+          "TCGA-08",
+          "TCGA-12",
+          "TCGA-14",
+          "TCGA-15",
+          "TCGA-16",
+          "TCGA-19",
+          "TCGA-26",
+          "TCGA-27",
+          "TCGA-28",
+          "TCGA-32",
+          "TCGA-41",
+          "TCGA-4W",
+          "TCGA-74",
+          "TCGA-76",
+          "TCGA-81",
+          "TCGA-87",
+          "TCGA-OX",
+          "TCGA-RR"
+        ],
+        "valid_tcga_barcode_fraction": 1.0
+      },
+      "clinical_patient_denominator": 585,
+      "driver_anchors": {
+        "EGFR": {
+          "expected_plausibility_interval": [
+            0.01,
+            0.3
+          ],
+          "missense_patients": 90,
+          "missense_rate": 0.15384615384615385,
+          "passed": true,
+          "patient_denominator": 585
+        },
+        "IDH1": {
+          "expected_plausibility_interval": [
+            0.01,
+            0.2
+          ],
+          "missense_patients": 24,
+          "missense_rate": 0.041025641025641026,
+          "passed": true,
+          "patient_denominator": 585
+        },
+        "PTEN": {
+          "expected_plausibility_interval": [
+            0.01,
+            0.25
+          ],
+          "missense_patients": 69,
+          "missense_rate": 0.11794871794871795,
+          "passed": true,
+          "patient_denominator": 585
+        },
+        "TP53": {
+          "expected_plausibility_interval": [
+            0.1,
+            0.5
+          ],
+          "missense_patients": 97,
+          "missense_rate": 0.1658119658119658,
+          "passed": true,
+          "patient_denominator": 585
+        }
+      },
+      "genuine_clinical_missingness": {
+        "columns_with_genuine_missingness": 44,
+        "examples": {
+          "data_clinical_patient.txt:AJCC_PATHOLOGIC_TUMOR_STAGE": 585,
+          "data_clinical_patient.txt:AJCC_STAGING_EDITION": 585,
+          "data_clinical_patient.txt:DFS_MONTHS": 582,
+          "data_clinical_patient.txt:DFS_STATUS": 582,
+          "data_clinical_patient.txt:PATH_M_STAGE": 585,
+          "data_clinical_patient.txt:PATH_N_STAGE": 585,
+          "data_clinical_patient.txt:PATH_T_STAGE": 585,
+          "data_clinical_patient.txt:PRIMARY_LYMPH_NODE_PRESENTATION_ASSESSMENT": 585,
+          "data_clinical_patient.txt:WEIGHT": 585,
+          "data_clinical_sample.txt:GRADE": 592
+        },
+        "missing_cells": 14404,
+        "passed": true,
+        "rows_checked": 1177
+      },
+      "study_directory": "data/external/cbioportal_gbm",
+      "tissue_source_site_diversity": {
+        "count": 20,
+        "passed": true
+      },
+      "verdict": "PASS"
+    },
+    "LUAD": {
+      "barcode_format_and_sparsity": {
+        "distinct_tissue_source_sites": 34,
+        "non_contiguous_adjacency_fraction": 0.48863636363636365,
+        "passed": true,
+        "sample_barcode_count": 225653,
+        "tissue_source_sites_first_20": [
+          "TCGA-05",
+          "TCGA-17",
+          "TCGA-35",
+          "TCGA-38",
+          "TCGA-44",
+          "TCGA-49",
+          "TCGA-4B",
+          "TCGA-50",
+          "TCGA-53",
+          "TCGA-55",
+          "TCGA-62",
+          "TCGA-64",
+          "TCGA-67",
+          "TCGA-69",
+          "TCGA-71",
+          "TCGA-73",
+          "TCGA-75",
+          "TCGA-78",
+          "TCGA-80",
+          "TCGA-83"
+        ],
+        "valid_tcga_barcode_fraction": 1.0
+      },
+      "clinical_patient_denominator": 566,
+      "driver_anchors": {
+        "EGFR": {
+          "expected_plausibility_interval": [
+            0.03,
+            0.3
+          ],
+          "missense_patients": 41,
+          "missense_rate": 0.07243816254416961,
+          "passed": true,
+          "patient_denominator": 566
+        },
+        "KRAS": {
+          "expected_plausibility_interval": [
+            0.1,
+            0.5
+          ],
+          "missense_patients": 168,
+          "missense_rate": 0.2968197879858657,
+          "passed": true,
+          "patient_denominator": 566
+        },
+        "STK11": {
+          "expected_plausibility_interval": [
+            0.02,
+            0.3
+          ],
+          "missense_patients": 23,
+          "missense_rate": 0.04063604240282685,
+          "passed": true,
+          "patient_denominator": 566
+        }
+      },
+      "genuine_clinical_missingness": {
+        "columns_with_genuine_missingness": 43,
+        "examples": {
+          "data_clinical_patient.txt:DAYS_LAST_FOLLOWUP": 174,
+          "data_clinical_patient.txt:DFS_MONTHS": 265,
+          "data_clinical_patient.txt:DFS_STATUS": 262,
+          "data_clinical_patient.txt:ETHNICITY": 176,
+          "data_clinical_patient.txt:NEW_TUMOR_EVENT_AFTER_INITIAL_TREATMENT": 117,
+          "data_clinical_patient.txt:PERSON_NEOPLASM_CANCER_STATUS": 145,
+          "data_clinical_patient.txt:PRIMARY_LYMPH_NODE_PRESENTATION_ASSESSMENT": 566,
+          "data_clinical_patient.txt:RACE": 117,
+          "data_clinical_patient.txt:WEIGHT": 566,
+          "data_clinical_sample.txt:GRADE": 566
+        },
+        "missing_cells": 4770,
+        "passed": true,
+        "rows_checked": 1132
+      },
+      "study_directory": "data/external/cbioportal/luad_tcga_pan_can_atlas_2018",
+      "tissue_source_site_diversity": {
+        "count": 34,
+        "passed": true
+      },
+      "verdict": "PASS"
+    },
+    "SKCM": {
+      "barcode_format_and_sparsity": {
+        "distinct_tissue_source_sites": 24,
+        "non_contiguous_adjacency_fraction": 0.6231884057971014,
+        "passed": true,
+        "sample_barcode_count": 529301,
+        "tissue_source_sites_first_20": [
+          "TCGA-3N",
+          "TCGA-BF",
+          "TCGA-D3",
+          "TCGA-D9",
+          "TCGA-DA",
+          "TCGA-EB",
+          "TCGA-EE",
+          "TCGA-ER",
+          "TCGA-FR",
+          "TCGA-FS",
+          "TCGA-FW",
+          "TCGA-GF",
+          "TCGA-GN",
+          "TCGA-HR",
+          "TCGA-IH",
+          "TCGA-LH",
+          "TCGA-OD",
+          "TCGA-QB",
+          "TCGA-RP",
+          "TCGA-W3"
+        ],
+        "valid_tcga_barcode_fraction": 1.0
+      },
+      "clinical_patient_denominator": 442,
+      "driver_anchors": {
+        "BRAF": {
+          "expected_plausibility_interval": [
+            0.2,
+            0.65
+          ],
+          "missense_patients": 230,
+          "missense_rate": 0.5203619909502263,
+          "passed": true,
+          "patient_denominator": 442
+        },
+        "NRAS": {
+          "expected_plausibility_interval": [
+            0.05,
+            0.35
+          ],
+          "missense_patients": 121,
+          "missense_rate": 0.2737556561085973,
+          "passed": true,
+          "patient_denominator": 442
+        }
+      },
+      "genuine_clinical_missingness": {
+        "columns_with_genuine_missingness": 31,
+        "examples": {
+          "data_clinical_patient.txt:DAYS_LAST_FOLLOWUP": 155,
+          "data_clinical_patient.txt:DFS_MONTHS": 442,
+          "data_clinical_patient.txt:DFS_STATUS": 442,
+          "data_clinical_patient.txt:PRIMARY_LYMPH_NODE_PRESENTATION_ASSESSMENT": 442,
+          "data_clinical_patient.txt:SUBTYPE": 79,
+          "data_clinical_patient.txt:WEIGHT": 208,
+          "data_clinical_sample.txt:GRADE": 448,
+          "data_clinical_sample.txt:MSI_SCORE_MANTIS": 367,
+          "data_clinical_sample.txt:MSI_SENSOR_SCORE": 367,
+          "data_clinical_sample.txt:TBL_SCORE": 371
+        },
+        "missing_cells": 3631,
+        "passed": true,
+        "rows_checked": 890
+      },
+      "study_directory": "data/external/cbioportal/skcm_tcga_pan_can_atlas_2018",
+      "tissue_source_site_diversity": {
+        "count": 24,
+        "passed": true
+      },
+      "verdict": "PASS"
+    }
+  }
+}

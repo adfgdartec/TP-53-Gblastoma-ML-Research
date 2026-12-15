@@ -1,0 +1,77 @@
+{
+  "status": "DONE",
+  "files": [
+    {
+      "original_path": "scripts/run_pi_revision_analyses.py",
+      "snapshot": "dependency_run_pi_revision_analyses_2026-10-16.py",
+      "sha256": "d1e63af09a60702263be9802e5d6840637b56aff15f5f64fac975db525f505c2",
+      "tracked_before_task": false
+    },
+    {
+      "original_path": "scripts/run_reviewer_revision.py",
+      "snapshot": "dependency_run_reviewer_revision_2026-10-16.py",
+      "sha256": "6f742f9588b65eaecf9405b3b438d0a72c662af1679ed4015be585fcc9bf119f",
+      "tracked_before_task": false
+    },
+    {
+      "original_path": "scripts/run_backbone_comparison.py",
+      "snapshot": "dependency_run_backbone_comparison_2026-10-16.py",
+      "sha256": "def93aad9280b88db22f6561e04b7b596b12aad8af01eedbe7d743e1ccc7c177",
+      "tracked_before_task": false
+    },
+    {
+      "original_path": "scripts/run_size_controlled_classification.py",
+      "snapshot": "dependency_run_size_controlled_classification_2026-10-16.py",
+      "sha256": "4337bb7d9b31fde9d7ceaafcfde1619386e6b77c3b519eb0ae71693b61de7ba5",
+      "tracked_before_task": false
+    },
+    {
+      "original_path": "scripts/build_internal_candidate_universe.py",
+      "snapshot": "dependency_build_internal_candidate_universe_2026-10-16.py",
+      "sha256": "0e85c112f24ecfe9d111b65066048e8bf912969849fb0068fae5bc0662cd5e56",
+      "tracked_before_task": true
+    },
+    {
+      "original_path": "scripts/build_internal_candidate_panel.py",
+      "snapshot": "dependency_build_internal_candidate_panel_2026-10-16.py",
+      "sha256": "9f5538695cc2023be1fd717aec2e059038aaa047630a518a0c81036e8c8a630b",
+      "tracked_before_task": true
+    },
+    {
+      "original_path": "src/models/scgpt_internal.py",
+      "snapshot": "dependency_scgpt_internal_2026-10-16.py",
+      "sha256": "4045bd3524ae943f981e1149acd485fe0eefe78697d55e57d9cb63485ef27dcb",
+      "tracked_before_task": true
+    },
+    {
+      "original_path": "src/models/candidate_scoring.py",
+      "snapshot": "dependency_candidate_scoring_2026-10-16.py",
+      "sha256": "eb0a4d0d6cbd0482af7f28876b2e6790d1a6995e31e20a1f6bf8e1925660a529",
+      "tracked_before_task": true
+    },
+    {
+      "original_path": "src/baselines/base.py",
+      "snapshot": "dependency_base_2026-10-16.py",
+      "sha256": "3e4f17e7079886fdd5d5cb21ef5946ce347d9843437a6ddbbe4d34e1263405f8",
+      "tracked_before_task": true
+    },
+    {
+      "original_path": "config/qc.yaml",
+      "snapshot": "dependency_qc_2026-10-16.yaml",
+      "sha256": "eac60bcbc53d34f6f13804f75a60dfc8cfbc70b8b9936e840361ab5ba0c5fc0a",
+      "tracked_before_task": true
+    },
+    {
+      "original_path": "config/validator_alphamissense.yaml",
+      "snapshot": "dependency_validator_alphamissense_2026-10-16.yaml",
+      "sha256": "741939b3ca3b615fc907ac9f4e095ac978e5a9dfec7d5d00c6b30fe78d2c7e29",
+      "tracked_before_task": true
+    },
+    {
+      "original_path": "reports/cpu-run/runtime_week3.yaml",
+      "snapshot": "dependency_runtime_week3_2026-10-16.yaml",
+      "sha256": "ebf097a78cec35f4ab295fc41dc374f61b41b3fa13805e3999272efa8ad55e6a",
+      "tracked_before_task": true
+    }
+  ]
+}

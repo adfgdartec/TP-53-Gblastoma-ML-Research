@@ -1,0 +1,11 @@
+Export date: 2026-10-01
+Git SHA at export: 001cd24256f4e472230c54b9e236f42b795d9819
+Copied files (original path | export name | bytes | SHA-256 | source last-modified ISO time | git SHA):
+docs/REVIEWER_REVISION_RESULTS_2026-09-30.md | REVIEWER_REVISION_RESULTS_2026-09-30.md | 6677 | db8534cd8881f5785b3cb816d4006b8bc140432f551492314a6220ac356aec20 | 2026-09-30T22:44:32.484873+00:00 | 001cd24256f4e472230c54b9e236f42b795d9819
+reports/cpu-run/audit/reviewer_revision_2026-09-30.json | reviewer_revision_2026-09-30.json | 22526 | f9aa10a6de74a036f526097f3d4ae1f808fc7095354b937d8eb0a730050ebbcd | 2026-09-30T22:41:12.527406+00:00 | 001cd24256f4e472230c54b9e236f42b795d9819
+reports/cpu-run/audit/geneformer_four_gate_rules_2026-09-30.json | geneformer_four_gate_rules_2026-09-30.json | 2439 | 950bb11db9e3ad4f6ebff2111ac1b36d3dfb9a02aa26d583c249cfcff96ca65f | 2026-09-30T22:44:13.446280+00:00 | 001cd24256f4e472230c54b9e236f42b795d9819
+scripts/run_reviewer_revision.py | run_reviewer_revision.py | 8992 | 6f742f9588b65eaecf9405b3b438d0a72c662af1679ed4015be585fcc9bf119f | 2026-09-30T22:40:52.076205+00:00 | 001cd24256f4e472230c54b9e236f42b795d9819
+scripts/run_geneformer_gate_rules.py | run_geneformer_gate_rules.py | 2004 | 610be4eba2a7f50a629381e2b2fa2cebfd537cf89e1edca70c8f8ba47a2e7102 | 2026-09-30T22:41:36.947201+00:00 | 001cd24256f4e472230c54b9e236f42b795d9819
+reports/cpu-run/audit/paper_ready_numbers_2026-10-01.json | paper_ready_numbers.json | 58074 | 07ca5575b83d0a107982b51a7ed25f80bfd2f5acee511c8a72261c1542afa3c7 | 2026-10-01T07:06:41.706964+00:00 | 001cd24256f4e472230c54b9e236f42b795d9819
+reports/cpu-run/audit/size_controlled_classification.json | size_controlled_classification.json | 3572950 | eccc6ba4cdb24bff5793e665d60616ca3df8ea4fc3dbc3885d888605aeaecc3c | 2026-09-19T22:47:52.883605+00:00 | 001cd24256f4e472230c54b9e236f42b795d9819
+reports/cpu-run/audit/backbone_comparison.json | backbone_comparison.json | 612599 | 67bc119ca8be3d5a815c0638a59011330dec68db05cbd8ac985030606dd2c89a | 2026-09-20T06:54:44.131773+00:00 | 001cd24256f4e472230c54b9e236f42b795d9819
