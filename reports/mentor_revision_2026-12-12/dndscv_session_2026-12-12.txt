@@ -1,0 +1,34 @@
+R version 4.6.2 (2026-10-29)
+Platform: aarch64-apple-darwin25.6.0
+Running under: macOS Tahoe 26.6.2
+
+Matrix products: default
+BLAS:   /opt/homebrew/Cellar/openblas/0.3.34/lib/libopenblasp-r0.3.34.dylib 
+LAPACK: /opt/homebrew/Cellar/r/4.6.2/lib/R/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: America/Chicago
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] dndscv_0.0.1.0
+
+loaded via a namespace (and not attached):
+ [1] crayon_1.5.3             httr_1.4.9               UCSC.utils_1.10.0       
+ [4] generics_0.1.4           rtracklayer_1.73.0       seqinr_4.2-44           
+ [7] jsonlite_2.0.0           S4Vectors_0.52.1         GenomicAlignments_1.50.0
+[10] rjson_0.2.23             RCurl_1.98-1.20          Biostrings_2.82.0       
+[13] BiocBaseUtils_1.16.0     XML_3.99-0.25            stats4_4.6.2            
+[16] cigarillo_1.4.0          restfulr_0.0.17          Seqinfo_1.4.0           
+[19] MASS_7.3-66              bitops_1.1-0             GenomeInfoDb_1.50.0     
+[22] yaml_2.3.12              IRanges_2.48.0           compiler_4.6.2          
+[25] codetools_0.2-20         Rcpp_1.1.2               XVector_0.54.0          
+[28] BiocParallel_1.48.0      R6_2.6.1                 BiocIO_1.24.0           
+[31] curl_8.3.0               parallel_4.6.2           GenomicRanges_1.66.0    
+[34] tools_4.6.2              Rsamtools_2.30.1         ade4_1.7-24             
+[37] BiocGenerics_0.60.1     

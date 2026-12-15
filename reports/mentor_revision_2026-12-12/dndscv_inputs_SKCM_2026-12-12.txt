@@ -1,0 +1,8 @@
+cohort: SKCM
+input: data/external/cbioportal/skcm_tcga_pan_can_atlas_2018/data_mutations.txt
+patients (one tumor each): 438
+tumors dropped as second sample of a patient: 2
+mutations passed to dndscv: 528251
+samples excluded by dndscv (hypermutated or other): TCGA-EE-A20C-06;TCGA-EE-A2MD-06;TCGA-EE-A29L-06;TCGA-GF-A6C9-06;TCGA-Z2-A8RT-06;TCGA-BF-A1Q0-01;TCGA-GN-A26C-01;TCGA-FR-A8YC-06;TCGA-EE-A2MS-06;TCGA-ER-A19P-06;TCGA-EE-A3AA-06;TCGA-D3-A2JC-06;TCGA-YD-A9TA-06;TCGA-EE-A2MR-06;TCGA-EE-A29D-06;TCGA-D3-A8GM-06;TCGA-GN-A266-06;TCGA-D9-A6EC-06;TCGA-EE-A29E-06;TCGA-D3-A2JP-06;TCGA-D3-A8GI-06;TCGA-EE-A181-06;TCGA-W3-AA1V-06;TCGA-FR-A726-01;TCGA-FW-A3R5-06
+mutations excluded by dndscv: 0
+dropped tumors: TCGA-ER-A19T-06;TCGA-ER-A2NF-06

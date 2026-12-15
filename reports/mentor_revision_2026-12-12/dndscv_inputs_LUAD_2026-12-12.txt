@@ -1,0 +1,8 @@
+cohort: LUAD
+input: data/external/cbioportal/luad_tcga_pan_can_atlas_2018/data_mutations.txt
+patients (one tumor each): 562
+tumors dropped as second sample of a patient: 0
+mutations passed to dndscv: 225653
+samples excluded by dndscv (hypermutated or other): 
+mutations excluded by dndscv: 0
+dropped tumors: 

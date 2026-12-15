@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "core_genes": 169,
+  "R2only_genes": 268,
+  "neither_genes": 645,
+  "cgga_wes_samples": 286,
+  "cgga_clinical_rows": 1018,
+  "silent_classes_excluded": [
+   "",
+   "3'Flank",
+   "3'UTR",
+   "5'Flank",
+   "5'UTR",
+   "IGR",
+   "Intron",
+   "RNA",
+   "Silent",
+   "Splice_Region",
+   "synonymous_variant"
+  ]
+ },
+ "rows": [
+  {
+   "cohort": "TCGA_GBM",
+   "set": "core",
+   "n_tumors": 386,
+   "n_genes_in_set": 169,
+   "genes_with_ge1_mutated_tumor": 167,
+   "genes_with_ge3": 16,
+   "genes_with_ge5": 1,
+   "genes_with_ge10": 1,
+   "tumors_with_any_mutation_in_set": 124,
+   "share_of_tumors": 0.3212,
+   "top_genes": "IDH1:24;ZNF157:4;TUBA4A:3;SKAP2:3;RIOK1:3"
+  },
+  {
+   "cohort": "TCGA_GBM",
+   "set": "R2only",
+   "n_tumors": 386,
+   "n_genes_in_set": 268,
+   "genes_with_ge1_mutated_tumor": 264,
+   "genes_with_ge3": 149,
+   "genes_with_ge5": 51,
+   "genes_with_ge10": 8,
+   "tumors_with_any_mutation_in_set": 332,
+   "share_of_tumors": 0.8601,
+   "top_genes": "TP53:120;EGFR:91;PDGFRA:16;COL1A2:15;PLCG2:13"
+  },
+  {
+   "cohort": "TCGA_GBM",
+   "set": "neither",
+   "n_tumors": 386,
+   "n_genes_in_set": 645,
+   "genes_with_ge1_mutated_tumor": 634,
+   "genes_with_ge3": 142,
+   "genes_with_ge5": 26,
+   "genes_with_ge10": 1,
+   "tumors_with_any_mutation_in_set": 303,
+   "share_of_tumors": 0.785,
+   "top_genes": "ADAM29:14;CHGB:8;MAGEC2:7;LINGO2:7;INPP5D:7"
+  },
+  {
+   "cohort": "CGGA_GBM_IDHwt_primary",
+   "set": "core",
+   "n_tumors": 33,
+   "n_genes_in_set": 169,
+   "genes_with_ge1_mutated_tumor": 8,
+   "genes_with_ge3": 0,
+   "genes_with_ge5": 0,
+   "genes_with_ge10": 0,
+   "tumors_with_any_mutation_in_set": 6,
+   "share_of_tumors": 0.1818,
+   "top_genes": "TNFRSF25:1;SYBU:1;RGN:1;RBM46:1;PRMT8:1"
+  },
+  {
+   "cohort": "CGGA_GBM_IDHwt_primary",
+   "set": "R2only",
+   "n_tumors": 33,
+   "n_genes_in_set": 268,
+   "genes_with_ge1_mutated_tumor": 31,
+   "genes_with_ge3": 2,
+   "genes_with_ge5": 1,
+   "genes_with_ge10": 1,
+   "tumors_with_any_mutation_in_set": 23,
+   "share_of_tumors": 0.697,
+   "top_genes": "TP53:13;PDGFRA:3;MYPN:2;EGFR:2;ZNF337:1"
+  },
+  {
+   "cohort": "CGGA_GBM_IDHwt_primary",
+   "set": "neither",
+   "n_tumors": 33,
+   "n_genes_in_set": 645,
+   "genes_with_ge1_mutated_tumor": 40,
+   "genes_with_ge3": 0,
+   "genes_with_ge5": 0,
+   "genes_with_ge10": 0,
+   "tumors_with_any_mutation_in_set": 17,
+   "share_of_tumors": 0.5152,
+   "top_genes": "BHLHE40:2;ZNF799:1;ZIK1:1;ZC3HC1:1;ZBTB26:1"
+  },
+  {
+   "cohort": "CGGA_GBM_IDHwt_primary_recurrent",
+   "set": "core",
+   "n_tumors": 60,
+   "n_genes_in_set": 169,
+   "genes_with_ge1_mutated_tumor": 13,
+   "genes_with_ge3": 0,
+   "genes_with_ge5": 0,
+   "genes_with_ge10": 0,
+   "tumors_with_any_mutation_in_set": 11,
+   "share_of_tumors": 0.1833,
+   "top_genes": "TNFRSF25:1;SYBU:1;RGN:1;RBM46:1;RAC2:1"
+  },
+  {
+   "cohort": "CGGA_GBM_IDHwt_primary_recurrent",
+   "set": "R2only",
+   "n_tumors": 60,
+   "n_genes_in_set": 268,
+   "genes_with_ge1_mutated_tumor": 49,
+   "genes_with_ge3": 3,
+   "genes_with_ge5": 3,
+   "genes_with_ge10": 1,
+   "tumors_with_any_mutation_in_set": 40,
+   "share_of_tumors": 0.6667,
+   "top_genes": "TP53:24;EGFR:7;PDGFRA:6;VAV1:2;RAMP3:2"
+  },
+  {
+   "cohort": "CGGA_GBM_IDHwt_primary_recurrent",
+   "set": "neither",
+   "n_tumors": 60,
+   "n_genes_in_set": 645,
+   "genes_with_ge1_mutated_tumor": 74,
+   "genes_with_ge3": 0,
+   "genes_with_ge5": 0,
+   "genes_with_ge10": 0,
+   "tumors_with_any_mutation_in_set": 32,
+   "share_of_tumors": 0.5333,
+   "top_genes": "PYHIN1:2;FASTKD3:2;ETHE1:2;BHLHE40:2;B4GALNT1:2"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+cohort: GBM
+input: data/external/cbioportal_gbm/data_mutations.txt
+patients (one tumor each): 388
+tumors dropped as second sample of a patient: 7
+mutations passed to dndscv: 68161
+samples excluded by dndscv (hypermutated or other): TCGA-19-5956-01;TCGA-06-5416-01
+mutations excluded by dndscv: 0
+dropped tumors: TCGA-06-0125-02;TCGA-06-0171-02;TCGA-06-0190-02;TCGA-06-0210-02;TCGA-06-0211-02;TCGA-06-0221-02;TCGA-14-1034-02
