@@ -1,0 +1,4 @@
+cohort,genes,mean_genes_changing_with_rule_only,mean_genes_changing_with_predictor_only,genes_confirmed_in_all_8_cells,genes_confirmed_in_no_cell,larger_source
+GBM_961,961,140.92,208.75,115,362,predictor
+LUAD_961,961,306.42,168.75,57,157,rule
+SKCM_961,961,411.08,158.25,20,70,rule

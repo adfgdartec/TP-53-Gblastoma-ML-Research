@@ -1,0 +1,249 @@
+{
+  "checks": [
+    {
+      "name": "sha256:reports/mentor_revision_2026-11-11/expression_matched_classification_2026-11-11.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-11-11/gene_expression_covariates_2026-11-11.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-11-11/number_alignment_2026-11-11.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-11-11/reproduction_gate_2026-11-11.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-11-11/second_validator_2026-11-11.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-11-11/threshold_free_instability_2026-11-11.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-07/reproduction_gate_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-07/reproduction_gate_drivers_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-07/biological_consequences_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-07/care_matched_linkage_corrected_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-07/depmap_dependency_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-07/depmap_dependency_rerun_prespecified_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-07/depmap_dependency_rerun_gbm_idhwt_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-07/depmap_dependency_rerun_diffuse_glioma_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-07/rule_scoreboard_2026-12-07.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/background_expectation_2026-12-14.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/background_survivors_2026-12-14.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/background_expectation_esm1b_2026-12-14.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/rule_by_predictor_summary_2026-12-14.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/rule_by_predictor_tests_2026-12-14.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/rule_by_predictor_jaccard_2026-12-14.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/downsampling_summary_GBM_2026-12-14.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/downsampling_summary_LUAD_2026-12-14.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/downsampling_summary_SKCM_2026-12-14.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/worked_examples_selected_2026-12-14.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/worked_examples_genes_2026-12-14.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/background_meta_2026-12-14.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/background_esm1b_meta_2026-12-14.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/reproduction_gate_2026-12-14.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sha256:reports/mentor_revision_2026-12-14/reproduction_gate_end_2026-12-14.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new_registry_entries_match_sources",
+      "passed": true,
+      "detail": {
+        "entries": 1604,
+        "failed": 0,
+        "first": []
+      }
+    },
+    {
+      "name": "AM_LUAD_961_observed_fold",
+      "passed": true,
+      "detail": 9.277777777777779
+    },
+    {
+      "name": "AM_SKCM_961_observed_fold",
+      "passed": true,
+      "detail": 32.666666666666664
+    },
+    {
+      "name": "ESM1b_GBM_961_R3_excess",
+      "passed": true,
+      "detail": 38.754
+    },
+    {
+      "name": "ESM1b_LUAD_961_R3_excess",
+      "passed": true,
+      "detail": 19.697
+    },
+    {
+      "name": "ESM1b_SKCM_961_R3_excess",
+      "passed": true,
+      "detail": 18.299
+    },
+    {
+      "name": "ESM1b_GBM_R3_243_vs_204",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "downsampling_GBM_fold_monotone",
+      "passed": true,
+      "detail": [
+        1.5,
+        1.9,
+        2.29,
+        2.79
+      ]
+    },
+    {
+      "name": "downsampling_LUAD_fold_monotone",
+      "passed": true,
+      "detail": [
+        2.79,
+        4.69,
+        6.86,
+        9.19
+      ]
+    },
+    {
+      "name": "downsampling_SKCM_fold_monotone",
+      "passed": true,
+      "detail": [
+        5.19,
+        11.23,
+        19.85,
+        32.79
+      ]
+    },
+    {
+      "name": "downsampling_GBM_200_draws_per_fraction",
+      "passed": true,
+      "detail": {
+        "0.25": 200,
+        "0.5": 200,
+        "0.75": 200
+      }
+    },
+    {
+      "name": "rule_tests_holm_ge_raw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "TP53_R3_fails_others_pass",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "end_gate_present",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "pass_count": 44,
+  "fail_count": 0
+}

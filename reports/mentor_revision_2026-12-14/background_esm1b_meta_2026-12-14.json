@@ -1,0 +1,32 @@
+{
+  "GBM_961": {
+    "genes": 961,
+    "dropped_no_or_low_mapping": 4,
+    "dropped_genes": [
+      "CRLF2",
+      "INPP5D",
+      "PIK3R6",
+      "TTC8"
+    ]
+  },
+  "LUAD_961": {
+    "genes": 961,
+    "dropped_no_or_low_mapping": 4,
+    "dropped_genes": [
+      "CRLF2",
+      "INPP5D",
+      "PIK3R6",
+      "TTC8"
+    ]
+  },
+  "SKCM_961": {
+    "genes": 961,
+    "dropped_no_or_low_mapping": 4,
+    "dropped_genes": [
+      "CRLF2",
+      "INPP5D",
+      "PIK3R6",
+      "TTC8"
+    ]
+  }
+}

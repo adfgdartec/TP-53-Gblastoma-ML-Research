@@ -1,0 +1,128 @@
+{
+  "hg19_subset_rows": 2849585,
+  "rows_used_after_class_filter": 2849585,
+  "genes": 1076,
+  "threshold": 0.564,
+  "spectrum": {
+    "GBM": {
+      "silent_counts": {
+        "C>A": 1725,
+        "C>G": 333,
+        "C>T": 10907,
+        "T>A": 293,
+        "T>C": 1391,
+        "T>G": 274
+      },
+      "w": {
+        "C>A": 1726,
+        "C>G": 334,
+        "C>T": 10908,
+        "T>A": 294,
+        "T>C": 1392,
+        "T>G": 275
+      }
+    },
+    "LUAD": {
+      "silent_counts": {
+        "C>A": 17139,
+        "C>G": 3910,
+        "C>T": 16753,
+        "T>A": 3254,
+        "T>C": 3943,
+        "T>G": 831
+      },
+      "w": {
+        "C>A": 17140,
+        "C>G": 3911,
+        "C>T": 16754,
+        "T>A": 3255,
+        "T>C": 3944,
+        "T>G": 832
+      }
+    },
+    "SKCM": {
+      "silent_counts": {
+        "C>A": 32092,
+        "C>G": 773,
+        "C>T": 111343,
+        "T>A": 1096,
+        "T>C": 4117,
+        "T>G": 969
+      },
+      "w": {
+        "C>A": 32093,
+        "C>G": 774,
+        "C>T": 111344,
+        "T>A": 1097,
+        "T>C": 4118,
+        "T>G": 970
+      }
+    }
+  },
+  "class_note": "six pyrimidine-collapsed classes; weight = silent SNP count in the cohort MAF + 1",
+  "overall_damaging_share_uniform": 0.3091032553863106,
+  "genes_without_hg19_rows_dropped_from_both_observed_and_expected": {
+    "GBM_961": {
+      "n_dropped": 4,
+      "genes": [
+        "CRLF2",
+        "INPP5D",
+        "PIK3R6",
+        "TTC8"
+      ],
+      "observed_full_universe": {
+        "R1": 248,
+        "R2": 394,
+        "R3": 141,
+        "R4": 244
+      }
+    },
+    "GBM_frozen_1082": {
+      "n_dropped": 6,
+      "genes": [
+        "ANXA4",
+        "CRLF2",
+        "INPP5D",
+        "PIK3R6",
+        "TMSB15A",
+        "TTC8"
+      ],
+      "observed_full_universe": {
+        "R1": 282,
+        "R2": 437,
+        "R3": 169,
+        "R4": 278
+      }
+    },
+    "LUAD_961": {
+      "n_dropped": 4,
+      "genes": [
+        "CRLF2",
+        "INPP5D",
+        "PIK3R6",
+        "TTC8"
+      ],
+      "observed_full_universe": {
+        "R1": 260,
+        "R2": 671,
+        "R3": 73,
+        "R4": 259
+      }
+    },
+    "SKCM_961": {
+      "n_dropped": 4,
+      "genes": [
+        "CRLF2",
+        "INPP5D",
+        "PIK3R6",
+        "TTC8"
+      ],
+      "observed_full_universe": {
+        "R1": 249,
+        "R2": 787,
+        "R3": 24,
+        "R4": 209
+      }
+    }
+  }
+}

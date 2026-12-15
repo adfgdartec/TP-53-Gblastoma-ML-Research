@@ -1,0 +1,1648 @@
+{
+  "D1_source": {
+    "archive_members": 42286,
+    "config": {
+      "download_date_utc": "2026-11-11T05:57:08Z",
+      "download_url": "https://huggingface.co/spaces/ntranoslab/esm_variants/resolve/main/ALL_hum_isoforms_ESM1b_LLR.zip",
+      "license": {
+        "code": "MIT License, Copyright (c) 2023 Nadav Brandes and Vasilis Ntranos (LICENSE of https://github.com/ntranoslab/esm-variants)",
+        "code_url": "https://github.com/ntranoslab/esm-variants/blob/main/LICENSE",
+        "data": "cc-by-nc-4.0",
+        "data_source": "YAML front matter of README.md in the Hugging Face Space ntranoslab/esm_variants (license: cc-by-nc-4.0); Space metadata API cardData.license is also cc-by-nc-4.0. Non-commercial use only, attribution required.",
+        "data_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "orientation": {
+        "damaging_score": "-LLR",
+        "raw_score": "LLR = log p(alt) - log p(ref); more negative is more damaging",
+        "rule_engine_comparison": "damaging_score >= threshold"
+      },
+      "score_name": "ESM1b variant log-likelihood ratio (LLR)",
+      "sha256": "42b90ce74a007ce7147f8e4be4035fe7f11881215fecce0983441cc229207cd0",
+      "size_bytes": 1335361543,
+      "source_file": "ALL_hum_isoforms_ESM1b_LLR.zip",
+      "threshold": {
+        "damaging_score_threshold": 7.5,
+        "llr_damaging_at_or_below": -7.5,
+        "source": "Brandes et al. 2023: LLR <= -7.5 is the published pathogenic call (also the original config/validator.yaml esm1b_cutoff -10.0 is NOT used here)."
+      },
+      "version": {
+        "huggingface_api_url": "https://huggingface.co/api/spaces/ntranoslab/esm_variants",
+        "huggingface_commit_sha": "90e7e89167f7ba5ccce395855e3bc8dc258fa1f4",
+        "huggingface_last_modified_utc": "2023-10-24T18:54:15.000Z",
+        "huggingface_space": "ntranoslab/esm_variants",
+        "note": "No separate version number is published; the Space commit SHA and date identify the file set."
+      }
+    },
+    "esm1b_loaded_members": 1095,
+    "member_layout": "content/ALL_hum_isoforms_ESM1b_LLR/<accession>_LLR.csv; header row \",<ref> <pos>,...\"; 20 rows keyed by alt amino acid",
+    "verified_sha256": "42b90ce74a007ce7147f8e4be4035fe7f11881215fecce0983441cc229207cd0",
+    "verified_size_bytes": 1335361543
+  },
+  "D2_mapping_and_coverage": {
+    "accession_rule": "AM-selected canonical UniProt accession (engine.load_am_by_gene); ESM1b member <accession>_LLR.csv; ref residue and position from HGVSp_Short checked against the member header",
+    "cohorts": {
+      "GBM": {
+        "alphamissense_scored_variants": 2489,
+        "both_scored_variants": 2489,
+        "common_961_genes_with_ge1_am_scored_variant": 961,
+        "common_961_genes_with_ge1_both_scored_variant": 961,
+        "common_961_genes_with_ge1_esm1b_scored_variant": 961,
+        "distinct_missense_variants_in_frozen_genes": 2504,
+        "esm1b_mapped": 2489,
+        "esm1b_unmapped_total": 15,
+        "frozen_1082_genes_with_ge1_am_scored_variant": 1082,
+        "frozen_1082_genes_with_ge1_both_scored_variant": 1082,
+        "frozen_1082_genes_with_ge1_esm1b_scored_variant": 1082,
+        "frozen_1082_genes_with_variants_observed": 1082,
+        "unmapped_by_reason": {
+          "alt_missing": 0,
+          "isoform_missing": 0,
+          "isoform_missing_of_which_other_isoform_of_same_accession_exists_isoform_mismatch": 0,
+          "no_accession": 0,
+          "reference_residue_mismatch": 15
+        }
+      },
+      "LUAD": {
+        "alphamissense_scored_variants": 6603,
+        "both_scored_variants": 6603,
+        "common_961_genes_with_ge1_am_scored_variant": 961,
+        "common_961_genes_with_ge1_both_scored_variant": 961,
+        "common_961_genes_with_ge1_esm1b_scored_variant": 961,
+        "distinct_missense_variants_in_frozen_genes": 6638,
+        "esm1b_mapped": 6603,
+        "esm1b_unmapped_total": 35,
+        "frozen_1082_genes_with_ge1_am_scored_variant": 982,
+        "frozen_1082_genes_with_ge1_both_scored_variant": 982,
+        "frozen_1082_genes_with_ge1_esm1b_scored_variant": 982,
+        "frozen_1082_genes_with_variants_observed": 983,
+        "unmapped_by_reason": {
+          "alt_missing": 0,
+          "isoform_missing": 0,
+          "isoform_missing_of_which_other_isoform_of_same_accession_exists_isoform_mismatch": 0,
+          "no_accession": 0,
+          "reference_residue_mismatch": 35
+        }
+      },
+      "SKCM": {
+        "alphamissense_scored_variants": 12751,
+        "both_scored_variants": 12751,
+        "common_961_genes_with_ge1_am_scored_variant": 961,
+        "common_961_genes_with_ge1_both_scored_variant": 961,
+        "common_961_genes_with_ge1_esm1b_scored_variant": 961,
+        "distinct_missense_variants_in_frozen_genes": 12831,
+        "esm1b_mapped": 12751,
+        "esm1b_unmapped_total": 80,
+        "frozen_1082_genes_with_ge1_am_scored_variant": 1049,
+        "frozen_1082_genes_with_ge1_both_scored_variant": 1049,
+        "frozen_1082_genes_with_ge1_esm1b_scored_variant": 1049,
+        "frozen_1082_genes_with_variants_observed": 1050,
+        "unmapped_by_reason": {
+          "alt_missing": 0,
+          "isoform_missing": 0,
+          "isoform_missing_of_which_other_isoform_of_same_accession_exists_isoform_mismatch": 0,
+          "no_accession": 0,
+          "reference_residue_mismatch": 80
+        }
+      }
+    },
+    "common_961": 961,
+    "frozen_1082": 1082,
+    "frozen_genes_without_am_accession": {
+      "count": 0,
+      "genes": []
+    }
+  },
+  "D3_score_agreement": {
+    "GBM": {
+      "AM_damaging_rule": "AM >= 0.564",
+      "ESM1b_damaging_rule": "LLR <= -7.5",
+      "cohen_kappa": 0.49466867903128464,
+      "damaging_2x2": {
+        "AM_only": 118,
+        "ESM1b_only": 472,
+        "both_damaging": 593,
+        "neither": 1306
+      },
+      "distinct_variants_scored_by_both": 2489,
+      "spearman_p": 0.0,
+      "spearman_rho_AM_vs_negLLR": 0.6987113054136943
+    },
+    "LUAD": {
+      "AM_damaging_rule": "AM >= 0.564",
+      "ESM1b_damaging_rule": "LLR <= -7.5",
+      "cohen_kappa": 0.48967205169050954,
+      "damaging_2x2": {
+        "AM_only": 297,
+        "ESM1b_only": 1303,
+        "both_damaging": 1606,
+        "neither": 3397
+      },
+      "distinct_variants_scored_by_both": 6603,
+      "spearman_p": 0.0,
+      "spearman_rho_AM_vs_negLLR": 0.6838316354128526
+    },
+    "SKCM": {
+      "AM_damaging_rule": "AM >= 0.564",
+      "ESM1b_damaging_rule": "LLR <= -7.5",
+      "cohen_kappa": 0.49616939790687975,
+      "damaging_2x2": {
+        "AM_only": 643,
+        "ESM1b_only": 2355,
+        "both_damaging": 3021,
+        "neither": 6732
+      },
+      "distinct_variants_scored_by_both": 12751,
+      "spearman_p": 0.0,
+      "spearman_rho_AM_vs_negLLR": 0.6842632219470389
+    }
+  },
+  "D4_D5_D6_rule_analysis": {
+    "gene_sets": {
+      "set_i_GBM_frozen_with_ge1_both_scored_variant": {
+        "cohorts": {
+          "GBM": {
+            "D5_gene_level_agreement": {
+              "jaccard_AM_vs_ESM1b_by_rule": {
+                "R1_most_recurrent": 0.46487603305785125,
+                "R2_highest_pathogenicity": 0.5552238805970149,
+                "R3_lowest_pathogenicity": 0.3885542168674699,
+                "R4_lowest_integer_position": 0.46234309623430964
+              },
+              "rule_dependent_AM_only": 43,
+              "rule_dependent_ESM1b_only": 65,
+              "rule_dependent_definition": "gene in R1 and in (R2 - R3) under the given score",
+              "rule_dependent_under_both": 70,
+              "rule_dependent_under_exactly_one": 108,
+              "rule_dependent_under_neither": 904,
+              "straddle_under_both": 190,
+              "straddle_under_exactly_one": 201,
+              "straddle_under_neither": 691
+            },
+            "D6_AND_narrowing": {
+              "definition": "a both-scored variant is damaging under AND if AM>=0.564 and LLR<=-7.5, under OR if either; encoded as binary 1.0/0.0 with threshold 0.5 so R1 and R4 pick variants as before, R2 = any damaging (R5), R3 = all damaging (R6)",
+              "fold_AND_lt_fold_AM": false,
+              "fold_AND_lt_fold_ESM1b": false,
+              "fold_by_scoring": {
+                "AND": 2.7906976744186047,
+                "AlphaMissense": 2.5857988165680474,
+                "ESM1b": 2.0719178082191783,
+                "OR": 1.994047619047619
+              },
+              "straddle_AND_lt_straddle_AM": true,
+              "straddle_AND_lt_straddle_ESM1b": true,
+              "straddle_by_scoring": {
+                "AND": 231,
+                "AlphaMissense": 268,
+                "ESM1b": 313,
+                "OR": 334
+              }
+            },
+            "genes": 1082,
+            "scorings": {
+              "AND": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 225,
+                  "R2_highest_pathogenicity": 360,
+                  "R3_lowest_pathogenicity": 129,
+                  "R4_lowest_integer_position": 221
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 2.7906976744186047,
+                "fold_reason": null,
+                "genes": 1082,
+                "random_single_variant": {
+                  "R1_count": 225,
+                  "R1_percentile": 36.5,
+                  "draws": 1000,
+                  "mean": 228.305,
+                  "p2_5": 214.0,
+                  "p50": 228.0,
+                  "p97_5": 243.0,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 96,
+                "rule_dependent_share_of_R1": 0.4266666666666667,
+                "straddle_count": 231,
+                "threshold": 0.5
+              },
+              "AlphaMissense": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 282,
+                  "R2_highest_pathogenicity": 437,
+                  "R3_lowest_pathogenicity": 169,
+                  "R4_lowest_integer_position": 278
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 2.5857988165680474,
+                "fold_reason": null,
+                "genes": 1082,
+                "random_single_variant": {
+                  "R1_count": 282,
+                  "R1_percentile": 28.499999999999996,
+                  "draws": 1000,
+                  "mean": 286.847,
+                  "p2_5": 272.0,
+                  "p50": 287.0,
+                  "p97_5": 301.025,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 113,
+                "rule_dependent_share_of_R1": 0.40070921985815605,
+                "straddle_count": 268,
+                "threshold": 0.564
+              },
+              "ESM1b": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 427,
+                  "R2_highest_pathogenicity": 605,
+                  "R3_lowest_pathogenicity": 292,
+                  "R4_lowest_integer_position": 421
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 2.0719178082191783,
+                "fold_reason": null,
+                "genes": 1082,
+                "random_single_variant": {
+                  "R1_count": 427,
+                  "R1_percentile": 8.4,
+                  "draws": 1000,
+                  "mean": 438.918,
+                  "p2_5": 422.975,
+                  "p50": 439.0,
+                  "p97_5": 455.0,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 135,
+                "rule_dependent_share_of_R1": 0.3161592505854801,
+                "straddle_count": 313,
+                "threshold": 7.5
+              },
+              "OR": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 484,
+                  "R2_highest_pathogenicity": 670,
+                  "R3_lowest_pathogenicity": 336,
+                  "R4_lowest_integer_position": 478
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 1.994047619047619,
+                "fold_reason": null,
+                "genes": 1082,
+                "random_single_variant": {
+                  "R1_count": 484,
+                  "R1_percentile": 6.0,
+                  "draws": 1000,
+                  "mean": 497.46,
+                  "p2_5": 480.975,
+                  "p50": 498.0,
+                  "p97_5": 514.025,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 148,
+                "rule_dependent_share_of_R1": 0.30578512396694213,
+                "straddle_count": 334,
+                "threshold": 0.5
+              }
+            }
+          }
+        },
+        "gene_count": 1082
+      },
+      "set_ii_paired_universe_ge1_both_scored_variant_in_all_three_cohorts": {
+        "cohorts": {
+          "GBM": {
+            "D5_gene_level_agreement": {
+              "jaccard_AM_vs_ESM1b_by_rule": {
+                "R1_most_recurrent": 0.4892601431980907,
+                "R2_highest_pathogenicity": 0.5742904841402338,
+                "R3_lowest_pathogenicity": 0.4275092936802974,
+                "R4_lowest_integer_position": 0.48668280871670705
+              },
+              "rule_dependent_AM_only": 37,
+              "rule_dependent_ESM1b_only": 63,
+              "rule_dependent_definition": "gene in R1 and in (R2 - R3) under the given score",
+              "rule_dependent_under_both": 70,
+              "rule_dependent_under_exactly_one": 100,
+              "rule_dependent_under_neither": 791,
+              "straddle_under_both": 186,
+              "straddle_under_exactly_one": 187,
+              "straddle_under_neither": 588
+            },
+            "D6_AND_narrowing": {
+              "definition": "a both-scored variant is damaging under AND if AM>=0.564 and LLR<=-7.5, under OR if either; encoded as binary 1.0/0.0 with threshold 0.5 so R1 and R4 pick variants as before, R2 = any damaging (R5), R3 = all damaging (R6)",
+              "fold_AND_lt_fold_AM": false,
+              "fold_AND_lt_fold_ESM1b": false,
+              "fold_by_scoring": {
+                "AND": 2.8869565217391306,
+                "AlphaMissense": 2.7943262411347516,
+                "ESM1b": 2.259259259259259,
+                "OR": 2.1941391941391943
+              },
+              "straddle_AND_lt_straddle_AM": true,
+              "straddle_AND_lt_straddle_ESM1b": true,
+              "straddle_by_scoring": {
+                "AND": 217,
+                "AlphaMissense": 253,
+                "ESM1b": 306,
+                "OR": 326
+              }
+            },
+            "genes": 961,
+            "scorings": {
+              "AND": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 205,
+                  "R2_highest_pathogenicity": 332,
+                  "R3_lowest_pathogenicity": 115,
+                  "R4_lowest_integer_position": 201
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 2.8869565217391306,
+                "fold_reason": null,
+                "genes": 961,
+                "random_single_variant": {
+                  "R1_count": 205,
+                  "R1_percentile": 37.7,
+                  "draws": 1000,
+                  "mean": 207.363,
+                  "p2_5": 194.0,
+                  "p50": 207.0,
+                  "p97_5": 220.0,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 90,
+                "rule_dependent_share_of_R1": 0.43902439024390244,
+                "straddle_count": 217,
+                "threshold": 0.5
+              },
+              "AlphaMissense": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 248,
+                  "R2_highest_pathogenicity": 394,
+                  "R3_lowest_pathogenicity": 141,
+                  "R4_lowest_integer_position": 244
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 2.7943262411347516,
+                "fold_reason": null,
+                "genes": 961,
+                "random_single_variant": {
+                  "R1_count": 248,
+                  "R1_percentile": 35.9,
+                  "draws": 1000,
+                  "mean": 251.24,
+                  "p2_5": 237.0,
+                  "p50": 251.0,
+                  "p97_5": 265.025,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 107,
+                "rule_dependent_share_of_R1": 0.4314516129032258,
+                "straddle_count": 253,
+                "threshold": 0.564
+              },
+              "ESM1b": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 376,
+                  "R2_highest_pathogenicity": 549,
+                  "R3_lowest_pathogenicity": 243,
+                  "R4_lowest_integer_position": 370
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 2.259259259259259,
+                "fold_reason": null,
+                "genes": 961,
+                "random_single_variant": {
+                  "R1_count": 376,
+                  "R1_percentile": 12.0,
+                  "draws": 1000,
+                  "mean": 386.298,
+                  "p2_5": 370.0,
+                  "p50": 387.0,
+                  "p97_5": 403.0,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 133,
+                "rule_dependent_share_of_R1": 0.3537234042553192,
+                "straddle_count": 306,
+                "threshold": 7.5
+              },
+              "OR": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 419,
+                  "R2_highest_pathogenicity": 599,
+                  "R3_lowest_pathogenicity": 273,
+                  "R4_lowest_integer_position": 413
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 2.1941391941391943,
+                "fold_reason": null,
+                "genes": 961,
+                "random_single_variant": {
+                  "R1_count": 419,
+                  "R1_percentile": 10.5,
+                  "draws": 1000,
+                  "mean": 430.175,
+                  "p2_5": 414.0,
+                  "p50": 430.0,
+                  "p97_5": 448.0,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 146,
+                "rule_dependent_share_of_R1": 0.34844868735083534,
+                "straddle_count": 326,
+                "threshold": 0.5
+              }
+            }
+          },
+          "LUAD": {
+            "D5_gene_level_agreement": {
+              "jaccard_AM_vs_ESM1b_by_rule": {
+                "R1_most_recurrent": 0.5074257425742574,
+                "R2_highest_pathogenicity": 0.7562189054726368,
+                "R3_lowest_pathogenicity": 0.41304347826086957,
+                "R4_lowest_integer_position": 0.5062034739454094
+              },
+              "rule_dependent_AM_only": 57,
+              "rule_dependent_ESM1b_only": 97,
+              "rule_dependent_definition": "gene in R1 and in (R2 - R3) under the given score",
+              "rule_dependent_under_both": 130,
+              "rule_dependent_under_exactly_one": 154,
+              "rule_dependent_under_neither": 677,
+              "straddle_under_both": 515,
+              "straddle_under_exactly_one": 187,
+              "straddle_under_neither": 259
+            },
+            "D6_AND_narrowing": {
+              "definition": "a both-scored variant is damaging under AND if AM>=0.564 and LLR<=-7.5, under OR if either; encoded as binary 1.0/0.0 with threshold 0.5 so R1 and R4 pick variants as before, R2 = any damaging (R5), R3 = all damaging (R6)",
+              "fold_AND_lt_fold_AM": false,
+              "fold_AND_lt_fold_ESM1b": false,
+              "fold_by_scoring": {
+                "AND": 10.298245614035087,
+                "AlphaMissense": 9.191780821917808,
+                "ESM1b": 6.073770491803279,
+                "OR": 5.583333333333333
+              },
+              "straddle_AND_lt_straddle_AM": true,
+              "straddle_AND_lt_straddle_ESM1b": true,
+              "straddle_by_scoring": {
+                "AND": 530,
+                "AlphaMissense": 598,
+                "ESM1b": 619,
+                "OR": 660
+              }
+            },
+            "genes": 961,
+            "scorings": {
+              "AND": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 205,
+                  "R2_highest_pathogenicity": 587,
+                  "R3_lowest_pathogenicity": 57,
+                  "R4_lowest_integer_position": 204
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 10.298245614035087,
+                "fold_reason": null,
+                "genes": 961,
+                "random_single_variant": {
+                  "R1_count": 205,
+                  "R1_percentile": 0.0,
+                  "draws": 1000,
+                  "mean": 236.853,
+                  "p2_5": 217.0,
+                  "p50": 237.0,
+                  "p97_5": 256.0,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 148,
+                "rule_dependent_share_of_R1": 0.7219512195121951,
+                "straddle_count": 530,
+                "threshold": 0.5
+              },
+              "AlphaMissense": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 260,
+                  "R2_highest_pathogenicity": 671,
+                  "R3_lowest_pathogenicity": 73,
+                  "R4_lowest_integer_position": 259
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 9.191780821917808,
+                "fold_reason": null,
+                "genes": 961,
+                "random_single_variant": {
+                  "R1_count": 260,
+                  "R1_percentile": 0.1,
+                  "draws": 1000,
+                  "mean": 292.452,
+                  "p2_5": 270.0,
+                  "p50": 293.0,
+                  "p97_5": 313.0,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 187,
+                "rule_dependent_share_of_R1": 0.7192307692307692,
+                "straddle_count": 598,
+                "threshold": 0.564
+              },
+              "ESM1b": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 349,
+                  "R2_highest_pathogenicity": 741,
+                  "R3_lowest_pathogenicity": 122,
+                  "R4_lowest_integer_position": 348
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 6.073770491803279,
+                "fold_reason": null,
+                "genes": 961,
+                "random_single_variant": {
+                  "R1_count": 349,
+                  "R1_percentile": 0.0,
+                  "draws": 1000,
+                  "mean": 404.084,
+                  "p2_5": 382.0,
+                  "p50": 404.0,
+                  "p97_5": 427.0,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 227,
+                "rule_dependent_share_of_R1": 0.6504297994269341,
+                "straddle_count": 619,
+                "threshold": 7.5
+              },
+              "OR": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 404,
+                  "R2_highest_pathogenicity": 804,
+                  "R3_lowest_pathogenicity": 144,
+                  "R4_lowest_integer_position": 403
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 5.583333333333333,
+                "fold_reason": null,
+                "genes": 961,
+                "random_single_variant": {
+                  "R1_count": 404,
+                  "R1_percentile": 0.0,
+                  "draws": 1000,
+                  "mean": 459.683,
+                  "p2_5": 438.0,
+                  "p50": 459.0,
+                  "p97_5": 483.025,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 260,
+                "rule_dependent_share_of_R1": 0.6435643564356436,
+                "straddle_count": 660,
+                "threshold": 0.5
+              }
+            }
+          },
+          "SKCM": {
+            "D5_gene_level_agreement": {
+              "jaccard_AM_vs_ESM1b_by_rule": {
+                "R1_most_recurrent": 0.471563981042654,
+                "R2_highest_pathogenicity": 0.8260381593714927,
+                "R3_lowest_pathogenicity": 0.3225806451612903,
+                "R4_lowest_integer_position": 0.42587601078167114
+              },
+              "rule_dependent_AM_only": 57,
+              "rule_dependent_ESM1b_only": 146,
+              "rule_dependent_definition": "gene in R1 and in (R2 - R3) under the given score",
+              "rule_dependent_under_both": 168,
+              "rule_dependent_under_exactly_one": 203,
+              "rule_dependent_under_neither": 590,
+              "straddle_under_both": 685,
+              "straddle_under_exactly_one": 175,
+              "straddle_under_neither": 101
+            },
+            "D6_AND_narrowing": {
+              "definition": "a both-scored variant is damaging under AND if AM>=0.564 and LLR<=-7.5, under OR if either; encoded as binary 1.0/0.0 with threshold 0.5 so R1 and R4 pick variants as before, R2 = any damaging (R5), R3 = all damaging (R6)",
+              "fold_AND_lt_fold_AM": false,
+              "fold_AND_lt_fold_ESM1b": false,
+              "fold_by_scoring": {
+                "AND": 35.25,
+                "AlphaMissense": 32.791666666666664,
+                "ESM1b": 14.482758620689655,
+                "OR": 12.549295774647888
+              },
+              "straddle_AND_lt_straddle_AM": true,
+              "straddle_AND_lt_straddle_ESM1b": true,
+              "straddle_by_scoring": {
+                "AND": 685,
+                "AlphaMissense": 763,
+                "ESM1b": 782,
+                "OR": 820
+              }
+            },
+            "genes": 961,
+            "scorings": {
+              "AND": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 199,
+                  "R2_highest_pathogenicity": 705,
+                  "R3_lowest_pathogenicity": 20,
+                  "R4_lowest_integer_position": 158
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 35.25,
+                "fold_reason": null,
+                "genes": 961,
+                "random_single_variant": {
+                  "R1_count": 199,
+                  "R1_percentile": 0.1,
+                  "draws": 1000,
+                  "mean": 236.364,
+                  "p2_5": 215.0,
+                  "p50": 236.0,
+                  "p97_5": 258.0,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 179,
+                "rule_dependent_share_of_R1": 0.8994974874371859,
+                "straddle_count": 685,
+                "threshold": 0.5
+              },
+              "AlphaMissense": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 249,
+                  "R2_highest_pathogenicity": 787,
+                  "R3_lowest_pathogenicity": 24,
+                  "R4_lowest_integer_position": 209
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 32.791666666666664,
+                "fold_reason": null,
+                "genes": 961,
+                "random_single_variant": {
+                  "R1_count": 249,
+                  "R1_percentile": 0.0,
+                  "draws": 1000,
+                  "mean": 288.847,
+                  "p2_5": 266.0,
+                  "p50": 289.0,
+                  "p97_5": 311.025,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 225,
+                "rule_dependent_share_of_R1": 0.9036144578313253,
+                "straddle_count": 763,
+                "threshold": 0.564
+              },
+              "ESM1b": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 372,
+                  "R2_highest_pathogenicity": 840,
+                  "R3_lowest_pathogenicity": 58,
+                  "R4_lowest_integer_position": 320
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 14.482758620689655,
+                "fold_reason": null,
+                "genes": 961,
+                "random_single_variant": {
+                  "R1_count": 372,
+                  "R1_percentile": 0.4,
+                  "draws": 1000,
+                  "mean": 407.836,
+                  "p2_5": 383.975,
+                  "p50": 408.0,
+                  "p97_5": 431.025,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 314,
+                "rule_dependent_share_of_R1": 0.8440860215053764,
+                "straddle_count": 782,
+                "threshold": 7.5
+              },
+              "OR": {
+                "R2_minus_R3_equals_straddle_count": true,
+                "confirmed_counts": {
+                  "R1_most_recurrent": 422,
+                  "R2_highest_pathogenicity": 891,
+                  "R3_lowest_pathogenicity": 71,
+                  "R4_lowest_integer_position": 371
+                },
+                "envelope_violation_total": 0,
+                "envelope_violations": {
+                  "R1_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R1": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R3_minus_R4": {
+                    "count": 0,
+                    "genes": []
+                  },
+                  "R4_minus_R2": {
+                    "count": 0,
+                    "genes": []
+                  }
+                },
+                "fold_R2_over_R3": 12.549295774647888,
+                "fold_reason": null,
+                "genes": 961,
+                "random_single_variant": {
+                  "R1_count": 422,
+                  "R1_percentile": 0.0,
+                  "draws": 1000,
+                  "mean": 460.319,
+                  "p2_5": 435.0,
+                  "p50": 461.0,
+                  "p97_5": 484.0,
+                  "seed": 1729
+                },
+                "rule_dependent_count": 351,
+                "rule_dependent_share_of_R1": 0.8317535545023697,
+                "straddle_count": 820,
+                "threshold": 0.5
+              }
+            }
+          }
+        },
+        "gene_count": 961
+      }
+    },
+    "note": "Scorings: AlphaMissense (AM>=0.564), ESM1b (-LLR>=7.5), AND, OR. All use the variant-level intersection scored by both. R5==R2 and R6==R3 asserted for every scoring."
+  },
+  "D7_independent_labels": {
+    "clinvar": {
+      "AM_all_rows": {
+        "auroc": 0.9626324103174578,
+        "ci95_percentile_high": 0.9718382804630141,
+        "ci95_percentile_low": 0.9516042866634744,
+        "degenerate_resamples_skipped": 0,
+        "n": 1106,
+        "n_positive": 559,
+        "resamples": 2000,
+        "seed": 1729
+      },
+      "AM_auroc_reproduction": {
+        "expected_3dp": 0.963,
+        "matches": true,
+        "reproduced_3dp": 0.963
+      },
+      "AM_on_ESM1b_mapped_subset": {
+        "auroc": 0.9626324103174578,
+        "ci95_percentile_high": 0.9718382804630141,
+        "ci95_percentile_low": 0.9516042866634744,
+        "degenerate_resamples_skipped": 0,
+        "n": 1106,
+        "n_positive": 559,
+        "resamples": 2000,
+        "seed": 1729
+      },
+      "ESM1b_negLLR_on_mapped_subset": {
+        "auroc": 0.9441481098723563,
+        "ci95_percentile_high": 0.9568077559804088,
+        "ci95_percentile_low": 0.9301778970587266,
+        "degenerate_resamples_skipped": 0,
+        "n": 1106,
+        "n_positive": 559,
+        "resamples": 2000,
+        "seed": 1729
+      },
+      "file": "data/external/clinvar_validator_eval.csv",
+      "n_mapped_to_ESM1b": 1106,
+      "n_unmapped": 0,
+      "rows": 1106,
+      "score_orientation": "ESM1b score used for AUROC is -LLR (higher = more damaging); gold_label 1 = positive class",
+      "sha256": "bfd5ae284113442488f5567b6d7ae30fbfb7c62359f09ba7b4337f3fb839b745",
+      "unmapped_by_reason": {}
+    },
+    "tp53_assay_dms": {
+      "AM_all_rows": {
+        "auroc": 0.8069325206521585,
+        "ci95_percentile_high": 0.8180280966294089,
+        "ci95_percentile_low": 0.7953129966657699,
+        "degenerate_resamples_skipped": 0,
+        "n": 7448,
+        "n_positive": 2590,
+        "resamples": 2000,
+        "seed": 1729
+      },
+      "AM_auroc_reproduction": {
+        "expected_3dp": 0.807,
+        "matches": true,
+        "reproduced_3dp": 0.807
+      },
+      "AM_on_ESM1b_mapped_subset": {
+        "auroc": 0.8069325206521585,
+        "ci95_percentile_high": 0.8180280966294089,
+        "ci95_percentile_low": 0.7953129966657699,
+        "degenerate_resamples_skipped": 0,
+        "n": 7448,
+        "n_positive": 2590,
+        "resamples": 2000,
+        "seed": 1729
+      },
+      "ESM1b_negLLR_on_mapped_subset": {
+        "auroc": 0.7699605077641307,
+        "ci95_percentile_high": 0.7811596292495411,
+        "ci95_percentile_low": 0.7580333798333521,
+        "degenerate_resamples_skipped": 0,
+        "n": 7448,
+        "n_positive": 2590,
+        "resamples": 2000,
+        "seed": 1729
+      },
+      "file": "data/external/dms_validator_eval.csv",
+      "n_mapped_to_ESM1b": 7448,
+      "n_unmapped": 0,
+      "rows": 7448,
+      "score_orientation": "ESM1b score used for AUROC is -LLR (higher = more damaging); gold_label 1 = positive class",
+      "sha256": "248e5c4901f3b232887efed126b006ee46ebbbd1ef7cfa7c68fcde1921bf62a9",
+      "unmapped_by_reason": {}
+    }
+  },
+  "D8_gate_genes": {
+    "EGFR": {
+      "ESM1b_both_scored_restricted": {
+        "confirmed": {
+          "R1_most_recurrent": true,
+          "R2_highest_pathogenicity": true,
+          "R3_lowest_pathogenicity": false,
+          "R4_lowest_integer_position": true
+        },
+        "max_LLR": -1.329,
+        "min_LLR": -15.608,
+        "n_scored_variants": 51
+      },
+      "ESM1b_unrestricted": {
+        "confirmed": {
+          "R1_most_recurrent": true,
+          "R2_highest_pathogenicity": true,
+          "R3_lowest_pathogenicity": false,
+          "R4_lowest_integer_position": true
+        },
+        "max_LLR": -1.329,
+        "min_LLR": -15.608,
+        "n_scored_variants": 51
+      },
+      "am_selected_accession": "P00533",
+      "in_frozen_1082": true
+    },
+    "IDH1": {
+      "ESM1b_both_scored_restricted": {
+        "confirmed": {
+          "R1_most_recurrent": true,
+          "R2_highest_pathogenicity": true,
+          "R3_lowest_pathogenicity": true,
+          "R4_lowest_integer_position": true
+        },
+        "max_LLR": -13.773,
+        "min_LLR": -15.141,
+        "n_scored_variants": 3
+      },
+      "ESM1b_unrestricted": {
+        "confirmed": {
+          "R1_most_recurrent": true,
+          "R2_highest_pathogenicity": true,
+          "R3_lowest_pathogenicity": true,
+          "R4_lowest_integer_position": true
+        },
+        "max_LLR": -13.773,
+        "min_LLR": -15.141,
+        "n_scored_variants": 3
+      },
+      "am_selected_accession": "O75874",
+      "in_frozen_1082": true
+    },
+    "RPRM": {
+      "ESM1b_both_scored_restricted": {
+        "confirmed": {
+          "R1_most_recurrent": false,
+          "R2_highest_pathogenicity": false,
+          "R3_lowest_pathogenicity": false,
+          "R4_lowest_integer_position": false
+        },
+        "max_LLR": -4.821,
+        "min_LLR": -4.821,
+        "n_scored_variants": 1
+      },
+      "ESM1b_unrestricted": {
+        "confirmed": {
+          "R1_most_recurrent": false,
+          "R2_highest_pathogenicity": false,
+          "R3_lowest_pathogenicity": false,
+          "R4_lowest_integer_position": false
+        },
+        "max_LLR": -4.821,
+        "min_LLR": -4.821,
+        "n_scored_variants": 1
+      },
+      "am_selected_accession": "Q9NS64",
+      "in_frozen_1082": true
+    },
+    "TP53": {
+      "ESM1b_both_scored_restricted": {
+        "confirmed": {
+          "R1_most_recurrent": true,
+          "R2_highest_pathogenicity": true,
+          "R3_lowest_pathogenicity": false,
+          "R4_lowest_integer_position": true
+        },
+        "max_LLR": -1.818,
+        "min_LLR": -16.138,
+        "n_scored_variants": 62
+      },
+      "ESM1b_unrestricted": {
+        "confirmed": {
+          "R1_most_recurrent": true,
+          "R2_highest_pathogenicity": true,
+          "R3_lowest_pathogenicity": false,
+          "R4_lowest_integer_position": true
+        },
+        "max_LLR": -1.818,
+        "min_LLR": -16.138,
+        "n_scored_variants": 62
+      },
+      "am_selected_accession": "P04637",
+      "in_frozen_1082": true
+    }
+  },
+  "D9_threshold_sweep": {
+    "distinct_both_scored_variants_in_distribution": 2489,
+    "gene_set": "set_i_GBM_frozen_with_ge1_both_scored_variant",
+    "genes": 1082,
+    "mapping": "q(t) = mean(AM < t) over distinct both-scored (gene, variant) pairs; s(t) = numpy.quantile(-LLR values, q, method=\"linear\"); LLR threshold = -s(t)",
+    "rows": [
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 557,
+          "R2_highest_pathogenicity": 740,
+          "R3_lowest_pathogenicity": 392,
+          "R4_lowest_integer_position": 553
+        },
+        "AM_fold_R2_over_R3": 1.8877551020408163,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 528,
+          "R2_highest_pathogenicity": 709,
+          "R3_lowest_pathogenicity": 378,
+          "R4_lowest_integer_position": 525
+        },
+        "ESM1b_fold_R2_over_R3": 1.8756613756613756,
+        "am_threshold_t": 0.2,
+        "esm1b_LLR_threshold": -6.501572920851747,
+        "esm1b_damaging_score_threshold_s": 6.501572920851747,
+        "q_fraction_AM_below_t": 0.47569304941743673
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 492,
+          "R2_highest_pathogenicity": 679,
+          "R3_lowest_pathogenicity": 330,
+          "R4_lowest_integer_position": 489
+        },
+        "AM_fold_R2_over_R3": 2.0575757575757576,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 471,
+          "R2_highest_pathogenicity": 651,
+          "R3_lowest_pathogenicity": 323,
+          "R4_lowest_integer_position": 466
+        },
+        "ESM1b_fold_R2_over_R3": 2.015479876160991,
+        "am_threshold_t": 0.25,
+        "esm1b_LLR_threshold": -7.130466854158296,
+        "esm1b_damaging_score_threshold_s": 7.130466854158296,
+        "q_fraction_AM_below_t": 0.5331458417034953
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 451,
+          "R2_highest_pathogenicity": 627,
+          "R3_lowest_pathogenicity": 296,
+          "R4_lowest_integer_position": 447
+        },
+        "AM_fold_R2_over_R3": 2.1182432432432434,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 429,
+          "R2_highest_pathogenicity": 606,
+          "R3_lowest_pathogenicity": 293,
+          "R4_lowest_integer_position": 423
+        },
+        "ESM1b_fold_R2_over_R3": 2.068259385665529,
+        "am_threshold_t": 0.3,
+        "esm1b_LLR_threshold": -7.466861791884291,
+        "esm1b_damaging_score_threshold_s": 7.466861791884291,
+        "q_fraction_AM_below_t": 0.5709120128565689
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 418,
+          "R2_highest_pathogenicity": 587,
+          "R3_lowest_pathogenicity": 271,
+          "R4_lowest_integer_position": 414
+        },
+        "AM_fold_R2_over_R3": 2.1660516605166054,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 404,
+          "R2_highest_pathogenicity": 572,
+          "R3_lowest_pathogenicity": 267,
+          "R4_lowest_integer_position": 398
+        },
+        "ESM1b_fold_R2_over_R3": 2.142322097378277,
+        "am_threshold_t": 0.35,
+        "esm1b_LLR_threshold": -7.789600642828445,
+        "esm1b_damaging_score_threshold_s": 7.789600642828445,
+        "q_fraction_AM_below_t": 0.5998392928887103
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 382,
+          "R2_highest_pathogenicity": 547,
+          "R3_lowest_pathogenicity": 241,
+          "R4_lowest_integer_position": 379
+        },
+        "AM_fold_R2_over_R3": 2.2697095435684647,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 370,
+          "R2_highest_pathogenicity": 526,
+          "R3_lowest_pathogenicity": 237,
+          "R4_lowest_integer_position": 363
+        },
+        "ESM1b_fold_R2_over_R3": 2.219409282700422,
+        "am_threshold_t": 0.4,
+        "esm1b_LLR_threshold": -8.18883005222981,
+        "esm1b_damaging_score_threshold_s": 8.18883005222981,
+        "q_fraction_AM_below_t": 0.6339895540377661
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 352,
+          "R2_highest_pathogenicity": 513,
+          "R3_lowest_pathogenicity": 218,
+          "R4_lowest_integer_position": 349
+        },
+        "AM_fold_R2_over_R3": 2.353211009174312,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 351,
+          "R2_highest_pathogenicity": 499,
+          "R3_lowest_pathogenicity": 217,
+          "R4_lowest_integer_position": 345
+        },
+        "ESM1b_fold_R2_over_R3": 2.2995391705069124,
+        "am_threshold_t": 0.45,
+        "esm1b_LLR_threshold": -8.470719566090798,
+        "esm1b_damaging_score_threshold_s": 8.470719566090798,
+        "q_fraction_AM_below_t": 0.6560867818400964
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 325,
+          "R2_highest_pathogenicity": 483,
+          "R3_lowest_pathogenicity": 198,
+          "R4_lowest_integer_position": 322
+        },
+        "AM_fold_R2_over_R3": 2.4393939393939394,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 322,
+          "R2_highest_pathogenicity": 468,
+          "R3_lowest_pathogenicity": 199,
+          "R4_lowest_integer_position": 316
+        },
+        "ESM1b_fold_R2_over_R3": 2.351758793969849,
+        "am_threshold_t": 0.5,
+        "esm1b_LLR_threshold": -8.774641221374045,
+        "esm1b_damaging_score_threshold_s": 8.774641221374045,
+        "q_fraction_AM_below_t": 0.6793893129770993
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 289,
+          "R2_highest_pathogenicity": 444,
+          "R3_lowest_pathogenicity": 173,
+          "R4_lowest_integer_position": 285
+        },
+        "AM_fold_R2_over_R3": 2.566473988439306,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 290,
+          "R2_highest_pathogenicity": 431,
+          "R3_lowest_pathogenicity": 177,
+          "R4_lowest_integer_position": 285
+        },
+        "ESM1b_fold_R2_over_R3": 2.4350282485875705,
+        "am_threshold_t": 0.55,
+        "esm1b_LLR_threshold": -9.156916834069909,
+        "esm1b_damaging_score_threshold_s": 9.156916834069909,
+        "q_fraction_AM_below_t": 0.7083165930092407
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 265,
+          "R2_highest_pathogenicity": 416,
+          "R3_lowest_pathogenicity": 160,
+          "R4_lowest_integer_position": 262
+        },
+        "AM_fold_R2_over_R3": 2.6,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 270,
+          "R2_highest_pathogenicity": 403,
+          "R3_lowest_pathogenicity": 164,
+          "R4_lowest_integer_position": 266
+        },
+        "ESM1b_fold_R2_over_R3": 2.457317073170732,
+        "am_threshold_t": 0.6,
+        "esm1b_LLR_threshold": -9.41854077942949,
+        "esm1b_damaging_score_threshold_s": 9.41854077942949,
+        "q_fraction_AM_below_t": 0.7296102852551225
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 244,
+          "R2_highest_pathogenicity": 386,
+          "R3_lowest_pathogenicity": 146,
+          "R4_lowest_integer_position": 241
+        },
+        "AM_fold_R2_over_R3": 2.643835616438356,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 246,
+          "R2_highest_pathogenicity": 369,
+          "R3_lowest_pathogenicity": 151,
+          "R4_lowest_integer_position": 243
+        },
+        "ESM1b_fold_R2_over_R3": 2.443708609271523,
+        "am_threshold_t": 0.65,
+        "esm1b_LLR_threshold": -9.74649979911611,
+        "esm1b_damaging_score_threshold_s": 9.74649979911611,
+        "q_fraction_AM_below_t": 0.750100441944556
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 225,
+          "R2_highest_pathogenicity": 356,
+          "R3_lowest_pathogenicity": 134,
+          "R4_lowest_integer_position": 223
+        },
+        "AM_fold_R2_over_R3": 2.656716417910448,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 220,
+          "R2_highest_pathogenicity": 341,
+          "R3_lowest_pathogenicity": 139,
+          "R4_lowest_integer_position": 217
+        },
+        "ESM1b_fold_R2_over_R3": 2.4532374100719423,
+        "am_threshold_t": 0.7,
+        "esm1b_LLR_threshold": -10.031231016472479,
+        "esm1b_damaging_score_threshold_s": 10.031231016472479,
+        "q_fraction_AM_below_t": 0.7689835275210928
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 208,
+          "R2_highest_pathogenicity": 334,
+          "R3_lowest_pathogenicity": 123,
+          "R4_lowest_integer_position": 206
+        },
+        "AM_fold_R2_over_R3": 2.7154471544715446,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 207,
+          "R2_highest_pathogenicity": 325,
+          "R3_lowest_pathogenicity": 126,
+          "R4_lowest_integer_position": 206
+        },
+        "ESM1b_fold_R2_over_R3": 2.5793650793650795,
+        "am_threshold_t": 0.75,
+        "esm1b_LLR_threshold": -10.2494298915227,
+        "esm1b_damaging_score_threshold_s": 10.2494298915227,
+        "q_fraction_AM_below_t": 0.7850542386500603
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 182,
+          "R2_highest_pathogenicity": 304,
+          "R3_lowest_pathogenicity": 105,
+          "R4_lowest_integer_position": 180
+        },
+        "AM_fold_R2_over_R3": 2.895238095238095,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 180,
+          "R2_highest_pathogenicity": 296,
+          "R3_lowest_pathogenicity": 110,
+          "R4_lowest_integer_position": 179
+        },
+        "ESM1b_fold_R2_over_R3": 2.690909090909091,
+        "am_threshold_t": 0.8,
+        "esm1b_LLR_threshold": -10.539282442748085,
+        "esm1b_damaging_score_threshold_s": 10.539282442748085,
+        "q_fraction_AM_below_t": 0.8083567697870631
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 158,
+          "R2_highest_pathogenicity": 271,
+          "R3_lowest_pathogenicity": 92,
+          "R4_lowest_integer_position": 157
+        },
+        "AM_fold_R2_over_R3": 2.9456521739130435,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 155,
+          "R2_highest_pathogenicity": 265,
+          "R3_lowest_pathogenicity": 92,
+          "R4_lowest_integer_position": 155
+        },
+        "ESM1b_fold_R2_over_R3": 2.880434782608696,
+        "am_threshold_t": 0.85,
+        "esm1b_LLR_threshold": -10.908506227400563,
+        "esm1b_damaging_score_threshold_s": 10.908506227400563,
+        "q_fraction_AM_below_t": 0.8312575331458417
+      },
+      {
+        "AM_counts_at_t": {
+          "R1_most_recurrent": 126,
+          "R2_highest_pathogenicity": 226,
+          "R3_lowest_pathogenicity": 75,
+          "R4_lowest_integer_position": 126
+        },
+        "AM_fold_R2_over_R3": 3.013333333333333,
+        "ESM1b_counts_at_s": {
+          "R1_most_recurrent": 126,
+          "R2_highest_pathogenicity": 225,
+          "R3_lowest_pathogenicity": 71,
+          "R4_lowest_integer_position": 126
+        },
+        "ESM1b_fold_R2_over_R3": 3.1690140845070425,
+        "am_threshold_t": 0.9,
+        "esm1b_LLR_threshold": -11.355282844515871,
+        "esm1b_damaging_score_threshold_s": 11.355282844515871,
+        "q_fraction_AM_below_t": 0.8585777420650864
+      }
+    ]
+  },
+  "paired_universe": {
+    "definition": "genes with >=1 variant scored by both AM and ESM1b in each of GBM, LUAD and SKCM",
+    "size": 961,
+    "subset_of_common_961": true
+  },
+  "provenance": {
+    "alphamissense_used_files": {
+      "count": 1095,
+      "manifest_sha256_of_name_tab_sha256_lines": "b4b08d9e47a37b2a0a2b984071a64f3291cda2bf322693956128487e5396568b"
+    },
+    "config": "config/validator_esm1b_2026-11-11.yaml",
+    "dry_run": false,
+    "esm1b": {
+      "download_date_utc": "2026-11-11T05:57:08Z",
+      "huggingface_commit_sha": "90e7e89167f7ba5ccce395855e3bc8dc258fa1f4",
+      "license_code": "MIT License, Copyright (c) 2023 Nadav Brandes and Vasilis Ntranos (LICENSE of https://github.com/ntranoslab/esm-variants)",
+      "license_data": "cc-by-nc-4.0",
+      "sha256": "42b90ce74a007ce7147f8e4be4035fe7f11881215fecce0983441cc229207cd0",
+      "size_bytes": 1335361543,
+      "url": "https://huggingface.co/spaces/ntranoslab/esm_variants/resolve/main/ALL_hum_isoforms_ESM1b_LLR.zip",
+      "zip_members": 42286
+    },
+    "generated_utc": "2026-12-15T03:39:07Z",
+    "git_sha": "7d87b7e13b8c1768ea661c0386b8c8b98b2ad4c6",
+    "script": "scripts/run_second_validator_2026-11-11.py",
+    "source_files_sha256": {
+      "config/validator_esm1b_2026-11-11.yaml": "bc2ea6f85eb1bf09ea9c0ad310969b38bb0ef0018ab8df008696128e136ad228",
+      "data/external/cbioportal/luad_tcga_pan_can_atlas_2018/data_mutations.txt": "a08847f9536886be6de4399caabf87202afacf19ee79f0500284020d58827079",
+      "data/external/cbioportal/skcm_tcga_pan_can_atlas_2018/data_mutations.txt": "00deb86dbab6686ac7abaf7b30172bb599e2c4ccaf9a2d4d60fb49e5864912ee",
+      "data/external/cbioportal_gbm/patient_gene_mutation_join.csv": "c9cb5a3c132f1d305525bb73c02fe64abf37ab3bc7eae07a5559e6d60ad77cd5",
+      "data/external/clinvar_validator_eval.csv": "bfd5ae284113442488f5567b6d7ae30fbfb7c62359f09ba7b4337f3fb839b745",
+      "data/external/dms_validator_eval.csv": "248e5c4901f3b232887efed126b006ee46ebbbd1ef7cfa7c68fcde1921bf62a9",
+      "data/external/esm1b_2026-11-11/ALL_hum_isoforms_ESM1b_LLR.zip": "42b90ce74a007ce7147f8e4be4035fe7f11881215fecce0983441cc229207cd0",
+      "data/external/esm1b_2026-11-11/README.md": "0c981b205db25b6e112fb5826bc6120675f12324cec90e7de923558a0ed42181",
+      "data/external/esm1b_2026-11-11/isoform_list.csv": "f6e6a6b8b06191ca7947eb1a3e85a0f847a3bf15586177d57fdfc16d8ede0603",
+      "reports/cpu-run/audit/vrs_metric.json": "f0c6d3e9611e28c865e81d5e9fd734459795e1c307a3a1200e04fa3fcf394d20"
+    },
+    "thresholds": {
+      "AlphaMissense_damaging_score": 0.564,
+      "ESM1b_damaging_score_negLLR": 7.5,
+      "binary_AND_OR": 0.5
+    },
+    "unmodified_inputs_note": "config/qc.yaml, config/validator_alphamissense.yaml and the AlphaMissense pipeline were read, not modified; 0.564 is used as a literal."
+  },
+  "sanity_gate": {
+    "GBM_frozen_1082_R1_R2_R3_R4": [
+      282,
+      437,
+      169,
+      278
+    ],
+    "common_961_folds_2dp": {
+      "GBM": 2.79,
+      "LUAD": 9.19,
+      "SKCM": 32.79
+    },
+    "detail": {
+      "GBM": {
+        "R2": 394,
+        "R3": 141,
+        "fold_R2_over_R3_2dp": 2.79
+      },
+      "LUAD": {
+        "R2": 671,
+        "R3": 73,
+        "fold_R2_over_R3_2dp": 9.19
+      },
+      "SKCM": {
+        "R2": 787,
+        "R3": 24,
+        "fold_R2_over_R3_2dp": 32.79
+      }
+    },
+    "expected_R1_R2_R3_R4": [
+      282,
+      437,
+      169,
+      278
+    ],
+    "expected_common_961_folds_2dp": {
+      "GBM": 2.79,
+      "LUAD": 9.19,
+      "SKCM": 32.79
+    },
+    "passed": true
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "cohorts": {
+    "GBM": {
+      "source": "data/external/cbioportal_gbm/patient_gene_mutation_join.csv",
+      "source_sha256": "c9cb5a3c132f1d305525bb73c02fe64abf37ab3bc7eae07a5559e6d60ad77cd5",
+      "candidate_count": 1082,
+      "scored_candidate_count": 1082,
+      "candidate_scoring_coverage": 1.0,
+      "unscored_candidate_count": 0,
+      "rule_confirmed_counts": {
+        "R1_most_recurrent": 282,
+        "R2_highest_pathogenicity": 437,
+        "R3_lowest_pathogenicity": 169,
+        "R4_lowest_integer_position": 278
+      },
+      "fold_spread": 2.5857988165680474,
+      "rule_dependent_count": 268,
+      "multi_variant_count": 594,
+      "r2_equals_r5": true,
+      "r3_equals_r6": true
+    },
+    "LUAD": {
+      "source": "data/external/cbioportal/luad_tcga_pan_can_atlas_2018/data_mutations.txt",
+      "source_sha256": "a08847f9536886be6de4399caabf87202afacf19ee79f0500284020d58827079",
+      "candidate_count": 1082,
+      "scored_candidate_count": 982,
+      "candidate_scoring_coverage": 0.9075785582255084,
+      "unscored_candidate_count": 100,
+      "rule_confirmed_counts": {
+        "R1_most_recurrent": 267,
+        "R2_highest_pathogenicity": 680,
+        "R3_lowest_pathogenicity": 78,
+        "R4_lowest_integer_position": 266
+      },
+      "fold_spread": 8.717948717948717,
+      "rule_dependent_count": 602,
+      "multi_variant_count": 826,
+      "r2_equals_r5": true,
+      "r3_equals_r6": true
+    },
+    "SKCM": {
+      "source": "data/external/cbioportal/skcm_tcga_pan_can_atlas_2018/data_mutations.txt",
+      "source_sha256": "00deb86dbab6686ac7abaf7b30172bb599e2c4ccaf9a2d4d60fb49e5864912ee",
+      "candidate_count": 1082,
+      "scored_candidate_count": 1049,
+      "candidate_scoring_coverage": 0.9695009242144177,
+      "unscored_candidate_count": 33,
+      "rule_confirmed_counts": {
+        "R1_most_recurrent": 273,
+        "R2_highest_pathogenicity": 840,
+        "R3_lowest_pathogenicity": 30,
+        "R4_lowest_integer_position": 234
+      },
+      "fold_spread": 28.0,
+      "rule_dependent_count": 810,
+      "multi_variant_count": 1003,
+      "r2_equals_r5": true,
+      "r3_equals_r6": true
+    }
+  },
+  "held_out": {
+    "model": "no_straddle",
+    "split": {
+      "test_fraction": 0.4,
+      "test_n": 433,
+      "train_fraction": 0.6,
+      "train_n": 649
+    },
+    "seed": 1729,
+    "decision_threshold": 0.5,
+    "confusion": {
+      "TP": 105,
+      "TN": 321,
+      "FP": 5,
+      "FN": 2
+    },
+    "accuracy": 0.9838337182448037,
+    "balanced_accuracy": 0.982985493951035,
+    "auroc": 0.9980219024138524,
+    "auprc": 0.9939126801617152,
+    "note": "Held-out genes from the same GBM mutation cohort; rule-defined label derives from the variant scores, so this is not independent biological validation."
+  },
+  "gate": {
+    "TP53": {
+      "in_geneformer_comparison_panel": true,
+      "geneformer_ranked": true,
+      "scored_variant_count": 62,
+      "six_rule_verdicts": {
+        "R1_most_recurrent": true,
+        "R2_highest_pathogenicity": true,
+        "R3_lowest_pathogenicity": false,
+        "R4_lowest_integer_position": true,
+        "R5_any_variant_passes": true,
+        "R6_all_variants_pass": false
+      },
+      "note": "Variant verdicts are computed from the frozen GBM mutation and AlphaMissense data; Geneformer only defines the panel membership/ranking."
+    },
+    "IDH1": {
+      "in_geneformer_comparison_panel": true,
+      "geneformer_ranked": true,
+      "scored_variant_count": 3,
+      "six_rule_verdicts": {
+        "R1_most_recurrent": true,
+        "R2_highest_pathogenicity": true,
+        "R3_lowest_pathogenicity": true,
+        "R4_lowest_integer_position": true,
+        "R5_any_variant_passes": true,
+        "R6_all_variants_pass": true
+      },
+      "note": "Variant verdicts are computed from the frozen GBM mutation and AlphaMissense data; Geneformer only defines the panel membership/ranking."
+    },
+    "EGFR": {
+      "in_geneformer_comparison_panel": true,
+      "geneformer_ranked": true,
+      "scored_variant_count": 51,
+      "six_rule_verdicts": {
+        "R1_most_recurrent": true,
+        "R2_highest_pathogenicity": true,
+        "R3_lowest_pathogenicity": false,
+        "R4_lowest_integer_position": false,
+        "R5_any_variant_passes": true,
+        "R6_all_variants_pass": false
+      },
+      "note": "Variant verdicts are computed from the frozen GBM mutation and AlphaMissense data; Geneformer only defines the panel membership/ranking."
+    },
+    "RPRM": {
+      "in_geneformer_comparison_panel": true,
+      "geneformer_ranked": false,
+      "scored_variant_count": 1,
+      "six_rule_verdicts": {
+        "R1_most_recurrent": false,
+        "R2_highest_pathogenicity": false,
+        "R3_lowest_pathogenicity": false,
+        "R4_lowest_integer_position": false,
+        "R5_any_variant_passes": false,
+        "R6_all_variants_pass": false
+      },
+      "note": "Variant verdicts are computed from the frozen GBM mutation and AlphaMissense data; Geneformer only defines the panel membership/ranking."
+    }
+  }
+}
+{
+  "status": "PASS",
+  "pass_count": 19,
+  "fail_count": 0,
+  "git_sha": "4c1480953c67d6e3e8e699a5f3be6b988b626fc4"
+}
+PASS frozen_GBM_genes
+PASS frozen_GBM_counts_R1_R2_R3_R4_at_0.564
+PASS GBM_rule_dependent_R1_at_0.564
+PASS GBM_rule_dependent_R1_percent_at_0.564
+PASS common_universe_genes
+PASS GBM_common_fold_R2_over_R3_at_0.564
+PASS LUAD_common_fold_R2_over_R3_at_0.564
+PASS SKCM_common_fold_R2_over_R3_at_0.564
+PASS eligible_universe_size
+PASS model_eligible_R1_R2_R3_R4_fresh_engine
+PASS model_eligible_R1_R2_R3_R4_stored_sets
+PASS model_eligible_sets_fresh_equal_stored
+PASS baseline_pool_size
+PASS baseline_pool_equals_stored_first_20
+PASS stored_draws_regenerate_from_seed_260918
+PASS size_controlled_kruskal_p_recomputed_equals_stored
+PASS size_controlled_holm_recomputed_equals_stored
+PASS size_controlled_means_recomputed_equal_stored
+PASS protected_inputs_unchanged
+second_validator start; dry_run = False ; out = /sessions/rcw-0123wkdwbqxizthjuw3htjnp/mnt/TP-53-Gblastoma-ML-Research/reports/mentor_revision_2026-12-14/second_validator_rerun_2026-12-14.json
+ESM1b zip verified: 1335361543 42b90ce74a007ce7147f8e4be4035fe7f11881215fecce0983441cc229207cd0
+ESM1b members: 42286

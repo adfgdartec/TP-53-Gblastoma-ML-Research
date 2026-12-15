@@ -1,0 +1,5 @@
+gene,k_variants,n_damaging,patients_with_missense,p_damaging_uniform,p_damaging_spectrum,chance_R1_spectrum,chance_R2_spectrum,chance_R3_spectrum,chance_R4_spectrum,chance_R1_uniform,chance_R2_uniform,chance_R3_uniform,chance_R4_uniform
+TP53,62,57,111,0.37174,0.34459,0.34459,1.0,0.0,0.34459,0.37174,1.0,0.0,0.37174
+EGFR,51,36,115,0.42681,0.39358,0.39358,1.0,0.0,0.39358,0.42681,1.0,0.0,0.42681
+PDGFRA,17,10,18,0.37665,0.34948,0.34948,0.99933,0.0,0.34948,0.37665,0.99968,0.0,0.37665
+IDH1,3,3,25,0.54358,0.55096,0.55096,0.90946,0.16725,0.55096,0.54358,0.90492,0.16062,0.54358

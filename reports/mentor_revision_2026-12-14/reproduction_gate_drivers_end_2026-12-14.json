@@ -1,0 +1,78 @@
+{
+  "source": "reports/mentor_revision_2026-11-23/rule_membership_2026-11-23.csv",
+  "checks": [
+    {
+      "name": "driver_membership/TP53",
+      "observed": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "driver_membership/EGFR",
+      "observed": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "driver_membership/PDGFRA",
+      "observed": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "driver_membership/IDH1",
+      "observed": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "passed": true
+    }
+  ],
+  "status": "PASS"
+}
