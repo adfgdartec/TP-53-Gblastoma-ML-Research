@@ -1,0 +1,1 @@
+AlphaMissense_hg19.tsv.gz sha256 4404a16553e3c878d671b35b1fbd6a7ceb39a9adb2e779e34c22a0d57f366569 md5 3f14fba08c60b09a90a2ae14b7802e4c bytes 622293310 source https://zenodo.org/records/10813168 (Zenodo rights field CC-BY 4.0; file header states CC BY-NC-SA 4.0; not committed)
